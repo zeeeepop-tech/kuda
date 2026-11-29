@@ -1,5 +1,5 @@
 window.KUDA_DATA = {
-  "generated_at": "2026-11-29T11:39:40+01:00",
+  "generated_at": "2026-11-29T11:45:15+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -10,7 +10,7 @@ window.KUDA_DATA = {
     "Banski dvor: iCal /events/list/?ical=1 failed (ValueError: no events in the feed)",
     "Banski dvor: page /events/ failed (ValueError: no event data on the page)",
     "WARNING: Banski dvor gave 0 events. The site may have changed.",
-    "Gradsko pozorište Jazavac: no shows on the page (12149 characters, title: One moment, please...)",
+    "Gradsko pozorište Jazavac: no shows on the page (12200 characters, title: One moment, please...)",
     "Gradsko pozorište Jazavac: repertoire page, 0 shows (0 with a start time)",
     "WARNING: Gradsko pozorište Jazavac gave 0 events. The site may have changed.",
     "Dječije pozorište RS: repertoire, 1 shows playing, 1 performances coming up",
@@ -2141,8 +2141,7 @@ window.KUDA_DATA = {
       "url": "https://ubuntuguitarfest.ba/",
       "description": "Treće veče Ubuntu Guitarfesta donosi ruski gitarski duo Humans Duo, koji čine Elizaveta Medvedeva i Nikolay Larin. Festival klasične gitare traje do 6. decembra u Banskom dvoru.",
       "source": "kuda.",
-      "highlight": true,
-      "score": 108
+      "score": 8
     },
     {
       "id": "np-25790",
