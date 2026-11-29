@@ -365,7 +365,7 @@ footer .links { margin-top: 12px; }
     <div>
       <span class="logo">kuda<span>.</span></span>
       <p>Nezavisni vodič kroz kulturu Banjaluke. Podaci se preuzimaju sa zvaničnih stranica ustanova, a svaki događaj vodi na izvor.</p>
-      <p class="links"><a href="/dodaj/">Dodaj događaj</a> · Kontakt: <a href="mailto:kudaugrad@gmail.com">kudaugrad@gmail.com</a></p>
+      <p class="links"><a href="/dodaj/">Dodaj događaj</a> · Kontakt: <a href="mailto:info@kudaugrad.com">info@kudaugrad.com</a></p>
     </div>
     <div>
       <p class="status" id="status"></p>
@@ -447,7 +447,7 @@ footer .links { margin-top: 12px; }
 
   const all = ((DATA && DATA.events) || []).map((e) => {
     const start = new Date(e.start);
-    const end = e.end ? new Date(e.end) : null;
+    const end = e.end && new Date(e.end) > start ? new Date(e.end) : null;  // an end before the start is a site's mistake
     const until = end || (e.all_day ? addDays(start, 1) : new Date(start.getTime() + 3 * 3600e3));
     return Object.assign({}, e, {
       start, end, until,
@@ -857,7 +857,7 @@ footer .links { margin-top: 12px; }
   }
 
   // a correction mail that already names the event
-  const fixMail = (e) => "mailto:kudaugrad@gmail.com?subject=" + encodeURIComponent(`Ispravka: ${e.title} (${shortDate(e.start)})`)
+  const fixMail = (e) => "mailto:info@kudaugrad.com?subject=" + encodeURIComponent(`Ispravka: ${e.title} (${shortDate(e.start)})`)
     + "&body=" + encodeURIComponent(`Događaj: ${new URL(e.page || "#e=" + encodeURIComponent(e.id), location.href).href}\n\nŠta treba ispraviti:\n`);
 
   function detailHTML(e) {

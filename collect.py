@@ -1470,6 +1470,8 @@ def dedupe(events: list) -> list:
         if first.get("all_day") and not e.get("all_day"):  # e.g. Jazavac lists the date, Borik the time
             first["start"], first["end"], first["all_day"] = e["start"], first.get("end") or e.get("end"), False
         for k, v in e.items():  # fill gaps in the first copy
+            if k == "end" and v and v <= first["start"]:
+                continue  # another site's end before this start ("until 00:00") would hide the event as over
             if first.get(k) in (None, "", []) and v not in (None, "", []):
                 first[k] = v
         if e["source"] != first["source"]:
@@ -1616,6 +1618,12 @@ def main() -> int:
         probe(log)
 
     kept = sorted(dedupe(kept), key=lambda e: e["start"])
+    backwards = [e for e in kept if e.get("end") and e["end"] <= e["start"]]
+    for e in backwards:  # an end before the start would make the page treat the event as already over
+        e["end"] = None
+    if backwards:
+        log.append(f"Events: {len(backwards)} had an end before the start; the end was dropped "
+                   f"({', '.join(sorted({e['source'] for e in backwards}))})")
     score_events(kept, points)
     review.sort(key=lambda e: e["start"])
     excluded.sort(key=lambda e: e["start"])

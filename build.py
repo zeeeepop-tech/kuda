@@ -34,7 +34,7 @@ import urllib.request
 from pathlib import Path
 
 SITE_URL = "https://kudaugrad.com"
-CONTACT = "kudaugrad@gmail.com"  # corrections, questions, posters
+CONTACT = "info@kudaugrad.com"  # corrections, questions, posters
 TAGLINE = "Pozorište, koncerti, film, izložbe i razgovori u Banjaluci, svaki dan na jednom mjestu."
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "_site"
