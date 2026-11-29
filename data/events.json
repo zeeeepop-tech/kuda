@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T10:19:26+01:00",
+  "generated_at": "2026-11-29T11:39:40+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -10,22 +10,24 @@
     "Banski dvor: iCal /events/list/?ical=1 failed (ValueError: no events in the feed)",
     "Banski dvor: page /events/ failed (ValueError: no event data on the page)",
     "WARNING: Banski dvor gave 0 events. The site may have changed.",
-    "Gradsko pozorište Jazavac: no shows on the page (12128 characters, title: One moment, please...)",
+    "Gradsko pozorište Jazavac: no shows on the page (12149 characters, title: One moment, please...)",
     "Gradsko pozorište Jazavac: repertoire page, 0 shows (0 with a start time)",
     "WARNING: Gradsko pozorište Jazavac gave 0 events. The site may have changed.",
     "Dječije pozorište RS: repertoire, 1 shows playing, 1 performances coming up",
     "SC Borik: table on /?page_id=6913, 115 rows with a date",
     "Gigstix: listing, 3 events in Banja Luka",
-    "Cinestar Delta Planet: programme, 28 films, 100 film-days",
+    "Cinestar Delta Planet: programme, 28 films, 99 film-days",
+    "Sheet, row 29: skipped (date not recognised, write it as 25.11.2026)",
     "Sheet: 43 events added by hand (0 from the form), 10 picture swaps",
-    "TMDB: sharper pictures for 30 of 33 films (0 looked up now)"
+    "TMDB: sharper pictures for 29 of 32 films (0 looked up now)"
   ],
   "problems": [
     "WARNING: Banski dvor gave 0 events. The site may have changed.",
-    "WARNING: Gradsko pozorište Jazavac gave 0 events. The site may have changed."
+    "WARNING: Gradsko pozorište Jazavac gave 0 events. The site may have changed.",
+    "Sheet, row 29: skipped (date not recognised, write it as 25.11.2026)"
   ],
   "form": "https://docs.google.com/forms/d/e/1FAIpQLSflNv7M4L31t8sBUV0ctrHxFMpU8Gq9oHSv1_KasTwuyW5OhA/viewform",
-  "count": 166,
+  "count": 165,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -90,22 +92,59 @@
       "score": 7
     },
     {
+      "id": "cs-6512-20261129",
+      "kind": "kino",
+      "title": "Mačak u šeširu",
+      "category": "Kino",
+      "start": "2026-11-29T11:30:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Animirani",
+      "duration": "1h 47min",
+      "showtimes": [
+        {
+          "time": "11:30",
+          "hall": "Sala 5",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/macak-u-sesiru/DAC01000023IXUNOEM"
+        },
+        {
+          "time": "13:05",
+          "hall": "Sala 6",
+          "format": "4DX - 3D - SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/macak-u-sesiru/FAC01000023IXUNOEM"
+        },
+        {
+          "time": "15:20",
+          "hall": "Sala 2",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/macak-u-sesiru/CEC01000023IXUNOEM"
+        },
+        {
+          "time": "17:30",
+          "hall": "Sala 2",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/macak-u-sesiru/8AC01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/yq7YRlxVU59bcg1GbzrTTJj5P1P.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/56Bepb58k71UUTVwKN1SxHmfzPK.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/macak-u-sesiru/6512",
+      "description": "Animirana suvremena interpretacija klasika dr. Seussa donosi posve novu epsku pustolovinu u kojoj vladaju nestašluk, čarolija i razigranost. Kada u dom dvoje djece neočekivano uđe ekscentrični i šarmantno nepredvidivi Mačak u šeširu, njihov se miran dan pretvara u živahnu…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
       "id": "cs-6558-20261129",
       "kind": "kino",
       "title": "Hexe: Kraljevstvo čarolije",
       "category": "Kino",
-      "start": "2026-11-29T11:00:00+01:00",
+      "start": "2026-11-29T11:45:00+01:00",
       "all_day": false,
       "venue": "Cinestar Delta Planet",
       "genre": "Animirani",
       "duration": "1h 50min",
       "showtimes": [
-        {
-          "time": "11:00",
-          "hall": "Sala 6",
-          "format": "4DX - 3D - SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/hexe-kraljevstvo-carolije/F6B01000023IXUNOEM"
-        },
         {
           "time": "11:45",
           "hall": "Sala 1",
@@ -169,136 +208,6 @@
       "source": "Cinestar Delta Planet"
     },
     {
-      "id": "cs-6544-20261129",
-      "kind": "kino",
-      "title": "Ostrvo sjećanja",
-      "category": "Kino",
-      "start": "2026-11-29T11:00:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Animirani",
-      "duration": "1h 49min",
-      "showtimes": [
-        {
-          "time": "11:00",
-          "hall": "Sala 3",
-          "format": "SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/ostrvo-sjecanja/3BC01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/rVllj4zmmmNffcsblWjmR7tU887.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/2o9FzuBzCqrDTdlHRuEVnGD2d5h.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/ostrvo-sjecanja/6544",
-      "description": "\"Vrijedi se boriti za vaše najbolje prijateljstvo.\" Studio DreamWorks Animation, poznat po nezaboravnim vezama između dječaka i zmaja u Kako da dresirate svog zmaja, između ogra i magarca u Shreku, kao i između robota i guščeta u filmu Neukrotivi robot, donosi novu, blistavu i…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cs-6599-20261129",
-      "kind": "kino",
-      "title": "Životinjska farma",
-      "category": "Kino",
-      "start": "2026-11-29T11:15:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Animirani",
-      "duration": "1h 35min",
-      "showtimes": [
-        {
-          "time": "11:15",
-          "hall": "Sala 4",
-          "format": "SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/zivotinjska-farma/7BC01000023IXUNOEM"
-        },
-        {
-          "time": "15:15",
-          "hall": "Sala 4",
-          "format": "SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/zivotinjska-farma/8BC01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/yM9xRTolPXSjhyQWXwmkcV3Wtne.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/kGGYjn3KpB2FUa5X7wAGs7MZQFD.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/zivotinjska-farma/6599",
-      "description": "Iz maštovitog svijeta Andyja Serkisa stiže nova, zabavna i pustolovna ekranizacija Orwellova bezvremenskoga klasika. Kada životinje preuzmu upravljanje farmom, vjeruju da ih očekuje pravedniji i bolji život. No njihove se velike zamisli ubrzo počinju mijenjati, a zajedništvo…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cs-6539-20261129",
-      "kind": "kino",
-      "title": "Janko Strižić film: Bundevasti kaos",
-      "category": "Kino",
-      "start": "2026-11-29T11:15:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Animirani",
-      "duration": "1h 21min",
-      "showtimes": [
-        {
-          "time": "11:15",
-          "hall": "Sala 2",
-          "format": "SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/janko-strizic-film-bundevasti-kaos/99C01000023IXUNOEM"
-        },
-        {
-          "time": "13:15",
-          "hall": "Sala 2",
-          "format": "SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/janko-strizic-film-bundevasti-kaos/AEC01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/luhCgKwlISVg583ZB68QeIceOEH.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/mG8tVv1RPAKnARWxKTND5dRgMpw.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/janko-strizic-film-bundevasti-kaos/6539",
-      "description": "Od studija Aardman Animations, višestrukih dobitnika Oscara i autora nezaboravnih hitova Wallace i Gromit te Bijeg iz kokošinjca, stiže treći nastavak urnebesne animirane avanture za cijelu obitelj! Stanovnici farme Mossy Bottom s veseljem iščekuju Noć vještica, no njihove…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cs-6512-20261129",
-      "kind": "kino",
-      "title": "Mačak u šeširu",
-      "category": "Kino",
-      "start": "2026-11-29T11:30:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Animirani",
-      "duration": "1h 47min",
-      "showtimes": [
-        {
-          "time": "11:30",
-          "hall": "Sala 5",
-          "format": "SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/macak-u-sesiru/DAC01000023IXUNOEM"
-        },
-        {
-          "time": "13:05",
-          "hall": "Sala 6",
-          "format": "4DX - 3D - SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/macak-u-sesiru/FAC01000023IXUNOEM"
-        },
-        {
-          "time": "15:20",
-          "hall": "Sala 2",
-          "format": "SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/macak-u-sesiru/CEC01000023IXUNOEM"
-        },
-        {
-          "time": "17:30",
-          "hall": "Sala 2",
-          "format": "SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/macak-u-sesiru/8AC01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/yq7YRlxVU59bcg1GbzrTTJj5P1P.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/56Bepb58k71UUTVwKN1SxHmfzPK.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/macak-u-sesiru/6512",
-      "description": "Animirana suvremena interpretacija klasika dr. Seussa donosi posve novu epsku pustolovinu u kojoj vladaju nestašluk, čarolija i razigranost. Kada u dom dvoje djece neočekivano uđe ekscentrični i šarmantno nepredvidivi Mačak u šeširu, njihov se miran dan pretvara u živahnu…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
       "id": "cs-6533-20261129",
       "kind": "kino",
       "title": "Kristalni planet",
@@ -324,6 +233,31 @@
       "source": "Cinestar Delta Planet"
     },
     {
+      "id": "cs-6539-20261129",
+      "kind": "kino",
+      "title": "Janko Strižić film: Bundevasti kaos",
+      "category": "Kino",
+      "start": "2026-11-29T13:15:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Animirani",
+      "duration": "1h 21min",
+      "showtimes": [
+        {
+          "time": "13:15",
+          "hall": "Sala 2",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/janko-strizic-film-bundevasti-kaos/AEC01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/luhCgKwlISVg583ZB68QeIceOEH.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/mG8tVv1RPAKnARWxKTND5dRgMpw.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/janko-strizic-film-bundevasti-kaos/6539",
+      "description": "Od studija Aardman Animations, višestrukih dobitnika Oscara i autora nezaboravnih hitova Wallace i Gromit te Bijeg iz kokošinjca, stiže treći nastavak urnebesne animirane avanture za cijelu obitelj! Stanovnici farme Mossy Bottom s veseljem iščekuju Noć vještica, no njihove…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
       "id": "cs-6518-20261129",
       "kind": "kino",
       "title": "Malci i monstrumi",
@@ -344,6 +278,31 @@
       "image": "https://cinestarcinemas.ba/remote/185.155.226.145/movies/Minions%20and%20Monsters/minions_300x400_bih.jpg?preset=film",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/malci-i-monstrumi/6518",
       "description": "Ubrzo nakon ogromnog svjetskog uspeha blockbustera GROZAN JA 4, najduhovitije letnje komedije u 2024. godini, Ilummination proširuje svoj veseli animirani univerzum novim urnebesnim poglavljem, uz potpuno nove likove, u najvećoj globalnoj animiranoj franšizi u istoriji: MALCI I…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6599-20261129",
+      "kind": "kino",
+      "title": "Životinjska farma",
+      "category": "Kino",
+      "start": "2026-11-29T15:15:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Animirani",
+      "duration": "1h 35min",
+      "showtimes": [
+        {
+          "time": "15:15",
+          "hall": "Sala 4",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/zivotinjska-farma/8BC01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/yM9xRTolPXSjhyQWXwmkcV3Wtne.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/kGGYjn3KpB2FUa5X7wAGs7MZQFD.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/zivotinjska-farma/6599",
+      "description": "Iz maštovitog svijeta Andyja Serkisa stiže nova, zabavna i pustolovna ekranizacija Orwellova bezvremenskoga klasika. Kada životinje preuzmu upravljanje farmom, vjeruju da ih očekuje pravedniji i bolji život. No njihove se velike zamisli ubrzo počinju mijenjati, a zajedništvo…",
       "source": "Cinestar Delta Planet"
     },
     {
@@ -424,7 +383,8 @@
       "url": "https://banskidvor.org/event/premijera-predstave-mali-princ-u-izvodjenju-mladje-grupe-dramskog-studija-atrijum/",
       "description": "Mlađa grupa Dramskog studija ATRIJUM izvodi predstavu nastalu prema istoimenoj noveli Antoana de Sent Egziperija. Predstavu je sa polaznicima pripremila glumica Aleksandra Spasojević.",
       "source": "kuda.",
-      "score": 13
+      "highlight": true,
+      "score": 113
     },
     {
       "id": "cs-6605-20261129",
@@ -498,7 +458,7 @@
       "also_listed_at": [
         "SC Borik"
       ],
-      "score": 7
+      "score": 25
     },
     {
       "id": "cs-6622-20261129",
@@ -843,7 +803,7 @@
       "also_listed_at": [
         "SC Borik"
       ],
-      "score": 7
+      "score": 25
     },
     {
       "id": "np-25650",
@@ -860,7 +820,7 @@
       "url": "https://www.np.rs.ba/predstava/martin-udio-7/",
       "description": "Autorka romana i dramatizacije: Sanja Savić Milosavljević Reditelj: Nikola Bundalo Dramaturg: Goran Starčević Scenografkinja: Dragana Purković Macan Kostimografkinja: Ivana Ristić Kompozitor: Petar Topalović Scenski govor: Biljana Đurović Scenski pokret: Marija Milenković Dizajn…",
       "source": "Narodno pozorište RS",
-      "score": 5
+      "score": 42
     },
     {
       "id": "cs-6622-20261130",
@@ -1216,7 +1176,7 @@
       "url": "https://www.np.rs.ba/predstava/poezi%d1%98a-i-p%d1%98esma-zivota-marko-milosevic-i-bend/",
       "description": "POEZIJA I PJESMA ŽIVOTA Marko Milošević i bend DETALJI Datum: 22/10/2026 Vrijeme: 20:00 – 21:00 Kategorija događaja: Repertoar ORGANIZATOR Narodno pozorište RS Telefon: 051-317-996",
       "source": "Narodno pozorište RS",
-      "score": 8
+      "score": 45
     },
     {
       "id": "cs-6622-20261201",
@@ -1587,7 +1547,7 @@
       "description": "Monodrama Vladimira Nićiforovića Nićija po tekstu Đorđa Kosića, u režiji Nikole Zavišića. Autori je opisuju kao modernu bajku sa pjevanjem, plakanjem i konceptualnim pozorišnim narativom.",
       "source": "kuda.",
       "highlight": true,
-      "score": 107
+      "score": 125
     },
     {
       "id": "rucno-20261202-filmostorija-crni-bozic",
@@ -1682,7 +1642,7 @@
       "url": "https://www.np.rs.ba/predstava/sin-druga-repriza/",
       "description": "Autor: Florijan Zeler Prevod: Ivana Dimić Rediteljka: Belinda Stijak Dramaturg: Aleksandar Vasiljević Scenograf: Sara Stjepanović Kostimograf: Vladimirka Velaga Kompozitor: Bojan Stijak Lektor: Nataša Kecman Saradnik iz oblasti psihologije: prof. dr Milica Drobac Pravićević…",
       "source": "Narodno pozorište RS",
-      "score": 6
+      "score": 43
     },
     {
       "id": "cs-6556-20261202",
@@ -1853,7 +1813,8 @@
       "url": "https://ubuntuguitarfest.ba/",
       "description": "Koncertom češkog gitariste Pavela Steidla otvara se osmi Ubuntu Guitarfest, međunarodni festival klasične gitare. Do 6. decembra u Banskom dvoru su koncerti, majstorske radionice i predavanja za gitariste, studente i profesore.",
       "source": "kuda.",
-      "score": 13
+      "highlight": true,
+      "score": 113
     },
     {
       "id": "np-25786",
@@ -1870,7 +1831,7 @@
       "url": "https://www.np.rs.ba/predstava/srecno-nam-adi-13/",
       "description": "Dajana Josipović SREĆNO NAM, ADI Po motivima filma Srećno, Leo Grande Adaptacija i režija: Dajana Josipović Dramaturg: Ivana Lovrić Scenograf: Dunja Kostić Kostimograf: Ivana Ristić Kompozitori i dizajneri zvuka: Miloš Aćimović i Luka Lukić Scenski pokret: Una Đelošević Lektor…",
       "source": "Narodno pozorište RS",
-      "score": 8
+      "score": 45
     },
     {
       "id": "cs-6642-20261203",
@@ -1990,7 +1951,8 @@
       "url": "https://ubuntuguitarfest.ba/",
       "description": "Drugo veče međunarodnog festivala klasične gitare Ubuntu Guitarfest: u Koncertnoj dvorani Banskog dvora svira brazilsko-belgijski gitarista João Carlos Victor.",
       "source": "kuda.",
-      "score": 13
+      "highlight": true,
+      "score": 113
     },
     {
       "id": "np-25788",
@@ -2007,7 +1969,7 @@
       "url": "https://www.np.rs.ba/predstava/martin-udio-8/",
       "description": "Autorka romana i dramatizacije: Sanja Savić Milosavljević Reditelj: Nikola Bundalo Dramaturg: Goran Starčević Scenografkinja: Dragana Purković Macan Kostimografkinja: Ivana Ristić Kompozitor: Petar Topalović Scenski govor: Biljana Đurović Scenski pokret: Marija Milenković Dizajn…",
       "source": "Narodno pozorište RS",
-      "score": 5
+      "score": 42
     },
     {
       "id": "cs-6642-20261204",
@@ -2179,7 +2141,8 @@
       "url": "https://ubuntuguitarfest.ba/",
       "description": "Treće veče Ubuntu Guitarfesta donosi ruski gitarski duo Humans Duo, koji čine Elizaveta Medvedeva i Nikolay Larin. Festival klasične gitare traje do 6. decembra u Banskom dvoru.",
       "source": "kuda.",
-      "score": 8
+      "highlight": true,
+      "score": 108
     },
     {
       "id": "np-25790",
@@ -2196,7 +2159,7 @@
       "url": "https://www.np.rs.ba/predstava/ozaloscena-porodica-4/",
       "description": "Autori: Branislav Nušić i Nikola Pejaković Adaptacija i režija: Nikola Pejaković Dramaturg predstave: Branko Brđanin Scenografija: Dragana Purković Macan Kostimografija: Jelena Vidović Muzika i zvuk: Nikola Pejaković Lektori: Milorad Telebak i Nataša Kecman Inspicijent: Nada…",
       "source": "Narodno pozorište RS",
-      "score": 8
+      "score": 45
     },
     {
       "id": "gig-zoster-banja-luka-05-decembar-2026",
@@ -2381,7 +2344,7 @@
       "url": "https://gpj.ba/repertoar/",
       "description": "Komedija Nikole Kolje Pejakovića o braku: Zoran i Nevenka ulaze u brak bez jasne predstave šta je brak i ko su oni, pa od svakodnevnih prepirki stignu do pred razvod. Tekst i režija Nikola Pejaković; igraju Aleksandra Spasojević, Ljubiša Savanović, Miljka Brđanin i Velimir Blanić.",
       "source": "kuda.",
-      "score": 7
+      "score": 25
     },
     {
       "id": "cs-6642-20261206",
@@ -2484,7 +2447,7 @@
       "url": "https://gpj.ba/repertoar/",
       "description": "Komedija D. Glatauera o bračnom paru kod psihoterapeuta: od prvog susreta i zaljubljenosti do ćorsokaka u kojem su sada. Pokazuje da odlazak kod terapeuta ne mora biti mučan, nego može biti duhovit. Režija Željko Stjepanović.",
       "source": "kuda.",
-      "score": 7
+      "score": 25
     },
     {
       "id": "rucno-20261207-neprijatelj-naroda",
@@ -2511,7 +2474,8 @@
       "url": "https://facebook.com/events/s/artur-menezes-usa-rock-blues-e/4398692270399174/",
       "description": "Gitarista i pjevač Artur Menezes, rođen u Brazilu, a nastanjen u Los Anđelesu, dolazi sa triom da predstavi novi album psihodeličnog bluz-roka. Svirao je na festivalu Lollapalooza Brazil i dvaput na Kleptonovom festivalu gitare Crossroads, a nastupao je i sa Badijem Gajem i Erikom Gejlsom. Koncert je prebačen iz DKC Incel u K.S.E.T. (Patre 5); ulaz od 20 časova. Karte u Nomad Coffee & Shop (Milana Tepića 24) ili rezervacija na office@rocksvirke.com.",
       "source": "kuda.",
-      "score": 6
+      "highlight": true,
+      "score": 106
     },
     {
       "id": "cs-6558-20261208",
@@ -2590,7 +2554,7 @@
       "url": "https://www.np.rs.ba/predstava/ciklus-koncerata-so-nprs-neklasicni-zur/",
       "description": "Gudački orkestar Narodnog pozorišta Republike Srpske solisti: Marija Pilipović , flauta (Banja Luka) Vladimir Stanišić , klarinet (Beograd) Luka Lopičić , harmonika (Beograd) dirigent: Natalija Mićić (Beograd) na programu: Bartok, Holst, Babić i Di Marino RIJEČ DIRIGENTA: Šta…",
       "source": "Narodno pozorište RS",
-      "score": 8
+      "score": 45
     },
     {
       "id": "cs-6558-20261209",
@@ -2712,7 +2676,7 @@
       "url": "https://www.np.rs.ba/predstava/sin-2/",
       "description": "Autor: Florijan Zeler Prevod: Ivana Dimić Rediteljka: Belinda Stijak Dramaturg: Aleksandar Vasiljević Scenograf: Sara Stjepanović Kostimograf: Vladimirka Velaga Kompozitor: Bojan Stijak Lektor: Nataša Kecman Saradnik iz oblasti psihologije: prof. dr Milica Drobac Pravićević…",
       "source": "Narodno pozorište RS",
-      "score": 6
+      "score": 43
     },
     {
       "id": "rucno-20261210-japanski-filmski-festival-filmovi-takesi",
@@ -2800,7 +2764,7 @@
       "url": "https://www.np.rs.ba/predstava/pokondirena-tikva-5/",
       "description": "Autor: Jovan Sterija Popović Reditelj: Željko Đukić Dramaturg: Adam Ranđelović Kostimografkinja: Nataša Vučurović Đukić Kompozitor: Petar Bilbija Jezička adaptacija i scenski govor: dr Dejan Sredojević Scenski pokret: Ana Tešić Dizajner svjetla: Aleksandar Čavlek Producent…",
       "source": "Narodno pozorište RS",
-      "score": 6
+      "score": 43
     },
     {
       "id": "rucno-20261211-japanski-filmski-festival-ljubav-je-tesk",
@@ -2901,7 +2865,7 @@
       "url": "https://www.np.rs.ba/predstava/pokondirena-tikva-6/",
       "description": "Autor: Jovan Sterija Popović Reditelj: Željko Đukić Dramaturg: Adam Ranđelović Kostimografkinja: Nataša Vučurović Đukić Kompozitor: Petar Bilbija Jezička adaptacija i scenski govor: dr Dejan Sredojević Scenski pokret: Ana Tešić Dizajner svjetla: Aleksandar Čavlek Producent…",
       "source": "Narodno pozorište RS",
-      "score": 6
+      "score": 43
     },
     {
       "id": "rucno-20261211-alterego-x-blend",
@@ -3001,7 +2965,7 @@
       "url": "https://www.np.rs.ba/predstava/kuca-18/",
       "description": "Autor: Nebojša Ilić Adaptacija i režija: Nikola Pejaković Dramaturg: Ivana Lovrić Lektor: Nataša Kecman Scenograf: Dragana Purković Macan Kostimograf: Vladimirka Velaga Inspicijent i sufler: Vesna Maksimović Organizator: Katarina Lazić Dizajn plakata: Andrea Aleksić Asistent…",
       "source": "Narodno pozorište RS",
-      "score": 8
+      "score": 45
     },
     {
       "id": "cs-6558-20261213",
@@ -3084,7 +3048,7 @@
       "url": "https://gpj.ba/repertoar/",
       "description": "Premijera lutkarske predstave za djecu u dramatizaciji Aleksandra Vasiljevića i režiji Belinde Stijak. Igraju Slobodan Perišić, Velimir Blanić i, prvi put u profesionalnom angažmanu, Mila Stanojević. Scenografija i kostimi: Zorana Klječanin.",
       "source": "kuda.",
-      "score": 10
+      "score": 28
     },
     {
       "id": "cs-6359-20261215",
@@ -3133,7 +3097,7 @@
       "url": "https://www.np.rs.ba/predstava/arapska-noc-14/",
       "description": "Autor: Roland Šimelpfenig Prevodilac: Ljubiša Matić Reditelj: Milan Bogdanović Asistent reditelja: Marko Ristić* Dramaturg: Aleksandar Vasiljević Scenograf: Dunja Kostić Kostimograf: Ivana Ristić Kompozitor: Luka Lukić Lektor: Nataša Kecman Producent: Nikola Đaković Sufler i…",
       "source": "Narodno pozorište RS",
-      "score": 8
+      "score": 45
     },
     {
       "id": "cs-6612-20261216",
@@ -3226,7 +3190,7 @@
       "url": "https://www.np.rs.ba/predstava/sine-13/",
       "description": "Autorka: Milena Marković Reditelj: Milan Nešković Dramaturg: Aleksandar Vasiljević Scenografkinja: Dragana Purković Macan Kostimografkinja: Marija Tavčar Muzički koncept, izbor muzike i aranžmani: Boris Šavija* Muzički saradnik: Dušan Pokrajčić Scenski pokret: Emir Fejzić…",
       "source": "Narodno pozorište RS",
-      "score": 8
+      "score": 45
     },
     {
       "id": "cs-6359-20261217",
@@ -3337,7 +3301,7 @@
       "url": "https://www.np.rs.ba/predstava/gospodja-olga-7/",
       "description": "Koprodukcija Narodnog pozorišta Republike Srpske i Narodnog pozorišta u Beogradu Autor: Milutin Bojić Reditelj: Jug Đorđević Dramaturg: Đorđe Kosić Scenografkinja: Dragana Purković Macan Kostimografkinja: Velimirka Damjanović Kompozitorka: Nevena Glušica Scenski pokret: Milica…",
       "source": "Narodno pozorište RS",
-      "score": 8
+      "score": 45
     },
     {
       "id": "cs-6650-20261217",
@@ -3857,7 +3821,7 @@
       "url": "https://www.np.rs.ba/predstava/dan-za-goste-sumnjivo-lice-np-u-beogradu/",
       "description": "Režija: Nikola Bundalo Dramaturg: Goran Starčević Scenograf: Dragana Purković Macan Kostimograf: Marija Marković Milojev Kompozitor: Petar Topalović Scenski pokret: Marija Milenković Scenski govor: Ljiljana Mrkić Popović Asistent kostimografa: Nevena Micić Producenti: Jasmina…",
       "source": "Narodno pozorište RS",
-      "score": 6
+      "score": 43
     },
     {
       "id": "cs-6650-20261221",
@@ -3993,7 +3957,7 @@
       "url": "https://www.np.rs.ba/predstava/dan-za-goste-sumnjivo-lice-np-u-beogradu-2/",
       "description": "Režija: Nikola Bundalo Dramaturg: Goran Starčević Scenograf: Dragana Purković Macan Kostimograf: Marija Marković Milojev Kompozitor: Petar Topalović Scenski pokret: Marija Milenković Scenski govor: Ljiljana Mrkić Popović Asistent kostimografa: Nevena Micić Producenti: Jasmina…",
       "source": "Narodno pozorište RS",
-      "score": 6
+      "score": 43
     },
     {
       "id": "cs-6650-20261222",
@@ -4124,7 +4088,7 @@
       "url": "https://www.np.rs.ba/predstava/sedam-dana-8/",
       "description": "Autor: Tena Štivičić Režija: Anđela Krunić Dramaturg: Aleksandar Vasiljević Scenograf: Sara Stjepanović Kostimograf: Vladimirka Velaga Kompozitor: Igor Božanić Lektor: Nataša Kecman Producent: Katarina Lazić Sufler i inspicijent: Vesna Maksimović Uloge: Nataša: Sandra Pravuljac…",
       "source": "Narodno pozorište RS",
-      "score": 8
+      "score": 45
     },
     {
       "id": "cs-6650-20261223",
@@ -4167,7 +4131,7 @@
       "url": "https://www.np.rs.ba/predstava/celicne-magnoli%d1%98e-15/",
       "description": "Pisac: Robert Harling Prevod: Ivan Matković Režija: Ana Grigorović Scenografija: Marko Bilbija Kostimografija: Ivana Ristić Scenski pokret: Emir Fejzić Muzika: Petar Bilbija Lektor: Nataša Kecman Inspicijent / Sufler: Vesna Maksimović Dramaturg na praksi: Nikola Stanišić *…",
       "source": "Narodno pozorište RS",
-      "score": 8
+      "score": 45
     },
     {
       "id": "np-25819",
@@ -4184,7 +4148,7 @@
       "url": "https://www.np.rs.ba/predstava/ma%d1%98stori-ma%d1%98stori-11/",
       "description": "Autor: Goran Marković Režija: Marko Misirača Dramaturg: Aleksandar Vasiljević Scenograf: Dragana Purković Macan Kostimograf: Jelena Vidović Kompozitor i video dizajner: Petar Bilbija Dizajnerka svjetla: Anđela Kusić Scenski pokret i koreografija: Anđelko Beroš Lektor: Nataša…",
       "source": "Narodno pozorište RS",
-      "score": 8
+      "score": 45
     },
     {
       "id": "np-25821",
@@ -4201,7 +4165,7 @@
       "url": "https://www.np.rs.ba/predstava/martin-udio-9/",
       "description": "Autorka romana i dramatizacije: Sanja Savić Milosavljević Reditelj: Nikola Bundalo Dramaturg: Goran Starčević Scenografkinja: Dragana Purković Macan Kostimografkinja: Ivana Ristić Kompozitor: Petar Topalović Scenski govor: Biljana Đurović Scenski pokret: Marija Milenković Dizajn…",
       "source": "Narodno pozorište RS",
-      "score": 5
+      "score": 42
     },
     {
       "id": "rucno-20261229-cica-mica-i-njihova-prica",
@@ -4215,7 +4179,7 @@
       "url": "https://gpj.ba/repertoar/",
       "description": "Lutkarska predstava za djecu u dramatizaciji Aleksandra Vasiljevića i režiji Belinde Stijak, uz dodjelu paketića sa Deda Mrazom. Igraju Slobodan Perišić, Velimir Blanić i Mila Stanojević.",
       "source": "kuda.",
-      "score": 5
+      "score": 23
     },
     {
       "id": "np-25823",
@@ -4231,7 +4195,7 @@
       "url": "https://www.np.rs.ba/predstava/karmen-%d1%98edna-tragedi%d1%98a-opera-u-%d1%98ednom-cinu/",
       "description": "Autor: Žorž Bize Dirigent: Stefan Zekić Reditelj: Milan Nešković Scenografkinja: Andreja Rondović Kostimografkinja: Jelena Vidović Scenski pokret: Emir Fejzić Koncertmajstor: Dušica Blaženović Zamjenik koncertmajstora: Teodor Ikanović Korepetitor: Vlado Danić Stručni saradnik za…",
       "source": "Narodno pozorište RS",
-      "score": 8
+      "score": 45
     },
     {
       "id": "rucno-20270130-kerim-cutuna-nebitno",
@@ -4245,7 +4209,7 @@
       "url": "https://www.entrio.ba/en/event/banja-luka-kerim-cutuna-nebitno-35295",
       "description": "“Nebitno” je satirična monodrama koja govori o položaju jednog glumca u društvu u kojem danas živimo. Priča o arhetipskim likovima koje susrećemo svakodnevno, borbama i dilemama koje stoje ispred svakog individualca koji ne želi biti dio sistema koji već odavno ne funkcioniše. Kerim Čutuna se kroz satiru suočava sa svojim razvojnim putem i ljudima koje je sretao na istom. Od suradnje sa najvećim bh. redateljima, do rada u donerhani pa sve do algoritamskih visina. Kroz introspektivan autorski tekst, secira okolinu i kolektivne stavove prema pojedincu. Postavlja pitanje da li je bolje “ šutiti i guliti” ili se dignuti na more jada i borbom ih okončati, al’ nebitno.",
       "source": "kuda.",
-      "score": 7
+      "score": 25
     },
     {
       "id": "cs-6568-20270203-1745",
