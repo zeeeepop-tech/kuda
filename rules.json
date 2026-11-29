@@ -10,8 +10,9 @@
     "Čiča, Miča i njihova priča"
   ],
   "bodovi": {
-    "_help": "Bodovi za Preporuku dana i Ne propusti. Pobjeđuje događaj s najviše bodova; kad je izjednačeno, večernji termin (18–21h), pa raniji. Istakni u tabeli i riječi iz 'highlight' uvijek pobjeđuju. 'posebno_rijeci': riječi u naslovu ili napomeni koje događaj čine posebnim. 'kuce': dio imena mjesta i njegovi bodovi; sva ostala mjesta dobijaju 'ostala_mjesta'. 'cesta_repriza' važi kad se ista predstava igra 3 ili više puta.",
+    "_help": "Bodovi za Preporuku dana i Ne propusti. Pobjeđuje događaj s najviše bodova; kad je izjednačeno, večernji termin (18–21h), pa raniji. Istakni u tabeli i riječi iz 'highlight' uvijek pobjeđuju. Pozorište ima prednost: prvo Narodno pozorište, pa Jazavac, pa ostale predstave ('pozoriste' se dodaje svakoj predstavi i svemu u pozorištima), pa sve ostalo. 'posebno_rijeci': riječi u naslovu ili napomeni koje događaj čine posebnim. 'kuce': dio imena mjesta i njegovi bodovi; sva ostala mjesta dobijaju 'ostala_mjesta'. 'cesta_repriza' važi kad se ista predstava igra 3 ili više puta.",
     "istaknuto": 100,
+    "pozoriste": 10,
     "posebno": 5,
     "posebno_rijeci": [
       "premijer",
@@ -27,9 +28,9 @@
     "cesta_repriza": -1,
     "rasprodato": -3,
     "kuce": {
-      "Narodno pozorište": 3,
+      "Narodno pozorište": 40,
+      "Jazavac": 20,
       "Banski dvor": 3,
-      "Jazavac": 2,
       "Muzej savremene umjetnosti": 2,
       "Dječije pozorište": 1
     },
