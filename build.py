@@ -432,12 +432,13 @@ def _caption(title: str, groups: list, tail: str, tags: str) -> str:
 
 # ------------------------------------------------------------------ free this week: a carousel over the events' own photos
 
-FREE_CSS = """.bgp{position:absolute;inset:0}.bgp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+FREE_CSS = """.stack{position:absolute;inset:0;display:flex;flex-direction:column}.ph{position:relative;flex:1;min-height:420px;overflow:hidden}
+.bgp{position:absolute;inset:0}.bgp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
 .tint{position:absolute;inset:0;mix-blend-mode:multiply;opacity:.25}
 .shade{position:absolute;left:0;right:0;top:0;height:320px;background:linear-gradient(180deg,rgba(15,15,15,.62),rgba(15,15,15,0))}
 .head{position:absolute;left:72px;right:72px;top:64px;display:flex;align-items:center;gap:18px;color:#fff}
 .head .logo{font-size:56px}.head .badge{padding:10px 20px;font-size:22px}.head .rng{margin-left:auto;font-size:26px;font-weight:600}
-.panel{position:absolute;left:0;right:0;bottom:0;padding:180px 72px 64px}
+.panel{position:relative;margin-top:-180px;padding:180px 72px 64px}
 .pill{display:inline-block;padding:8px 20px;border:2px solid currentColor;border-radius:999px;font-size:26px;font-weight:600}
 .when{margin-top:26px;font-size:46px;letter-spacing:-.02em}.title{margin-top:16px;letter-spacing:-.035em;line-height:.95}
 .c4{display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden;-webkit-line-clamp:4}
@@ -494,14 +495,15 @@ def _and(words: list) -> str:
 
 
 def _free_page(category, pic: str, rng: str, inner: str) -> str:
-    """The photo at the back, tinted with the category colour; the text on a panel that fades in from the bottom."""
+    """The photo fills the space above the text, tinted with the category colour; the text panel fades in over its foot."""
     bg, fg = TILE.get(category, TILE["Ostalo"])
     back = (f'<div class="bgp">{pic}</div><div class="tint" style="background:{bg}"></div>' if pic else
             '<div class="dots" style="top:140px;bottom:auto"><i class="a"></i><i class="b"></i><i class="y"></i></div>')
     fade = f"linear-gradient(180deg,{_rgba(bg, 0)} 0,{_rgba(bg, .92)} 130px,{bg} 180px)"
-    body = (f'{back}<div class="shade"></div><div class="head"><div class="logo">kuda<span>.</span></div>'
-            f'<span class="badge">Besplatno</span><span class="rng">{esc(rng)}</span></div>'
-            f'<div class="panel" style="background:{fade};color:{fg};--line:{_rgba(fg, .35)}">{inner}</div>')
+    body = (f'<div class="stack"><div class="ph">{back}</div>'
+            f'<div class="panel" style="background:{fade};color:{fg};--line:{_rgba(fg, .35)}">{inner}</div></div>'
+            f'<div class="shade"></div><div class="head"><div class="logo">kuda<span>.</span></div>'
+            f'<span class="badge">Besplatno</span><span class="rng">{esc(rng)}</span></div>')
     return _page(body, 1080, 1350, FREE_CSS + f"body{{background:{bg}}}")
 
 
@@ -539,6 +541,20 @@ def free_series(name: str, group: list, rng: str) -> str:
     return _free_page(first.get("category"), pic, rng, inner)
 
 
+def free_on_view(items: list, rng: str) -> str:
+    """One slide for the free exhibitions that are already on: what, where and until when, ending soonest first."""
+    rows = ""
+    for e in items[:6]:
+        end = _times(e)[1]
+        rows += f'<div class="r"><b>do {end.day}.{end.month}.</b><span>{esc(e["title"])} · {esc(place(e))}</span></div>'
+    more = f'<p class="more">I još {len(items) - 6} u gradu.</p>' if len(items) > 6 else ""
+    pic = next((p for p in (_photo(e) for e in items) if p), "")
+    inner = ('<span class="pill">Izložbe</span><h1 class="d title" style="font-size:96px;margin-top:24px">Izložbe u toku</h1>'
+             '<p class="sub">Otvorene su i ove sedmice.</p>'
+             f'<div class="rows">{rows}</div>{more}<p class="foot">Ulaz besplatan · kudaugrad.com</p>')
+    return _free_page("Izložbe", pic, rng, inner)
+
+
 def free_cover(rng: str, n: int, pics: list) -> str:
     rings = [(360, 180, 180, "#FF4D00"), (280, 30, 70, "#2B4BFF"), (180, 300, 30, "#F5D90A")]
     circles = "".join(f'<div class="ring" style="width:{s}px;height:{s}px;right:{r}px;bottom:{b}px;border-color:{c};background:{c}">'
@@ -572,7 +588,7 @@ h1{margin-top:96px;font-size:120px;line-height:.92;letter-spacing:-.04em}h1 span
     return _page(body, 1080, 1350, css)
 
 
-def _free_caption(entries: list, first: dt.date, last: dt.date, n: int) -> str:
+def _free_caption(entries: list, first: dt.date, last: dt.date, n: int, on_view: list = ()) -> str:
     lines = [f"Ove sedmice kultura ne košta ništa. {n} {_plural(n, 'besplatan događaj', 'besplatna događaja', 'besplatnih događaja')}"
              f" u Banjaluci, od {first.day}.{first.month}. do {last.day}.{last.month}.", ""]
     for name, group in entries:
@@ -586,6 +602,9 @@ def _free_caption(entries: list, first: dt.date, last: dt.date, n: int) -> str:
                 hours.append(_hm(start))
         note = " (uz pozivnicu)" if "pozivnic" in fold(e0.get("price")) else ""
         lines.append(f"– {name or e0['title']}, {place(e0)}, {_and(days)}{' u ' + _and(hours) if hours else ''}{note}")
+    if on_view:
+        shows = [f"{e['title']} ({place(e)}, do {_times(e)[1].day}.{_times(e)[1].month}.)" for e in on_view]
+        lines.append("– Izložbe u toku: " + "; ".join(shows))
     lines += ["", "Sačuvaj objavu i pošalji je ekipi s kojom ideš. Cijeli program grada je na kudaugrad.com (link je u opisu profila).",
               "", "#banjaluka #besplatno #kultura #kudaugrad"]
     return "\n".join(lines) + "\n"
@@ -679,21 +698,34 @@ def social(events: list) -> str:
             entries[slot[k]][1].append((e, s[1]))
         else:
             entries.append((None, [(e, None)]))
-    entries = entries[:18]  # Instagram takes 20 pictures: these, the cover and the last one
+    # free exhibitions that opened earlier and are still on: together on one slide, ending soonest first
+    on_view, titles = [], set()
+    for e in events:
+        start, end = _times(e)
+        if e.get("category") == "Izložbe" and _runs(e) and _free(e) and start.date() < day <= end.date() \
+                and fold(e["title"]) not in titles:
+            titles.add(fold(e["title"]))
+            on_view.append(e)
+    on_view.sort(key=lambda e: _times(e)[1].replace(tzinfo=None))
+    entries = entries[:18 - bool(on_view)]  # Instagram takes 20 pictures: these, the cover and the last one
     free_text = ""
-    if entries:
+    if entries or on_view:
         rng = f"{day.day}.{day.month}. – {last.day}.{last.month}."
         pics, used = [], set()
-        for _, group in entries:
-            for e, _ in group:
-                if e.get("large") not in used and (p := _photo(e)):
-                    used.add(e.get("large"))
-                    pics.append(p)
-        draw(free_cover(rng, len(free), pics[:3]), 1080, 1350, "besplatno-1")
-        for i, (name, group) in enumerate(entries, start=2):
-            draw(free_series(name, group, rng) if name else free_slide(group[0][0], rng), 1080, 1350, f"besplatno-{i}")
-        draw(free_end(), 1080, 1350, f"besplatno-{len(entries) + 2}")
-        free_text = _free_caption(entries, day, last, len(free))
+        for e in [e for _, group in entries for e, _ in group] + on_view:
+            if e.get("large") not in used and (p := _photo(e)):
+                used.add(e.get("large"))
+                pics.append(p)
+        draw(free_cover(rng, len(free) + len(on_view), pics[:3]), 1080, 1350, "besplatno-1")
+        n = 2
+        for name, group in entries:
+            draw(free_series(name, group, rng) if name else free_slide(group[0][0], rng), 1080, 1350, f"besplatno-{n}")
+            n += 1
+        if on_view:
+            draw(free_on_view(on_view, rng), 1080, 1350, f"besplatno-{n}")
+            n += 1
+        draw(free_end(), 1080, 1350, f"besplatno-{n}")
+        free_text = _free_caption(entries, day, last, len(free) + len(on_view), on_view)
 
     (folder / "danas.txt").write_text(today_text, encoding="utf-8")
     if weekend_text:
