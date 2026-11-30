@@ -1,21 +1,26 @@
 window.KUDA_DATA = {
-  "generated_at": "2026-11-30T11:22:05+01:00",
+  "generated_at": "2026-11-30T11:34:32+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
   "log": [
     "Narodno pozorište RS: REST API, 21 events",
-    "Banski dvor: REST API, 3 events",
+    "Banski dvor: REST API not available (HTTP 403), trying iCal",
+    "Banski dvor: iCal /events/?ical=1 failed (ValueError: no events in the feed)",
+    "Banski dvor: iCal /events/list/?ical=1 failed (ValueError: no events in the feed)",
+    "Banski dvor: page /events/ failed (ValueError: no event data on the page)",
+    "WARNING: Banski dvor gave 0 events. The site may have changed.",
     "Gradsko pozorište Jazavac: repertoire page, 6 shows (6 with a start time)",
     "Dječije pozorište RS: repertoire, 8 shows playing, 8 performances coming up",
     "SC Borik: table on /?page_id=6913, 115 rows with a date",
     "Gigstix: listing, 3 events in Banja Luka",
     "Cinestar Delta Planet: programme, 25 films, 85 film-days",
     "Sheet: 47 events added by hand (0 from the form), 12 picture swaps",
-    "Banski dvor: pictures from event pages for 1 of 1 events",
     "TMDB: sharper pictures for 28 of 31 films (0 looked up now)"
   ],
-  "problems": [],
+  "problems": [
+    "WARNING: Banski dvor gave 0 events. The site may have changed."
+  ],
   "form": "https://docs.google.com/forms/d/e/1FAIpQLSflNv7M4L31t8sBUV0ctrHxFMpU8Gq9oHSv1_KasTwuyW5OhA/viewform",
   "count": 160,
   "events": [
@@ -268,10 +273,8 @@ window.KUDA_DATA = {
     {
       "id": "rucno-20261130-koncert-piazzolla-105-tango-ansambla-lib",
       "title": "Koncert „Piazzolla 105“ tango ansambla Libercuatro (Beograd)",
-      "title_original": "Kонцерт „Piazzolla 105“ танго ансамбла LIBERCUATRO (Београд)",
       "category": "Muzika",
       "start": "2026-11-30T20:00:00+01:00",
-      "end": "2026-11-30T21:00:00+01:00",
       "all_day": false,
       "venue": "Banski dvor Kulturni centar",
       "hall": "Koncertna dvorana",
@@ -280,9 +283,6 @@ window.KUDA_DATA = {
       "url": "https://banskidvor.org/event/koncert-tango-ansambla-libercuatro-piazzolla-105-beograd/",
       "description": "Koncert povodom 105 godina od rođenja Astora Pjacole, tvorca tanga nuevo. Svira beogradski ansambl Libercuatro: Ksenija Ristić (klavir), Aleksandar Mišović (vokal), Martina Dimić Radovanović (violina), Petar Mirkov (bandoneon) i Nikola Buljančević (kontrabas). Pozivnice se preuzimaju na biletarnici Banskog dvora radnim danom od 12 do 18 časova.",
       "source": "kuda.",
-      "also_listed_at": [
-        "Banski dvor"
-      ],
       "highlight": true,
       "score": 108
     },
@@ -969,10 +969,8 @@ window.KUDA_DATA = {
     {
       "id": "rucno-20261202-promocija-monografije-vlado-s-milosevic-",
       "title": "Promocija monografije „Vlado S. Milošević: svjedok i stvaralac epohe“",
-      "title_original": "Промоција монографије „ВЛАДО С. МИЛОШЕВИЋ: СВЈЕДОК И СТВАРАЛАЦ ЕПОХЕ“, аутора проф. др Санде Додик",
       "category": "Razgovori",
       "start": "2026-12-02T19:00:00+01:00",
-      "end": "2026-12-02T20:00:00+01:00",
       "all_day": false,
       "venue": "Banski dvor Kulturni centar",
       "hall": "Vijećnica",
@@ -981,9 +979,6 @@ window.KUDA_DATA = {
       "url": "https://banskidvor.org/event/promocija-monografije-vlado-s-milosevic-svjedok-i-stvaralac-epohe-autora-prof-dr-sande-dodik/",
       "description": "Promocija monografije prof. dr Sande Dodik o Vladi S. Miloševiću. O knjizi govore prof. dr Sonja Marinković, prof. dr Dragica Panić-Kašanski i autorka.",
       "source": "kuda.",
-      "also_listed_at": [
-        "Banski dvor"
-      ],
       "score": 8
     },
     {
@@ -1061,10 +1056,8 @@ window.KUDA_DATA = {
     {
       "id": "rucno-20261202-koncert-tamare-dojcinovic-viola-dobitnic",
       "title": "Koncert Tamare Dojčinović (viola) dobitnice plakete Banskog dvora",
-      "title_original": "Концерт Тамаре Дојчиновић (виола) добитнице плакете Банског",
       "category": "Muzika",
       "start": "2026-12-02T20:00:00+01:00",
-      "end": "2026-12-02T21:30:00+01:00",
       "all_day": false,
       "venue": "Banski dvor Kulturni centar",
       "hall": "Koncertna dvorana",
@@ -1073,9 +1066,6 @@ window.KUDA_DATA = {
       "url": "https://banskidvor.org/event/koncert-tamare-dojcinovic-viola-dobitnice-plakete-banskog/",
       "description": "Tamara Dojčinović, dobitnica plakete Banskog dvora za najuspješnijeg studenta muzičke umjetnosti na Akademiji umjetnosti Univerziteta u Banjoj Luci, svira violu uz klavirsku pratnju Dunje Jovanić.",
       "source": "kuda.",
-      "also_listed_at": [
-        "Banski dvor"
-      ],
       "score": 8
     },
     {
