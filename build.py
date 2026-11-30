@@ -430,6 +430,167 @@ def _caption(title: str, groups: list, tail: str, tags: str) -> str:
     return "\n".join(lines + [tail, "", tags]).strip() + "\n"
 
 
+# ------------------------------------------------------------------ free this week: a carousel over the events' own photos
+
+FREE_CSS = """.bgp{position:absolute;inset:0}.bgp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tint{position:absolute;inset:0;mix-blend-mode:multiply;opacity:.25}
+.shade{position:absolute;left:0;right:0;top:0;height:320px;background:linear-gradient(180deg,rgba(15,15,15,.62),rgba(15,15,15,0))}
+.head{position:absolute;left:72px;right:72px;top:64px;display:flex;align-items:center;gap:18px;color:#fff}
+.head .logo{font-size:56px}.head .badge{padding:10px 20px;font-size:22px}.head .rng{margin-left:auto;font-size:26px;font-weight:600}
+.panel{position:absolute;left:0;right:0;bottom:0;padding:180px 72px 64px}
+.pill{display:inline-block;padding:8px 20px;border:2px solid currentColor;border-radius:999px;font-size:26px;font-weight:600}
+.when{margin-top:26px;font-size:46px;letter-spacing:-.02em}.title{margin-top:16px;letter-spacing:-.035em;line-height:.95}
+.c4{display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden;-webkit-line-clamp:4}
+.where{margin-top:22px;font-size:32px;line-height:1.3;font-weight:600}.sub{margin-top:18px;font-size:32px;line-height:1.3;font-weight:600}
+.foot{margin-top:28px;padding-top:20px;border-top:2px solid var(--line);font-size:28px;font-weight:600}
+.rows{margin-top:26px;border-bottom:2px solid var(--line)}.r{display:flex;gap:28px;align-items:baseline;padding:16px 0;border-top:2px solid var(--line)}
+.r b{flex:none;width:210px;font-family:"Bricolage Grotesque",Inter,sans-serif;font-weight:800;font-size:38px}
+.r span{font-size:36px;line-height:1.2;font-weight:600}.more{margin-top:14px;font-size:28px;font-weight:600}
+.wrap{position:absolute;inset:0;padding:80px;display:flex;flex-direction:column}
+.rings{position:absolute;right:-60px;bottom:-60px;width:520px;height:520px}
+.ring{position:absolute;border-radius:50%;overflow:hidden;border:10px solid}.ring img{display:block;width:100%;height:100%;object-fit:cover}"""
+
+
+def _free(e: dict) -> bool:
+    """Free entry, the way the venues write it: Besplatno, Ulaz slobodan, 0 KM…"""
+    p = fold(e.get("price")).strip()
+    return p.startswith(("besplatn", "ulaz slobodan", "slobodan ulaz", "ulaz je slobodan", "bez naplate", "bez kotizacije")) \
+        or bool(re.fullmatch(r"0(?:[.,]0+)?\s*(?:km|bam)", p))
+
+
+def _series(title: str):
+    """A film cycle or festival in the title: "Ciklus španskog filma: Na margini" or
+    "Planina · Revija filmova o ljudskim pravima" → (series, film). None for an ordinary title."""
+    head, sep, rest = title.partition(":")
+    unclosed = head.count("„") > head.count("“") + head.count("”") or head.count('"') % 2 == 1
+    if sep and rest.strip() and not unclosed and len(head) <= 45:
+        return head.strip(), rest.strip()
+    first, sep, last = title.rpartition(" · ")
+    if sep and first.strip() and last.strip():
+        return last.strip(), first.strip()
+    return None
+
+
+def _rgba(color: str, alpha: float) -> str:
+    c = color.lstrip("#")
+    return f"rgba({int(c[0:2], 16)},{int(c[2:4], 16)},{int(c[4:6], 16)},{alpha})"
+
+
+def _photo(e: dict) -> str:
+    f = OUT / e["large"] if e.get("large") else None
+    return f'<img src="{f.as_uri()}" alt="">' if f and f.exists() else ""
+
+
+def _where(e: dict) -> str:
+    return ", ".join(v for v in (place(e), e.get("hall")) if v)
+
+
+def _hm(d: dt.datetime) -> str:
+    return f"{d.hour}h" if d.minute == 0 else f"{d.hour}:{d.minute:02d}"
+
+
+def _and(words: list) -> str:
+    return ", ".join(words[:-1]) + " i " + words[-1] if len(words) > 1 else "".join(words)
+
+
+def _free_page(category, pic: str, rng: str, inner: str) -> str:
+    """The photo at the back, tinted with the category colour; the text on a panel that fades in from the bottom."""
+    bg, fg = TILE.get(category, TILE["Ostalo"])
+    back = (f'<div class="bgp">{pic}</div><div class="tint" style="background:{bg}"></div>' if pic else
+            '<div class="dots" style="top:140px;bottom:auto"><i class="a"></i><i class="b"></i><i class="y"></i></div>')
+    fade = f"linear-gradient(180deg,{_rgba(bg, 0)} 0,{_rgba(bg, .92)} 130px,{bg} 180px)"
+    body = (f'{back}<div class="shade"></div><div class="head"><div class="logo">kuda<span>.</span></div>'
+            f'<span class="badge">Besplatno</span><span class="rng">{esc(rng)}</span></div>'
+            f'<div class="panel" style="background:{fade};color:{fg};--line:{_rgba(fg, .35)}">{inner}</div>')
+    return _page(body, 1080, 1350, FREE_CSS + f"body{{background:{bg}}}")
+
+
+def free_slide(e: dict, rng: str) -> str:
+    start, _ = _times(e)
+    named = _series(e["title"])
+    label, title = named if named else (e.get("category") or "Kultura", e["title"])
+    when = f"{DAYS[start.weekday()].capitalize()}, {start.day}.{start.month}." + ("" if e.get("all_day") else f" · {start:%H:%M}")
+    size = 96 if len(title) <= 18 else 80 if len(title) <= 32 else 66 if len(title) <= 56 else 56
+    inner = (f'<span class="pill">{esc(label)}</span><p class="d when">{esc(when)}</p>'
+             f'<h1 class="d title c4" style="font-size:{size}px">{esc(title)}</h1><p class="where">{esc(_where(e))}</p>'
+             f'<p class="foot">{esc(e.get("price") or "Besplatno")} · kudaugrad.com</p>')
+    return _free_page(e.get("category"), _photo(e), rng, inner)
+
+
+def free_series(name: str, group: list, rng: str) -> str:
+    """One slide for a whole cycle: its films by day, the time and place once if they are the same."""
+    first = group[0][0]
+    starts = [_times(e)[0] for e, _ in group]
+    hours = {s.strftime("%H:%M") for (e, _), s in zip(group, starts) if not e.get("all_day")}
+    venues = {place(e) for e, _ in group}
+    one_hour, one_venue = len(hours) == 1, len(venues) == 1
+    sub = " · ".join(([next(iter(venues))] if one_venue else []) + ([f"u {next(iter(hours))}"] if one_hour else []))
+    rows = ""
+    for (e, part), s in list(zip(group, starts))[:6]:
+        extra = ("" if one_hour or e.get("all_day") else f" · {s:%H:%M}") + ("" if one_venue else f" · {place(e)}")
+        rows += f'<div class="r"><b>{DAYS[s.weekday()][:3].capitalize()} {s.day}.{s.month}.</b><span>{esc(part + extra)}</span></div>'
+    more = f'<p class="more">I još {len(group) - 6} u programu.</p>' if len(group) > 6 else ""
+    size = 96 if len(name) <= 18 else 84 if len(name) <= 30 else 72
+    pic = next((p for p in (_photo(e) for e, _ in group) if p), "")
+    inner = (f'<span class="pill">{esc(first.get("category") or "Film")}</span>'
+             f'<h1 class="d title c3" style="font-size:{size}px;margin-top:24px">{esc(name)}</h1>'
+             + (f'<p class="sub">{esc(sub)}</p>' if sub else "")
+             + f'<div class="rows">{rows}</div>{more}<p class="foot">{esc(first.get("price") or "Besplatno")} · kudaugrad.com</p>')
+    return _free_page(first.get("category"), pic, rng, inner)
+
+
+def free_cover(rng: str, n: int, pics: list) -> str:
+    rings = [(360, 180, 180, "#FF4D00"), (280, 30, 70, "#2B4BFF"), (180, 300, 30, "#F5D90A")]
+    circles = "".join(f'<div class="ring" style="width:{s}px;height:{s}px;right:{r}px;bottom:{b}px;border-color:{c};background:{c}">'
+                      f'{pics[i] if i < len(pics) else ""}</div>' for i, (s, r, b, c) in enumerate(rings))
+    css = FREE_CSS + """.top{display:flex;align-items:center;gap:18px}.top .logo{font-size:56px}
+.city{padding:8px 20px;border:2px solid #D6D6CF;border-radius:999px;font-size:26px;font-weight:600}
+.top .rng{margin-left:auto;font-size:26px;font-weight:600;color:#5E5E58}
+h1{margin-top:80px;font-size:150px;line-height:.88;letter-spacing:-.045em}h1 span{color:#FF4D00}
+.ticket{position:relative;align-self:flex-start;margin-top:72px;transform:rotate(-4deg);padding:26px 64px 32px;border-radius:28px;background:#F5D90A;text-align:center}
+.ticket small{display:block;font-size:28px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}.ticket b{display:block;font-size:150px;letter-spacing:-.04em}
+.ticket i{position:absolute;top:50%;width:52px;height:52px;margin-top:-26px;border-radius:50%;background:#fff}.ticket .l{left:-26px}.ticket .rr{right:-26px}
+.count{margin-top:72px;max-width:470px;font-size:38px;line-height:1.3;font-weight:600}.swipe{margin-top:auto;font-size:32px;font-weight:700}"""
+    count = f"{n} {_plural(n, 'besplatan događaj', 'besplatna događaja', 'besplatnih događaja')} u gradu."
+    body = (f'<div class="wrap"><div class="top"><div class="logo">kuda<span>.</span></div><span class="city">Banjaluka</span>'
+            f'<span class="rng">{esc(rng)}</span></div><h1 class="d">Besplatno ove sedmice<span>.</span></h1>'
+            f'<div class="ticket"><small>Ulaz</small><b class="d">0 KM</b><i class="l"></i><i class="rr"></i></div>'
+            f'<p class="count">{esc(count)}</p><p class="swipe">Prevuci za program →</p></div><div class="rings">{circles}</div>')
+    return _page(body, 1080, 1350, css)
+
+
+def free_end() -> str:
+    css = FREE_CSS + """body{background:#0F0F0F;color:#fff}.wrap .logo{font-size:56px}
+h1{margin-top:96px;font-size:120px;line-height:.92;letter-spacing:-.04em}h1 span{color:#FF4D00}
+.sub{margin-top:40px;max-width:700px;font-size:40px;line-height:1.3;font-weight:500;color:#D6D6CF}.bye{margin-top:auto;font-size:56px;color:#FF4D00}
+.ring{border:0}"""
+    circles = "".join(f'<div class="ring" style="width:{s}px;height:{s}px;right:{r}px;bottom:{b}px;background:{c}"></div>'
+                      for s, r, b, c in [(300, 150, 150, "#FF4D00"), (240, 20, 60, "#2B4BFF"), (150, 250, 20, "#F5D90A")])
+    body = ('<div class="wrap"><div class="logo">kuda<span>.</span></div><h1 class="d">Sačuvaj i pošalji ekipi<span>.</span></h1>'
+            '<p class="sub">Cijeli program Banjaluke, svaki dan, na kudaugrad.com.</p><p class="d bye">Vidimo se u publici.</p></div>'
+            f'<div class="rings" style="width:440px;height:440px;right:-50px;bottom:-50px">{circles}</div>')
+    return _page(body, 1080, 1350, css)
+
+
+def _free_caption(entries: list, first: dt.date, last: dt.date, n: int) -> str:
+    lines = [f"Ove sedmice kultura ne košta ništa. {n} {_plural(n, 'besplatan događaj', 'besplatna događaja', 'besplatnih događaja')}"
+             f" u Banjaluci, od {first.day}.{first.month}. do {last.day}.{last.month}.", ""]
+    for name, group in entries:
+        e0 = group[0][0]
+        days, hours = [], []
+        for e, _ in group:
+            start = _times(e)[0]
+            if DAYS[start.weekday()] not in days:
+                days.append(DAYS[start.weekday()])
+            if not e.get("all_day") and _hm(start) not in hours:
+                hours.append(_hm(start))
+        note = " (uz pozivnicu)" if "pozivnic" in fold(e0.get("price")) else ""
+        lines.append(f"– {name or e0['title']}, {place(e0)}, {_and(days)}{' u ' + _and(hours) if hours else ''}{note}")
+    lines += ["", "Sačuvaj objavu i pošalji je ekipi s kojom ideš. Cijeli program grada je na kudaugrad.com (link je u opisu profila).",
+              "", "#banjaluka #besplatno #kultura #kudaugrad"]
+    return "\n".join(lines) + "\n"
+
+
 def social(events: list) -> str:
     """Instagram pictures made from the same events as the site, in _site/social/ with a page to save them from:
     two stories for today (the list, then Preporuka dana) and, for the coming weekend, a carousel."""
@@ -493,19 +654,63 @@ def social(events: list) -> str:
         weekend_text = _caption(f"Vikend u Banjaluci · {friday.day}–{sunday.day}. {MONTHS[sunday.month - 1]}", groups,
                                 "Sve događaje, filmove i izložbe nađi na kudaugrad.com (link je u opisu profila).",
                                 "#banjaluka #kultura #vikend #kudaugrad")
+    # free this week, today to Sunday: each film cycle or festival on one slide, everything else on its own
+    last = day + dt.timedelta(days=6 - day.weekday())
+    free, seen = [], set()
+    for e in sorted(events, key=lambda e: _times(e)[0]):
+        key = (fold(e["title"]), e["start"])
+        if day <= _times(e)[0].date() <= last and _free(e) and key not in seen:
+            seen.add(key)
+            free.append(e)
+    named = {id(e): _series(e["title"]) for e in free}
+    sizes: dict = {}
+    for e in free:
+        if named[id(e)]:
+            k = (fold(named[id(e)][0]), e.get("venue"))
+            sizes[k] = sizes.get(k, 0) + 1
+    entries, slot = [], {}
+    for e in free:
+        s = named[id(e)]
+        k = (fold(s[0]), e.get("venue")) if s else None
+        if k and sizes[k] > 1:
+            if k not in slot:
+                slot[k] = len(entries)
+                entries.append((s[0], []))
+            entries[slot[k]][1].append((e, s[1]))
+        else:
+            entries.append((None, [(e, None)]))
+    entries = entries[:18]  # Instagram takes 20 pictures: these, the cover and the last one
+    free_text = ""
+    if entries:
+        rng = f"{day.day}.{day.month}. – {last.day}.{last.month}."
+        pics, used = [], set()
+        for _, group in entries:
+            for e, _ in group:
+                if e.get("large") not in used and (p := _photo(e)):
+                    used.add(e.get("large"))
+                    pics.append(p)
+        draw(free_cover(rng, len(free), pics[:3]), 1080, 1350, "besplatno-1")
+        for i, (name, group) in enumerate(entries, start=2):
+            draw(free_series(name, group, rng) if name else free_slide(group[0][0], rng), 1080, 1350, f"besplatno-{i}")
+        draw(free_end(), 1080, 1350, f"besplatno-{len(entries) + 2}")
+        free_text = _free_caption(entries, day, last, len(free))
+
     (folder / "danas.txt").write_text(today_text, encoding="utf-8")
     if weekend_text:
         (folder / "vikend.txt").write_text(weekend_text, encoding="utf-8")
-    (folder / "index.html").write_text(social_page(day, made, today_text, weekend_text), encoding="utf-8")
-    return f"Instagram pictures: {len(made)} (stories for today, weekend carousel)"
+    if free_text:
+        (folder / "besplatno.txt").write_text(free_text, encoding="utf-8")
+    (folder / "index.html").write_text(social_page(day, made, today_text, weekend_text, free_text), encoding="utf-8")
+    return f"Instagram pictures: {len(made)} (stories for today, weekend carousel, free this week)"
 
 
-def social_page(day: dt.date, made: list, today_text: str, weekend_text: str) -> str:
+def social_page(day: dt.date, made: list, today_text: str, weekend_text: str, free_text: str = "") -> str:
     v = day.strftime("%Y%m%d")
     fig = lambda name, label: (f'<figure><a href="{name}?v={v}" download><img src="{name}?v={v}" alt="{esc(label)}" loading="lazy"></a>'
                                f'<figcaption>{esc(label)} · <a href="{name}?v={v}" download>Preuzmi</a></figcaption></figure>')
     stories = [n for n in made if n.startswith("danas")]
     slides = sorted((n for n in made if n.startswith("vikend")), key=lambda n: int(re.sub(r"\D", "", n)))
+    free = sorted((n for n in made if n.startswith("besplatno")), key=lambda n: int(re.sub(r"\D", "", n)))
     block = lambda key, label: (f'<h3>Tekst objave</h3><textarea id="{key}" readonly>{esc(label)}</textarea>'
                                 f'<button class="btn" type="button" data-copy="{key}">Kopiraj tekst</button>')
     return f"""<!DOCTYPE html><html lang="sr-Latn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -519,6 +724,7 @@ figcaption{{margin-top:6px;font-size:13px;color:var(--muted)}}textarea{{display:
 <h2>Story za danas</h2>{f'<div class="row">{"".join(fig(n, f"Story {i}") for i, n in enumerate(stories, 1))}</div>' if stories else '<p class="how">Danas nema događaja za story.</p>'}
 {block("cap-danas", today_text) if today_text.strip() else ""}
 <h2>Vikend · carousel</h2>{f'<div class="row">{"".join(fig(n, f"{i}/{len(slides)}") for i, n in enumerate(slides, 1))}</div>' + block("cap-vikend", weekend_text) if slides else '<p class="how">Za ovaj vikend još nema događaja.</p>'}
+<h2>Besplatno ove sedmice · carousel</h2>{f'<div class="row">{"".join(fig(n, f"{i}/{len(free)}") for i, n in enumerate(free, 1))}</div>' + block("cap-besplatno", free_text) if free else '<p class="how">Do kraja sedmice nema besplatnih događaja.</p>'}
 </main><script>document.querySelectorAll("[data-copy]").forEach((b) => b.addEventListener("click", async () => {{
 const t = document.getElementById(b.dataset.copy); try {{ await navigator.clipboard.writeText(t.value); b.textContent = "Kopirano"; }} catch (_) {{ t.select(); }} }}));</script>
 </body></html>"""
