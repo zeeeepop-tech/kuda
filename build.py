@@ -808,6 +808,14 @@ def add_page(form: str | None, sources: list) -> str:
 <p class="eyebrow">Za organizatore</p><h1>Dodaj događaj</h1>
 <p class="orig" style="margin-top:14px">Pošalji kulturni događaj u Banjaluci: predstavu, koncert, izložbu, projekciju ili promociju. Objavljujemo ga kad ga pregledamo, obično za dan-dva.</p>
 <p style="margin-top:24px">{action}</p>
+<h2 style="margin:40px 0 10px;font:800 22px/1.15 var(--display)">Kratka pravila</h2>
+<ul class="orig" style="margin:0;padding-left:20px;line-height:1.6">
+<li>Samo kultura u Banjaluci: pozorište, koncerti, film, izložbe, promocije i razgovori.</li>
+<li>Pošalji najmanje 5 dana prije događaja, da stignemo da ga objavimo i podijelimo.</li>
+<li>Treba nam: šta, kad, gdje, koliko košta, gdje se kupuju karte i plakat.</li>
+<li>Biramo šta objavljujemo i možemo skratiti ili urediti opis.</li>
+<li>Objava je besplatna. Bez sitnih slova, osim ovih.</li>
+</ul>
 <p class="orig" style="margin-top:18px">Plakat, ispravke i pitanja: <a href="mailto:{CONTACT}">{CONTACT}</a></p>
 </main>
 {footer(sources)}
