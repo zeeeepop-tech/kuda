@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-01T09:51:49+01:00",
+  "generated_at": "2026-12-01T14:39:36+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
   "log": [
     "Narodno pozorište RS: REST API, 21 events",
-    "Banski dvor: REST API, 2 events",
+    "Banski dvor: REST API, 3 events",
     "Gradsko pozorište Jazavac: repertoire page, 5 shows (5 with a start time)",
     "Dječije pozorište RS: repertoire, 8 shows playing, 8 performances coming up",
     "SC Borik: table on /?page_id=6913, 115 rows with a date",
     "Gigstix: listing, 3 events in Banja Luka",
-    "Cinestar Delta Planet: programme, 25 films, 75 film-days",
-    "Sheet: 46 events added by hand (0 from the form), 12 picture swaps",
-    "Banski dvor: pictures from event pages for 1 of 1 events",
-    "TMDB: sharper pictures for 28 of 31 films (0 looked up now)"
+    "Cinestar Delta Planet: programme, 24 films, 74 film-days",
+    "Sheet: 46 events added by hand (0 from the form), 13 picture swaps",
+    "Banski dvor: pictures from event pages for 2 of 2 events",
+    "TMDB: sharper pictures for 27 of 30 films (0 looked up now)"
   ],
   "problems": [],
   "form": "https://docs.google.com/forms/d/e/1FAIpQLSflNv7M4L31t8sBUV0ctrHxFMpU8Gq9oHSv1_KasTwuyW5OhA/viewform",
-  "count": 149,
+  "count": 148,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -716,6 +716,7 @@
       "start": "2026-12-02T20:00:00+01:00",
       "all_day": false,
       "venue": "Gradsko pozorište Jazavac",
+      "note": "Preostale ulaznice u direktnoj prodaji",
       "image": "https://drive.google.com/thumbnail?id=1pwbtWQOd19u5JQWT6JaRhgDGutKVm4ha&sz=w2000",
       "url": "https://gpj.ba/repertoar/",
       "description": "Monodrama Vladimira Nićiforovića Nićija po tekstu Đorđa Kosića, u režiji Nikole Zavišića. Autori je opisuju kao modernu bajku sa pjevanjem, plakanjem i konceptualnim pozorišnim narativom.",
@@ -789,12 +790,6 @@
           "hall": "Sala 1",
           "format": "TITL",
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dozvola-za-nove-fockere/8CC01000023IXUNOEM"
-        },
-        {
-          "time": "22:25",
-          "hall": "Sala 1",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dozvola-za-nove-fockere/ACC01000023IXUNOEM"
         }
       ],
       "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
@@ -820,31 +815,6 @@
       "description": "Autor: Florijan Zeler Prevod: Ivana Dimić Rediteljka: Belinda Stijak Dramaturg: Aleksandar Vasiljević Scenograf: Sara Stjepanović Kostimograf: Vladimirka Velaga Kompozitor: Bojan Stijak Lektor: Nataša Kecman Saradnik iz oblasti psihologije: prof. dr Milica Drobac Pravićević…",
       "source": "Narodno pozorište RS",
       "score": 43
-    },
-    {
-      "id": "cs-6556-20261202",
-      "kind": "kino",
-      "title": "Divlji konj broj devet",
-      "category": "Kino",
-      "start": "2026-12-02T22:10:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Komedija",
-      "duration": "1h 58min",
-      "showtimes": [
-        {
-          "time": "22:10",
-          "hall": "Sala 2",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/divlji-konj-broj-devet/8EC01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/divlji-konj-broj-devet/6556",
-      "description": "Slojevita crnohumorna priča četverostrukog dobitnika Oscara Martina McDonagha, autora hvaljenih filmova Duhovi otoka i Tri plakata izvan grada, donosi zvjezdanu glumačku postavu predvođenu Johnom Malkovichem, Samom Rockwellom i Steveom Buscemijem. Neposredno prije vojnoga udara…",
-      "source": "Cinestar Delta Planet"
     },
     {
       "id": "cs-6618-20261202",
@@ -1360,7 +1330,6 @@
       "venue": "KSB – Klub studenata Banjaluka",
       "image": "https://drive.google.com/thumbnail?id=1GkjUhR0mPU0a-3uK4s_Fx5aPLr_4z3wK&sz=w2000",
       "url": "https://gigstix.ba/event/zoster-banja-luka-05-decembar-2026/",
-      "ticket_url": "https://bilet.gigstix.ba/ba/store/gigstix/sectionGroup/index/232",
       "description": "Bend ZOSTER održaće koncert u Klubu studenata Banjaluka 05. decembra 2026. godine, sa početkom u 21:00. Zoster, prepoznatljiv po svom jedinstvenom spoju reggae zvuka, rocka i društveno angažovanih tekstova, već gotovo dvije decenije slovi za jedan od najvažnijih bendova…",
       "source": "kuda.",
       "also_listed_at": [
@@ -1669,10 +1638,11 @@
       "all_day": false,
       "venue": "Studentski kulturni centar UNIBL",
       "price": "Besplatno",
+      "image": "https://drive.google.com/thumbnail?id=1ssxXK73PB0sh4xAKorHBiX7MXbHDTGYm&sz=w2000",
       "url": "https://www.instagram.com/p/DgQGIrRRbPg/",
       "description": "Ispitna predstava studenata treće godine glume Akademije umjetnosti Univerziteta u Banjoj Luci, po drami Henrika Ibzena. Ulaz slobodan.",
       "source": "kuda.",
-      "score": 3
+      "score": 6
     },
     {
       "id": "rucno-20261207-artur-menezes-sad-rock-blues-extravaganz",
