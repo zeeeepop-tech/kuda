@@ -1,5 +1,5 @@
 window.KUDA_DATA = {
-  "generated_at": "2026-12-02T13:28:34+01:00",
+  "generated_at": "2026-12-02T14:14:09+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -11,13 +11,13 @@ window.KUDA_DATA = {
     "SC Borik: table on /?page_id=6913, 65 rows with a date",
     "Gigstix: listing, 3 events in Banja Luka",
     "Cinestar Delta Planet: programme, 32 films, 139 film-days",
-    "Sheet: 47 events added by hand (0 from the form), 13 picture swaps",
+    "Sheet: 48 events added by hand (0 from the form), 13 picture swaps, 0 rows in Sakrij",
     "Banski dvor: pictures from event pages for 2 of 2 events",
     "TMDB: sharper pictures for 34 of 37 films (0 looked up now)"
   ],
   "problems": [],
   "form": "https://docs.google.com/forms/d/e/1FAIpQLSflNv7M4L31t8sBUV0ctrHxFMpU8Gq9oHSv1_KasTwuyW5OhA/viewform",
-  "count": 221,
+  "count": 222,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -3570,6 +3570,22 @@ window.KUDA_DATA = {
       "score": 9
     },
     {
+      "id": "rucno-20261209-koncert-muzicke-metamorfoze-ethno-fusion",
+      "title": "Koncert „Muzičke metamorfoze“ – Ethno fusion „Iva“",
+      "category": "Muzika",
+      "start": "2026-12-09T20:00:00+01:00",
+      "all_day": false,
+      "venue": "Banski dvor Kulturni centar",
+      "hall": "Koncertna dvorana",
+      "price": "Besplatno, uz pozivnicu",
+      "image": "https://drive.google.com/thumbnail?id=1SO3yDrR0uwpOM_1zwQZwynWT1y9-K4i8&sz=w2000",
+      "url": "https://banskidvor.org/event/koncert-muzicke-metamorfoze-ethno-fusion-iva/",
+      "description": "Godišnji koncert ansambla Iva, muzičko putovanje od izvornih oblika tradicionalne muzike do savremenih obrada u kojima se miješa sa džezom, rokom i drugim žanrovima. Gosti su Combine Quartet i prijatelji. Besplatne pozivnice dijele se na biletarnici Banskog dvora od 2. decembra, radnim danima od 12 do 18 časova.",
+      "source": "kuda.",
+      "highlight": true,
+      "score": 108
+    },
+    {
       "id": "np-25794",
       "title": "Sin",
       "title_original": "Син",
@@ -3926,7 +3942,8 @@ window.KUDA_DATA = {
       "url": "https://www.instagram.com/p/DfKnn3SIF32/",
       "description": "Banjalučki DJ Mladen Tomić svira All Night Long set u rodnom gradu: cijela noć muzike, od housea do techna.",
       "source": "kuda.",
-      "score": 6
+      "highlight": true,
+      "score": 106
     },
     {
       "id": "cs-6558-20261212",
@@ -4773,7 +4790,8 @@ window.KUDA_DATA = {
       "url": "https://www.instagram.com/p/DgaP3JsAXpD/",
       "description": "Banjalučki bend The Fandangos (ranije poznat pod imenom The MotherSurfers) je jedinstveni instrumentalni surf rock trio prepoznatljiv po zvuku šezdesetih godina, „muzici vječnog ljeta“ i prepoznatljivom „Pulp Fiction“ vajbu.",
       "source": "kuda.",
-      "score": 6
+      "highlight": true,
+      "score": 106
     },
     {
       "id": "dp-c9f4fa12-202612201100",
@@ -5396,7 +5414,8 @@ window.KUDA_DATA = {
       "url": "https://www.instagram.com/p/DgaP3JsAXpD/",
       "description": "Banjalučki bend Prekidač je rok i bluz trio prepoznatljiv po autentičnom Tribute Jimi Hendrix Experience repertoaru i energičnim klupskim svirkama.",
       "source": "kuda.",
-      "score": 6
+      "highlight": true,
+      "score": 106
     },
     {
       "id": "dp-b5659d53-202612261800",
