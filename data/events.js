@@ -1,5 +1,5 @@
 window.KUDA_DATA = {
-  "generated_at": "2026-12-02T14:14:09+01:00",
+  "generated_at": "2026-12-02T14:30:28+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -11,13 +11,14 @@ window.KUDA_DATA = {
     "SC Borik: table on /?page_id=6913, 65 rows with a date",
     "Gigstix: listing, 3 events in Banja Luka",
     "Cinestar Delta Planet: programme, 32 films, 139 film-days",
-    "Sheet: 48 events added by hand (0 from the form), 13 picture swaps, 0 rows in Sakrij",
+    "Sheet: 50 events added by hand (0 from the form), 13 picture swaps, 1 rows in Sakrij",
     "Banski dvor: pictures from event pages for 2 of 2 events",
-    "TMDB: sharper pictures for 34 of 37 films (0 looked up now)"
+    "TMDB: sharper pictures for 34 of 37 films (0 looked up now)",
+    "Sheet Sakrij: 1 events hidden"
   ],
   "problems": [],
   "form": "https://docs.google.com/forms/d/e/1FAIpQLSflNv7M4L31t8sBUV0ctrHxFMpU8Gq9oHSv1_KasTwuyW5OhA/viewform",
-  "count": 222,
+  "count": 223,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -986,19 +987,6 @@ window.KUDA_DATA = {
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dozvola-za-nove-fockere/6559",
       "description": "Ovog novembra, ikona komedije i dobitnik nagrade Emmy Ben Stiller i dvostruki dobitnik Oscara Robert De Niro, ponovo udružuju snage u filmu DOZVOLA ZA NOVE FOCKERE, novom poglavlju hit-serijala \"Upoznajte roditelje\". Ovom legendarnom dvojcu, koji publiku širom svijeta zasmijava…",
       "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "borik-0204f34f3a",
-      "title": "Zimski korak 2026",
-      "title_original": "ЗИМСКИ КОРАК 2026",
-      "category": "Muzika",
-      "start": "2026-12-04T17:00:00+01:00",
-      "all_day": false,
-      "venue": "Pozorišna sala Obilićevo",
-      "organizer": "Dankan Teatar i Plesni Klub",
-      "url": "https://scborik.com/?page_id=6913",
-      "source": "SC Borik",
-      "score": 3
     },
     {
       "id": "cs-6641-20261204",
@@ -5433,6 +5421,21 @@ window.KUDA_DATA = {
       "score": 6
     },
     {
+      "id": "rucno-20261226-yu-grupa",
+      "title": "YU grupa",
+      "category": "Muzika",
+      "start": "2026-12-26T20:00:00+01:00",
+      "all_day": false,
+      "venue": "Arena Centar",
+      "price": "Cijena na sajtu izvora",
+      "image": "https://drive.google.com/thumbnail?id=19IweGx57EQIVZFQ8evLfEBx_oZJ1rmQw&sz=w2000",
+      "url": "https://www.entrio.ba/event/yu-grupa-banja-luka-36656",
+      "ticket_url": "https://www.entrio.ba/event/yu-grupa-banja-luka-36656",
+      "description": "Prednovogodišnji koncert YU grupe, jednog od najdugovječnijih rok sastava regiona, koji svira više od 55 godina. Ulaznice se prodaju na Entrio.ba i ispred robne kuće Boska.",
+      "source": "kuda.",
+      "score": 6
+    },
+    {
       "id": "np-25821",
       "title": "Martin udio",
       "title_original": "Мартин удио",
@@ -5529,6 +5532,21 @@ window.KUDA_DATA = {
       "ticket_url": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/sumrak-bogova-uzivo/BE301000023IXUNOEM",
       "description": "Zemlja u ruševinama. Sumrak bogova. Obmana vodi ka izdaji, a zatim i ka uništenju, kada Siegfried biva prevaren i naveden da izda Brünnhildu. Nakon što sazna istinu o nevinosti svog voljenog, Brünnhilde napokon vraća prsten rajnskim kćerima, prije nego što naredi da Valhallu…",
       "source": "Cinestar Delta Planet",
+      "score": 6
+    },
+    {
+      "id": "rucno-20270220-srdjan-dincic-katran-i-perje",
+      "title": "Srđan Dinčić „Katran i perje“",
+      "category": "Pozorište",
+      "start": "2027-02-20T20:00:00+01:00",
+      "all_day": false,
+      "venue": "Pozorišna dvorana Obilićevo",
+      "price": "Cijena na sajtu izvora",
+      "image": "https://cdn.entr.io/cdn-cgi/image/width=1200/images/events/campaigns/organizer_uploads/366/36640_marketing_banner_1522x682_1796025921.png?v=1796025922?",
+      "url": "https://www.entrio.ba/event/srdjan-dincic-banja-luka-katran-i-perje-36640",
+      "ticket_url": "https://www.entrio.ba/event/srdjan-dincic-banja-luka-katran-i-perje-36640",
+      "description": "Novi stand-up šou Srđana Dinčića, jednog od poznatijih komičara u regionu. Oštar humor i priče iz svakodnevice u kojima i ozbiljne stvari postaju razlog za smijeh, a obećava da će u nekom trenutku pomenuti i katran i perje.",
+      "source": "kuda.",
       "score": 6
     },
     {
