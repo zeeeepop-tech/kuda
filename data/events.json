@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T10:15:04+01:00",
+  "generated_at": "2026-12-02T11:41:15+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -11,13 +11,13 @@
     "SC Borik: table on /?page_id=6913, 65 rows with a date",
     "Gigstix: listing, 3 events in Banja Luka",
     "Cinestar Delta Planet: programme, 32 films, 139 film-days",
-    "Sheet: 43 events added by hand (0 from the form), 13 picture swaps",
+    "Sheet: 46 events added by hand (0 from the form), 13 picture swaps",
     "Banski dvor: pictures from event pages for 2 of 2 events",
     "TMDB: sharper pictures for 34 of 37 films (0 looked up now)"
   ],
   "problems": [],
   "form": "https://docs.google.com/forms/d/e/1FAIpQLSflNv7M4L31t8sBUV0ctrHxFMpU8Gq9oHSv1_KasTwuyW5OhA/viewform",
-  "count": 216,
+  "count": 219,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -4028,6 +4028,19 @@
       "score": 45
     },
     {
+      "id": "rucno-20261212-maja-tatic",
+      "title": "Maja Tatić",
+      "category": "Muzika",
+      "start": "2026-12-12T21:00:00+01:00",
+      "all_day": false,
+      "venue": "Eklektik bar",
+      "image": "https://drive.google.com/thumbnail?id=1RJViPDw2W-K74h9DabfYwcTqYh2GOMmZ&sz=w2000",
+      "url": "https://www.instagram.com/p/DgaP3JsAXpD/",
+      "description": "Veče vrhunske muzike i prepoznatljivog glasa u Eklektiku! 🎶✨\nMaja Tatić, jedna od najomiljenijih banjalučkih pop pjevačica, čiji nastupi uvijek donose posebnu energiju, emociju i savršen ugođaj.",
+      "source": "kuda.",
+      "score": 6
+    },
+    {
       "id": "dp-c52680da-202612131100",
       "title": "Doživljaji mačka Toše",
       "title_original": "Доживљаји мачка Тоше",
@@ -4719,6 +4732,19 @@
       "source": "Cinestar Delta Planet"
     },
     {
+      "id": "rucno-20261219-the-fandangos",
+      "title": "The Fandangos",
+      "category": "Muzika",
+      "start": "2026-12-19T21:00:00+01:00",
+      "all_day": false,
+      "venue": "Eklektik bar",
+      "image": "https://drive.google.com/thumbnail?id=1IgCKpUMMCWUUJjLwjFpSuy6aSkR_xP6c&sz=w2000",
+      "url": "https://www.instagram.com/p/DgaP3JsAXpD/",
+      "description": "Banjalučki bend The Fandangos (ranije poznat pod imenom The MotherSurfers) je jedinstveni instrumentalni surf rock trio prepoznatljiv po zvuku šezdesetih godina, „muzici vječnog ljeta“ i prepoznatljivom „Pulp Fiction“ vajbu.",
+      "source": "kuda.",
+      "score": 6
+    },
+    {
       "id": "dp-c9f4fa12-202612201100",
       "title": "Aladin i čarobna lampa",
       "title_original": "Аладин и чаробнa лампа",
@@ -5327,6 +5353,19 @@
       "description": "Autor: Goran Marković Režija: Marko Misirača Dramaturg: Aleksandar Vasiljević Scenograf: Dragana Purković Macan Kostimograf: Jelena Vidović Kompozitor i video dizajner: Petar Bilbija Dizajnerka svjetla: Anđela Kusić Scenski pokret i koreografija: Anđelko Beroš Lektor: Nataša…",
       "source": "Narodno pozorište RS",
       "score": 45
+    },
+    {
+      "id": "rucno-20261225-prekidac",
+      "title": "Prekidač",
+      "category": "Muzika",
+      "start": "2026-12-25T21:00:00+01:00",
+      "all_day": false,
+      "venue": "Eklektik bar",
+      "image": "https://drive.google.com/thumbnail?id=1rmF4LkQohNEQJfHvLOcKwYYJdsK5yRrl&sz=w2000",
+      "url": "https://www.instagram.com/p/DgaP3JsAXpD/",
+      "description": "Banjalučki bend Prekidač je rok i bluz trio prepoznatljiv po autentičnom Tribute Jimi Hendrix Experience repertoaru i energičnim klupskim svirkama.",
+      "source": "kuda.",
+      "score": 6
     },
     {
       "id": "dp-b5659d53-202612261800",
