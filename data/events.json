@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T07:16:09+01:00",
+  "generated_at": "2026-12-02T10:12:17+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -10,14 +10,14 @@
     "Dječije pozorište RS: repertoire, 8 shows playing, 8 performances coming up",
     "SC Borik: table on /?page_id=6913, 65 rows with a date",
     "Gigstix: listing, 3 events in Banja Luka",
-    "Cinestar Delta Planet: programme, 32 films, 145 film-days",
+    "Cinestar Delta Planet: programme, 32 films, 139 film-days",
     "Sheet: 43 events added by hand (0 from the form), 13 picture swaps",
     "Banski dvor: pictures from event pages for 2 of 2 events",
-    "TMDB: sharper pictures for 34 of 37 films (6 looked up now)"
+    "TMDB: sharper pictures for 34 of 37 films (0 looked up now)"
   ],
   "problems": [],
   "form": "https://docs.google.com/forms/d/e/1FAIpQLSflNv7M4L31t8sBUV0ctrHxFMpU8Gq9oHSv1_KasTwuyW5OhA/viewform",
-  "count": 222,
+  "count": 216,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -2611,37 +2611,6 @@
       "source": "Cinestar Delta Planet"
     },
     {
-      "id": "cs-6559-20261207",
-      "kind": "kino",
-      "title": "Dozvola za nove Fockere",
-      "category": "Kino",
-      "start": "2026-12-07T16:05:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Komedija",
-      "duration": "1h 46min",
-      "showtimes": [
-        {
-          "time": "16:05",
-          "hall": "Sala 5",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dozvola-za-nove-fockere/91E01000023IXUNOEM"
-        },
-        {
-          "time": "21:45",
-          "hall": "Sala 5",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dozvola-za-nove-fockere/B2E01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dozvola-za-nove-fockere/6559",
-      "description": "Ovog novembra, ikona komedije i dobitnik nagrade Emmy Ben Stiller i dvostruki dobitnik Oscara Robert De Niro, ponovo udružuju snage u filmu DOZVOLA ZA NOVE FOCKERE, novom poglavlju hit-serijala \"Upoznajte roditelje\". Ovom legendarnom dvojcu, koji publiku širom svijeta zasmijava…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
       "id": "cs-6512-20261207",
       "kind": "kino",
       "title": "Mačak u šeširu",
@@ -2726,32 +2695,6 @@
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/divlja-noc-2/6610",
       "description": "Ako ste dobri, Djed Mraz će vas nagraditi poklonima. Ako ste nestašni, dijeliće pravdu. Kada Djed Mraz zaboravi pravo značenje Božića i Nove Godine , postaće dio vrlo neobične grupe radnika i posjetilaca tržnog centra, kojoj je očajnički potrebna njegova pomoć. Lišen svoje…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cs-382-20261207",
-      "kind": "kino",
-      "title": "Oče naš",
-      "category": "Kino",
-      "start": "2026-12-07T18:10:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Drama",
-      "duration": "1h 30min",
-      "showtimes": [
-        {
-          "time": "18:10",
-          "hall": "Sala 5",
-          "format": null,
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/oce-nas/F1E01000023IXUNOEM"
-        }
-      ],
-      "note": "Domaći film",
-      "image": "https://image.tmdb.org/t/p/w780/2KuYvk8uwqsVO9DPzXd1PrCO8Og.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/hQ0KvIYb6QRe7ccZqN4fJCXHNDJ.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/oce-nas/382",
-      "description": "Nakon dugogodišnje borbe s ovisnošću, 32-godišnji Dejan dolazi u izoliranu manastirsku komunu kojom upravlja strogi, ali karizmatični otac Branko. Komuna funkcioniše kao zatvoreni sistem liječenja zasnovan na radu, disciplini, poslušnosti i vjeri. Uz podršku skromnog čuvara…",
       "source": "Cinestar Delta Planet"
     },
     {
@@ -2890,37 +2833,6 @@
       "score": 6
     },
     {
-      "id": "cs-6606-20261207",
-      "kind": "kino",
-      "title": "Iznad ponora",
-      "category": "Kino",
-      "start": "2026-12-07T20:00:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Akcijski",
-      "duration": "1h 27min",
-      "showtimes": [
-        {
-          "time": "20:00",
-          "hall": "Sala 5",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/iznad-ponora/52E01000023IXUNOEM"
-        },
-        {
-          "time": "22:00",
-          "hall": "Sala 2",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/iznad-ponora/DDD01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/1qrZh5Y24l8wKUCD1EFr7Nf71cN.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/ncNMAhxUTpiX42NWbudCwGnIuip.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/iznad-ponora/6606",
-      "description": "Idris Elba predvodi i surežira napeti triler o troje astronauta koji su preživjeli povratak iz svemira – da bi ostali zarobljeni na dnu oceana. Nakon što njihova oštećena svemirska letjelica nekontrolirano proleti kroz atmosferu i potone u morske dubine, troje astronauta ostaje…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
       "id": "cs-6626-20261207",
       "kind": "kino",
       "title": "Hajka",
@@ -2958,6 +2870,31 @@
       "source": "kuda.",
       "highlight": true,
       "score": 106
+    },
+    {
+      "id": "cs-6606-20261207",
+      "kind": "kino",
+      "title": "Iznad ponora",
+      "category": "Kino",
+      "start": "2026-12-07T22:00:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Akcijski",
+      "duration": "1h 27min",
+      "showtimes": [
+        {
+          "time": "22:00",
+          "hall": "Sala 2",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/iznad-ponora/DDD01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/1qrZh5Y24l8wKUCD1EFr7Nf71cN.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ncNMAhxUTpiX42NWbudCwGnIuip.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/iznad-ponora/6606",
+      "description": "Idris Elba predvodi i surežira napeti triler o troje astronauta koji su preživjeli povratak iz svemira – da bi ostali zarobljeni na dnu oceana. Nakon što njihova oštećena svemirska letjelica nekontrolirano proleti kroz atmosferu i potone u morske dubine, troje astronauta ostaje…",
+      "source": "Cinestar Delta Planet"
     },
     {
       "id": "cs-6622-20261207",
@@ -3038,37 +2975,6 @@
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/hexe-kraljevstvo-carolije/6558",
       "description": "Walt Disney Animation Studios predstavlja potpuno novu čarobnu pustolovinu o odrastanju, obitelji i otkrivanju vlastite moći. Živahna i nekonvencionalna tinejdžerica Billie iznenada otkriva da posjeduje tajanstvene čarobne moći. Nakon što ih nenamjerno oslobodi, njezin se život…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cs-6559-20261208",
-      "kind": "kino",
-      "title": "Dozvola za nove Fockere",
-      "category": "Kino",
-      "start": "2026-12-08T16:05:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Komedija",
-      "duration": "1h 46min",
-      "showtimes": [
-        {
-          "time": "16:05",
-          "hall": "Sala 5",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dozvola-za-nove-fockere/A1E01000023IXUNOEM"
-        },
-        {
-          "time": "21:45",
-          "hall": "Sala 5",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dozvola-za-nove-fockere/C2E01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dozvola-za-nove-fockere/6559",
-      "description": "Ovog novembra, ikona komedije i dobitnik nagrade Emmy Ben Stiller i dvostruki dobitnik Oscara Robert De Niro, ponovo udružuju snage u filmu DOZVOLA ZA NOVE FOCKERE, novom poglavlju hit-serijala \"Upoznajte roditelje\". Ovom legendarnom dvojcu, koji publiku širom svijeta zasmijava…",
       "source": "Cinestar Delta Planet"
     },
     {
@@ -3171,32 +3077,6 @@
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/divlja-noc-2/6610",
       "description": "Ako ste dobri, Djed Mraz će vas nagraditi poklonima. Ako ste nestašni, dijeliće pravdu. Kada Djed Mraz zaboravi pravo značenje Božića i Nove Godine , postaće dio vrlo neobične grupe radnika i posjetilaca tržnog centra, kojoj je očajnički potrebna njegova pomoć. Lišen svoje…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cs-382-20261208",
-      "kind": "kino",
-      "title": "Oče naš",
-      "category": "Kino",
-      "start": "2026-12-08T18:10:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Drama",
-      "duration": "1h 30min",
-      "showtimes": [
-        {
-          "time": "18:10",
-          "hall": "Sala 5",
-          "format": null,
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/oce-nas/02E01000023IXUNOEM"
-        }
-      ],
-      "note": "Domaći film",
-      "image": "https://image.tmdb.org/t/p/w780/2KuYvk8uwqsVO9DPzXd1PrCO8Og.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/hQ0KvIYb6QRe7ccZqN4fJCXHNDJ.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/oce-nas/382",
-      "description": "Nakon dugogodišnje borbe s ovisnošću, 32-godišnji Dejan dolazi u izoliranu manastirsku komunu kojom upravlja strogi, ali karizmatični otac Branko. Komuna funkcioniše kao zatvoreni sistem liječenja zasnovan na radu, disciplini, poslušnosti i vjeri. Uz podršku skromnog čuvara…",
       "source": "Cinestar Delta Planet"
     },
     {
@@ -3316,37 +3196,6 @@
       "score": 45
     },
     {
-      "id": "cs-6606-20261208",
-      "kind": "kino",
-      "title": "Iznad ponora",
-      "category": "Kino",
-      "start": "2026-12-08T20:00:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Akcijski",
-      "duration": "1h 27min",
-      "showtimes": [
-        {
-          "time": "20:00",
-          "hall": "Sala 5",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/iznad-ponora/62E01000023IXUNOEM"
-        },
-        {
-          "time": "22:00",
-          "hall": "Sala 2",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/iznad-ponora/EDD01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/1qrZh5Y24l8wKUCD1EFr7Nf71cN.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/ncNMAhxUTpiX42NWbudCwGnIuip.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/iznad-ponora/6606",
-      "description": "Idris Elba predvodi i surežira napeti triler o troje astronauta koji su preživjeli povratak iz svemira – da bi ostali zarobljeni na dnu oceana. Nakon što njihova oštećena svemirska letjelica nekontrolirano proleti kroz atmosferu i potone u morske dubine, troje astronauta ostaje…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
       "id": "cs-6626-20261208",
       "kind": "kino",
       "title": "Hajka",
@@ -3368,6 +3217,31 @@
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/hajka/6626",
       "description": "Biologinja Marta iz Interventnog tima za medvjede (da, to stvarno postoji), dolazi uoči Božića u goranski gradić Veliki Dabar da uz pomoć dobrodušnog, ali smotanog policajca Bolfa riješi lokalni slučaj. Neočekivano se u priču upliću i njen zgodni bivši muž Mauro i njegov…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6606-20261208",
+      "kind": "kino",
+      "title": "Iznad ponora",
+      "category": "Kino",
+      "start": "2026-12-08T22:00:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Akcijski",
+      "duration": "1h 27min",
+      "showtimes": [
+        {
+          "time": "22:00",
+          "hall": "Sala 2",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/iznad-ponora/EDD01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/1qrZh5Y24l8wKUCD1EFr7Nf71cN.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ncNMAhxUTpiX42NWbudCwGnIuip.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/iznad-ponora/6606",
+      "description": "Idris Elba predvodi i surežira napeti triler o troje astronauta koji su preživjeli povratak iz svemira – da bi ostali zarobljeni na dnu oceana. Nakon što njihova oštećena svemirska letjelica nekontrolirano proleti kroz atmosferu i potone u morske dubine, troje astronauta ostaje…",
       "source": "Cinestar Delta Planet"
     },
     {
@@ -3475,37 +3349,6 @@
       "source": "Cinestar Delta Planet"
     },
     {
-      "id": "cs-6559-20261209",
-      "kind": "kino",
-      "title": "Dozvola za nove Fockere",
-      "category": "Kino",
-      "start": "2026-12-09T16:05:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Komedija",
-      "duration": "1h 46min",
-      "showtimes": [
-        {
-          "time": "16:05",
-          "hall": "Sala 5",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dozvola-za-nove-fockere/B1E01000023IXUNOEM"
-        },
-        {
-          "time": "21:45",
-          "hall": "Sala 5",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dozvola-za-nove-fockere/D2E01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dozvola-za-nove-fockere/6559",
-      "description": "Ovog novembra, ikona komedije i dobitnik nagrade Emmy Ben Stiller i dvostruki dobitnik Oscara Robert De Niro, ponovo udružuju snage u filmu DOZVOLA ZA NOVE FOCKERE, novom poglavlju hit-serijala \"Upoznajte roditelje\". Ovom legendarnom dvojcu, koji publiku širom svijeta zasmijava…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
       "id": "cs-6512-20261209",
       "kind": "kino",
       "title": "Mačak u šeširu",
@@ -3606,32 +3449,6 @@
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/divlja-noc-2/6610",
       "description": "Ako ste dobri, Djed Mraz će vas nagraditi poklonima. Ako ste nestašni, dijeliće pravdu. Kada Djed Mraz zaboravi pravo značenje Božića i Nove Godine , postaće dio vrlo neobične grupe radnika i posjetilaca tržnog centra, kojoj je očajnički potrebna njegova pomoć. Lišen svoje…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cs-382-20261209",
-      "kind": "kino",
-      "title": "Oče naš",
-      "category": "Kino",
-      "start": "2026-12-09T18:10:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Drama",
-      "duration": "1h 30min",
-      "showtimes": [
-        {
-          "time": "18:10",
-          "hall": "Sala 5",
-          "format": null,
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/oce-nas/12E01000023IXUNOEM"
-        }
-      ],
-      "note": "Domaći film",
-      "image": "https://image.tmdb.org/t/p/w780/2KuYvk8uwqsVO9DPzXd1PrCO8Og.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/hQ0KvIYb6QRe7ccZqN4fJCXHNDJ.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/oce-nas/382",
-      "description": "Nakon dugogodišnje borbe s ovisnošću, 32-godišnji Dejan dolazi u izoliranu manastirsku komunu kojom upravlja strogi, ali karizmatični otac Branko. Komuna funkcioniše kao zatvoreni sistem liječenja zasnovan na radu, disciplini, poslušnosti i vjeri. Uz podršku skromnog čuvara…",
       "source": "Cinestar Delta Planet"
     },
     {
@@ -3738,37 +3555,6 @@
       "score": 9
     },
     {
-      "id": "cs-6606-20261209",
-      "kind": "kino",
-      "title": "Iznad ponora",
-      "category": "Kino",
-      "start": "2026-12-09T20:00:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Akcijski",
-      "duration": "1h 27min",
-      "showtimes": [
-        {
-          "time": "20:00",
-          "hall": "Sala 5",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/iznad-ponora/72E01000023IXUNOEM"
-        },
-        {
-          "time": "22:00",
-          "hall": "Sala 2",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/iznad-ponora/FDD01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/1qrZh5Y24l8wKUCD1EFr7Nf71cN.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/ncNMAhxUTpiX42NWbudCwGnIuip.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/iznad-ponora/6606",
-      "description": "Idris Elba predvodi i surežira napeti triler o troje astronauta koji su preživjeli povratak iz svemira – da bi ostali zarobljeni na dnu oceana. Nakon što njihova oštećena svemirska letjelica nekontrolirano proleti kroz atmosferu i potone u morske dubine, troje astronauta ostaje…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
       "id": "np-25794",
       "title": "Sin",
       "title_original": "Син",
@@ -3807,6 +3593,31 @@
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/hajka/6626",
       "description": "Biologinja Marta iz Interventnog tima za medvjede (da, to stvarno postoji), dolazi uoči Božića u goranski gradić Veliki Dabar da uz pomoć dobrodušnog, ali smotanog policajca Bolfa riješi lokalni slučaj. Neočekivano se u priču upliću i njen zgodni bivši muž Mauro i njegov…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6606-20261209",
+      "kind": "kino",
+      "title": "Iznad ponora",
+      "category": "Kino",
+      "start": "2026-12-09T22:00:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Akcijski",
+      "duration": "1h 27min",
+      "showtimes": [
+        {
+          "time": "22:00",
+          "hall": "Sala 2",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/iznad-ponora/FDD01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/1qrZh5Y24l8wKUCD1EFr7Nf71cN.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ncNMAhxUTpiX42NWbudCwGnIuip.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/iznad-ponora/6606",
+      "description": "Idris Elba predvodi i surežira napeti triler o troje astronauta koji su preživjeli povratak iz svemira – da bi ostali zarobljeni na dnu oceana. Nakon što njihova oštećena svemirska letjelica nekontrolirano proleti kroz atmosferu i potone u morske dubine, troje astronauta ostaje…",
       "source": "Cinestar Delta Planet"
     },
     {
