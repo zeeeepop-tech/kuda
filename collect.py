@@ -838,12 +838,13 @@ def from_sheet(today: dt.date, horizon: dt.date, log: list) -> tuple:
     Tab "Događaji": events added by hand. Tab "Slike": a word from a title and a better picture for it.
     Tab "Prijave": answers to the form „Dodaj događaj“; a row goes on the site once its "Objavi" says da.
     Tab "Upute": holds the form's link, for kudaugrad.com/dodaj.
+    Tab "Sakrij": a title, or words from one, to keep off the site; with a date in "Datum", only on that day.
     Rows starting with "Primjer" (the template's examples) are skipped."""
     sheet = re.search(r"/spreadsheets/d/([\w-]{20,})", os.environ.get("SHEET_URL", ""))
     if not sheet:
-        return [], [], None
+        return [], [], None, []
     base = f"https://docs.google.com/spreadsheets/d/{sheet.group(1)}"
-    events, swaps, rows, form_url = [], [], [], None
+    events, swaps, rows, form_url, hides = [], [], [], None, []
     tab = lambda name: f"{base}/gviz/tq?tqx=out:csv&headers=1&sheet={urllib.parse.quote(name)}"
     try:
         rows = [("Sheet", n, row, False) for n, row in enumerate(_sheet_rows(tab("Događaji")), start=2)]
@@ -892,14 +893,58 @@ def from_sheet(today: dt.date, horizon: dt.date, log: list) -> tuple:
     except Exception as ex:
         log.append(f"Sheet: pictures not read ({err(ex)})")
     try:
+        for n, row in enumerate(_sheet_rows(tab("Sakrij")), start=2):
+            text, day_text = _cell(row, "sakrij"), _cell(row, "datum")
+            words = _words(text)
+            if not words or fold(text).strip().startswith("primjer"):
+                continue  # an empty row or an example (a tab without the heading "Sakrij…" gives no words at all)
+            day = _sheet_date(day_text, today) if day_text else None
+            if day_text and not day:
+                log.append(f"Sheet Sakrij, row {n}: skipped (date not recognised, write it as 25.11.2026)")
+            elif len("".join(words)) < 3:
+                log.append(f"Sheet Sakrij, row {n}: skipped (too short, write a word from the title)")
+            else:
+                hides.append((n, words, day))
+    except Exception as ex:
+        log.append(f"Sheet Sakrij: not read ({err(ex)})")
+    try:
         text = _download(tab("Upute"), "text/csv").decode("utf-8-sig", "replace")
         found = re.search(r"https://(?:docs\.google\.com/forms/d/(?:e/)?[\w-]+/viewform|forms\.gle/\w+)", text)
         form_url = found.group(0) if found else None
     except Exception as ex:
         log.append(f"Sheet: the form's link not read ({err(ex)})")
-    log.append(f"Sheet: {len(events)} events added by hand ({sent} from the form), {len(swaps)} picture swaps"
-               + ("" if form_url else " · no form link in the tab Upute"))
-    return events, swaps, form_url
+    log.append(f"Sheet: {len(events)} events added by hand ({sent} from the form), {len(swaps)} picture swaps, "
+               f"{len(hides)} rows in Sakrij" + ("" if form_url else " · no form link in the tab Upute"))
+    return events, swaps, form_url, hides
+
+
+def _words(text) -> list:
+    """A text's folded words, for whole-word matching: "Iva" is a word of „Ethno fusion Iva“, not of „Arhiva“."""
+    return re.findall(r"\w+", fold(text or ""))
+
+
+def hide_events(kept: list, excluded: list, hides: list, log: list) -> list:
+    """The sheet's tab "Sakrij": an event whose title holds a row's words (whole words, in that order) goes from the
+    site to excluded.json. A row with a date hides only what is on that day (an exhibition: if it runs that day)."""
+    if not hides:
+        return kept
+    shown, used = [], set()
+    for e in kept:
+        titles = [_words(t) for t in (e.get("title"), e.get("title_original")) if t]
+        first, last = e["start"].date(), (e.get("end") or e["start"]).date()
+        row = next((n for n, words, day in hides if (day is None or first <= day <= last)
+                    and any(t[i:i + len(words)] == words for t in titles for i in range(len(t) - len(words) + 1))),
+                   None)
+        if row is None:
+            shown.append(e)
+            continue
+        e["reason"] = "hidden in the sheet (Sakrij)"
+        excluded.append(e)
+        used.add(row)
+    idle = [str(n) for n, _, _ in hides if n not in used]
+    log.append(f"Sheet Sakrij: {len(kept) - len(shown)} events hidden"
+               + (f" · rows with nothing on the site now: {', '.join(idle)}" if idle else ""))
+    return shown
 
 
 def swap_pictures(events: list, swaps: list) -> None:
@@ -1607,7 +1652,8 @@ def main() -> int:
     for e in kept:
         if (e["source"], fold(e["title"])) in kids:
             e["category"] = "Za djecu"
-    sheet_events, swaps, form_url = ([], [], None) if args.only or args.offline else from_sheet(today, horizon, log)
+    sheet_events, swaps, form_url, hides = (([], [], None, []) if args.only or args.offline
+                                            else from_sheet(today, horizon, log))
     kept[:0] = sheet_events  # first, so a correction in the sheet wins over the same event from the venue
     for src in SOURCES:
         if src.get("enrich_images") and not (args.only and src["key"] != args.only):
@@ -1624,6 +1670,7 @@ def main() -> int:
     if backwards:
         log.append(f"Events: {len(backwards)} had an end before the start; the end was dropped "
                    f"({', '.join(sorted({e['source'] for e in backwards}))})")
+    kept = hide_events(kept, excluded, hides, log)  # the sheet's tab "Sakrij"
     score_events(kept, points)
     review.sort(key=lambda e: e["start"])
     excluded.sort(key=lambda e: e["start"])
