@@ -1,23 +1,23 @@
 window.KUDA_DATA = {
-  "generated_at": "2026-12-02T11:41:15+01:00",
+  "generated_at": "2026-12-02T13:28:34+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
   "log": [
     "Narodno pozorište RS: REST API, 20 events",
-    "Banski dvor: REST API, 3 events",
+    "Banski dvor: REST API, 4 events",
     "Gradsko pozorište Jazavac: repertoire page, 5 shows (5 with a start time)",
     "Dječije pozorište RS: repertoire, 8 shows playing, 8 performances coming up",
     "SC Borik: table on /?page_id=6913, 65 rows with a date",
     "Gigstix: listing, 3 events in Banja Luka",
     "Cinestar Delta Planet: programme, 32 films, 139 film-days",
-    "Sheet: 46 events added by hand (0 from the form), 13 picture swaps",
+    "Sheet: 47 events added by hand (0 from the form), 13 picture swaps",
     "Banski dvor: pictures from event pages for 2 of 2 events",
     "TMDB: sharper pictures for 34 of 37 films (0 looked up now)"
   ],
   "problems": [],
   "form": "https://docs.google.com/forms/d/e/1FAIpQLSflNv7M4L31t8sBUV0ctrHxFMpU8Gq9oHSv1_KasTwuyW5OhA/viewform",
-  "count": 219,
+  "count": 221,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -712,6 +712,21 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/uskoro/1736-na-margini",
       "description": "Drama o ljudima kojima prijeti deložacija u Madridu. Režija: Juan Diego Botto (2022); igraju Luis Tosar i Penélope Cruz. Ciklus španske kinematografije, ulaz slobodan.",
+      "source": "kuda.",
+      "score": 6
+    },
+    {
+      "id": "rucno-20261203-promocija-knjige-zaboravili-su-da-mi-kaz",
+      "title": "Promocija knjige „Zaboravili su da mi kažu“ Sanje Miovčić",
+      "category": "Razgovori",
+      "start": "2026-12-03T19:00:00+01:00",
+      "all_day": false,
+      "venue": "Kuća Milanovića",
+      "hall": "Galerija",
+      "price": "Besplatno",
+      "image": "https://drive.google.com/thumbnail?id=1xNXgyEPxBeHCrGa8j1-8uOOWrhZ65ngt&sz=w2000",
+      "url": "https://gracija.ba/2026/12/01/sta-bismo-voljeli-da-smo-znali-sa-20-godina-promocija-knjige-zaboravili-su-da-mi-kazu-sanje-miovcic-u-banjoj-luci/",
+      "description": "Sanja Miovčić predstavlja knjigu „Zaboravili su da mi kažu“, koja čitaoca prati dok traži vlastiti put. Razgovor vodi Leon Bijelić.",
       "source": "kuda.",
       "score": 6
     },
@@ -3996,6 +4011,22 @@ window.KUDA_DATA = {
       "url": "https://djecijepozoristers.ba/predstava/bure/",
       "source": "Dječije pozorište RS",
       "score": 6
+    },
+    {
+      "id": "bd-40365",
+      "title": "Koncert Klavirski trio Kontrast Zerina Šabotić (klavir) – Sonja Vojvodić (violina) – Lidija Paulin (violončelo)",
+      "title_original": "Концерт Клавирски трио КОНТРАСТ ЗЕРИНА ШАБОТИЋ (клавир) – СОЊА ВОЈВОДИЋ (виолина) – ЛИДИЈА ПАУЛИН (виолончело)",
+      "category": "Muzika",
+      "start": "2026-12-12T20:00:00+01:00",
+      "end": "2026-12-12T21:30:00+01:00",
+      "all_day": false,
+      "venue": "Banski dvor Kulturni centar",
+      "hall": "Koncertna dvorana",
+      "image": "https://banskidvor.org/wp-content/uploads/2026/12/kontrast-trio-post-scaled.jpg",
+      "url": "https://banskidvor.org/event/koncert-klavirski-trio-kontrast-zerina-sabotic-klavir-sonja-vojvodic-violina-lidija-paulin-violoncelo/",
+      "description": "u Koncertnoj dvorani Banskog dvora 12. decembra (subota) 2026. godine, u 20.00 časova, biće održan koncert klavirskog trija „KONTRAST“, koji čine istaknute umjetnice Zerina Šabotić (klavir), Sonja Vojvodić (violina) i Lidija Paulin (violončelo). Besplatne pozivnice za koncert…",
+      "source": "Banski dvor",
+      "score": 8
     },
     {
       "id": "borik-25e893cf59",
