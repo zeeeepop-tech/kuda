@@ -363,12 +363,14 @@ def story_list(day: dt.date, items: list, more: int, films: int, running: int) -
 .list{margin-top:48px;display:grid;gap:22px}.row{display:flex;gap:28px;align-items:center;padding-bottom:22px;border-bottom:2px solid #E2E2DC}
 .th{flex:none;width:150px;height:150px;border-radius:24px}.tx{min-width:0;flex:1}.meta{font-size:28px;color:#5E5E58}.meta b{color:#0F0F0F}
 .t{margin-top:8px;font-size:46px;line-height:1.02}.pl{margin-top:8px;font-size:28px;color:#5E5E58}
-.note{margin-top:26px;font-size:30px;color:#5E5E58}.cta{position:absolute;left:80px;top:1530px;padding:16px 30px;border-radius:999px;background:#0F0F0F;color:#fff;font-size:32px;font-weight:700}
+.note{margin-top:24px;font-size:30px;color:#5E5E58}
+.cta{display:inline-block;margin-top:34px;padding:16px 30px;border-radius:999px;background:#0F0F0F;color:#fff;font-size:32px;font-weight:700}
 .cta span{color:#FF4D00}"""
+    # the button follows the list and the note, so a long list pushes it down instead of covering the note
     body = f"""<div class="wrap"><div class="top"><div class="logo">kuda<span>.</span></div><div class="city">Banjaluka</div></div>
 <p class="eyebrow">Danas u Banjaluci</p><h1 class="d">{DAYS[day.weekday()].capitalize()},<br>{day.day}. {MONTHS[day.month - 1]}</h1>
-<div class="list">{rows}</div>{f'<p class="note">I {esc(note)}.</p>' if note else ""}</div>
-<div class="cta">Sve na kudaugrad.com <span>→</span></div>"""
+<div class="list">{rows}</div>{f'<p class="note">I {esc(note)}.</p>' if note else ""}
+<div class="cta">Sve na kudaugrad.com <span>→</span></div></div>"""
     return _page(body, 1080, 1920, css)
 
 
