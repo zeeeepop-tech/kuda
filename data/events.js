@@ -1,5 +1,5 @@
 window.KUDA_DATA = {
-  "generated_at": "2026-12-03T09:35:51+01:00",
+  "generated_at": "2026-12-03T17:17:53+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -9,16 +9,16 @@ window.KUDA_DATA = {
     "Gradsko pozorište Jazavac: repertoire page, 4 shows (4 with a start time)",
     "Dječije pozorište RS: repertoire, 8 shows playing, 8 performances coming up",
     "SC Borik: table on /?page_id=6913, 65 rows with a date",
-    "Gigstix: listing, 3 events in Banja Luka",
-    "Cinestar Delta Planet: programme, 31 films, 130 film-days",
-    "Sheet: 45 events added by hand (0 from the form), 13 picture swaps, 1 rows in Sakrij",
+    "Gigstix: listing, 4 events in Banja Luka",
+    "Cinestar Delta Planet: programme, 31 films, 128 film-days",
+    "Sheet: 54 events added by hand (0 from the form), 14 picture swaps, 1 rows in Sakrij",
     "Banski dvor: pictures from event pages for 1 of 1 events",
     "TMDB: sharper pictures for 30 of 33 films (0 looked up now)",
     "Sheet Sakrij: 1 events hidden"
   ],
   "problems": [],
   "form": "https://docs.google.com/forms/d/e/1FAIpQLSflNv7M4L31t8sBUV0ctrHxFMpU8Gq9oHSv1_KasTwuyW5OhA/viewform",
-  "count": 209,
+  "count": 216,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -82,87 +82,6 @@ window.KUDA_DATA = {
       "description": "Izložba povodom 20 godina od smrti vajara Slobodana Dragaša: izbor njegovih crteža i skulptura, od prve godine srednje škole u Splitu do prvih studija anatomije na Akademiji u Sarajevu, i elektronska izložba fotografija o nastanku skulptura. Izložbu potpisuje Vanja Šmulja.",
       "source": "kuda.",
       "score": 11
-    },
-    {
-      "id": "cs-6558-20261203",
-      "kind": "kino",
-      "title": "Hexe: Kraljevstvo čarolije",
-      "category": "Kino",
-      "start": "2026-12-03T16:00:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Animirani",
-      "duration": "1h 50min",
-      "showtimes": [
-        {
-          "time": "16:00",
-          "hall": "Sala 6",
-          "format": "4DX - 3D - SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/hexe-kraljevstvo-carolije/A4D01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/8mBVhEwQOhnT2ee6pQIuDUlMk3.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/hexe-kraljevstvo-carolije/6558",
-      "description": "Walt Disney Animation Studios predstavlja potpuno novu čarobnu pustolovinu o odrastanju, obitelji i otkrivanju vlastite moći. Živahna i nekonvencionalna tinejdžerica Billie iznenada otkriva da posjeduje tajanstvene čarobne moći. Nakon što ih nenamjerno oslobodi, njezin se život…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cs-6559-20261203",
-      "kind": "kino",
-      "title": "Dozvola za nove Fockere",
-      "category": "Kino",
-      "start": "2026-12-03T16:05:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Komedija",
-      "duration": "1h 46min",
-      "showtimes": [
-        {
-          "time": "16:05",
-          "hall": "Sala 5",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dozvola-za-nove-fockere/21E01000023IXUNOEM"
-        },
-        {
-          "time": "21:45",
-          "hall": "Sala 5",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dozvola-za-nove-fockere/51E01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dozvola-za-nove-fockere/6559",
-      "description": "Ovog novembra, ikona komedije i dobitnik nagrade Emmy Ben Stiller i dvostruki dobitnik Oscara Robert De Niro, ponovo udružuju snage u filmu DOZVOLA ZA NOVE FOCKERE, novom poglavlju hit-serijala \"Upoznajte roditelje\". Ovom legendarnom dvojcu, koji publiku širom svijeta zasmijava…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cs-6512-20261203",
-      "kind": "kino",
-      "title": "Mačak u šeširu",
-      "category": "Kino",
-      "start": "2026-12-03T16:15:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Animirani",
-      "duration": "1h 47min",
-      "showtimes": [
-        {
-          "time": "16:15",
-          "hall": "Sala 3",
-          "format": "SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/macak-u-sesiru/55D01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/yq7YRlxVU59bcg1GbzrTTJj5P1P.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/56Bepb58k71UUTVwKN1SxHmfzPK.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/macak-u-sesiru/6512",
-      "description": "Animirana suvremena interpretacija klasika dr. Seussa donosi posve novu epsku pustolovinu u kojoj vladaju nestašluk, čarolija i razigranost. Kada u dom dvoje djece neočekivano uđe ekscentrični i šarmantno nepredvidivi Mačak u šeširu, njihov se miran dan pretvara u živahnu…",
-      "source": "Cinestar Delta Planet"
     },
     {
       "id": "rucno-20261203-planina-revija-filmova-o-ljudskim-pravim",
@@ -440,6 +359,31 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/hajka/6626",
       "description": "Biologinja Marta iz Interventnog tima za medvjede (da, to stvarno postoji), dolazi uoči Božića u goranski gradić Veliki Dabar da uz pomoć dobrodušnog, ali smotanog policajca Bolfa riješi lokalni slučaj. Neočekivano se u priču upliću i njen zgodni bivši muž Mauro i njegov…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6559-20261203",
+      "kind": "kino",
+      "title": "Dozvola za nove Fockere",
+      "category": "Kino",
+      "start": "2026-12-03T21:45:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Komedija",
+      "duration": "1h 46min",
+      "showtimes": [
+        {
+          "time": "21:45",
+          "hall": "Sala 5",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dozvola-za-nove-fockere/51E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dozvola-za-nove-fockere/6559",
+      "description": "Ovog novembra, ikona komedije i dobitnik nagrade Emmy Ben Stiller i dvostruki dobitnik Oscara Robert De Niro, ponovo udružuju snage u filmu DOZVOLA ZA NOVE FOCKERE, novom poglavlju hit-serijala \"Upoznajte roditelje\". Ovom legendarnom dvojcu, koji publiku širom svijeta zasmijava…",
       "source": "Cinestar Delta Planet"
     },
     {
@@ -1508,8 +1452,7 @@ window.KUDA_DATA = {
       "also_listed_at": [
         "Gigstix"
       ],
-      "highlight": true,
-      "score": 106
+      "score": 6
     },
     {
       "id": "cs-6642-20261205",
@@ -1594,7 +1537,7 @@ window.KUDA_DATA = {
       "venue": "Dječije pozorište Republike Srpske",
       "age": "5+",
       "duration": "60 min",
-      "image": "https://djecijepozoristers.ba/wp-content/uploads/2022/12/plakat-mala-sirena_za-stampu_page-0001-scaled.jpg",
+      "image": "https://drive.google.com/thumbnail?id=1xfUSl8i0U1JEFa8XoEo-QxyGCkCSQWDt&sz=w2000",
       "url": "https://djecijepozoristers.ba/predstava/mala-sirena-2/",
       "source": "Dječije pozorište RS",
       "score": 7
@@ -2749,6 +2692,18 @@ window.KUDA_DATA = {
       "source": "Cinestar Delta Planet"
     },
     {
+      "id": "rucno-20261208-filmsko-vece-tanka-plava-linija-erola-mo",
+      "title": "Filmsko veče: „Tanka plava linija“ Erola Morisa",
+      "category": "Film",
+      "start": "2026-12-08T19:30:00+01:00",
+      "all_day": false,
+      "venue": "Banski dvor Kulturni centar",
+      "hall": "Vijećnica",
+      "description": "Projekcija dokumentarnog filma Erola Morisa, a poslije nje razgovor o filmu sa dramaturgom Slavišom Radanom. U saradnji sa udruženjem „Kultura kulturi“.",
+      "source": "kuda.",
+      "score": 5
+    },
+    {
       "id": "cs-6603-20261208",
       "kind": "kino",
       "title": "Ja sam Rocky",
@@ -3793,6 +3748,19 @@ window.KUDA_DATA = {
       "score": 3
     },
     {
+      "id": "rucno-20261213-premijera-predstave-ucene-zene-dramskog-",
+      "title": "Premijera predstave „Učene žene“ Dramskog studija Atrijum",
+      "category": "Pozorište",
+      "start": "2026-12-13T19:00:00+01:00",
+      "all_day": false,
+      "venue": "Banski dvor Kulturni centar",
+      "hall": "Koncertna dvorana",
+      "url": "https://banskidvor.org/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAac4ckyrR3hVbZqNLWkOTzzzNfmbELsZD_Uw30_wtfmNeHZeEw7_UzyWZNBBEg_aem_upRqBXIh0E2JOufufD5ZDQ",
+      "description": "Starija grupa Dramskog studija Atrijum igra Molijerove „Učene žene“. Mentorka je Aleksandra Spasojević.",
+      "source": "kuda.",
+      "score": 10
+    },
+    {
       "id": "borik-c9a334fb5f",
       "title": "Karađorđe, poslednja ispoved",
       "title_original": "ПРЕДСТАВА: КАРАЂОРЂЕ, ПОСЛЕДЊА ИСПОВЕД",
@@ -3825,12 +3793,24 @@ window.KUDA_DATA = {
       "score": 28
     },
     {
+      "id": "rucno-20261214-koncert-ansambla-prijatelji-s-vrbasa",
+      "title": "Koncert ansambla „Prijatelji s Vrbasa“",
+      "category": "Muzika",
+      "start": "2026-12-14T19:00:00+01:00",
+      "all_day": false,
+      "venue": "Banski dvor Kulturni centar",
+      "hall": "Vijećnica",
+      "url": "https://banskidvor.org/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAac4ckyrR3hVbZqNLWkOTzzzNfmbELsZD_Uw30_wtfmNeHZeEw7_UzyWZNBBEg_aem_upRqBXIh0E2JOufufD5ZDQ",
+      "source": "kuda.",
+      "score": 5
+    },
+    {
       "id": "np-25808",
       "title": "Dan za goste: Neki važan čovek (Narodno pozorište Timočke krajine „Zoran Radmilović“, Zaječar)",
       "title_original": "Дан за госте: Неки важан човек (Народно позориште Тимочке крајине „Зоран Радмиловић“, Зајечар)",
       "category": "Pozorište",
       "start": "2026-12-14T20:00:00+01:00",
-      "end": "2026-12-14T21:30:00+01:00",
+      "end": "2026-12-14T21:25:00+01:00",
       "all_day": false,
       "venue": "Narodno pozorište Republike Srpske",
       "hall": "Velika scena",
@@ -4091,6 +4071,19 @@ window.KUDA_DATA = {
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/6612",
       "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
       "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "rucno-20261217-koncert-pod-istim-nebom-ansambla-aleksan",
+      "title": "Koncert „Pod istim nebom“ ansambla „Aleksandar Nevski“",
+      "category": "Muzika",
+      "start": "2026-12-17T20:00:00+01:00",
+      "all_day": false,
+      "venue": "Banski dvor Kulturni centar",
+      "hall": "Vijećnica",
+      "url": "https://banskidvor.org/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAac4ckyrR3hVbZqNLWkOTzzzNfmbELsZD_Uw30_wtfmNeHZeEw7_UzyWZNBBEg_aem_upRqBXIh0E2JOufufD5ZDQ",
+      "description": "Horsko putovanje kroz muzičke tradicije svijeta. Pjeva ansambl „Aleksandar Nevski“ iz Banjaluke, a diriguje Lazar Radoja.",
+      "source": "kuda.",
+      "score": 5
     },
     {
       "id": "np-25806",
@@ -4658,6 +4651,19 @@ window.KUDA_DATA = {
       "source": "Cinestar Delta Planet"
     },
     {
+      "id": "rucno-20261221-otvaranje-izlozbe-djed-mraz-kuca-na-vasa",
+      "title": "Otvaranje izložbe „Djed Mraz kuca na vaša vrata“ Slobodana Rašića Bobare",
+      "category": "Izložbe",
+      "start": "2026-12-21T19:00:00+01:00",
+      "all_day": false,
+      "venue": "Banski dvor Kulturni centar",
+      "hall": "Mali izložbeni salon",
+      "url": "https://banskidvor.org/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAac4ckyrR3hVbZqNLWkOTzzzNfmbELsZD_Uw30_wtfmNeHZeEw7_UzyWZNBBEg_aem_upRqBXIh0E2JOufufD5ZDQ",
+      "description": "Tematska izložba Slobodana Rašića Bobare.",
+      "source": "kuda.",
+      "score": 10
+    },
+    {
       "id": "np-25636",
       "title": "Dan za goste: Sumnjivo lice (NP u Beogradu)",
       "title_original": "Дан за госте: Сумњиво лице (НП у Београду)",
@@ -4794,6 +4800,18 @@ window.KUDA_DATA = {
       "source": "Cinestar Delta Planet"
     },
     {
+      "id": "rucno-20261222-koncert-ucenika-umjetnicke-skole-vlado-m",
+      "title": "Koncert učenika Umjetničke škole „Vlado Milošević“",
+      "category": "Muzika",
+      "start": "2026-12-22T20:00:00+01:00",
+      "all_day": false,
+      "venue": "Banski dvor Kulturni centar",
+      "hall": "Koncertna dvorana",
+      "url": "https://banskidvor.org/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAac4ckyrR3hVbZqNLWkOTzzzNfmbELsZD_Uw30_wtfmNeHZeEw7_UzyWZNBBEg_aem_upRqBXIh0E2JOufufD5ZDQ",
+      "source": "kuda.",
+      "score": 5
+    },
+    {
       "id": "np-25813",
       "title": "Dan za goste: Sumnjivo lice (NP u Beogradu)",
       "title_original": "Дан за госте: Сумњиво лице (НП у Београду)",
@@ -4922,6 +4940,18 @@ window.KUDA_DATA = {
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/6612",
       "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
       "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "rucno-20261223-otvaranje-izlozbe-izmedju-kontrakcije-i-",
+      "title": "Otvaranje izložbe „Između kontrakcije i ekspanzije“ Milana Krajnovića",
+      "category": "Izložbe",
+      "start": "2026-12-23T19:00:00+01:00",
+      "all_day": false,
+      "venue": "Banski dvor Kulturni centar",
+      "hall": "Veliki izložbeni salon",
+      "url": "https://banskidvor.org/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAac4ckyrR3hVbZqNLWkOTzzzNfmbELsZD_Uw30_wtfmNeHZeEw7_UzyWZNBBEg_aem_upRqBXIh0E2JOufufD5ZDQ",
+      "source": "kuda.",
+      "score": 10
     },
     {
       "id": "cs-6631-20261223",
@@ -5103,6 +5133,19 @@ window.KUDA_DATA = {
       "score": 7
     },
     {
+      "id": "rucno-20261228-jubilej-mocart-list-koncert-arsena-carki",
+      "title": "Jubilej Mocart/List: koncert Arsena Čarkića (klavir)",
+      "category": "Muzika",
+      "start": "2026-12-28T20:00:00+01:00",
+      "all_day": false,
+      "venue": "Banski dvor Kulturni centar",
+      "hall": "Koncertna dvorana",
+      "url": "https://banskidvor.org/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAac4ckyrR3hVbZqNLWkOTzzzNfmbELsZD_Uw30_wtfmNeHZeEw7_UzyWZNBBEg_aem_upRqBXIh0E2JOufufD5ZDQ",
+      "description": "Koncert pijaniste Arsena Čarkića posvećen jubilejima Mocarta i Lista.",
+      "source": "kuda.",
+      "score": 10
+    },
+    {
       "id": "rucno-20261229-cica-mica-i-njihova-prica",
       "title": "Čiča, Miča i njihova priča",
       "category": "Za djecu",
@@ -5120,6 +5163,17 @@ window.KUDA_DATA = {
         "SC Borik"
       ],
       "score": 23
+    },
+    {
+      "id": "rucno-20261230-koncert-ansambla-banjalucki-vez",
+      "title": "Koncert ansambla „Banjalučki vez“",
+      "category": "Muzika",
+      "start": "2026-12-30T19:00:00+01:00",
+      "all_day": false,
+      "venue": "Banski dvor Kulturni centar",
+      "hall": "Vijećnica",
+      "source": "kuda.",
+      "score": 5
     },
     {
       "id": "np-25823",
