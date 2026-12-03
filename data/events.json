@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T05:36:19+01:00",
+  "generated_at": "2026-12-03T09:35:51+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -11,14 +11,14 @@
     "SC Borik: table on /?page_id=6913, 65 rows with a date",
     "Gigstix: listing, 3 events in Banja Luka",
     "Cinestar Delta Planet: programme, 31 films, 130 film-days",
-    "Sheet: 44 events added by hand (0 from the form), 13 picture swaps, 1 rows in Sakrij",
+    "Sheet: 45 events added by hand (0 from the form), 13 picture swaps, 1 rows in Sakrij",
     "Banski dvor: pictures from event pages for 1 of 1 events",
-    "TMDB: sharper pictures for 30 of 33 films (3 looked up now)",
+    "TMDB: sharper pictures for 30 of 33 films (0 looked up now)",
     "Sheet Sakrij: 1 events hidden"
   ],
   "problems": [],
   "form": "https://docs.google.com/forms/d/e/1FAIpQLSflNv7M4L31t8sBUV0ctrHxFMpU8Gq9oHSv1_KasTwuyW5OhA/viewform",
-  "count": 208,
+  "count": 209,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -3620,6 +3620,21 @@
       "url": "https://djecijepozoristers.ba/predstava/bure/",
       "source": "Dječije pozorište RS",
       "score": 6
+    },
+    {
+      "id": "rucno-20261212-jubilarni-koncert-aggf-a-artan-lili-i-so",
+      "title": "Jubilarni koncert AGGF-a: Artan Lili i Sopot",
+      "category": "Muzika",
+      "start": "2026-12-12T20:00:00+01:00",
+      "all_day": false,
+      "venue": "AGGF, Univerzitetski grad",
+      "hall": "Hol",
+      "price": "Besplatno",
+      "image": "https://drive.google.com/thumbnail?id=1FFOaqtTtFa4t-XjCB615zg002glMd5J9&sz=w2000",
+      "url": "https://www.instagram.com/p/DgcSdpcEbHG/",
+      "description": "Arhitektonsko-građevinsko-geodetski fakultet slavi 30 godina koncertom dva benda: beogradskog alter rok sastava Artan Lili i banjalučkog benda Sopot. Ulaz je slobodan.",
+      "source": "kuda.",
+      "score": 11
     },
     {
       "id": "bd-40365",
