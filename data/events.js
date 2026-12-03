@@ -1,5 +1,5 @@
 window.KUDA_DATA = {
-  "generated_at": "2026-12-03T17:17:53+01:00",
+  "generated_at": "2026-12-03T17:23:09+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -9,14 +9,17 @@ window.KUDA_DATA = {
     "Gradsko pozorište Jazavac: repertoire page, 4 shows (4 with a start time)",
     "Dječije pozorište RS: repertoire, 8 shows playing, 8 performances coming up",
     "SC Borik: table on /?page_id=6913, 65 rows with a date",
-    "Gigstix: listing, 4 events in Banja Luka",
+    "Gigstix: listing failed (HTTP 522)",
+    "WARNING: Gigstix gave 0 events. The site may have changed.",
     "Cinestar Delta Planet: programme, 31 films, 128 film-days",
-    "Sheet: 54 events added by hand (0 from the form), 14 picture swaps, 1 rows in Sakrij",
+    "Sheet: 54 events added by hand (0 from the form), 15 picture swaps, 1 rows in Sakrij",
     "Banski dvor: pictures from event pages for 1 of 1 events",
     "TMDB: sharper pictures for 30 of 33 films (0 looked up now)",
     "Sheet Sakrij: 1 events hidden"
   ],
-  "problems": [],
+  "problems": [
+    "WARNING: Gigstix gave 0 events. The site may have changed."
+  ],
   "form": "https://docs.google.com/forms/d/e/1FAIpQLSflNv7M4L31t8sBUV0ctrHxFMpU8Gq9oHSv1_KasTwuyW5OhA/viewform",
   "count": 216,
   "events": [
@@ -877,6 +880,17 @@ window.KUDA_DATA = {
       "source": "Cinestar Delta Planet"
     },
     {
+      "id": "rucno-20261205-zoster",
+      "title": "Zoster",
+      "category": "Muzika",
+      "start": "2026-12-05T00:00:00+01:00",
+      "all_day": true,
+      "venue": "KSB – Klub studenata Banjaluka",
+      "image": "https://drive.google.com/thumbnail?id=1GkjUhR0mPU0a-3uK4s_Fx5aPLr_4z3wK&sz=w2000",
+      "source": "kuda.",
+      "score": 6
+    },
+    {
       "id": "cs-6558-20261205",
       "kind": "kino",
       "title": "Hexe: Kraljevstvo čarolije",
@@ -1173,7 +1187,7 @@ window.KUDA_DATA = {
       "venue": "Dječije pozorište Republike Srpske",
       "age": "4+",
       "duration": "45 min",
-      "image": "https://djecijepozoristers.ba/wp-content/uploads/2025/11/PLAKAT-mjesecev-gost-za-mreze-scaled.jpg",
+      "image": "https://drive.google.com/thumbnail?id=16RJg95ok3W4nQ6bh9mIb3XaAmZBrbSL8&sz=w2000",
       "url": "https://djecijepozoristers.ba/predstava/%d0%bc%d1%98%d0%b5%d1%81%d0%b5%d1%87%d0%b5%d0%b2-%d0%b3%d0%be%d1%81%d1%82/",
       "source": "Dječije pozorište RS",
       "score": 6
@@ -1437,22 +1451,6 @@ window.KUDA_DATA = {
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/hajka/6626",
       "description": "Biologinja Marta iz Interventnog tima za medvjede (da, to stvarno postoji), dolazi uoči Božića u goranski gradić Veliki Dabar da uz pomoć dobrodušnog, ali smotanog policajca Bolfa riješi lokalni slučaj. Neočekivano se u priču upliću i njen zgodni bivši muž Mauro i njegov…",
       "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "rucno-20261205-zoster",
-      "title": "Zoster",
-      "category": "Muzika",
-      "start": "2026-12-05T21:00:00+01:00",
-      "all_day": false,
-      "venue": "KSB – Klub studenata Banjaluka",
-      "image": "https://drive.google.com/thumbnail?id=1GkjUhR0mPU0a-3uK4s_Fx5aPLr_4z3wK&sz=w2000",
-      "url": "https://gigstix.ba/event/zoster-banja-luka-05-decembar-2026/",
-      "description": "Bend ZOSTER održaće koncert u Klubu studenata Banjaluka 05. decembra 2026. godine, sa početkom u 21:00. Zoster, prepoznatljiv po svom jedinstvenom spoju reggae zvuka, rocka i društveno angažovanih tekstova, već gotovo dvije decenije slovi za jedan od najvažnijih bendova…",
-      "source": "kuda.",
-      "also_listed_at": [
-        "Gigstix"
-      ],
-      "score": 6
     },
     {
       "id": "cs-6642-20261205",
