@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-02T14:30:28+01:00",
+  "generated_at": "2026-12-03T05:36:19+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
   "log": [
-    "Narodno pozorište RS: REST API, 20 events",
-    "Banski dvor: REST API, 4 events",
-    "Gradsko pozorište Jazavac: repertoire page, 5 shows (5 with a start time)",
+    "Narodno pozorište RS: REST API, 19 events",
+    "Banski dvor: REST API, 3 events",
+    "Gradsko pozorište Jazavac: repertoire page, 4 shows (4 with a start time)",
     "Dječije pozorište RS: repertoire, 8 shows playing, 8 performances coming up",
     "SC Borik: table on /?page_id=6913, 65 rows with a date",
     "Gigstix: listing, 3 events in Banja Luka",
-    "Cinestar Delta Planet: programme, 32 films, 139 film-days",
-    "Sheet: 50 events added by hand (0 from the form), 13 picture swaps, 1 rows in Sakrij",
-    "Banski dvor: pictures from event pages for 2 of 2 events",
-    "TMDB: sharper pictures for 34 of 37 films (0 looked up now)",
+    "Cinestar Delta Planet: programme, 31 films, 130 film-days",
+    "Sheet: 44 events added by hand (0 from the form), 13 picture swaps, 1 rows in Sakrij",
+    "Banski dvor: pictures from event pages for 1 of 1 events",
+    "TMDB: sharper pictures for 30 of 33 films (3 looked up now)",
     "Sheet Sakrij: 1 events hidden"
   ],
   "problems": [],
   "form": "https://docs.google.com/forms/d/e/1FAIpQLSflNv7M4L31t8sBUV0ctrHxFMpU8Gq9oHSv1_KasTwuyW5OhA/viewform",
-  "count": 223,
+  "count": 208,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -82,402 +82,6 @@
       "description": "Izložba povodom 20 godina od smrti vajara Slobodana Dragaša: izbor njegovih crteža i skulptura, od prve godine srednje škole u Splitu do prvih studija anatomije na Akademiji u Sarajevu, i elektronska izložba fotografija o nastanku skulptura. Izložbu potpisuje Vanja Šmulja.",
       "source": "kuda.",
       "score": 11
-    },
-    {
-      "id": "rucno-20261202-revija-ruskog-filma-za-mlade-buratino",
-      "title": "Revija ruskog filma za mlade: Buratino",
-      "category": "Film",
-      "start": "2026-12-02T12:00:00+01:00",
-      "all_day": false,
-      "venue": "Studentski kulturni centar UNIBL",
-      "price": "Besplatno",
-      "image": "https://image.tmdb.org/t/p/w780/An3iR7yPP6GKQi2SDscWlEMFXAC.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/r3oPwy5HILetFqKlTI6BElFoAWf.jpg",
-      "image_credit": "TMDB",
-      "url": "https://www.instagram.com/p/DgQGIrRRbPg/",
-      "description": "Revija ruskog filma za mlade u Studentskom kulturnom centru. Režija: Igor Vološin. Ulaz slobodan.",
-      "source": "kuda.",
-      "score": 6
-    },
-    {
-      "id": "cs-6558-20261202",
-      "kind": "kino",
-      "title": "Hexe: Kraljevstvo čarolije",
-      "category": "Kino",
-      "start": "2026-12-02T16:00:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Animirani",
-      "duration": "1h 50min",
-      "showtimes": [
-        {
-          "time": "16:00",
-          "hall": "Sala 1",
-          "format": "3D - SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/hexe-kraljevstvo-carolije/4CC01000023IXUNOEM"
-        },
-        {
-          "time": "16:45",
-          "hall": "Sala 5",
-          "format": "SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/hexe-kraljevstvo-carolije/02D01000023IXUNOEM"
-        },
-        {
-          "time": "17:25",
-          "hall": "Sala 6",
-          "format": "4DX - 3D - SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/hexe-kraljevstvo-carolije/33D01000023IXUNOEM"
-        },
-        {
-          "time": "18:05",
-          "hall": "Sala 1",
-          "format": "3D - SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/hexe-kraljevstvo-carolije/6CC01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/8mBVhEwQOhnT2ee6pQIuDUlMk3.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/hexe-kraljevstvo-carolije/6558",
-      "description": "Walt Disney Animation Studios predstavlja potpuno novu čarobnu pustolovinu o odrastanju, obitelji i otkrivanju vlastite moći. Živahna i nekonvencionalna tinejdžerica Billie iznenada otkriva da posjeduje tajanstvene čarobne moći. Nakon što ih nenamjerno oslobodi, njezin se život…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cs-6516-20261202",
-      "kind": "kino",
-      "title": "Igre gladi: Svitanje nad žetvom",
-      "category": "Kino",
-      "start": "2026-12-02T17:00:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Akcijski",
-      "duration": "2h 38min",
-      "showtimes": [
-        {
-          "time": "17:00",
-          "hall": "Sala 3",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/5FC01000023IXUNOEM"
-        },
-        {
-          "time": "19:00",
-          "hall": "Sala 5",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/62D01000023IXUNOEM"
-        },
-        {
-          "time": "19:30",
-          "hall": "Sala 6",
-          "format": "4DX - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/93D01000023IXUNOEM"
-        },
-        {
-          "time": "22:00",
-          "hall": "Sala 5",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/C2D01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/aKmmshfnCfDlFHHx2pA4SMQyC7C.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/6516",
-      "description": "Franšiza Igre gladi do danas je zaradila više od 3,3 milijarde dolara na svjetskim kinoblagajnama, a „Svitanje nad žetvom” predstavlja novo poglavlje jedne od najuspješnijih filmskih saga modernog doba. Redatelj franšize Francis Lawrence donosi adaptaciju bestselera Suzanne…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cs-6557-20261202",
-      "kind": "kino",
-      "title": "Ebenezer - Božićna priča",
-      "category": "Kino",
-      "start": "2026-12-02T17:05:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Fantazija",
-      "duration": "1h 57min",
-      "showtimes": [
-        {
-          "time": "17:05",
-          "hall": "Sala 4",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/ebenezer-bozicna-prica/B0D01000023IXUNOEM"
-        }
-      ],
-      "image": "https://cinestarcinemas.ba/remote/185.155.226.145/movies/Ebenezer%20A%20Christmas%20Carol/Ebenezer%20poster%20300x400px%20CineStar%20BiH.jpg?preset=film",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/ebenezer-bozicna-prica/6557",
-      "description": "Ovog novembra, Johnny Depp je Ebenezer Scrooge. Ime koje znate, priča koju ne znate. Film EBENEZER - BOŽIĆNA PRIČA\" režirao je Ti West, a u glavnim ulogama gledaćemo i Ruperta Grinta, Andreu Riseborough, Sama Claflina, Daisy Ridley, Arthur Conti, Ellie Bamber, Henry…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cs-6512-20261202",
-      "kind": "kino",
-      "title": "Mačak u šeširu",
-      "category": "Kino",
-      "start": "2026-12-02T17:30:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Animirani",
-      "duration": "1h 47min",
-      "showtimes": [
-        {
-          "time": "17:30",
-          "hall": "Sala 2",
-          "format": "SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/macak-u-sesiru/BAC01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/yq7YRlxVU59bcg1GbzrTTJj5P1P.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/56Bepb58k71UUTVwKN1SxHmfzPK.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/macak-u-sesiru/6512",
-      "description": "Animirana suvremena interpretacija klasika dr. Seussa donosi posve novu epsku pustolovinu u kojoj vladaju nestašluk, čarolija i razigranost. Kada u dom dvoje djece neočekivano uđe ekscentrični i šarmantno nepredvidivi Mačak u šeširu, njihov se miran dan pretvara u živahnu…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "rucno-20261202-promocija-monografije-vlado-s-milosevic-",
-      "title": "Promocija monografije „Vlado S. Milošević: svjedok i stvaralac epohe“",
-      "title_original": "Промоција монографије „ВЛАДО С. МИЛОШЕВИЋ: СВЈЕДОК И СТВАРАЛАЦ ЕПОХЕ“, аутора проф. др Санде Додик",
-      "category": "Razgovori",
-      "start": "2026-12-02T19:00:00+01:00",
-      "end": "2026-12-02T20:00:00+01:00",
-      "all_day": false,
-      "venue": "Banski dvor Kulturni centar",
-      "hall": "Vijećnica",
-      "price": "Besplatno",
-      "image": "https://drive.google.com/thumbnail?id=1VTUA02BI_R3j8O77UPNUeWyMhvNBxCsL&sz=w2000",
-      "url": "https://banskidvor.org/event/promocija-monografije-vlado-s-milosevic-svjedok-i-stvaralac-epohe-autora-prof-dr-sande-dodik/",
-      "description": "Promocija monografije prof. dr Sande Dodik o Vladi S. Miloševiću. O knjizi govore prof. dr Sonja Marinković, prof. dr Dragica Panić-Kašanski i autorka.",
-      "source": "kuda.",
-      "also_listed_at": [
-        "Banski dvor"
-      ],
-      "score": 8
-    },
-    {
-      "id": "rucno-20261202-noc-evropskog-filma-doseljenici-los-colo",
-      "title": "Noć evropskog filma: Doseljenici (Los colonos)",
-      "category": "Film",
-      "start": "2026-12-02T19:00:00+01:00",
-      "all_day": false,
-      "venue": "Cineplexx Banja Luka",
-      "price": "Besplatno",
-      "image": "https://image.tmdb.org/t/p/w780/1IwpJK6AyUmdJRnphBQFBLwVfRd.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/kPFmVuiLK2Nkalhohsj3t7ph4aI.jpg",
-      "image_credit": "TMDB",
-      "url": "https://www.cineplexxpalas.ba/component/content/article/9-uncategorised/299-european-cinema-night?Itemid=437",
-      "description": "Povodom Noći evropskog filma Cineplexx prikazuje „Doseljenike“, dugometražni prvenac Felipea Gálveza snimljen na Ognjenoj zemlji: priču o kolonizaciji juga Čilea u kojoj se miješaju istorijske ličnosti i izmišljeni likovi. Film je 2023. dobio nagradu kritike FIPRESCI u selekciji Un Certain Regard u Kanu. Poslije projekcije, u 20:50, o filmu razgovara banjalučki novinar, urednik i filmofil Branislav Predojević. Ulaz slobodan.",
-      "source": "kuda.",
-      "score": 6
-    },
-    {
-      "id": "cs-6605-20261202",
-      "kind": "kino",
-      "title": "Tigar od papira",
-      "category": "Kino",
-      "start": "2026-12-02T19:25:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Krimi",
-      "duration": "1h 55min",
-      "showtimes": [
-        {
-          "time": "19:25",
-          "hall": "Sala 4",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/tigar-od-papira/11D01000023IXUNOEM"
-        },
-        {
-          "time": "21:45",
-          "hall": "Sala 4",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/tigar-od-papira/71D01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/tigar-od-papira/6605",
-      "description": "Adam Driver, Miles Teller i Scarlett Johansson predvode snažnu kriminalističku dramu redatelja Jamesa Graya o dvojici braće čija se potraga za američkim snom pretvara u borbu za opstanak. Queens, 1986. Bivši policajac Gary, sklon riziku i brzoj zaradi, uvuče svojeg povučenog…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cs-6603-20261202",
-      "kind": "kino",
-      "title": "Ja sam Rocky",
-      "category": "Kino",
-      "start": "2026-12-02T19:40:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Biografski",
-      "duration": "2h 8min",
-      "showtimes": [
-        {
-          "time": "19:40",
-          "hall": "Sala 2",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/ja-sam-rocky/2EC01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/sPID7NqwpNdSAEMhazCvidxxeNo.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/ja-sam-rocky/6603",
-      "description": "Pedeset godina nakon što je ROCKY osvojio publiku i postao jedan od najslavnijih filmova svih vremena, stiže nevjerojatna istinita priča o borbi koja se odvijala iza kamera. Prije nego je osvojio nominacije za čak tri Oscara®, Zlatni globus i svjetsku slavu, Sylvester Stallone…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "rucno-20261202-koncert-tamare-dojcinovic-viola-dobitnic",
-      "title": "Koncert Tamare Dojčinović (viola) dobitnice plakete Banskog dvora",
-      "title_original": "Концерт Тамаре Дојчиновић (виола) добитнице плакете Банског",
-      "category": "Muzika",
-      "start": "2026-12-02T20:00:00+01:00",
-      "end": "2026-12-02T21:30:00+01:00",
-      "all_day": false,
-      "venue": "Banski dvor Kulturni centar",
-      "hall": "Koncertna dvorana",
-      "price": "Besplatno, uz pozivnicu",
-      "image": "https://drive.google.com/thumbnail?id=1s0ekBRZLfCYSVkDFRV7voIhRQJ--5nCO&sz=w2000",
-      "url": "https://banskidvor.org/event/koncert-tamare-dojcinovic-viola-dobitnice-plakete-banskog/",
-      "description": "Tamara Dojčinović, dobitnica plakete Banskog dvora za najuspješnijeg studenta muzičke umjetnosti na Akademiji umjetnosti Univerziteta u Banjoj Luci, svira violu uz klavirsku pratnju Dunje Jovanić.",
-      "source": "kuda.",
-      "also_listed_at": [
-        "Banski dvor"
-      ],
-      "score": 8
-    },
-    {
-      "id": "rucno-20261202-sta-ce-nici-kad-posadis-srce",
-      "title": "Šta će nići kad posadiš srce",
-      "category": "Pozorište",
-      "start": "2026-12-02T20:00:00+01:00",
-      "all_day": false,
-      "venue": "Gradsko pozorište Jazavac",
-      "organizer": "GP Jazavac",
-      "note": "Preostale ulaznice u direktnoj prodaji",
-      "image": "https://drive.google.com/thumbnail?id=1pwbtWQOd19u5JQWT6JaRhgDGutKVm4ha&sz=w2000",
-      "url": "https://gpj.ba/repertoar/",
-      "description": "Monodrama Vladimira Nićiforovića Nićija po tekstu Đorđa Kosića, u režiji Nikole Zavišića. Autori je opisuju kao modernu bajku sa pjevanjem, plakanjem i konceptualnim pozorišnim narativom.",
-      "source": "kuda.",
-      "also_listed_at": [
-        "Gradsko pozorište Jazavac",
-        "SC Borik"
-      ],
-      "highlight": true,
-      "score": 125
-    },
-    {
-      "id": "rucno-20261202-filmostorija-crni-bozic",
-      "title": "Filmostorija: Crni Božić",
-      "category": "Film",
-      "start": "2026-12-02T20:00:00+01:00",
-      "all_day": false,
-      "venue": "Studentski kulturni centar UNIBL",
-      "price": "Besplatno",
-      "image": "https://image.tmdb.org/t/p/w780/5K8GhYPPt7LlKJv4BYBxSyqq9FD.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/7nxNnR9yftqVUoFvBdfr2akgu2A.jpg",
-      "image_credit": "TMDB",
-      "url": "https://www.instagram.com/p/DgQGIrRRbPg/",
-      "description": "Horor klasik iz 1974. (Black Christmas) u programu Filmostorija. Režija: Bob Clark. Ulaz slobodan.",
-      "source": "kuda.",
-      "score": 6
-    },
-    {
-      "id": "cs-6622-20261202",
-      "kind": "kino",
-      "title": "Muž od pruća",
-      "category": "Kino",
-      "start": "2026-12-02T20:00:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Komedija",
-      "duration": "1h 45min",
-      "showtimes": [
-        {
-          "time": "20:00",
-          "hall": "Sala 3",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/muz-od-pruca/BFC01000023IXUNOEM"
-        },
-        {
-          "time": "22:10",
-          "hall": "Sala 3",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/muz-od-pruca/10D01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/wtTiQYmdRsFLLOUeZMxX3e6fcB.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/r4DTGm1f1r23cyjRJ5kFMh7qYlj.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/muz-od-pruca/6622",
-      "description": "U središtu ove apsurdno-komične bajke je posve neobična ljubavna priča o izopćenoj ribarici (Colman) koja naručuje izradu supruga od lokalnog pletača košara (Dinklage). Kada Muž od pruća (Skarsgard) nadmaši sva njezina očekivanja, njegov osebujni duh i iznimne sposobnosti…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cs-6559-20261202",
-      "kind": "kino",
-      "title": "Dozvola za nove Fockere",
-      "category": "Kino",
-      "start": "2026-12-02T20:15:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Komedija",
-      "duration": "1h 46min",
-      "showtimes": [
-        {
-          "time": "20:15",
-          "hall": "Sala 1",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dozvola-za-nove-fockere/8CC01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dozvola-za-nove-fockere/6559",
-      "description": "Ovog novembra, ikona komedije i dobitnik nagrade Emmy Ben Stiller i dvostruki dobitnik Oscara Robert De Niro, ponovo udružuju snage u filmu DOZVOLA ZA NOVE FOCKERE, novom poglavlju hit-serijala \"Upoznajte roditelje\". Ovom legendarnom dvojcu, koji publiku širom svijeta zasmijava…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "np-25646",
-      "title": "Sin",
-      "title_original": "Син",
-      "category": "Pozorište",
-      "start": "2026-12-02T20:30:00+01:00",
-      "end": "2026-12-02T22:00:00+01:00",
-      "all_day": false,
-      "venue": "Narodno pozorište Republike Srpske",
-      "hall": "Scena „Petar Kočić“",
-      "age": "16+",
-      "image": "https://www.np.rs.ba/wp-content/uploads/2026/11/sin-predstava-10.jpg",
-      "url": "https://www.np.rs.ba/predstava/sin-druga-repriza/",
-      "description": "Autor: Florijan Zeler Prevod: Ivana Dimić Rediteljka: Belinda Stijak Dramaturg: Aleksandar Vasiljević Scenograf: Sara Stjepanović Kostimograf: Vladimirka Velaga Kompozitor: Bojan Stijak Lektor: Nataša Kecman Saradnik iz oblasti psihologije: prof. dr Milica Drobac Pravićević…",
-      "source": "Narodno pozorište RS",
-      "score": 43
-    },
-    {
-      "id": "cs-6618-20261202",
-      "kind": "kino",
-      "title": "Kako opljačkati banku",
-      "category": "Kino",
-      "start": "2026-12-02T22:30:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Akcijski",
-      "duration": "2h 2min",
-      "showtimes": [
-        {
-          "time": "22:30",
-          "hall": "Sala 6",
-          "format": "4DX - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/kako-opljackati-banku/F3D01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/u38hNQbxvIicUdfrHpqa9puBnA9.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/kako-opljackati-banku/6618",
-      "description": "U filmu KAKO OPLJAČKATI BANKU, ekipa pljačkaša banaka vještih u korištenju društvenih mreža prenosi svoje odvažne pljačke, nesvjesna da ih je sve veća viralna slava dovela na metu iskusnog agenta FBI-a i briljantnog softverskog inženjera. Unatoč tome što im se nevjerojatni…",
-      "source": "Cinestar Delta Planet"
     },
     {
       "id": "cs-6558-20261203",
@@ -862,31 +466,6 @@
       "source": "Cinestar Delta Planet"
     },
     {
-      "id": "cs-6622-20261203",
-      "kind": "kino",
-      "title": "Muž od pruća",
-      "category": "Kino",
-      "start": "2026-12-03T22:30:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Komedija",
-      "duration": "1h 45min",
-      "showtimes": [
-        {
-          "time": "22:30",
-          "hall": "Sala 3",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/muz-od-pruca/3ED01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/wtTiQYmdRsFLLOUeZMxX3e6fcB.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/r4DTGm1f1r23cyjRJ5kFMh7qYlj.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/muz-od-pruca/6622",
-      "description": "U središtu ove apsurdno-komične bajke je posve neobična ljubavna priča o izopćenoj ribarici (Colman) koja naručuje izradu supruga od lokalnog pletača košara (Dinklage). Kada Muž od pruća (Skarsgard) nadmaši sva njezina očekivanja, njegov osebujni duh i iznimne sposobnosti…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
       "id": "cs-6577-20261203",
       "kind": "kino",
       "title": "Behemoth!",
@@ -909,6 +488,31 @@
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/behemoth/6577",
       "description": "Pedro Pascal u jednoj od najiščekivanijih uloga godine, a Tony Gilroy donosi emotivno i vizualno očaravajuće filmsko ostvarenje. Velikim tiskanim slovima. U središtu priče nalazi se Alex Serian, vrhunski violončelist kojeg utjelovljuje Pedro Pascal. Nakon dvadeset godina…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6622-20261203",
+      "kind": "kino",
+      "title": "Muž od pruća",
+      "category": "Kino",
+      "start": "2026-12-03T22:30:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Komedija",
+      "duration": "1h 45min",
+      "showtimes": [
+        {
+          "time": "22:30",
+          "hall": "Sala 3",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/muz-od-pruca/3ED01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/wtTiQYmdRsFLLOUeZMxX3e6fcB.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/r4DTGm1f1r23cyjRJ5kFMh7qYlj.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/muz-od-pruca/6622",
+      "description": "U središtu ove apsurdno-komične bajke je posve neobična ljubavna priča o izopćenoj ribarici (Colman) koja naručuje izradu supruga od lokalnog pletača košara (Dinklage). Kada Muž od pruća (Skarsgard) nadmaši sva njezina očekivanja, njegov osebujni duh i iznimne sposobnosti…",
       "source": "Cinestar Delta Planet"
     },
     {
@@ -1279,31 +883,6 @@
       "source": "Cinestar Delta Planet"
     },
     {
-      "id": "cs-6622-20261204",
-      "kind": "kino",
-      "title": "Muž od pruća",
-      "category": "Kino",
-      "start": "2026-12-04T22:30:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Komedija",
-      "duration": "1h 45min",
-      "showtimes": [
-        {
-          "time": "22:30",
-          "hall": "Sala 3",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/muz-od-pruca/1FD01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/wtTiQYmdRsFLLOUeZMxX3e6fcB.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/r4DTGm1f1r23cyjRJ5kFMh7qYlj.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/muz-od-pruca/6622",
-      "description": "U središtu ove apsurdno-komične bajke je posve neobična ljubavna priča o izopćenoj ribarici (Colman) koja naručuje izradu supruga od lokalnog pletača košara (Dinklage). Kada Muž od pruća (Skarsgard) nadmaši sva njezina očekivanja, njegov osebujni duh i iznimne sposobnosti…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
       "id": "cs-6577-20261204",
       "kind": "kino",
       "title": "Behemoth!",
@@ -1326,6 +905,31 @@
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/behemoth/6577",
       "description": "Pedro Pascal u jednoj od najiščekivanijih uloga godine, a Tony Gilroy donosi emotivno i vizualno očaravajuće filmsko ostvarenje. Velikim tiskanim slovima. U središtu priče nalazi se Alex Serian, vrhunski violončelist kojeg utjelovljuje Pedro Pascal. Nakon dvadeset godina…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6622-20261204",
+      "kind": "kino",
+      "title": "Muž od pruća",
+      "category": "Kino",
+      "start": "2026-12-04T22:30:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Komedija",
+      "duration": "1h 45min",
+      "showtimes": [
+        {
+          "time": "22:30",
+          "hall": "Sala 3",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/muz-od-pruca/1FD01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/wtTiQYmdRsFLLOUeZMxX3e6fcB.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/r4DTGm1f1r23cyjRJ5kFMh7qYlj.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/muz-od-pruca/6622",
+      "description": "U središtu ove apsurdno-komične bajke je posve neobična ljubavna priča o izopćenoj ribarici (Colman) koja naručuje izradu supruga od lokalnog pletača košara (Dinklage). Kada Muž od pruća (Skarsgard) nadmaši sva njezina očekivanja, njegov osebujni duh i iznimne sposobnosti…",
       "source": "Cinestar Delta Planet"
     },
     {
@@ -1931,31 +1535,6 @@
       "source": "Cinestar Delta Planet"
     },
     {
-      "id": "cs-6622-20261205",
-      "kind": "kino",
-      "title": "Muž od pruća",
-      "category": "Kino",
-      "start": "2026-12-05T22:30:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Komedija",
-      "duration": "1h 45min",
-      "showtimes": [
-        {
-          "time": "22:30",
-          "hall": "Sala 3",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/muz-od-pruca/2FD01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/wtTiQYmdRsFLLOUeZMxX3e6fcB.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/r4DTGm1f1r23cyjRJ5kFMh7qYlj.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/muz-od-pruca/6622",
-      "description": "U središtu ove apsurdno-komične bajke je posve neobična ljubavna priča o izopćenoj ribarici (Colman) koja naručuje izradu supruga od lokalnog pletača košara (Dinklage). Kada Muž od pruća (Skarsgard) nadmaši sva njezina očekivanja, njegov osebujni duh i iznimne sposobnosti…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
       "id": "cs-6577-20261205",
       "kind": "kino",
       "title": "Behemoth!",
@@ -1978,6 +1557,31 @@
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/behemoth/6577",
       "description": "Pedro Pascal u jednoj od najiščekivanijih uloga godine, a Tony Gilroy donosi emotivno i vizualno očaravajuće filmsko ostvarenje. Velikim tiskanim slovima. U središtu priče nalazi se Alex Serian, vrhunski violončelist kojeg utjelovljuje Pedro Pascal. Nakon dvadeset godina…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6622-20261205",
+      "kind": "kino",
+      "title": "Muž od pruća",
+      "category": "Kino",
+      "start": "2026-12-05T22:30:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Komedija",
+      "duration": "1h 45min",
+      "showtimes": [
+        {
+          "time": "22:30",
+          "hall": "Sala 3",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/muz-od-pruca/2FD01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/wtTiQYmdRsFLLOUeZMxX3e6fcB.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/r4DTGm1f1r23cyjRJ5kFMh7qYlj.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/muz-od-pruca/6622",
+      "description": "U središtu ove apsurdno-komične bajke je posve neobična ljubavna priča o izopćenoj ribarici (Colman) koja naručuje izradu supruga od lokalnog pletača košara (Dinklage). Kada Muž od pruća (Skarsgard) nadmaši sva njezina očekivanja, njegov osebujni duh i iznimne sposobnosti…",
       "source": "Cinestar Delta Planet"
     },
     {
@@ -2533,31 +2137,6 @@
       "source": "Cinestar Delta Planet"
     },
     {
-      "id": "cs-6622-20261206",
-      "kind": "kino",
-      "title": "Muž od pruća",
-      "category": "Kino",
-      "start": "2026-12-06T22:30:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Komedija",
-      "duration": "1h 45min",
-      "showtimes": [
-        {
-          "time": "22:30",
-          "hall": "Sala 3",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/muz-od-pruca/3FD01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/wtTiQYmdRsFLLOUeZMxX3e6fcB.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/r4DTGm1f1r23cyjRJ5kFMh7qYlj.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/muz-od-pruca/6622",
-      "description": "U središtu ove apsurdno-komične bajke je posve neobična ljubavna priča o izopćenoj ribarici (Colman) koja naručuje izradu supruga od lokalnog pletača košara (Dinklage). Kada Muž od pruća (Skarsgard) nadmaši sva njezina očekivanja, njegov osebujni duh i iznimne sposobnosti…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
       "id": "cs-6577-20261206",
       "kind": "kino",
       "title": "Behemoth!",
@@ -2580,6 +2159,31 @@
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/behemoth/6577",
       "description": "Pedro Pascal u jednoj od najiščekivanijih uloga godine, a Tony Gilroy donosi emotivno i vizualno očaravajuće filmsko ostvarenje. Velikim tiskanim slovima. U središtu priče nalazi se Alex Serian, vrhunski violončelist kojeg utjelovljuje Pedro Pascal. Nakon dvadeset godina…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6622-20261206",
+      "kind": "kino",
+      "title": "Muž od pruća",
+      "category": "Kino",
+      "start": "2026-12-06T22:30:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Komedija",
+      "duration": "1h 45min",
+      "showtimes": [
+        {
+          "time": "22:30",
+          "hall": "Sala 3",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/muz-od-pruca/3FD01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/wtTiQYmdRsFLLOUeZMxX3e6fcB.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/r4DTGm1f1r23cyjRJ5kFMh7qYlj.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/muz-od-pruca/6622",
+      "description": "U središtu ove apsurdno-komične bajke je posve neobična ljubavna priča o izopćenoj ribarici (Colman) koja naručuje izradu supruga od lokalnog pletača košara (Dinklage). Kada Muž od pruća (Skarsgard) nadmaši sva njezina očekivanja, njegov osebujni duh i iznimne sposobnosti…",
       "source": "Cinestar Delta Planet"
     },
     {
@@ -2900,31 +2504,6 @@
       "source": "Cinestar Delta Planet"
     },
     {
-      "id": "cs-6622-20261207",
-      "kind": "kino",
-      "title": "Muž od pruća",
-      "category": "Kino",
-      "start": "2026-12-07T22:30:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Komedija",
-      "duration": "1h 45min",
-      "showtimes": [
-        {
-          "time": "22:30",
-          "hall": "Sala 3",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/muz-od-pruca/4FD01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/wtTiQYmdRsFLLOUeZMxX3e6fcB.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/r4DTGm1f1r23cyjRJ5kFMh7qYlj.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/muz-od-pruca/6622",
-      "description": "U središtu ove apsurdno-komične bajke je posve neobična ljubavna priča o izopćenoj ribarici (Colman) koja naručuje izradu supruga od lokalnog pletača košara (Dinklage). Kada Muž od pruća (Skarsgard) nadmaši sva njezina očekivanja, njegov osebujni duh i iznimne sposobnosti…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
       "id": "cs-6577-20261207",
       "kind": "kino",
       "title": "Behemoth!",
@@ -2947,6 +2526,31 @@
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/behemoth/6577",
       "description": "Pedro Pascal u jednoj od najiščekivanijih uloga godine, a Tony Gilroy donosi emotivno i vizualno očaravajuće filmsko ostvarenje. Velikim tiskanim slovima. U središtu priče nalazi se Alex Serian, vrhunski violončelist kojeg utjelovljuje Pedro Pascal. Nakon dvadeset godina…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6622-20261207",
+      "kind": "kino",
+      "title": "Muž od pruća",
+      "category": "Kino",
+      "start": "2026-12-07T22:30:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Komedija",
+      "duration": "1h 45min",
+      "showtimes": [
+        {
+          "time": "22:30",
+          "hall": "Sala 3",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/muz-od-pruca/4FD01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/wtTiQYmdRsFLLOUeZMxX3e6fcB.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/r4DTGm1f1r23cyjRJ5kFMh7qYlj.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/muz-od-pruca/6622",
+      "description": "U središtu ove apsurdno-komične bajke je posve neobična ljubavna priča o izopćenoj ribarici (Colman) koja naručuje izradu supruga od lokalnog pletača košara (Dinklage). Kada Muž od pruća (Skarsgard) nadmaši sva njezina očekivanja, njegov osebujni duh i iznimne sposobnosti…",
       "source": "Cinestar Delta Planet"
     },
     {
@@ -3248,31 +2852,6 @@
       "source": "Cinestar Delta Planet"
     },
     {
-      "id": "cs-6622-20261208",
-      "kind": "kino",
-      "title": "Muž od pruća",
-      "category": "Kino",
-      "start": "2026-12-08T22:30:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Komedija",
-      "duration": "1h 45min",
-      "showtimes": [
-        {
-          "time": "22:30",
-          "hall": "Sala 3",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/muz-od-pruca/5FD01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/wtTiQYmdRsFLLOUeZMxX3e6fcB.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/r4DTGm1f1r23cyjRJ5kFMh7qYlj.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/muz-od-pruca/6622",
-      "description": "U središtu ove apsurdno-komične bajke je posve neobična ljubavna priča o izopćenoj ribarici (Colman) koja naručuje izradu supruga od lokalnog pletača košara (Dinklage). Kada Muž od pruća (Skarsgard) nadmaši sva njezina očekivanja, njegov osebujni duh i iznimne sposobnosti…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
       "id": "cs-6577-20261208",
       "kind": "kino",
       "title": "Behemoth!",
@@ -3295,6 +2874,31 @@
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/behemoth/6577",
       "description": "Pedro Pascal u jednoj od najiščekivanijih uloga godine, a Tony Gilroy donosi emotivno i vizualno očaravajuće filmsko ostvarenje. Velikim tiskanim slovima. U središtu priče nalazi se Alex Serian, vrhunski violončelist kojeg utjelovljuje Pedro Pascal. Nakon dvadeset godina…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6622-20261208",
+      "kind": "kino",
+      "title": "Muž od pruća",
+      "category": "Kino",
+      "start": "2026-12-08T22:30:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Komedija",
+      "duration": "1h 45min",
+      "showtimes": [
+        {
+          "time": "22:30",
+          "hall": "Sala 3",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/muz-od-pruca/5FD01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/wtTiQYmdRsFLLOUeZMxX3e6fcB.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/r4DTGm1f1r23cyjRJ5kFMh7qYlj.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/muz-od-pruca/6622",
+      "description": "U središtu ove apsurdno-komične bajke je posve neobična ljubavna priča o izopćenoj ribarici (Colman) koja naručuje izradu supruga od lokalnog pletača košara (Dinklage). Kada Muž od pruća (Skarsgard) nadmaši sva njezina očekivanja, njegov osebujni duh i iznimne sposobnosti…",
       "source": "Cinestar Delta Planet"
     },
     {
@@ -3588,7 +3192,7 @@
       "url": "https://www.np.rs.ba/predstava/sin-2/",
       "description": "Autor: Florijan Zeler Prevod: Ivana Dimić Rediteljka: Belinda Stijak Dramaturg: Aleksandar Vasiljević Scenograf: Sara Stjepanović Kostimograf: Vladimirka Velaga Kompozitor: Bojan Stijak Lektor: Nataša Kecman Saradnik iz oblasti psihologije: prof. dr Milica Drobac Pravićević…",
       "source": "Narodno pozorište RS",
-      "score": 43
+      "score": 45
     },
     {
       "id": "cs-6626-20261209",
@@ -3640,31 +3244,6 @@
       "source": "Cinestar Delta Planet"
     },
     {
-      "id": "cs-6622-20261209",
-      "kind": "kino",
-      "title": "Muž od pruća",
-      "category": "Kino",
-      "start": "2026-12-09T22:30:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Komedija",
-      "duration": "1h 45min",
-      "showtimes": [
-        {
-          "time": "22:30",
-          "hall": "Sala 3",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/muz-od-pruca/6FD01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/wtTiQYmdRsFLLOUeZMxX3e6fcB.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/r4DTGm1f1r23cyjRJ5kFMh7qYlj.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/muz-od-pruca/6622",
-      "description": "U središtu ove apsurdno-komične bajke je posve neobična ljubavna priča o izopćenoj ribarici (Colman) koja naručuje izradu supruga od lokalnog pletača košara (Dinklage). Kada Muž od pruća (Skarsgard) nadmaši sva njezina očekivanja, njegov osebujni duh i iznimne sposobnosti…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
       "id": "cs-6577-20261209",
       "kind": "kino",
       "title": "Behemoth!",
@@ -3687,6 +3266,31 @@
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/behemoth/6577",
       "description": "Pedro Pascal u jednoj od najiščekivanijih uloga godine, a Tony Gilroy donosi emotivno i vizualno očaravajuće filmsko ostvarenje. Velikim tiskanim slovima. U središtu priče nalazi se Alex Serian, vrhunski violončelist kojeg utjelovljuje Pedro Pascal. Nakon dvadeset godina…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6622-20261209",
+      "kind": "kino",
+      "title": "Muž od pruća",
+      "category": "Kino",
+      "start": "2026-12-09T22:30:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Komedija",
+      "duration": "1h 45min",
+      "showtimes": [
+        {
+          "time": "22:30",
+          "hall": "Sala 3",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/muz-od-pruca/6FD01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/wtTiQYmdRsFLLOUeZMxX3e6fcB.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/r4DTGm1f1r23cyjRJ5kFMh7qYlj.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/muz-od-pruca/6622",
+      "description": "U središtu ove apsurdno-komične bajke je posve neobična ljubavna priča o izopćenoj ribarici (Colman) koja naručuje izradu supruga od lokalnog pletača košara (Dinklage). Kada Muž od pruća (Skarsgard) nadmaši sva njezina očekivanja, njegov osebujni duh i iznimne sposobnosti…",
       "source": "Cinestar Delta Planet"
     },
     {
@@ -4283,15 +3887,15 @@
       "showtimes": [
         {
           "time": "00:05",
-          "hall": "Sala 6",
-          "format": "4DX - 3D - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/F3701000023IXUNOEM"
-        },
-        {
-          "time": "00:05",
           "hall": "Sala 1",
           "format": "3D - TITL",
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/E3701000023IXUNOEM"
+        },
+        {
+          "time": "00:05",
+          "hall": "Sala 6",
+          "format": "4DX - 3D - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/F3701000023IXUNOEM"
         },
         {
           "time": "19:00",
@@ -4362,6 +3966,22 @@
       "description": "Autorka: Milena Marković Reditelj: Milan Nešković Dramaturg: Aleksandar Vasiljević Scenografkinja: Dragana Purković Macan Kostimografkinja: Marija Tavčar Muzički koncept, izbor muzike i aranžmani: Boris Šavija* Muzički saradnik: Dušan Pokrajčić Scenski pokret: Emir Fejzić…",
       "source": "Narodno pozorište RS",
       "score": 45
+    },
+    {
+      "id": "bd-40372",
+      "title": "Veče Sonata – Filip Orlović (saksofon) Sonja Bobrek Savić (klavir)",
+      "title_original": "ВЕЧЕ СОНАТА – ФИЛИП ОРЛОВИЋ (саксофон) СОЊА БОБРЕК САВИЋ (клавир)",
+      "category": "Muzika",
+      "start": "2026-12-16T20:00:00+01:00",
+      "end": "2026-12-16T21:30:00+01:00",
+      "all_day": false,
+      "venue": "Banski dvor Kulturni centar",
+      "hall": "Koncertna dvorana",
+      "image": "https://banskidvor.org/wp-content/uploads/2026/12/vece-sonata-post-scaled.jpg",
+      "url": "https://banskidvor.org/event/vece-sonata-filip-orlovic-saksofon-sonja-bobrek-savic-klavir/",
+      "description": "U Koncertnoj dvorani Banskog dvora 16. decembra (srijeda) 2026. godine, u 20.00 časova, biće održan koncert „VEČE SONATA“, na kojem će nastupiti Filip Orlović (saksofon) i Sonja Bobrek Savić (klavir). Besplatne pozivnice za koncert mogu se preuzeti na biletarnici Banskog dvora…",
+      "source": "Banski dvor",
+      "score": 8
     },
     {
       "id": "cs-6359-20261217",
