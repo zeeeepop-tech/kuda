@@ -403,7 +403,121 @@ def tec_api(base: str, days: int, today: dt.date) -> list:
     return events
 
 
-def from_tec(e: dict) -> dict:
+_CREW = (r"rezij|reditelj|redatelj|autor|tekst|pisac|adaptacij|dramatiz|dramaturg|scenograf|kostim|muzik|kompozi|"
+         r"koreograf|svjetl|dizajn|asistent|lektor|inspicijent|sufler|producent|organizator|prevod|video|zvuk|"
+         r"fotograf|plakat|izvrsn|premijer|trajanje|uzrast|pauz|svetl|majstor|tehni|garderob|mask|dekor|izrad|"
+         r"\bton|sef\b|dirigent|koncertmajstor|korepetitor|saradn|scensk|govor|pokret|kopro")
+
+
+def _first_sentences(text: str, limit: int, cut: bool) -> str:
+    """As much of a synopsis as fits in `limit`, ending on a whole sentence; `cut`: the text was already cut short."""
+    if len(text) <= limit and not cut:
+        return text
+    ends = [m.end() for m in re.finditer(r"(?<=[^\W\d]{2})[.!?…]+[“”\"»]?(?=\s+[„\"«(A-ZČĆŠĐŽ]|\s*$)", text)]
+    fits = [n for n in ends if 40 <= n <= limit]
+    if fits:
+        return text[:fits[-1]]
+    return text[:limit].rsplit(" ", 1)[0].rstrip(",;:–-") + "…"
+
+
+def theatre_blurb(html_text: str | None, excerpt: str | None) -> str | None:
+    """Narodno pozorište's description is mostly its credits. Keep the author, the director, four actors (from the
+    current cast, when it lists the premiere's too) and a sentence or two about the play:
+    „Autorka: … Režija: … Igraju: A, B, C i D. …“. None when there are no credits (concerts)."""
+    text = html_text or ""
+    if re.search(r"(?i)<(p|br|li|div)\b", text):
+        text = re.sub(r"\s*\n\s*", " ", text)  # line breaks in the HTML source aren't line breaks on the page
+    text = re.sub(r"(?i)<hr[^>]*>", "\n§\n", text)
+    text = re.sub(r"(?i)</td>\s*<td[^>]*>", ": ", re.sub(r"(?i)</(h\d|tr|ul|ol|table|blockquote)>", "\n", text))
+    lines = [re.sub(r"\s+", " ", to_latin(line)).strip(" -–•·") for line in strip_html(text).split("\n")]
+    author = director = None
+    cast, in_cast, prose, section = [], False, [], ""
+
+    def person(name: str) -> str | None:
+        name = re.sub(r"\s*\(.*?\)|\*", "", name.split("/")[0]).strip(" .,;")
+        ok = 2 <= len(name.split()) <= 4 and len(name) <= 40 and name[:1].isupper() and not re.search(r"[\d:]", name)
+        return name if ok else None
+
+    def add(name: str) -> None:
+        name = person(name)
+        if name and name not in cast:
+            cast.append(name)
+
+    previous = ""
+    for line in filter(None, lines):
+        before, previous = previous, line
+        label, sep, value = line.partition(":")
+        key, value = fold(label).strip(), value.strip(" .;")
+        if fold(line).startswith("detalji"):
+            break  # the event's date and phone, copied from the page
+        heading = re.match(r"(rijec|opis|o predstavi|o komadu|sadrzaj|kratak sadrzaj)\b", fold(line))
+        if line == "§" or heading:
+            in_cast, section = False, ("word" if fold(line).startswith("rijec") else "about") if heading else ""
+            if heading and sep and len(value) >= 80:
+                prose.append((section, line.partition(":")[2].strip()))  # "Opis predstave: …" on one line
+            continue
+        if len(key) <= 30 and (re.search(r"\b(podjela|uloge|ulogama|igraju|glume|glumci)\b", key) or key == "lica"):
+            if key.startswith("aktuelna") or fold(value).startswith("aktuelna"):
+                cast = []  # the current cast replaces the premiere's
+            in_cast = True
+            if value and not re.match(r"(aktuelna|premijerna)", fold(value)):
+                for name in re.split(r",\s*|\s+i\s+", value):  # "Igraju: A, B i C"
+                    add(name)
+            continue
+        if in_cast and sep and re.search(_CREW, key):
+            in_cast = False  # the crew after the cast
+        if (not in_cast and not cast and before == "§" and (author or director) and sep
+                and not re.search(_CREW, key) and person(value.split(",")[0])):
+            in_cast = True  # roles right after a line, with no heading (Kuća)
+        if in_cast:
+            dash = [] if sep else re.split(r"\s+[–—-]\s+", line)
+            role = len(dash) > 1 and person(dash[-1])  # "Lik, opis lika – Glumac"
+            if line.startswith("*") or (not sep and len(line) > 60 and not role):
+                in_cast = in_cast and line.startswith("*")  # a footnote, or a paragraph: the list is over
+                if not in_cast and len(line) >= 100:
+                    prose.append((section, line))
+                continue
+            names = value if sep else dash[-1]  # "Lik: Glumac" or "Lik – Glumac"
+            for name in re.split(r",\s*", names):
+                add(name)
+            continue
+        if not sep or not value:
+            if len(line) >= 100 and not line.startswith("*"):  # not a footnote
+                prose.append((section, line))
+            continue
+        is_author = re.match(r"(autor|autorka|autori|tekst|pisac)\b", key) and not re.search(
+            r"muzik|kompozi|kostim|scen|koreo|svjetl|dizajn|fotograf|video|plakat|song", key)
+        is_director = re.search(r"reditelj|redatelj|rezij", key) and "asistent" not in key
+        value = value if len(value) <= 80 else value[:80].rsplit(" ", 1)[0].rstrip(",;:–-") + "…"
+        if author is None and is_author:
+            author = ((label if is_director else label.split()[0]).strip().capitalize(), value)
+            if is_director and director is None:
+                director = ""  # "Autor i reditelj: …" says both
+        elif director is None and is_director:
+            director = value
+        elif len(line) >= 100 and not re.match(r"[^:]{1,40}:", line):
+            prose.append((section, line))
+    if not (author or director):
+        return None
+    parts = ([f"{author[0]}: {author[1]}."] if author else []) + ([f"Režija: {director}."] if director else [])
+    if cast:
+        parts.append("Igraju: " + (", ".join(cast[:4]) + " i drugi." if len(cast) > 4 else _names(cast) + "."))
+    about = re.sub(r"^\(?\d{1,2}\s*\+\)?\s*", "", to_latin(one_line(excerpt)))
+    if not about or fold(about)[:150].count(":") >= 2 or re.match(r"(autor|rezij|reditelj|tekst|uloge|podjela)", fold(about)):
+        best = sorted(prose, key=lambda p: {"about": 0, "": 1}.get(p[0], 2))  # the synopsis before the director's word
+        about = best[0][1] if best else ""
+    if about:
+        cut = bool(re.search(r"(\[…\]|\[\.\.\.\]|…|\.\.\.)\s*$", about))
+        about = re.sub(r"\s*(\[…\]|\[\.\.\.\]|…|\.\.\.)\s*$", "", about)
+        parts.append(_first_sentences(about, max(140, 420 - len(" ".join(parts))), cut))
+    return " ".join(parts)
+
+
+def _names(names: list) -> str:
+    return names[0] if len(names) == 1 else ", ".join(names[:-1]) + " i " + names[-1]
+
+
+def from_tec(e: dict, credits: bool = False) -> dict:
     venue = e.get("venue") or {}
     if isinstance(venue, list):
         venue = venue[0] if venue else {}
@@ -420,7 +534,8 @@ def from_tec(e: dict) -> dict:
         "age": age_from_text(text),
         "image": image.get("url") if isinstance(image, dict) else None,
         "url": e.get("url"), "ticket_url": e.get("website") or None,
-        "description": one_line(clean_description(text), 280) or None,
+        "description": (theatre_blurb(e.get("description"), e.get("excerpt")) if credits else None)
+                       or one_line(clean_description(text), 280) or None,
         "source_categories": [to_latin(one_line(c.get("name"))) for c in e.get("categories") or [] if isinstance(c, dict)],
     }
 
@@ -527,7 +642,7 @@ def collect_tec(src: dict, days: int, today: dt.date, log: list) -> list:
     try:
         raw = tec_api(src["base"], days, today)
         log.append(f"{src['name']}: REST API, {len(raw)} events")
-        return [from_tec(e) for e in raw]
+        return [from_tec(e, credits=src["key"] == "np") for e in raw]  # Narodno pozorište: credits → a blurb
     except Exception as ex:
         log.append(f"{src['name']}: REST API not available ({err(ex)}), trying iCal")
     for path in src.get("ics", []):
@@ -837,22 +952,25 @@ def from_sheet(today: dt.date, horizon: dt.date, log: list) -> tuple:
     """Events and picture swaps from the Google Sheet in SHEET_URL (shared as 'Anyone with the link can view').
     Tab "Događaji": events added by hand. Tab "Slike": a word from a title and a better picture for it.
     Tab "Prijave": answers to the form „Dodaj događaj“; a row goes on the site once its "Objavi" says da.
+    SC Borik's culture events are sent there too (hold_for_approval). Also returns the keys of every row in
+    Prijave, approved or not (None when the tab can't be read), so nothing is sent twice.
     Tab "Upute": holds the form's link, for kudaugrad.com/dodaj.
     Tab "Sakrij": a title, or words from one, to keep off the site; with a date in "Datum", only on that day.
     Rows starting with "Primjer" (the template's examples) are skipped."""
     sheet = re.search(r"/spreadsheets/d/([\w-]{20,})", os.environ.get("SHEET_URL", ""))
     if not sheet:
-        return [], [], None, []
+        return [], [], None, [], None
     base = f"https://docs.google.com/spreadsheets/d/{sheet.group(1)}"
-    events, swaps, rows, form_url, hides = [], [], [], None, []
+    events, swaps, rows, form_url, hides, asked = [], [], [], None, [], None
     tab = lambda name: f"{base}/gviz/tq?tqx=out:csv&headers=1&sheet={urllib.parse.quote(name)}"
     try:
         rows = [("Sheet", n, row, False) for n, row in enumerate(_sheet_rows(tab("Događaji")), start=2)]
     except Exception as ex:
         log.append(f"Sheet: events not read ({err(ex)})")
     try:
-        rows += [("Sheet Prijave", n, row, True) for n, row in enumerate(_sheet_rows(tab("Prijave")), start=2)
-                 if fold(_cell(row, "objavi")).strip() in YES]
+        answers = list(enumerate(_sheet_rows(tab("Prijave")), start=2))
+        asked = {_answer_key(row, today) for _, row in answers}
+        rows += [("Sheet Prijave", n, row, True) for n, row in answers if fold(_cell(row, "objavi")).strip() in YES]
     except Exception as ex:
         log.append(f"Sheet Prijave: answers not read ({err(ex)})")
     categories = {fold(c): c for c in SHEET_CATEGORIES} | {"kino": "Film"}
@@ -915,7 +1033,7 @@ def from_sheet(today: dt.date, horizon: dt.date, log: list) -> tuple:
         log.append(f"Sheet: the form's link not read ({err(ex)})")
     log.append(f"Sheet: {len(events)} events added by hand ({sent} from the form), {len(swaps)} picture swaps, "
                f"{len(hides)} rows in Sakrij" + ("" if form_url else " · no form link in the tab Upute"))
-    return events, swaps, form_url, hides
+    return events, swaps, form_url, hides, asked
 
 
 def _words(text) -> list:
@@ -945,6 +1063,116 @@ def hide_events(kept: list, excluded: list, hides: list, log: list) -> list:
     log.append(f"Sheet Sakrij: {len(kept) - len(shown)} events hidden"
                + (f" · rows with nothing on the site now: {', '.join(idle)}" if idle else ""))
     return shown
+
+
+APPROVE = {"SC Borik"}  # culture from these sources waits in the sheet's Prijave until its "Objavi" says da
+
+
+def _event_key(title, day) -> str:
+    return re.sub(r"[^a-z0-9]+", " ", fold(title)).strip() + "|" + (day.isoformat() if day else "")
+
+
+def _answer_key(row: dict, today: dt.date) -> str:
+    try:
+        return _event_key(_cell(row, "naslov"), _sheet_date(_cell(row, "datum"), today, True))
+    except Exception:
+        return _event_key(_cell(row, "naslov"), None)
+
+
+def _previous_meta(path: Path) -> dict:
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (FileNotFoundError, ValueError):
+        return {}
+
+
+_form_pages: dict = {}
+
+
+def _form_fields(form_url: str) -> tuple:
+    """The form's questions by folded title → (entry id, type, choices), from FB_PUBLIC_LOAD_DATA_ on its page."""
+    if form_url not in _form_pages:
+        page = _download(form_url, "text/html").decode("utf-8", "replace")
+        data = json.loads(re.search(r"FB_PUBLIC_LOAD_DATA_\s*=\s*(\[.*?\]);\s*</script>", page, re.S).group(1))
+        fields = {fold(item[1]).strip(): (item[4][0][0], item[3], [c[0] for c in item[4][0][1] or []])
+                  for item in data[1][1] if len(item) > 4 and item[4]}
+        token = re.search(r'value="([^"]+)"', next(iter(re.findall(r'<input[^>]*name="fbzx"[^>]*>', page)), ""))
+        action = re.search(r'action="(https://docs\.google\.com/forms/[^"]+/formResponse)"', page)
+        _form_pages[form_url] = (fields, token.group(1) if token else None,
+                                 action.group(1) if action else re.sub(r"/viewform.*$", "/formResponse", form_url))
+    return _form_pages[form_url]
+
+
+def send_to_form(form_url: str, e: dict) -> None:
+    """One event as an answer to the form „Dodaj događaj“: it lands in the sheet's tab Prijave, Objavi empty."""
+    fields, token, action = _form_fields(form_url)
+    start, end = e["start"], e.get("end")
+    answers = {"naslov": e["title"], "datum": start.date(),
+               "do datuma": end.date() if end and end.date() > start.date() else None,
+               "vrijeme": None if e.get("all_day") else start, "mjesto": e.get("venue") or "SC Borik",
+               "sala": e.get("hall"), "kategorija": "Film" if e.get("category") == "Kino" else e.get("category"),
+               "cijena": e.get("price"), "opis": e.get("description"), "slika": e.get("image"),
+               "link": e.get("url"), "karte": e.get("ticket_url")}
+    post = {"fvv": "1", "pageHistory": "0"} | ({"fbzx": token} if token else {})
+    for name, value in answers.items():
+        if name not in fields or value in (None, ""):
+            continue
+        entry, kind, choices = fields[name]
+        if choices:  # a list to pick from: the same choice, or "Ostalo"
+            value = next((c for c in choices if fold(c) == fold(str(value))), "Ostalo" if "Ostalo" in choices else None)
+            if value is None:
+                continue
+        if kind == 9:  # a date question
+            post |= {f"entry.{entry}_year": value.year, f"entry.{entry}_month": value.month, f"entry.{entry}_day": value.day}
+        elif kind == 10:  # a time question
+            post |= {f"entry.{entry}_hour": f"{value.hour:02d}", f"entry.{entry}_minute": f"{value.minute:02d}"}
+        else:
+            post[f"entry.{entry}"] = str(value)
+    request = urllib.request.Request(action,
+                                     data=urllib.parse.urlencode(post).encode("utf-8"),
+                                     headers={"User-Agent": UA, "Content-Type": "application/x-www-form-urlencoded"})
+    time.sleep(DELAY_SECONDS)
+    with urllib.request.urlopen(request, timeout=30) as response:  # a refused answer comes back as HTTP 400
+        response.read()
+
+
+def hold_for_approval(kept: list, sheet_events: list, asked, form_url, log: list, submit: bool) -> tuple:
+    """SC Borik's culture events go to the sheet's tab Prijave (as answers to the form) and stay off the site until
+    their "Objavi" says da. One already in the sheet stays, to merge with that row; one another source lists too is
+    left to that source. `asked`: keys already in Prijave or sent before (None: Prijave unread, so nothing is sent).
+    Returns (kept, held, left out, keys sent now)."""
+    sheet_ids = {id(s) for s in sheet_events}
+    others = [o for o in kept if o["source"] not in APPROVE and id(o) not in sheet_ids]
+    keep, held, gone, sent, broken = [], [], [], [], None
+    for e in kept:
+        if e["source"] not in APPROVE:
+            keep.append(e)
+            continue
+        key = _event_key(e["title"], e["start"].date())
+        same = lambda o: _event_key(o["title"], o["start"].date()) == key or _same_event(o, e)
+        if any(same(s) for s in sheet_events):
+            keep.append(e)
+            continue
+        twin = next((o for o in others if same(o)), None)
+        if twin:
+            e["reason"] = f"also listed by {twin['source']}, whose copy is on the site"
+            gone.append(e)
+            continue
+        e["reason"] = "waiting for approval in the sheet's Prijave"
+        held.append(e)
+        if submit and form_url and asked is not None and key not in asked and broken is None:
+            try:
+                send_to_form(form_url, e)
+                asked.add(key)
+                sent.append(key)
+            except Exception as ex:
+                broken = ex  # the form is down or has changed: try again tomorrow
+    if broken is not None:
+        log.append(f"WARNING: SC Borik events not sent to Prijave ({err(broken)}); next try tomorrow")
+    if held or gone:
+        log.append(f"SC Borik: {len(held)} culture events wait for approval in Prijave ({len(sent)} sent there now)"
+                   + (f", {len(gone)} left to another source's copy" if gone else ""))
+    return keep, held, gone, sent
 
 
 def swap_pictures(events: list, swaps: list) -> None:
@@ -1652,9 +1880,15 @@ def main() -> int:
     for e in kept:
         if (e["source"], fold(e["title"])) in kids:
             e["category"] = "Za djecu"
-    sheet_events, swaps, form_url, hides = (([], [], None, []) if args.only or args.offline
-                                            else from_sheet(today, horizon, log))
+    sheet_events, swaps, form_url, hides, prijave = (([], [], None, [], None) if args.only or args.offline
+                                                     else from_sheet(today, horizon, log))
     kept[:0] = sheet_events  # first, so a correction in the sheet wins over the same event from the venue
+    asked = set(_previous_meta(out / "events.json").get("asked") or [])  # sent to Prijave by earlier runs
+    kept, held, gone, sent = hold_for_approval(kept, sheet_events, None if prijave is None else prijave | asked,
+                                               form_url, log, submit=not (args.only or args.offline))
+    review += held
+    excluded += gone
+    asked |= set(sent) | (prijave or set())
     for src in SOURCES:
         if src.get("enrich_images") and not (args.only and src["key"] != args.only):
             enrich_images(src, kept + review, log)
@@ -1682,7 +1916,8 @@ def main() -> int:
                 or (line.startswith("Sheet") and re.search(r"skipped|failed|not used|could not", line))]
     meta = {"generated_at": now.isoformat(timespec="seconds"), "timezone": "Europe/Sarajevo",
             "days_ahead": args.days, "offline_rerun": args.offline, "log": log, "problems": problems,
-            "form": form_url or _last_run(out / "events.json", today).get("form")}  # kudaugrad.com/dodaj
+            "form": form_url or _last_run(out / "events.json", today).get("form"),  # kudaugrad.com/dodaj
+            "asked": sorted(k for k in asked if k.rsplit("|", 1)[-1] >= (today - dt.timedelta(days=180)).isoformat())}
     for name, items in (("events", kept), ("review", review), ("excluded", excluded)):
         payload = dict(meta, count=len(items), events=[serialize(e) for e in items])
         text = json.dumps(payload, ensure_ascii=False, indent=2)
