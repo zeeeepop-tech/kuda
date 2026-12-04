@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:46:27+01:00",
+  "generated_at": "2026-12-04T15:21:14+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -10,15 +10,15 @@
     "Dječije pozorište RS: repertoire, 8 shows playing, 8 performances coming up",
     "SC Borik: table on /?page_id=6913, 65 rows with a date",
     "Gigstix: listing, 4 events in Banja Luka",
-    "Cinestar Delta Planet: programme, 30 films, 109 film-days",
-    "Sheet: 52 events added by hand (0 from the form), 15 picture swaps, 1 rows in Sakrij",
+    "Cinestar Delta Planet: programme, 30 films, 107 film-days",
+    "Sheet: 53 events added by hand (0 from the form), 16 picture swaps, 1 rows in Sakrij",
     "Banski dvor: pictures from event pages for 1 of 1 events",
-    "TMDB: sharper pictures for 29 of 32 films (1 looked up now)",
+    "TMDB: sharper pictures for 29 of 32 films (0 looked up now)",
     "Sheet Sakrij: 1 events hidden"
   ],
   "problems": [],
   "form": "https://docs.google.com/forms/d/e/1FAIpQLSflNv7M4L31t8sBUV0ctrHxFMpU8Gq9oHSv1_KasTwuyW5OhA/viewform",
-  "count": 193,
+  "count": 192,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -571,12 +571,6 @@
           "hall": "Sala 2",
           "format": "TITL",
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/spider-man-novo-doba/6DD01000023IXUNOEM"
-        },
-        {
-          "time": "14:00",
-          "hall": "Sala 2",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/spider-man-novo-doba/7DD01000023IXUNOEM"
         }
       ],
       "image": "https://image.tmdb.org/t/p/w780/yV3PP0kYPf9rLxvRKNRO2I3rkK3.jpg",
@@ -1122,37 +1116,6 @@
       "source": "Cinestar Delta Planet"
     },
     {
-      "id": "cs-6511-20261206",
-      "kind": "kino",
-      "title": "Spider-Man: Novo doba",
-      "category": "Kino",
-      "start": "2026-12-06T11:10:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Akcijski",
-      "duration": "2h 25min",
-      "showtimes": [
-        {
-          "time": "11:10",
-          "hall": "Sala 2",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/spider-man-novo-doba/8DD01000023IXUNOEM"
-        },
-        {
-          "time": "14:00",
-          "hall": "Sala 2",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/spider-man-novo-doba/9DD01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/yV3PP0kYPf9rLxvRKNRO2I3rkK3.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/spider-man-novo-doba/6511",
-      "description": "Nakon rekordnog globalnog uspjeha filma Spider-Man: Put bez povratka, Spider-Man: Novo doba označava potpuno novo poglavlje za Petera Parkera i Spider-Mana. Prošle su četiri godine od događaja iz Puta bez povratka, a Peter je sada odrastao čovjek koji živi potpuno sam, nakon što…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
       "id": "cs-6599-20261206",
       "kind": "kino",
       "title": "Životinjska farma",
@@ -1243,6 +1206,31 @@
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/janko-strizic-film-bundevasti-kaos/6539",
       "description": "Od studija Aardman Animations, višestrukih dobitnika Oscara i autora nezaboravnih hitova Wallace i Gromit te Bijeg iz kokošinjca, stiže treći nastavak urnebesne animirane avanture za cijelu obitelj! Stanovnici farme Mossy Bottom s veseljem iščekuju Noć vještica, no njihove…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6511-20261206",
+      "kind": "kino",
+      "title": "Spider-Man: Novo doba",
+      "category": "Kino",
+      "start": "2026-12-06T14:00:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Akcijski",
+      "duration": "2h 25min",
+      "showtimes": [
+        {
+          "time": "14:00",
+          "hall": "Sala 2",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/spider-man-novo-doba/9DD01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/yV3PP0kYPf9rLxvRKNRO2I3rkK3.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/spider-man-novo-doba/6511",
+      "description": "Nakon rekordnog globalnog uspjeha filma Spider-Man: Put bez povratka, Spider-Man: Novo doba označava potpuno novo poglavlje za Petera Parkera i Spider-Mana. Prošle su četiri godine od događaja iz Puta bez povratka, a Peter je sada odrastao čovjek koji živi potpuno sam, nakon što…",
       "source": "Cinestar Delta Planet"
     },
     {
@@ -1472,30 +1460,6 @@
       "image": "https://cinestarcinemas.ba/remote/185.155.226.145/movies/Dune%20Part%202/dina2_300x400_HR.jpg?preset=film",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dina-drugi-dio-re-release/6642",
       "description": "Prije nego što saga dosegne svoj vrhunac, vratite se na Arrakis — ondje gdje spektakl pripada: na velikom platnu. Adaptacija znanstveno-fantastičnog klasika Franka Herberta i nastavak velikog kino spektakla \"Dina\" vraća se u kina uoči završnog poglavlja trilogije Denisa…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cs-6626-20261206",
-      "kind": "kino",
-      "title": "Hajka",
-      "category": "Kino",
-      "start": "2026-12-06T20:35:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Krimi komedija",
-      "duration": "1h 38min",
-      "showtimes": [
-        {
-          "time": "20:35",
-          "hall": "Sala 3",
-          "format": null,
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/hajka/DED01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/voN4VH2vpfkQzHTbSAZoj6EEHII.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/hajka/6626",
-      "description": "Biologinja Marta iz Interventnog tima za medvjede (da, to stvarno postoji), dolazi uoči Božića u goranski gradić Veliki Dabar da uz pomoć dobrodušnog, ali smotanog policajca Bolfa riješi lokalni slučaj. Neočekivano se u priču upliću i njen zgodni bivši muž Mauro i njegov…",
       "source": "Cinestar Delta Planet"
     },
     {
@@ -2159,10 +2123,11 @@
       "all_day": false,
       "venue": "Studentski kulturni centar UNIBL",
       "price": "Besplatno",
+      "image": "https://drive.google.com/thumbnail?id=168GIoJQyxDREpmfmJjfC-rYV6US05ngz&sz=w2000",
       "url": "https://www.instagram.com/p/DgQGIrRRbPg/",
       "description": "Ispitna predstava studenata četvrte godine glume Akademije umjetnosti Univerziteta u Banjoj Luci. Ulaz slobodan.",
       "source": "kuda.",
-      "score": 3
+      "score": 6
     },
     {
       "id": "np-25792",
@@ -2179,30 +2144,6 @@
       "description": "Gudački orkestar Narodnog pozorišta Republike Srpske solisti: Marija Pilipović , flauta (Banja Luka) Vladimir Stanišić , klarinet (Beograd) Luka Lopičić , harmonika (Beograd) dirigent: Natalija Mićić (Beograd) na programu: Bartok, Holst, Babić i Di Marino RIJEČ DIRIGENTA: Šta…",
       "source": "Narodno pozorište RS",
       "score": 45
-    },
-    {
-      "id": "cs-6626-20261208",
-      "kind": "kino",
-      "title": "Hajka",
-      "category": "Kino",
-      "start": "2026-12-08T20:35:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Krimi komedija",
-      "duration": "1h 38min",
-      "showtimes": [
-        {
-          "time": "20:35",
-          "hall": "Sala 3",
-          "format": null,
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/hajka/FED01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/voN4VH2vpfkQzHTbSAZoj6EEHII.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/hajka/6626",
-      "description": "Biologinja Marta iz Interventnog tima za medvjede (da, to stvarno postoji), dolazi uoči Božića u goranski gradić Veliki Dabar da uz pomoć dobrodušnog, ali smotanog policajca Bolfa riješi lokalni slučaj. Neočekivano se u priču upliću i njen zgodni bivši muž Mauro i njegov…",
-      "source": "Cinestar Delta Planet"
     },
     {
       "id": "cs-6606-20261208",
@@ -2885,6 +2826,20 @@
       "url": "https://scborik.com/?page_id=6913",
       "source": "SC Borik",
       "score": 3
+    },
+    {
+      "id": "rucno-20261211-band-x-ac-dc-real-tribute-band",
+      "title": "BAND X – AC/DC Real Tribute Band",
+      "category": "Muzika",
+      "start": "2026-12-11T21:00:00+01:00",
+      "all_day": false,
+      "venue": "K.S.E.T.",
+      "price": "20 KM u pretprodaji, 30 KM na ulazu",
+      "image": "https://drive.google.com/thumbnail?id=1OIleKOT4mDvue4_b96S-CET78TVHVEWU&sz=w2000",
+      "url": "https://www.instagram.com/p/DgUgbkYRxEJ/",
+      "description": "Više od dvije decenije na sceni, autentičan zvuk, moćni gitarski rifovi i eksplozivna energija u čast jednog od najvećih rock bendova svih vremena! Thunderstruck, Highway to Hell, Back in Black, T.N.T., Hells Bells i mnogi drugi bezvremenski hitovi uživo, glasno i bez kompromisa! Ulaznice u pretprodaji mogu se kupiti u Gatsby-u.",
+      "source": "kuda.",
+      "score": 6
     },
     {
       "id": "rucno-20261211-alterego-x-blend",
@@ -3840,7 +3795,7 @@
       "all_day": false,
       "venue": "K.S.E.T.",
       "price": "20 KM u pretprodaji, 30 KM na ulazu",
-      "image": "https://drive.google.com/thumbnail?id=1NgQ7IJPuxDxHJvZaUeB0EpO7KBernoXA&sz=w2000",
+      "image": "https://drive.google.com/thumbnail?id=1n0PoxFlB3gWi46k4PlRZPnRt6l7NMhmV&sz=w2000",
       "url": "https://www.instagram.com/p/DghWgNWonuO/?dmpr=OGQ5dzNtaWZzZTQw",
       "description": "Christian Craken je jedno od najistaknutijih imena bugarske underground scene i osnivač izdavačke kuće PHOBIA Music Recordings. Od 2009. pravi minimal i melodični tehno s mračnim bas linijama, a dijelio je binu s imenima kao što su Richie Hawtin, UMEK i Deborah De Luca. Ulaznice u pretprodaji mogu se kupiti u Gatsby-u.",
       "source": "kuda.",
