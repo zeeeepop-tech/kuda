@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T15:21:14+01:00",
+  "generated_at": "2026-12-04T16:16:43+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -10,14 +10,19 @@
     "Dječije pozorište RS: repertoire, 8 shows playing, 8 performances coming up",
     "SC Borik: table on /?page_id=6913, 65 rows with a date",
     "Gigstix: listing, 4 events in Banja Luka",
-    "Cinestar Delta Planet: programme, 30 films, 107 film-days",
-    "Sheet: 53 events added by hand (0 from the form), 16 picture swaps, 1 rows in Sakrij",
+    "Cinestar Delta Planet: programme, 30 films, 111 film-days",
+    "Sheet: 54 events added by hand (0 from the form), 17 picture swaps, 3 rows in Sakrij",
+    "WARNING: SC Borik events not sent to Prijave (IndexError: list index out of range); next try tomorrow",
+    "SC Borik: 6 culture events wait for approval in Prijave (0 sent there now)",
     "Banski dvor: pictures from event pages for 1 of 1 events",
-    "TMDB: sharper pictures for 29 of 32 films (0 looked up now)",
-    "Sheet Sakrij: 1 events hidden"
+    "TMDB: sharper pictures for 30 of 32 films (0 looked up now)",
+    "Sheet Sakrij: 0 events hidden · rows with nothing on the site now: 2, 3, 4"
   ],
-  "problems": [],
+  "problems": [
+    "WARNING: SC Borik events not sent to Prijave (IndexError: list index out of range); next try tomorrow"
+  ],
   "form": "https://docs.google.com/forms/d/e/1FAIpQLSflNv7M4L31t8sBUV0ctrHxFMpU8Gq9oHSv1_KasTwuyW5OhA/viewform",
+  "asked": [],
   "count": 192,
   "events": [
     {
@@ -151,6 +156,12 @@
           "hall": "Sala 5",
           "format": "TITL",
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dozvola-za-nove-fockere/82E01000023IXUNOEM"
+        },
+        {
+          "time": "22:30",
+          "hall": "Sala 4",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dozvola-za-nove-fockere/60E01000023IXUNOEM"
         }
       ],
       "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
@@ -205,23 +216,17 @@
       "kind": "kino",
       "title": "Divlja noć 2",
       "category": "Kino",
-      "start": "2026-12-04T18:00:00+01:00",
+      "start": "2026-12-04T17:50:00+01:00",
       "all_day": false,
       "venue": "Cinestar Delta Planet",
       "genre": "Akcijski",
       "duration": "1h 50min",
       "showtimes": [
         {
-          "time": "18:00",
+          "time": "17:50",
           "hall": "Sala 4",
           "format": "TITL",
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/divlja-noc-2/AFD01000023IXUNOEM"
-        },
-        {
-          "time": "20:15",
-          "hall": "Sala 4",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/divlja-noc-2/00E01000023IXUNOEM"
         },
         {
           "time": "21:15",
@@ -370,13 +375,38 @@
       "age": "14+",
       "image": "https://drive.google.com/thumbnail?id=1hLE0o0mDCn6kR7CbwGxEHi7PpNIU6qx5&sz=w2000",
       "url": "https://www.np.rs.ba/predstava/martin-udio-8/",
-      "description": "Autorka romana i dramatizacije: Sanja Savić Milosavljević Reditelj: Nikola Bundalo Dramaturg: Goran Starčević Scenografkinja: Dragana Purković Macan Kostimografkinja: Ivana Ristić Kompozitor: Petar Topalović Scenski govor: Biljana Đurović Scenski pokret: Marija Milenković Dizajn…",
+      "description": "Autorka: Sanja Savić Milosavljević. Režija: Nikola Bundalo. Igraju: Nataša Perić, Smiljana Marinković, Aleksandar Stojković, Jovo Maksić i drugi. Narodno pozorište Republike Srpske dugo je tragalo za komadom koji na ovako autentičan način tretira sudbine ljudi s ove strane Drine. Pred nama je epsko djelo i kompleksna struktura u kojoj kroz tri paralelna toka pratimo likove koje prepoznajemo u sopstvenim porodicama.",
       "source": "kuda.",
       "also_listed_at": [
         "Narodno pozorište RS"
       ],
       "highlight": true,
       "score": 143
+    },
+    {
+      "id": "cs-6577-20261204",
+      "kind": "kino",
+      "title": "Behemoth!",
+      "category": "Kino",
+      "start": "2026-12-04T20:00:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Drama",
+      "duration": "2h 6min",
+      "showtimes": [
+        {
+          "time": "20:00",
+          "hall": "Sala 4",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/behemoth/00E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/behemoth/6577",
+      "description": "Pedro Pascal u jednoj od najiščekivanijih uloga godine, a Tony Gilroy donosi emotivno i vizualno očaravajuće filmsko ostvarenje. Velikim tiskanim slovima. U središtu priče nalazi se Alex Serian, vrhunski violončelist kojeg utjelovljuje Pedro Pascal. Nakon dvadeset godina…",
+      "source": "Cinestar Delta Planet"
     },
     {
       "id": "cs-6606-20261204",
@@ -451,43 +481,18 @@
       "source": "Cinestar Delta Planet"
     },
     {
-      "id": "cs-6577-20261204",
-      "kind": "kino",
-      "title": "Behemoth!",
-      "category": "Kino",
-      "start": "2026-12-04T22:30:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Drama",
-      "duration": "2h 6min",
-      "showtimes": [
-        {
-          "time": "22:30",
-          "hall": "Sala 4",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/behemoth/60E01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/behemoth/6577",
-      "description": "Pedro Pascal u jednoj od najiščekivanijih uloga godine, a Tony Gilroy donosi emotivno i vizualno očaravajuće filmsko ostvarenje. Velikim tiskanim slovima. U središtu priče nalazi se Alex Serian, vrhunski violončelist kojeg utjelovljuje Pedro Pascal. Nakon dvadeset godina…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
       "id": "cs-6622-20261204",
       "kind": "kino",
       "title": "Muž od pruća",
       "category": "Kino",
-      "start": "2026-12-04T22:30:00+01:00",
+      "start": "2026-12-04T22:25:00+01:00",
       "all_day": false,
       "venue": "Cinestar Delta Planet",
       "genre": "Komedija",
       "duration": "1h 45min",
       "showtimes": [
         {
-          "time": "22:30",
+          "time": "22:25",
           "hall": "Sala 3",
           "format": "TITL",
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/muz-od-pruca/1FD01000023IXUNOEM"
@@ -571,6 +576,12 @@
           "hall": "Sala 2",
           "format": "TITL",
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/spider-man-novo-doba/6DD01000023IXUNOEM"
+        },
+        {
+          "time": "14:00",
+          "hall": "Sala 2",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/spider-man-novo-doba/7DD01000023IXUNOEM"
         }
       ],
       "image": "https://image.tmdb.org/t/p/w780/yV3PP0kYPf9rLxvRKNRO2I3rkK3.jpg",
@@ -655,31 +666,6 @@
       "source": "Cinestar Delta Planet"
     },
     {
-      "id": "cs-6539-20261205",
-      "kind": "kino",
-      "title": "Janko Strižić film: Bundevasti kaos",
-      "category": "Kino",
-      "start": "2026-12-05T13:40:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Animirani",
-      "duration": "1h 21min",
-      "showtimes": [
-        {
-          "time": "13:40",
-          "hall": "Sala 4",
-          "format": "SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/janko-strizic-film-bundevasti-kaos/D0E01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/luhCgKwlISVg583ZB68QeIceOEH.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/mG8tVv1RPAKnARWxKTND5dRgMpw.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/janko-strizic-film-bundevasti-kaos/6539",
-      "description": "Od studija Aardman Animations, višestrukih dobitnika Oscara i autora nezaboravnih hitova Wallace i Gromit te Bijeg iz kokošinjca, stiže treći nastavak urnebesne animirane avanture za cijelu obitelj! Stanovnici farme Mossy Bottom s veseljem iščekuju Noć vještica, no njihove…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
       "id": "cs-6518-20261205",
       "kind": "kino",
       "title": "Malci i monstrumi",
@@ -692,7 +678,7 @@
       "showtimes": [
         {
           "time": "14:10",
-          "hall": "Sala 5",
+          "hall": "Sala 4",
           "format": "SINK",
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/malci-i-monstrumi/F2E01000023IXUNOEM"
         }
@@ -703,26 +689,60 @@
       "source": "Cinestar Delta Planet"
     },
     {
-      "id": "cs-6557-20261205",
+      "id": "cs-382-20261205",
       "kind": "kino",
-      "title": "Ebenezer - Božićna priča",
+      "title": "Oče naš",
       "category": "Kino",
-      "start": "2026-12-05T15:40:00+01:00",
+      "start": "2026-12-05T16:00:00+01:00",
       "all_day": false,
       "venue": "Cinestar Delta Planet",
-      "genre": "Fantazija",
-      "duration": "1h 57min",
+      "genre": "Drama",
+      "duration": "1h 30min",
       "showtimes": [
         {
-          "time": "15:40",
+          "time": "16:00",
           "hall": "Sala 4",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/ebenezer-bozicna-prica/E0E01000023IXUNOEM"
+          "format": null,
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/oce-nas/E0E01000023IXUNOEM"
         }
       ],
-      "image": "https://cinestarcinemas.ba/remote/185.155.226.145/movies/Ebenezer%20A%20Christmas%20Carol/Ebenezer%20poster%20300x400px%20CineStar%20BiH.jpg?preset=film",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/ebenezer-bozicna-prica/6557",
-      "description": "Ovog novembra, Johnny Depp je Ebenezer Scrooge. Ime koje znate, priča koju ne znate. Film EBENEZER - BOŽIĆNA PRIČA\" režirao je Ti West, a u glavnim ulogama gledaćemo i Ruperta Grinta, Andreu Riseborough, Sama Claflina, Daisy Ridley, Arthur Conti, Ellie Bamber, Henry…",
+      "note": "Domaći film",
+      "image": "https://image.tmdb.org/t/p/w780/2KuYvk8uwqsVO9DPzXd1PrCO8Og.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hQ0KvIYb6QRe7ccZqN4fJCXHNDJ.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/oce-nas/382",
+      "description": "Nakon dugogodišnje borbe s ovisnošću, 32-godišnji Dejan dolazi u izoliranu manastirsku komunu kojom upravlja strogi, ali karizmatični otac Branko. Komuna funkcioniše kao zatvoreni sistem liječenja zasnovan na radu, disciplini, poslušnosti i vjeri. Uz podršku skromnog čuvara…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6610-20261205",
+      "kind": "kino",
+      "title": "Divlja noć 2",
+      "category": "Kino",
+      "start": "2026-12-05T17:50:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Akcijski",
+      "duration": "1h 50min",
+      "showtimes": [
+        {
+          "time": "17:50",
+          "hall": "Sala 4",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/divlja-noc-2/BFD01000023IXUNOEM"
+        },
+        {
+          "time": "21:15",
+          "hall": "Sala 6",
+          "format": "4DX - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/divlja-noc-2/B3E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/xg3NC48ajkI6in4M6NbvYKg7Z4o.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/divlja-noc-2/6610",
+      "description": "Ako ste dobri, Djed Mraz će vas nagraditi poklonima. Ako ste nestašni, dijeliće pravdu. Kada Djed Mraz zaboravi pravo značenje Božića i Nove Godine , postaće dio vrlo neobične grupe radnika i posjetilaca tržnog centra, kojoj je očajnički potrebna njegova pomoć. Lišen svoje…",
       "source": "Cinestar Delta Planet"
     },
     {
@@ -739,43 +759,6 @@
       "url": "https://djecijepozoristers.ba/predstava/%d0%bc%d1%98%d0%b5%d1%81%d0%b5%d1%87%d0%b5%d0%b2-%d0%b3%d0%be%d1%81%d1%82/",
       "source": "Dječije pozorište RS",
       "score": 6
-    },
-    {
-      "id": "cs-6610-20261205",
-      "kind": "kino",
-      "title": "Divlja noć 2",
-      "category": "Kino",
-      "start": "2026-12-05T18:00:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Akcijski",
-      "duration": "1h 50min",
-      "showtimes": [
-        {
-          "time": "18:00",
-          "hall": "Sala 4",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/divlja-noc-2/BFD01000023IXUNOEM"
-        },
-        {
-          "time": "20:15",
-          "hall": "Sala 4",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/divlja-noc-2/10E01000023IXUNOEM"
-        },
-        {
-          "time": "21:15",
-          "hall": "Sala 6",
-          "format": "4DX - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/divlja-noc-2/B3E01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/xg3NC48ajkI6in4M6NbvYKg7Z4o.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/divlja-noc-2/6610",
-      "description": "Ako ste dobri, Djed Mraz će vas nagraditi poklonima. Ako ste nestašni, dijeliće pravdu. Kada Djed Mraz zaboravi pravo značenje Božića i Nove Godine , postaće dio vrlo neobične grupe radnika i posjetilaca tržnog centra, kojoj je očajnički potrebna njegova pomoć. Lišen svoje…",
-      "source": "Cinestar Delta Planet"
     },
     {
       "id": "cs-6516-20261205",
@@ -815,28 +798,28 @@
       "source": "Cinestar Delta Planet"
     },
     {
-      "id": "cs-6605-20261205",
+      "id": "cs-6606-20261205",
       "kind": "kino",
-      "title": "Tigar od papira",
+      "title": "Iznad ponora",
       "category": "Kino",
-      "start": "2026-12-05T18:20:00+01:00",
+      "start": "2026-12-05T18:30:00+01:00",
       "all_day": false,
       "venue": "Cinestar Delta Planet",
-      "genre": "Krimi",
-      "duration": "1h 55min",
+      "genre": "Akcijski",
+      "duration": "1h 27min",
       "showtimes": [
         {
-          "time": "18:20",
+          "time": "18:30",
           "hall": "Sala 3",
           "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/tigar-od-papira/6ED01000023IXUNOEM"
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/iznad-ponora/6ED01000023IXUNOEM"
         }
       ],
-      "image": "https://image.tmdb.org/t/p/w780/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
+      "image": "https://image.tmdb.org/t/p/w780/1qrZh5Y24l8wKUCD1EFr7Nf71cN.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ncNMAhxUTpiX42NWbudCwGnIuip.jpg",
       "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/tigar-od-papira/6605",
-      "description": "Adam Driver, Miles Teller i Scarlett Johansson predvode snažnu kriminalističku dramu redatelja Jamesa Graya o dvojici braće čija se potraga za američkim snom pretvara u borbu za opstanak. Queens, 1986. Bivši policajac Gary, sklon riziku i brzoj zaradi, uvuče svojeg povučenog…",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/iznad-ponora/6606",
+      "description": "Idris Elba predvodi i surežira napeti triler o troje astronauta koji su preživjeli povratak iz svemira – da bi ostali zarobljeni na dnu oceana. Nakon što njihova oštećena svemirska letjelica nekontrolirano proleti kroz atmosferu i potone u morske dubine, troje astronauta ostaje…",
       "source": "Cinestar Delta Planet"
     },
     {
@@ -928,23 +911,48 @@
       "age": "12+",
       "image": "https://www.np.rs.ba/wp-content/uploads/2013/12/ozaloscena-porodica-predstava-nprs-16.jpg",
       "url": "https://www.np.rs.ba/predstava/ozaloscena-porodica-4/",
-      "description": "Autori: Branislav Nušić i Nikola Pejaković Adaptacija i režija: Nikola Pejaković Dramaturg predstave: Branko Brđanin Scenografija: Dragana Purković Macan Kostimografija: Jelena Vidović Muzika i zvuk: Nikola Pejaković Lektori: Milorad Telebak i Nataša Kecman Inspicijent: Nada…",
+      "description": "Autori: Branislav Nušić i Nikola Pejaković. Režija: Nikola Pejaković. Igraju: Željko Stjepanović, Nikolina Friganović, Aleksandar Stojković, Slađana Zrnić i drugi. Radeći Narodnog poslanika, prije nekoliko godina, naše Pozorište se poigralo sa nušićevskim arhetipovima, sa njegovom potrebom da označi i potencira neke prepoznatljive, a opet i neobične, groteskne, situacije.",
       "source": "Narodno pozorište RS",
       "score": 45
+    },
+    {
+      "id": "cs-6577-20261205",
+      "kind": "kino",
+      "title": "Behemoth!",
+      "category": "Kino",
+      "start": "2026-12-05T20:10:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Drama",
+      "duration": "2h 6min",
+      "showtimes": [
+        {
+          "time": "20:10",
+          "hall": "Sala 4",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/behemoth/10E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/behemoth/6577",
+      "description": "Pedro Pascal u jednoj od najiščekivanijih uloga godine, a Tony Gilroy donosi emotivno i vizualno očaravajuće filmsko ostvarenje. Velikim tiskanim slovima. U središtu priče nalazi se Alex Serian, vrhunski violončelist kojeg utjelovljuje Pedro Pascal. Nakon dvadeset godina…",
+      "source": "Cinestar Delta Planet"
     },
     {
       "id": "cs-6626-20261205",
       "kind": "kino",
       "title": "Hajka",
       "category": "Kino",
-      "start": "2026-12-05T20:35:00+01:00",
+      "start": "2026-12-05T20:25:00+01:00",
       "all_day": false,
       "venue": "Cinestar Delta Planet",
       "genre": "Krimi komedija",
       "duration": "1h 38min",
       "showtimes": [
         {
-          "time": "20:35",
+          "time": "20:25",
           "hall": "Sala 3",
           "format": null,
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/hajka/CED01000023IXUNOEM"
@@ -996,43 +1004,18 @@
       "source": "Cinestar Delta Planet"
     },
     {
-      "id": "cs-6577-20261205",
-      "kind": "kino",
-      "title": "Behemoth!",
-      "category": "Kino",
-      "start": "2026-12-05T22:30:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Drama",
-      "duration": "2h 6min",
-      "showtimes": [
-        {
-          "time": "22:30",
-          "hall": "Sala 4",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/behemoth/70E01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/behemoth/6577",
-      "description": "Pedro Pascal u jednoj od najiščekivanijih uloga godine, a Tony Gilroy donosi emotivno i vizualno očaravajuće filmsko ostvarenje. Velikim tiskanim slovima. U središtu priče nalazi se Alex Serian, vrhunski violončelist kojeg utjelovljuje Pedro Pascal. Nakon dvadeset godina…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
       "id": "cs-6622-20261205",
       "kind": "kino",
       "title": "Muž od pruća",
       "category": "Kino",
-      "start": "2026-12-05T22:30:00+01:00",
+      "start": "2026-12-05T22:25:00+01:00",
       "all_day": false,
       "venue": "Cinestar Delta Planet",
       "genre": "Komedija",
       "duration": "1h 45min",
       "showtimes": [
         {
-          "time": "22:30",
+          "time": "22:25",
           "hall": "Sala 3",
           "format": "TITL",
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/muz-od-pruca/2FD01000023IXUNOEM"
@@ -1043,6 +1026,31 @@
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/muz-od-pruca/6622",
       "description": "U središtu ove apsurdno-komične bajke je posve neobična ljubavna priča o izopćenoj ribarici (Colman) koja naručuje izradu supruga od lokalnog pletača košara (Dinklage). Kada Muž od pruća (Skarsgard) nadmaši sva njezina očekivanja, njegov osebujni duh i iznimne sposobnosti…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6559-20261205",
+      "kind": "kino",
+      "title": "Dozvola za nove Fockere",
+      "category": "Kino",
+      "start": "2026-12-05T22:30:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Komedija",
+      "duration": "1h 46min",
+      "showtimes": [
+        {
+          "time": "22:30",
+          "hall": "Sala 4",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dozvola-za-nove-fockere/70E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dozvola-za-nove-fockere/6559",
+      "description": "Ovog novembra, ikona komedije i dobitnik nagrade Emmy Ben Stiller i dvostruki dobitnik Oscara Robert De Niro, ponovo udružuju snage u filmu DOZVOLA ZA NOVE FOCKERE, novom poglavlju hit-serijala \"Upoznajte roditelje\". Ovom legendarnom dvojcu, koji publiku širom svijeta zasmijava…",
       "source": "Cinestar Delta Planet"
     },
     {
@@ -1168,12 +1176,6 @@
           "hall": "Sala 3",
           "format": "SINK",
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/macak-u-sesiru/45D01000023IXUNOEM"
-        },
-        {
-          "time": "16:15",
-          "hall": "Sala 3",
-          "format": "SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/macak-u-sesiru/75D01000023IXUNOEM"
         }
       ],
       "image": "https://image.tmdb.org/t/p/w780/yq7YRlxVU59bcg1GbzrTTJj5P1P.jpg",
@@ -1181,6 +1183,31 @@
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/macak-u-sesiru/6512",
       "description": "Animirana suvremena interpretacija klasika dr. Seussa donosi posve novu epsku pustolovinu u kojoj vladaju nestašluk, čarolija i razigranost. Kada u dom dvoje djece neočekivano uđe ekscentrični i šarmantno nepredvidivi Mačak u šeširu, njihov se miran dan pretvara u živahnu…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6533-20261206",
+      "kind": "kino",
+      "title": "Kristalni planet",
+      "category": "Kino",
+      "start": "2026-12-06T11:45:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Animirani",
+      "duration": "1h 37min",
+      "showtimes": [
+        {
+          "time": "11:45",
+          "hall": "Sala 2",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/kristalni-planet/8DD01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/vFAvVXRyqzpf3GXp1mPp5TuLEFR.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/8DP7O3xpTbNsk6v9CnRKNQrApvQ.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/kristalni-planet/6533",
+      "description": "U režiji Arsena Antona Ostojića i prema originalnom scenariju legendarnog Dušana Vukotića, prvog hrvatskog dobitnika Oscara, u kina dolazi jedan od najvećih i najambicioznijih projekata suvremene hrvatske animacije – nezaboravna avantura za sve generacije. Na nedavno naseljenom…",
       "source": "Cinestar Delta Planet"
     },
     {
@@ -1234,26 +1261,29 @@
       "source": "Cinestar Delta Planet"
     },
     {
-      "id": "cs-6557-20261206",
+      "id": "cs-382-20261206",
       "kind": "kino",
-      "title": "Ebenezer - Božićna priča",
+      "title": "Oče naš",
       "category": "Kino",
-      "start": "2026-12-06T15:40:00+01:00",
+      "start": "2026-12-06T16:00:00+01:00",
       "all_day": false,
       "venue": "Cinestar Delta Planet",
-      "genre": "Fantazija",
-      "duration": "1h 57min",
+      "genre": "Drama",
+      "duration": "1h 30min",
       "showtimes": [
         {
-          "time": "15:40",
+          "time": "16:00",
           "hall": "Sala 4",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/ebenezer-bozicna-prica/11E01000023IXUNOEM"
+          "format": null,
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/oce-nas/11E01000023IXUNOEM"
         }
       ],
-      "image": "https://cinestarcinemas.ba/remote/185.155.226.145/movies/Ebenezer%20A%20Christmas%20Carol/Ebenezer%20poster%20300x400px%20CineStar%20BiH.jpg?preset=film",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/ebenezer-bozicna-prica/6557",
-      "description": "Ovog novembra, Johnny Depp je Ebenezer Scrooge. Ime koje znate, priča koju ne znate. Film EBENEZER - BOŽIĆNA PRIČA\" režirao je Ti West, a u glavnim ulogama gledaćemo i Ruperta Grinta, Andreu Riseborough, Sama Claflina, Daisy Ridley, Arthur Conti, Ellie Bamber, Henry…",
+      "note": "Domaći film",
+      "image": "https://image.tmdb.org/t/p/w780/2KuYvk8uwqsVO9DPzXd1PrCO8Og.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hQ0KvIYb6QRe7ccZqN4fJCXHNDJ.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/oce-nas/382",
+      "description": "Nakon dugogodišnje borbe s ovisnošću, 32-godišnji Dejan dolazi u izoliranu manastirsku komunu kojom upravlja strogi, ali karizmatični otac Branko. Komuna funkcioniše kao zatvoreni sistem liječenja zasnovan na radu, disciplini, poslušnosti i vjeri. Uz podršku skromnog čuvara…",
       "source": "Cinestar Delta Planet"
     },
     {
@@ -1269,9 +1299,15 @@
       "showtimes": [
         {
           "time": "16:05",
-          "hall": "Sala 5",
+          "hall": "Sala 3",
           "format": "TITL",
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dozvola-za-nove-fockere/81E01000023IXUNOEM"
+        },
+        {
+          "time": "22:30",
+          "hall": "Sala 4",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dozvola-za-nove-fockere/80E01000023IXUNOEM"
         }
       ],
       "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
@@ -1311,23 +1347,17 @@
       "kind": "kino",
       "title": "Divlja noć 2",
       "category": "Kino",
-      "start": "2026-12-06T18:00:00+01:00",
+      "start": "2026-12-06T17:50:00+01:00",
       "all_day": false,
       "venue": "Cinestar Delta Planet",
       "genre": "Akcijski",
       "duration": "1h 50min",
       "showtimes": [
         {
-          "time": "18:00",
+          "time": "17:50",
           "hall": "Sala 4",
           "format": "TITL",
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/divlja-noc-2/CFD01000023IXUNOEM"
-        },
-        {
-          "time": "20:15",
-          "hall": "Sala 4",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/divlja-noc-2/20E01000023IXUNOEM"
         },
         {
           "time": "21:15",
@@ -1381,28 +1411,33 @@
       "source": "Cinestar Delta Planet"
     },
     {
-      "id": "cs-6605-20261206",
+      "id": "cs-6626-20261206",
       "kind": "kino",
-      "title": "Tigar od papira",
+      "title": "Hajka",
       "category": "Kino",
-      "start": "2026-12-06T18:20:00+01:00",
+      "start": "2026-12-06T18:30:00+01:00",
       "all_day": false,
       "venue": "Cinestar Delta Planet",
-      "genre": "Krimi",
-      "duration": "1h 55min",
+      "genre": "Krimi komedija",
+      "duration": "1h 38min",
       "showtimes": [
         {
-          "time": "18:20",
+          "time": "18:30",
           "hall": "Sala 3",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/tigar-od-papira/7ED01000023IXUNOEM"
+          "format": null,
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/hajka/7ED01000023IXUNOEM"
+        },
+        {
+          "time": "20:30",
+          "hall": "Sala 3",
+          "format": null,
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/hajka/DED01000023IXUNOEM"
         }
       ],
-      "image": "https://image.tmdb.org/t/p/w780/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
+      "image": "https://image.tmdb.org/t/p/w780/voN4VH2vpfkQzHTbSAZoj6EEHII.jpg",
       "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/tigar-od-papira/6605",
-      "description": "Adam Driver, Miles Teller i Scarlett Johansson predvode snažnu kriminalističku dramu redatelja Jamesa Graya o dvojici braće čija se potraga za američkim snom pretvara u borbu za opstanak. Queens, 1986. Bivši policajac Gary, sklon riziku i brzoj zaradi, uvuče svojeg povučenog…",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/hajka/6626",
+      "description": "Biologinja Marta iz Interventnog tima za medvjede (da, to stvarno postoji), dolazi uoči Božića u goranski gradić Veliki Dabar da uz pomoć dobrodušnog, ali smotanog policajca Bolfa riješi lokalni slučaj. Neočekivano se u priču upliću i njen zgodni bivši muž Mauro i njegov…",
       "source": "Cinestar Delta Planet"
     },
     {
@@ -1440,6 +1475,31 @@
       "score": 25
     },
     {
+      "id": "cs-6577-20261206",
+      "kind": "kino",
+      "title": "Behemoth!",
+      "category": "Kino",
+      "start": "2026-12-06T20:00:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Drama",
+      "duration": "2h 6min",
+      "showtimes": [
+        {
+          "time": "20:00",
+          "hall": "Sala 4",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/behemoth/20E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/behemoth/6577",
+      "description": "Pedro Pascal u jednoj od najiščekivanijih uloga godine, a Tony Gilroy donosi emotivno i vizualno očaravajuće filmsko ostvarenje. Velikim tiskanim slovima. U središtu priče nalazi se Alex Serian, vrhunski violončelist kojeg utjelovljuje Pedro Pascal. Nakon dvadeset godina…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
       "id": "cs-6642-20261206",
       "kind": "kino",
       "title": "Dina: Drugi dio Re-release",
@@ -1463,43 +1523,18 @@
       "source": "Cinestar Delta Planet"
     },
     {
-      "id": "cs-6577-20261206",
-      "kind": "kino",
-      "title": "Behemoth!",
-      "category": "Kino",
-      "start": "2026-12-06T22:30:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Drama",
-      "duration": "2h 6min",
-      "showtimes": [
-        {
-          "time": "22:30",
-          "hall": "Sala 4",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/behemoth/80E01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/behemoth/6577",
-      "description": "Pedro Pascal u jednoj od najiščekivanijih uloga godine, a Tony Gilroy donosi emotivno i vizualno očaravajuće filmsko ostvarenje. Velikim tiskanim slovima. U središtu priče nalazi se Alex Serian, vrhunski violončelist kojeg utjelovljuje Pedro Pascal. Nakon dvadeset godina…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
       "id": "cs-6622-20261206",
       "kind": "kino",
       "title": "Muž od pruća",
       "category": "Kino",
-      "start": "2026-12-06T22:30:00+01:00",
+      "start": "2026-12-06T22:25:00+01:00",
       "all_day": false,
       "venue": "Cinestar Delta Planet",
       "genre": "Komedija",
       "duration": "1h 45min",
       "showtimes": [
         {
-          "time": "22:30",
+          "time": "22:25",
           "hall": "Sala 3",
           "format": "TITL",
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/muz-od-pruca/3FD01000023IXUNOEM"
@@ -1541,6 +1576,32 @@
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/hexe-kraljevstvo-carolije/6558",
       "description": "Walt Disney Animation Studios predstavlja potpuno novu čarobnu pustolovinu o odrastanju, obitelji i otkrivanju vlastite moći. Živahna i nekonvencionalna tinejdžerica Billie iznenada otkriva da posjeduje tajanstvene čarobne moći. Nakon što ih nenamjerno oslobodi, njezin se život…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-382-20261207",
+      "kind": "kino",
+      "title": "Oče naš",
+      "category": "Kino",
+      "start": "2026-12-07T16:00:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Drama",
+      "duration": "1h 30min",
+      "showtimes": [
+        {
+          "time": "16:00",
+          "hall": "Sala 4",
+          "format": null,
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/oce-nas/04E01000023IXUNOEM"
+        }
+      ],
+      "note": "Domaći film",
+      "image": "https://image.tmdb.org/t/p/w780/2KuYvk8uwqsVO9DPzXd1PrCO8Og.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hQ0KvIYb6QRe7ccZqN4fJCXHNDJ.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/oce-nas/382",
+      "description": "Nakon dugogodišnje borbe s ovisnošću, 32-godišnji Dejan dolazi u izoliranu manastirsku komunu kojom upravlja strogi, ali karizmatični otac Branko. Komuna funkcioniše kao zatvoreni sistem liječenja zasnovan na radu, disciplini, poslušnosti i vjeri. Uz podršku skromnog čuvara…",
       "source": "Cinestar Delta Planet"
     },
     {
@@ -1598,23 +1659,17 @@
       "kind": "kino",
       "title": "Divlja noć 2",
       "category": "Kino",
-      "start": "2026-12-07T18:00:00+01:00",
+      "start": "2026-12-07T17:50:00+01:00",
       "all_day": false,
       "venue": "Cinestar Delta Planet",
       "genre": "Akcijski",
       "duration": "1h 50min",
       "showtimes": [
         {
-          "time": "18:00",
+          "time": "17:50",
           "hall": "Sala 4",
           "format": "TITL",
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/divlja-noc-2/DFD01000023IXUNOEM"
-        },
-        {
-          "time": "20:15",
-          "hall": "Sala 4",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/divlja-noc-2/30E01000023IXUNOEM"
         },
         {
           "time": "21:15",
@@ -1668,28 +1723,34 @@
       "source": "Cinestar Delta Planet"
     },
     {
-      "id": "cs-6605-20261207",
+      "id": "cs-6606-20261207",
       "kind": "kino",
-      "title": "Tigar od papira",
+      "title": "Iznad ponora",
       "category": "Kino",
-      "start": "2026-12-07T18:20:00+01:00",
+      "start": "2026-12-07T18:30:00+01:00",
       "all_day": false,
       "venue": "Cinestar Delta Planet",
-      "genre": "Krimi",
-      "duration": "1h 55min",
+      "genre": "Akcijski",
+      "duration": "1h 27min",
       "showtimes": [
         {
-          "time": "18:20",
+          "time": "18:30",
           "hall": "Sala 3",
           "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/tigar-od-papira/8ED01000023IXUNOEM"
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/iznad-ponora/8ED01000023IXUNOEM"
+        },
+        {
+          "time": "22:00",
+          "hall": "Sala 2",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/iznad-ponora/DDD01000023IXUNOEM"
         }
       ],
-      "image": "https://image.tmdb.org/t/p/w780/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
+      "image": "https://image.tmdb.org/t/p/w780/1qrZh5Y24l8wKUCD1EFr7Nf71cN.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ncNMAhxUTpiX42NWbudCwGnIuip.jpg",
       "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/tigar-od-papira/6605",
-      "description": "Adam Driver, Miles Teller i Scarlett Johansson predvode snažnu kriminalističku dramu redatelja Jamesa Graya o dvojici braće čija se potraga za američkim snom pretvara u borbu za opstanak. Queens, 1986. Bivši policajac Gary, sklon riziku i brzoj zaradi, uvuče svojeg povučenog…",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/iznad-ponora/6606",
+      "description": "Idris Elba predvodi i surežira napeti triler o troje astronauta koji su preživjeli povratak iz svemira – da bi ostali zarobljeni na dnu oceana. Nakon što njihova oštećena svemirska letjelica nekontrolirano proleti kroz atmosferu i potone u morske dubine, troje astronauta ostaje…",
       "source": "Cinestar Delta Planet"
     },
     {
@@ -1766,18 +1827,43 @@
       "score": 6
     },
     {
+      "id": "cs-6577-20261207",
+      "kind": "kino",
+      "title": "Behemoth!",
+      "category": "Kino",
+      "start": "2026-12-07T20:00:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Drama",
+      "duration": "2h 6min",
+      "showtimes": [
+        {
+          "time": "20:00",
+          "hall": "Sala 4",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/behemoth/30E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/behemoth/6577",
+      "description": "Pedro Pascal u jednoj od najiščekivanijih uloga godine, a Tony Gilroy donosi emotivno i vizualno očaravajuće filmsko ostvarenje. Velikim tiskanim slovima. U središtu priče nalazi se Alex Serian, vrhunski violončelist kojeg utjelovljuje Pedro Pascal. Nakon dvadeset godina…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
       "id": "cs-6626-20261207",
       "kind": "kino",
       "title": "Hajka",
       "category": "Kino",
-      "start": "2026-12-07T20:35:00+01:00",
+      "start": "2026-12-07T20:25:00+01:00",
       "all_day": false,
       "venue": "Cinestar Delta Planet",
       "genre": "Krimi komedija",
       "duration": "1h 38min",
       "showtimes": [
         {
-          "time": "20:35",
+          "time": "20:25",
           "hall": "Sala 3",
           "format": null,
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/hajka/EED01000023IXUNOEM"
@@ -1805,68 +1891,18 @@
       "score": 106
     },
     {
-      "id": "cs-6606-20261207",
-      "kind": "kino",
-      "title": "Iznad ponora",
-      "category": "Kino",
-      "start": "2026-12-07T22:00:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Akcijski",
-      "duration": "1h 27min",
-      "showtimes": [
-        {
-          "time": "22:00",
-          "hall": "Sala 2",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/iznad-ponora/DDD01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/1qrZh5Y24l8wKUCD1EFr7Nf71cN.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/ncNMAhxUTpiX42NWbudCwGnIuip.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/iznad-ponora/6606",
-      "description": "Idris Elba predvodi i surežira napeti triler o troje astronauta koji su preživjeli povratak iz svemira – da bi ostali zarobljeni na dnu oceana. Nakon što njihova oštećena svemirska letjelica nekontrolirano proleti kroz atmosferu i potone u morske dubine, troje astronauta ostaje…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cs-6577-20261207",
-      "kind": "kino",
-      "title": "Behemoth!",
-      "category": "Kino",
-      "start": "2026-12-07T22:30:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Drama",
-      "duration": "2h 6min",
-      "showtimes": [
-        {
-          "time": "22:30",
-          "hall": "Sala 4",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/behemoth/90E01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/behemoth/6577",
-      "description": "Pedro Pascal u jednoj od najiščekivanijih uloga godine, a Tony Gilroy donosi emotivno i vizualno očaravajuće filmsko ostvarenje. Velikim tiskanim slovima. U središtu priče nalazi se Alex Serian, vrhunski violončelist kojeg utjelovljuje Pedro Pascal. Nakon dvadeset godina…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
       "id": "cs-6622-20261207",
       "kind": "kino",
       "title": "Muž od pruća",
       "category": "Kino",
-      "start": "2026-12-07T22:30:00+01:00",
+      "start": "2026-12-07T22:25:00+01:00",
       "all_day": false,
       "venue": "Cinestar Delta Planet",
       "genre": "Komedija",
       "duration": "1h 45min",
       "showtimes": [
         {
-          "time": "22:30",
+          "time": "22:25",
           "hall": "Sala 3",
           "format": "TITL",
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/muz-od-pruca/4FD01000023IXUNOEM"
@@ -1877,6 +1913,31 @@
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/muz-od-pruca/6622",
       "description": "U središtu ove apsurdno-komične bajke je posve neobična ljubavna priča o izopćenoj ribarici (Colman) koja naručuje izradu supruga od lokalnog pletača košara (Dinklage). Kada Muž od pruća (Skarsgard) nadmaši sva njezina očekivanja, njegov osebujni duh i iznimne sposobnosti…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6559-20261207",
+      "kind": "kino",
+      "title": "Dozvola za nove Fockere",
+      "category": "Kino",
+      "start": "2026-12-07T22:30:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Komedija",
+      "duration": "1h 46min",
+      "showtimes": [
+        {
+          "time": "22:30",
+          "hall": "Sala 4",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dozvola-za-nove-fockere/90E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dozvola-za-nove-fockere/6559",
+      "description": "Ovog novembra, ikona komedije i dobitnik nagrade Emmy Ben Stiller i dvostruki dobitnik Oscara Robert De Niro, ponovo udružuju snage u filmu DOZVOLA ZA NOVE FOCKERE, novom poglavlju hit-serijala \"Upoznajte roditelje\". Ovom legendarnom dvojcu, koji publiku širom svijeta zasmijava…",
       "source": "Cinestar Delta Planet"
     },
     {
@@ -1908,6 +1969,32 @@
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/hexe-kraljevstvo-carolije/6558",
       "description": "Walt Disney Animation Studios predstavlja potpuno novu čarobnu pustolovinu o odrastanju, obitelji i otkrivanju vlastite moći. Živahna i nekonvencionalna tinejdžerica Billie iznenada otkriva da posjeduje tajanstvene čarobne moći. Nakon što ih nenamjerno oslobodi, njezin se život…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-382-20261208",
+      "kind": "kino",
+      "title": "Oče naš",
+      "category": "Kino",
+      "start": "2026-12-08T16:00:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Drama",
+      "duration": "1h 30min",
+      "showtimes": [
+        {
+          "time": "16:00",
+          "hall": "Sala 4",
+          "format": null,
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/oce-nas/14E01000023IXUNOEM"
+        }
+      ],
+      "note": "Domaći film",
+      "image": "https://image.tmdb.org/t/p/w780/2KuYvk8uwqsVO9DPzXd1PrCO8Og.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hQ0KvIYb6QRe7ccZqN4fJCXHNDJ.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/oce-nas/382",
+      "description": "Nakon dugogodišnje borbe s ovisnošću, 32-godišnji Dejan dolazi u izoliranu manastirsku komunu kojom upravlja strogi, ali karizmatični otac Branko. Komuna funkcioniše kao zatvoreni sistem liječenja zasnovan na radu, disciplini, poslušnosti i vjeri. Uz podršku skromnog čuvara…",
       "source": "Cinestar Delta Planet"
     },
     {
@@ -1961,42 +2048,21 @@
       "source": "Cinestar Delta Planet"
     },
     {
-      "id": "rucno-20261208-promocija-zbirke-poezije-sestar-za-oreol",
-      "title": "Promocija zbirke poezije „Šestar za oreol“ Koste Kosovca",
-      "category": "Razgovori",
-      "start": "2026-12-08T18:00:00+01:00",
-      "all_day": false,
-      "venue": "Biblioteka sestara Gajić",
-      "hall": "Kuća Milanovića, prizemlje",
-      "price": "Besplatno",
-      "image": "https://drive.google.com/thumbnail?id=1ZhCHORZMKqPW1_YRYiwCFcQXl8wCMKHE&sz=w2000",
-      "url": "https://www.instagram.com/biblioteka_sestara_gajic/",
-      "description": "Mladi pjesnik iz Srbije Kosta Kosovac predstavlja zbirku poezije „Šestar za oreol“. Za prvu zbirku „Džemperi za kamenje“ dobio je nagradu „Matićev šal“, a dobitnik je i nagrada „Branko Ćopić“ Zadužbine Branka Ćopića pri SANU i „Pečat varoši sremskokarlovačke“. O knjizi govore prof. dr Sanja Macura i autor.",
-      "source": "kuda.",
-      "score": 6
-    },
-    {
       "id": "cs-6610-20261208",
       "kind": "kino",
       "title": "Divlja noć 2",
       "category": "Kino",
-      "start": "2026-12-08T18:00:00+01:00",
+      "start": "2026-12-08T17:50:00+01:00",
       "all_day": false,
       "venue": "Cinestar Delta Planet",
       "genre": "Akcijski",
       "duration": "1h 50min",
       "showtimes": [
         {
-          "time": "18:00",
+          "time": "17:50",
           "hall": "Sala 4",
           "format": "TITL",
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/divlja-noc-2/EFD01000023IXUNOEM"
-        },
-        {
-          "time": "20:15",
-          "hall": "Sala 4",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/divlja-noc-2/40E01000023IXUNOEM"
         },
         {
           "time": "21:15",
@@ -2011,6 +2077,21 @@
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/divlja-noc-2/6610",
       "description": "Ako ste dobri, Djed Mraz će vas nagraditi poklonima. Ako ste nestašni, dijeliće pravdu. Kada Djed Mraz zaboravi pravo značenje Božića i Nove Godine , postaće dio vrlo neobične grupe radnika i posjetilaca tržnog centra, kojoj je očajnički potrebna njegova pomoć. Lišen svoje…",
       "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "rucno-20261208-promocija-zbirke-poezije-sestar-za-oreol",
+      "title": "Promocija zbirke poezije „Šestar za oreol“ Koste Kosovca",
+      "category": "Razgovori",
+      "start": "2026-12-08T18:00:00+01:00",
+      "all_day": false,
+      "venue": "Biblioteka sestara Gajić",
+      "hall": "Kuća Milanovića, prizemlje",
+      "price": "Besplatno",
+      "image": "https://drive.google.com/thumbnail?id=1ZhCHORZMKqPW1_YRYiwCFcQXl8wCMKHE&sz=w2000",
+      "url": "https://www.instagram.com/biblioteka_sestara_gajic/",
+      "description": "Mladi pjesnik iz Srbije Kosta Kosovac predstavlja zbirku poezije „Šestar za oreol“. Za prvu zbirku „Džemperi za kamenje“ dobio je nagradu „Matićev šal“, a dobitnik je i nagrada „Branko Ćopić“ Zadužbine Branka Ćopića pri SANU i „Pečat varoši sremskokarlovačke“. O knjizi govore prof. dr Sanja Macura i autor.",
+      "source": "kuda.",
+      "score": 6
     },
     {
       "id": "cs-6516-20261208",
@@ -2050,28 +2131,27 @@
       "source": "Cinestar Delta Planet"
     },
     {
-      "id": "cs-6605-20261208",
+      "id": "cs-6626-20261208",
       "kind": "kino",
-      "title": "Tigar od papira",
+      "title": "Hajka",
       "category": "Kino",
-      "start": "2026-12-08T18:20:00+01:00",
+      "start": "2026-12-08T18:30:00+01:00",
       "all_day": false,
       "venue": "Cinestar Delta Planet",
-      "genre": "Krimi",
-      "duration": "1h 55min",
+      "genre": "Krimi komedija",
+      "duration": "1h 38min",
       "showtimes": [
         {
-          "time": "18:20",
+          "time": "18:30",
           "hall": "Sala 3",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/tigar-od-papira/9ED01000023IXUNOEM"
+          "format": null,
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/hajka/9ED01000023IXUNOEM"
         }
       ],
-      "image": "https://image.tmdb.org/t/p/w780/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
+      "image": "https://image.tmdb.org/t/p/w780/voN4VH2vpfkQzHTbSAZoj6EEHII.jpg",
       "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/tigar-od-papira/6605",
-      "description": "Adam Driver, Miles Teller i Scarlett Johansson predvode snažnu kriminalističku dramu redatelja Jamesa Graya o dvojici braće čija se potraga za američkim snom pretvara u borbu za opstanak. Queens, 1986. Bivši policajac Gary, sklon riziku i brzoj zaradi, uvuče svojeg povučenog…",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/hajka/6626",
+      "description": "Biologinja Marta iz Interventnog tima za medvjede (da, to stvarno postoji), dolazi uoči Božića u goranski gradić Veliki Dabar da uz pomoć dobrodušnog, ali smotanog policajca Bolfa riješi lokalni slučaj. Neočekivano se u priču upliću i njen zgodni bivši muž Mauro i njegov…",
       "source": "Cinestar Delta Planet"
     },
     {
@@ -2082,6 +2162,7 @@
       "all_day": false,
       "venue": "Banski dvor Kulturni centar",
       "hall": "Vijećnica",
+      "price": "Besplatno",
       "image": "https://image.tmdb.org/t/p/w780/4w4BJk3l8y9gYwPPLRs6uPHOmGL.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/9ndhlUu1VQ44pX5dVFo5Y19KqAl.jpg",
       "image_credit": "TMDB",
@@ -2146,16 +2227,47 @@
       "score": 45
     },
     {
+      "id": "cs-6577-20261208",
+      "kind": "kino",
+      "title": "Behemoth!",
+      "category": "Kino",
+      "start": "2026-12-08T20:00:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Drama",
+      "duration": "2h 6min",
+      "showtimes": [
+        {
+          "time": "20:00",
+          "hall": "Sala 4",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/behemoth/40E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/behemoth/6577",
+      "description": "Pedro Pascal u jednoj od najiščekivanijih uloga godine, a Tony Gilroy donosi emotivno i vizualno očaravajuće filmsko ostvarenje. Velikim tiskanim slovima. U središtu priče nalazi se Alex Serian, vrhunski violončelist kojeg utjelovljuje Pedro Pascal. Nakon dvadeset godina…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
       "id": "cs-6606-20261208",
       "kind": "kino",
       "title": "Iznad ponora",
       "category": "Kino",
-      "start": "2026-12-08T22:00:00+01:00",
+      "start": "2026-12-08T20:30:00+01:00",
       "all_day": false,
       "venue": "Cinestar Delta Planet",
       "genre": "Akcijski",
       "duration": "1h 27min",
       "showtimes": [
+        {
+          "time": "20:30",
+          "hall": "Sala 3",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/iznad-ponora/FED01000023IXUNOEM"
+        },
         {
           "time": "22:00",
           "hall": "Sala 2",
@@ -2171,43 +2283,18 @@
       "source": "Cinestar Delta Planet"
     },
     {
-      "id": "cs-6577-20261208",
-      "kind": "kino",
-      "title": "Behemoth!",
-      "category": "Kino",
-      "start": "2026-12-08T22:30:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Drama",
-      "duration": "2h 6min",
-      "showtimes": [
-        {
-          "time": "22:30",
-          "hall": "Sala 4",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/behemoth/A0E01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/behemoth/6577",
-      "description": "Pedro Pascal u jednoj od najiščekivanijih uloga godine, a Tony Gilroy donosi emotivno i vizualno očaravajuće filmsko ostvarenje. Velikim tiskanim slovima. U središtu priče nalazi se Alex Serian, vrhunski violončelist kojeg utjelovljuje Pedro Pascal. Nakon dvadeset godina…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
       "id": "cs-6622-20261208",
       "kind": "kino",
       "title": "Muž od pruća",
       "category": "Kino",
-      "start": "2026-12-08T22:30:00+01:00",
+      "start": "2026-12-08T22:25:00+01:00",
       "all_day": false,
       "venue": "Cinestar Delta Planet",
       "genre": "Komedija",
       "duration": "1h 45min",
       "showtimes": [
         {
-          "time": "22:30",
+          "time": "22:25",
           "hall": "Sala 3",
           "format": "TITL",
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/muz-od-pruca/5FD01000023IXUNOEM"
@@ -2218,6 +2305,31 @@
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/muz-od-pruca/6622",
       "description": "U središtu ove apsurdno-komične bajke je posve neobična ljubavna priča o izopćenoj ribarici (Colman) koja naručuje izradu supruga od lokalnog pletača košara (Dinklage). Kada Muž od pruća (Skarsgard) nadmaši sva njezina očekivanja, njegov osebujni duh i iznimne sposobnosti…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6559-20261208",
+      "kind": "kino",
+      "title": "Dozvola za nove Fockere",
+      "category": "Kino",
+      "start": "2026-12-08T22:30:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Komedija",
+      "duration": "1h 46min",
+      "showtimes": [
+        {
+          "time": "22:30",
+          "hall": "Sala 4",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dozvola-za-nove-fockere/A0E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dozvola-za-nove-fockere/6559",
+      "description": "Ovog novembra, ikona komedije i dobitnik nagrade Emmy Ben Stiller i dvostruki dobitnik Oscara Robert De Niro, ponovo udružuju snage u filmu DOZVOLA ZA NOVE FOCKERE, novom poglavlju hit-serijala \"Upoznajte roditelje\". Ovom legendarnom dvojcu, koji publiku širom svijeta zasmijava…",
       "source": "Cinestar Delta Planet"
     },
     {
@@ -2345,23 +2457,17 @@
       "kind": "kino",
       "title": "Divlja noć 2",
       "category": "Kino",
-      "start": "2026-12-09T18:00:00+01:00",
+      "start": "2026-12-09T17:50:00+01:00",
       "all_day": false,
       "venue": "Cinestar Delta Planet",
       "genre": "Akcijski",
       "duration": "1h 50min",
       "showtimes": [
         {
-          "time": "18:00",
+          "time": "17:50",
           "hall": "Sala 4",
           "format": "TITL",
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/divlja-noc-2/FFD01000023IXUNOEM"
-        },
-        {
-          "time": "20:15",
-          "hall": "Sala 4",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/divlja-noc-2/50E01000023IXUNOEM"
         },
         {
           "time": "21:15",
@@ -2415,28 +2521,34 @@
       "source": "Cinestar Delta Planet"
     },
     {
-      "id": "cs-6605-20261209",
+      "id": "cs-6606-20261209",
       "kind": "kino",
-      "title": "Tigar od papira",
+      "title": "Iznad ponora",
       "category": "Kino",
-      "start": "2026-12-09T18:20:00+01:00",
+      "start": "2026-12-09T18:30:00+01:00",
       "all_day": false,
       "venue": "Cinestar Delta Planet",
-      "genre": "Krimi",
-      "duration": "1h 55min",
+      "genre": "Akcijski",
+      "duration": "1h 27min",
       "showtimes": [
         {
-          "time": "18:20",
+          "time": "18:30",
           "hall": "Sala 3",
           "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/tigar-od-papira/AED01000023IXUNOEM"
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/iznad-ponora/AED01000023IXUNOEM"
+        },
+        {
+          "time": "22:00",
+          "hall": "Sala 2",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/iznad-ponora/FDD01000023IXUNOEM"
         }
       ],
-      "image": "https://image.tmdb.org/t/p/w780/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
+      "image": "https://image.tmdb.org/t/p/w780/1qrZh5Y24l8wKUCD1EFr7Nf71cN.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ncNMAhxUTpiX42NWbudCwGnIuip.jpg",
       "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/tigar-od-papira/6605",
-      "description": "Adam Driver, Miles Teller i Scarlett Johansson predvode snažnu kriminalističku dramu redatelja Jamesa Graya o dvojici braće čija se potraga za američkim snom pretvara u borbu za opstanak. Queens, 1986. Bivši policajac Gary, sklon riziku i brzoj zaradi, uvuče svojeg povučenog…",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/iznad-ponora/6606",
+      "description": "Idris Elba predvodi i surežira napeti triler o troje astronauta koji su preživjeli povratak iz svemira – da bi ostali zarobljeni na dnu oceana. Nakon što njihova oštećena svemirska letjelica nekontrolirano proleti kroz atmosferu i potone u morske dubine, troje astronauta ostaje…",
       "source": "Cinestar Delta Planet"
     },
     {
@@ -2497,35 +2609,43 @@
       "score": 108
     },
     {
-      "id": "np-25794",
-      "title": "Sin",
-      "title_original": "Син",
-      "category": "Pozorište",
-      "start": "2026-12-09T20:30:00+01:00",
-      "end": "2026-12-09T22:00:00+01:00",
+      "id": "cs-6577-20261209",
+      "kind": "kino",
+      "title": "Behemoth!",
+      "category": "Kino",
+      "start": "2026-12-09T20:00:00+01:00",
       "all_day": false,
-      "venue": "Narodno pozorište Republike Srpske",
-      "hall": "Scena „Petar Kočić“",
-      "age": "16+",
-      "image": "https://www.np.rs.ba/wp-content/uploads/2026/11/sin-predstava-11.jpg",
-      "url": "https://www.np.rs.ba/predstava/sin-2/",
-      "description": "Autor: Florijan Zeler Prevod: Ivana Dimić Rediteljka: Belinda Stijak Dramaturg: Aleksandar Vasiljević Scenograf: Sara Stjepanović Kostimograf: Vladimirka Velaga Kompozitor: Bojan Stijak Lektor: Nataša Kecman Saradnik iz oblasti psihologije: prof. dr Milica Drobac Pravićević…",
-      "source": "Narodno pozorište RS",
-      "score": 45
+      "venue": "Cinestar Delta Planet",
+      "genre": "Drama",
+      "duration": "2h 6min",
+      "showtimes": [
+        {
+          "time": "20:00",
+          "hall": "Sala 4",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/behemoth/50E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/behemoth/6577",
+      "description": "Pedro Pascal u jednoj od najiščekivanijih uloga godine, a Tony Gilroy donosi emotivno i vizualno očaravajuće filmsko ostvarenje. Velikim tiskanim slovima. U središtu priče nalazi se Alex Serian, vrhunski violončelist kojeg utjelovljuje Pedro Pascal. Nakon dvadeset godina…",
+      "source": "Cinestar Delta Planet"
     },
     {
       "id": "cs-6626-20261209",
       "kind": "kino",
       "title": "Hajka",
       "category": "Kino",
-      "start": "2026-12-09T20:35:00+01:00",
+      "start": "2026-12-09T20:25:00+01:00",
       "all_day": false,
       "venue": "Cinestar Delta Planet",
       "genre": "Krimi komedija",
       "duration": "1h 38min",
       "showtimes": [
         {
-          "time": "20:35",
+          "time": "20:25",
           "hall": "Sala 3",
           "format": null,
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/hajka/0FD01000023IXUNOEM"
@@ -2538,68 +2658,35 @@
       "source": "Cinestar Delta Planet"
     },
     {
-      "id": "cs-6606-20261209",
-      "kind": "kino",
-      "title": "Iznad ponora",
-      "category": "Kino",
-      "start": "2026-12-09T22:00:00+01:00",
+      "id": "np-25794",
+      "title": "Sin",
+      "title_original": "Син",
+      "category": "Pozorište",
+      "start": "2026-12-09T20:30:00+01:00",
+      "end": "2026-12-09T22:00:00+01:00",
       "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Akcijski",
-      "duration": "1h 27min",
-      "showtimes": [
-        {
-          "time": "22:00",
-          "hall": "Sala 2",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/iznad-ponora/FDD01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/1qrZh5Y24l8wKUCD1EFr7Nf71cN.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/ncNMAhxUTpiX42NWbudCwGnIuip.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/iznad-ponora/6606",
-      "description": "Idris Elba predvodi i surežira napeti triler o troje astronauta koji su preživjeli povratak iz svemira – da bi ostali zarobljeni na dnu oceana. Nakon što njihova oštećena svemirska letjelica nekontrolirano proleti kroz atmosferu i potone u morske dubine, troje astronauta ostaje…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cs-6577-20261209",
-      "kind": "kino",
-      "title": "Behemoth!",
-      "category": "Kino",
-      "start": "2026-12-09T22:30:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Drama",
-      "duration": "2h 6min",
-      "showtimes": [
-        {
-          "time": "22:30",
-          "hall": "Sala 4",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/behemoth/B0E01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/behemoth/6577",
-      "description": "Pedro Pascal u jednoj od najiščekivanijih uloga godine, a Tony Gilroy donosi emotivno i vizualno očaravajuće filmsko ostvarenje. Velikim tiskanim slovima. U središtu priče nalazi se Alex Serian, vrhunski violončelist kojeg utjelovljuje Pedro Pascal. Nakon dvadeset godina…",
-      "source": "Cinestar Delta Planet"
+      "venue": "Narodno pozorište Republike Srpske",
+      "hall": "Scena „Petar Kočić“",
+      "age": "16+",
+      "image": "https://www.np.rs.ba/wp-content/uploads/2026/11/sin-predstava-11.jpg",
+      "url": "https://www.np.rs.ba/predstava/sin-2/",
+      "description": "Autor: Florijan Zeler. Režija: Belinda Stijak. Igraju: Ilija Ivanović, Boris Šavija, Nataša Perić, Snježana Mišić i drugi. Postoje trenuci kada shvatimo da više ne poznajemo svoje dijete. Ne zato što se ono preko noći promijenilo, nego zato što smo možda predugo gledali ono što smo željeli da vidimo. Najteže je prihvatiti da nekoga možemo beskrajno voljeti, a ipak ne znati kako da mu pomognemo.",
+      "source": "Narodno pozorište RS",
+      "score": 45
     },
     {
       "id": "cs-6622-20261209",
       "kind": "kino",
       "title": "Muž od pruća",
       "category": "Kino",
-      "start": "2026-12-09T22:30:00+01:00",
+      "start": "2026-12-09T22:25:00+01:00",
       "all_day": false,
       "venue": "Cinestar Delta Planet",
       "genre": "Komedija",
       "duration": "1h 45min",
       "showtimes": [
         {
-          "time": "22:30",
+          "time": "22:25",
           "hall": "Sala 3",
           "format": "TITL",
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/muz-od-pruca/6FD01000023IXUNOEM"
@@ -2613,6 +2700,31 @@
       "source": "Cinestar Delta Planet"
     },
     {
+      "id": "cs-6559-20261209",
+      "kind": "kino",
+      "title": "Dozvola za nove Fockere",
+      "category": "Kino",
+      "start": "2026-12-09T22:30:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Komedija",
+      "duration": "1h 46min",
+      "showtimes": [
+        {
+          "time": "22:30",
+          "hall": "Sala 4",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dozvola-za-nove-fockere/B0E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dozvola-za-nove-fockere/6559",
+      "description": "Ovog novembra, ikona komedije i dobitnik nagrade Emmy Ben Stiller i dvostruki dobitnik Oscara Robert De Niro, ponovo udružuju snage u filmu DOZVOLA ZA NOVE FOCKERE, novom poglavlju hit-serijala \"Upoznajte roditelje\". Ovom legendarnom dvojcu, koji publiku širom svijeta zasmijava…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
       "id": "rucno-20261210-japanski-filmski-festival-filmovi-takesi",
       "title": "Japanski filmski festival: filmovi Takeši Jašira (stop-animacija)",
       "category": "Film",
@@ -2620,10 +2732,11 @@
       "all_day": false,
       "venue": "Studentski kulturni centar UNIBL",
       "price": "Besplatno",
+      "image": "https://drive.google.com/thumbnail?id=1CHO6aX5wWLIk7PDKnPb7T5bX7K4oVfhm&sz=w2000",
       "url": "https://www.instagram.com/p/DgQGIrRRbPg/",
       "description": "Program stop-animacije Takeši Jašira na Japanskom filmskom festivalu, koji traje od 9. do 11. decembra. Ulaz slobodan.",
       "source": "kuda.",
-      "score": 6
+      "score": 9
     },
     {
       "id": "cs-6607-20261210",
@@ -2668,19 +2781,6 @@
       "score": 9
     },
     {
-      "id": "borik-da0fbcdb5f",
-      "title": "Novogodišnja predstava",
-      "title_original": "НОВОГОДИШЊА ПРЕДСТАВА",
-      "category": "Pozorište",
-      "start": "2026-12-10T17:00:00+01:00",
-      "all_day": false,
-      "venue": "Pozorišna sala Obilićevo",
-      "organizer": "Pu Diznilend",
-      "url": "https://scborik.com/?page_id=6913",
-      "source": "SC Borik",
-      "score": 3
-    },
-    {
       "id": "rucno-20261210-japanski-filmski-festival-samo-macka-zna",
       "title": "Japanski filmski festival: Samo mačka zna",
       "category": "Film",
@@ -2709,7 +2809,7 @@
       "age": "12+",
       "image": "https://www.np.rs.ba/wp-content/uploads/2026/10/pokondirena-tikva-8.jpg",
       "url": "https://www.np.rs.ba/predstava/pokondirena-tikva-5/",
-      "description": "Autor: Jovan Sterija Popović Reditelj: Željko Đukić Dramaturg: Adam Ranđelović Kostimografkinja: Nataša Vučurović Đukić Kompozitor: Petar Bilbija Jezička adaptacija i scenski govor: dr Dejan Sredojević Scenski pokret: Ana Tešić Dizajner svjetla: Aleksandar Čavlek Producent…",
+      "description": "Autor: Jovan Sterija Popović. Režija: Željko Đukić. Igraju: Nikolina Friganović, Tara Jovanić, Ljubiša Savanović, Isidora Davidović i drugi. „Pokondirena tikva“ (1838) Jovana Sterije Popovića ima tu sreću u nesreći da bude jedan klasik nacionalne književnosti.",
       "source": "Narodno pozorište RS",
       "score": 43
     },
@@ -2763,10 +2863,24 @@
       "all_day": false,
       "venue": "Studentski kulturni centar UNIBL",
       "price": "Besplatno",
+      "image": "https://drive.google.com/thumbnail?id=1CHO6aX5wWLIk7PDKnPb7T5bX7K4oVfhm&sz=w2000",
       "url": "https://www.instagram.com/p/DgQGIrRRbPg/",
       "description": "Program stop-animacije Takeši Jašira na Japanskom filmskom festivalu, koji traje od 9. do 11. decembra. Ulaz slobodan.",
       "source": "kuda.",
-      "score": 6
+      "score": 9
+    },
+    {
+      "id": "rucno-20261211-promocija-knjige-avanture-trbe-i-dugog-k",
+      "title": "Promocija knjige Avanture Trbe i Dugog „Kad žohar umisli da je zmaj“ i radionica za djecu",
+      "category": "Za djecu",
+      "start": "2026-12-11T18:00:00+01:00",
+      "all_day": false,
+      "venue": "Muzej savremene umjetnosti Republike Srpske",
+      "image": "https://drive.google.com/thumbnail?id=1MjOwNKXsywowXskFqT1BfqEaKLX21dDP&sz=w2000",
+      "url": "https://www.instagram.com/p/Dghwzeyq5Dh/",
+      "description": "Kreativna radionica za djecu i promocija šeste knjige iz serijala Avanture Trbe i Dugog. Zmaj sprema kolače za takmičenje, ali mu sanitarna inspekcija zapečati kuhinju, a iza svega stoji žohar Dramijel, uvjeren da je bolji poslastičar od Zmaja. Knjigu je napisala Jelena Kojović Tepić, a ilustrovao Igor Đurić. Ko je knjigu naručio uz preuzimanje u Banjaluci, može je uzeti na promociji.",
+      "source": "kuda.",
+      "score": 7
     },
     {
       "id": "rucno-20261211-otvaranje-izlozbe-morfologije-likovnih-p",
@@ -2810,22 +2924,9 @@
       "age": "12+",
       "image": "https://www.np.rs.ba/wp-content/uploads/2026/10/pokondirena-tikva-4.jpg",
       "url": "https://www.np.rs.ba/predstava/pokondirena-tikva-6/",
-      "description": "Autor: Jovan Sterija Popović Reditelj: Željko Đukić Dramaturg: Adam Ranđelović Kostimografkinja: Nataša Vučurović Đukić Kompozitor: Petar Bilbija Jezička adaptacija i scenski govor: dr Dejan Sredojević Scenski pokret: Ana Tešić Dizajner svjetla: Aleksandar Čavlek Producent…",
+      "description": "Autor: Jovan Sterija Popović. Režija: Željko Đukić. Igraju: Nikolina Friganović, Tara Jovanić, Ljubiša Savanović, Isidora Davidović i drugi. „Pokondirena tikva“ (1838) Jovana Sterije Popovića ima tu sreću u nesreći da bude jedan klasik nacionalne književnosti.",
       "source": "Narodno pozorište RS",
       "score": 43
-    },
-    {
-      "id": "borik-fb3e9ca815",
-      "title": "Sve mi diraj, očevinu ne - 30 godina kasnije",
-      "title_original": "ПРЕДСТАВА: СВЕ МИ ДИРАЈ, ОЧЕВИНУ НЕ - 30 ГОДИНА КАСНИЈЕ",
-      "category": "Pozorište",
-      "start": "2026-12-11T20:00:00+01:00",
-      "all_day": false,
-      "venue": "Pozorišna sala Obilićevo",
-      "organizer": "Stage Production",
-      "url": "https://scborik.com/?page_id=6913",
-      "source": "SC Borik",
-      "score": 3
     },
     {
       "id": "rucno-20261211-band-x-ac-dc-real-tribute-band",
@@ -2986,19 +3087,6 @@
       "score": 8
     },
     {
-      "id": "borik-25e893cf59",
-      "title": "Žene (ne) idu u raj",
-      "title_original": "ПРЕДСТАВА: ЖЕНЕ (НЕ) ИДУ У РАЈ",
-      "category": "Pozorište",
-      "start": "2026-12-12T20:00:00+01:00",
-      "all_day": false,
-      "venue": "Pozorišna sala Obilićevo",
-      "organizer": "Krasiva",
-      "url": "https://scborik.com/?page_id=6913",
-      "source": "SC Borik",
-      "score": 3
-    },
-    {
       "id": "np-25800",
       "title": "Kuća",
       "title_original": "Кућа",
@@ -3011,7 +3099,7 @@
       "age": "12+",
       "image": "https://www.np.rs.ba/wp-content/uploads/2025/04/predstava-kuca-10.jpg",
       "url": "https://www.np.rs.ba/predstava/kuca-18/",
-      "description": "Autor: Nebojša Ilić Adaptacija i režija: Nikola Pejaković Dramaturg: Ivana Lovrić Lektor: Nataša Kecman Scenograf: Dragana Purković Macan Kostimograf: Vladimirka Velaga Inspicijent i sufler: Vesna Maksimović Organizator: Katarina Lazić Dizajn plakata: Andrea Aleksić Asistent…",
+      "description": "Autor: Nebojša Ilić. Režija: Nikola Pejaković. Igraju: Anđela Rakočević, Vladimir Đorđević, Željko Stjepanović i Velimir Blanić. Naša teza je jasna, naša poruka je kristalno čista – u Hristu je spas (svih nas), a balkanska zemlja na kojoj Srbi žive vekovima – to je naša kuća i mesto za životne borbe.",
       "source": "Narodno pozorište RS",
       "score": 45
     },
@@ -3113,19 +3201,6 @@
       "source": "Cinestar Delta Planet"
     },
     {
-      "id": "borik-44ac760401",
-      "title": "Patrolne šape saobraćajni junaci",
-      "title_original": "ПРЕДСТАВА: ПАТРОЛНЕ ШАПЕ САОБРАЋАЈНИ ЈУНАЦИ",
-      "category": "Pozorište",
-      "start": "2026-12-13T12:00:00+01:00",
-      "all_day": false,
-      "venue": "Pozorišna sala Obilićevo",
-      "organizer": "Fazonko",
-      "url": "https://scborik.com/?page_id=6913",
-      "source": "SC Borik",
-      "score": 3
-    },
-    {
       "id": "rucno-20261213-premijera-predstave-ucene-zene-dramskog-",
       "title": "Premijera predstave „Učene žene“ Dramskog studija Atrijum",
       "category": "Pozorište",
@@ -3137,19 +3212,6 @@
       "description": "Starija grupa Dramskog studija Atrijum igra Molijerove „Učene žene“. Mentorka je Aleksandra Spasojević.",
       "source": "kuda.",
       "score": 10
-    },
-    {
-      "id": "borik-c9a334fb5f",
-      "title": "Karađorđe, poslednja ispoved",
-      "title_original": "ПРЕДСТАВА: КАРАЂОРЂЕ, ПОСЛЕДЊА ИСПОВЕД",
-      "category": "Pozorište",
-      "start": "2026-12-13T20:00:00+01:00",
-      "all_day": false,
-      "venue": "Pozorišna sala Obilićevo",
-      "organizer": "Venturo",
-      "url": "https://scborik.com/?page_id=6913",
-      "source": "SC Borik",
-      "score": 3
     },
     {
       "id": "rucno-20261214-cica-mica-i-njihova-prica",
@@ -3194,7 +3256,7 @@
       "hall": "Velika scena",
       "image": "https://www.np.rs.ba/wp-content/uploads/2026/11/neki-vazan-covek-repertoar.jpg",
       "url": "https://www.np.rs.ba/predstava/dan-za-goste-neki-vazan-covek-narodno-pozoriste-timocke-kra%d1%98ine-zoran-radmilovic-za%d1%98ecar/",
-      "description": "Željko Hubač Neki važan čovek Reditelj, autor dizajna scene i autor songova: Željko Hubač Dramaturg, asistent reditelja i saradnik na adaptaciji: Aleksandar Milosavljević Kostimografkinja: Petra Fotez Scenograf: Mirko Stokić Kompozitor: Vladimir Marković Scenski govor i stručni…",
+      "description": "Režija: Željko Hubač. Igraju: Miloš Tanasković, Marija Nikitović, Branislav Mijatović, Jovan Veljković i drugi. Pripremajući se za pisanje drame o Nikoli Pašiću predamnom se otvorila voluminozna istorijska građa, koja je obilovala kontradiktornim tumačenjima Pašićevog lika i dela kroz bezbroj konkretnih situacija u kojima je on pokazivao svoje političko lice i naličje.",
       "source": "Narodno pozorište RS",
       "score": 45
     },
@@ -3243,7 +3305,7 @@
       "age": "14+",
       "image": "https://www.np.rs.ba/wp-content/uploads/2025/03/arapska-noc-predstava-9.jpg.jpg",
       "url": "https://www.np.rs.ba/predstava/arapska-noc-14/",
-      "description": "Autor: Roland Šimelpfenig Prevodilac: Ljubiša Matić Reditelj: Milan Bogdanović Asistent reditelja: Marko Ristić* Dramaturg: Aleksandar Vasiljević Scenograf: Dunja Kostić Kostimograf: Ivana Ristić Kompozitor: Luka Lukić Lektor: Nataša Kecman Producent: Nikola Đaković Sufler i…",
+      "description": "Autor: Roland Šimelpfenig. Režija: Milan Bogdanović. Igraju: Željko Erkić, Nataša Perić, Isidora Davidović, Senad Milanović i drugi. Kroz pet isprepletanih priča smještenih u jednu vrelu ljetnu noć, komad otvara prostor u kojem se stvarnost i iluzija stapaju, a stanari zgrade, povezani slučajnošću, gube orijentaciju u vremenu i prostoru.",
       "source": "Narodno pozorište RS",
       "score": 45
     },
@@ -3336,7 +3398,7 @@
       "age": "16+",
       "image": "https://www.np.rs.ba/wp-content/uploads/2025/10/sine-1.jpg",
       "url": "https://www.np.rs.ba/predstava/sine-13/",
-      "description": "Autorka: Milena Marković Reditelj: Milan Nešković Dramaturg: Aleksandar Vasiljević Scenografkinja: Dragana Purković Macan Kostimografkinja: Marija Tavčar Muzički koncept, izbor muzike i aranžmani: Boris Šavija* Muzički saradnik: Dušan Pokrajčić Scenski pokret: Emir Fejzić…",
+      "description": "Autorka: Milena Marković. Režija: Milan Nešković. Igraju: Danilo Kerkez, Ilija Ivanović, Vojin Topalović, Senad Milanović i drugi. Drama „Šine“ Milene Marković, napisana 2002. godine, jeste jedna od onih drama koje vrijeme teško gazi i koje svoju aktuelnost održavaju duži niz godina.",
       "source": "Narodno pozorište RS",
       "score": 45
     },
@@ -3476,7 +3538,7 @@
       "age": "14+",
       "image": "https://www.np.rs.ba/wp-content/uploads/2025/12/gospodja-olga-10.jpg",
       "url": "https://www.np.rs.ba/predstava/gospodja-olga-7/",
-      "description": "Koprodukcija Narodnog pozorišta Republike Srpske i Narodnog pozorišta u Beogradu Autor: Milutin Bojić Reditelj: Jug Đorđević Dramaturg: Đorđe Kosić Scenografkinja: Dragana Purković Macan Kostimografkinja: Velimirka Damjanović Kompozitorka: Nevena Glušica Scenski pokret: Milica…",
+      "description": "Autor: Milutin Bojić. Režija: Jug Đorđević. Igraju: Nela Mihailović, Ljubiša Savanović, Slađana Zrnić, Aleksandar Vučković i drugi. Još kao dete voleo sam bajku o kozjim ušima Cara Trojana; o berberinu koji, skrivajući carevu tajnu zakopanu u rupu, zapravo čuvajući sebe – obznanjuje svetu ono što ne sme biti izgovoreno. I u Bojićevom komadu, napisanom pre više od jednog veka, upravo je reč ta koja pokreće lavinu.",
       "source": "Narodno pozorište RS",
       "score": 45
     },
@@ -4067,7 +4129,7 @@
       "hall": "Velika scena",
       "image": "https://www.np.rs.ba/wp-content/uploads/2026/11/sumnjivo-lice-np-u-bg2.jpg",
       "url": "https://www.np.rs.ba/predstava/dan-za-goste-sumnjivo-lice-np-u-beogradu/",
-      "description": "Režija: Nikola Bundalo Dramaturg: Goran Starčević Scenograf: Dragana Purković Macan Kostimograf: Marija Marković Milojev Kompozitor: Petar Topalović Scenski pokret: Marija Milenković Scenski govor: Ljiljana Mrkić Popović Asistent kostimografa: Nevena Micić Producenti: Jasmina…",
+      "description": "Režija: Nikola Bundalo. Igraju: Igor Đorđević, Anastasia Mandić, Vaja Dujović, Jovan Jovanović i drugi. Vreme gramzivosti, nemara i besmisla najbezbolnije je smestiti u komičan ambijent. Sumnjivo lice na odličan način oslikava mentalitet jednog privilegovanog sloja naroda i jednog vremena koje se ponavlja. Ne traje večno, već se ponavlja. Nestane, pa dođe, nestane, pa dođe, nestane, pa dođe.",
       "source": "Narodno pozorište RS",
       "score": 43
     },
@@ -4215,7 +4277,7 @@
       "hall": "Velika scena",
       "image": "https://www.np.rs.ba/wp-content/uploads/2026/11/sumnjivo-lice-npbgd.jpg",
       "url": "https://www.np.rs.ba/predstava/dan-za-goste-sumnjivo-lice-np-u-beogradu-2/",
-      "description": "Režija: Nikola Bundalo Dramaturg: Goran Starčević Scenograf: Dragana Purković Macan Kostimograf: Marija Marković Milojev Kompozitor: Petar Topalović Scenski pokret: Marija Milenković Scenski govor: Ljiljana Mrkić Popović Asistent kostimografa: Nevena Micić Producenti: Jasmina…",
+      "description": "Režija: Nikola Bundalo. Igraju: Igor Đorđević, Anastasia Mandić, Vaja Dujović, Jovan Jovanović i drugi. Vreme gramzivosti, nemara i besmisla najbezbolnije je smestiti u komičan ambijent. Sumnjivo lice na odličan način oslikava mentalitet jednog privilegovanog sloja naroda i jednog vremena koje se ponavlja. Ne traje večno, već se ponavlja. Nestane, pa dođe, nestane, pa dođe, nestane, pa dođe.",
       "source": "Narodno pozorište RS",
       "score": 43
     },
@@ -4384,7 +4446,7 @@
       "age": "16+",
       "image": "https://www.np.rs.ba/wp-content/uploads/2026/03/sedam-dana-predstava-10.jpg",
       "url": "https://www.np.rs.ba/predstava/sedam-dana-8/",
-      "description": "Autor: Tena Štivičić Režija: Anđela Krunić Dramaturg: Aleksandar Vasiljević Scenograf: Sara Stjepanović Kostimograf: Vladimirka Velaga Kompozitor: Igor Božanić Lektor: Nataša Kecman Producent: Katarina Lazić Sufler i inspicijent: Vesna Maksimović Uloge: Nataša: Sandra Pravuljac…",
+      "description": "Autor: Tena Štivičić. Režija: Anđela Krunić. Igraju: Sandra Pravuljac, Belinda Stijak, Dragana Marić, Željko Erkić i drugi. Drama nastaje u trenutku kada društvene mreže postaju ne samo sredstva za povezivanje i razmenu poruka, već i mesto gde se svako oseća pozvanim da bude komentator, analitičar društvenih pitanja.",
       "source": "Narodno pozorište RS",
       "score": 45
     },
@@ -4427,7 +4489,7 @@
       "age": "12+",
       "image": "https://www.np.rs.ba/wp-content/uploads/2023/12/celicne-magnolije-predstava-20.jpg",
       "url": "https://www.np.rs.ba/predstava/celicne-magnoli%d1%98e-15/",
-      "description": "Pisac: Robert Harling Prevod: Ivan Matković Režija: Ana Grigorović Scenografija: Marko Bilbija Kostimografija: Ivana Ristić Scenski pokret: Emir Fejzić Muzika: Petar Bilbija Lektor: Nataša Kecman Inspicijent / Sufler: Vesna Maksimović Dramaturg na praksi: Nikola Stanišić *…",
+      "description": "Pisac: Robert Harling. Režija: Ana Grigorović. Igraju: Snježana Mišić, Nataša Ostojić, Dragana Marić, Dana Poletan i drugi. Niko od nas nije sam. Niko ne sme očekivati od sebe da sam može sve. Ideja ženske solidarnosti je, posebno danas, vrlo važna.",
       "source": "Narodno pozorište RS",
       "score": 45
     },
@@ -4444,7 +4506,7 @@
       "age": "12+",
       "image": "https://www.np.rs.ba/wp-content/uploads/2025/05/majstori-foto-18.jpg",
       "url": "https://www.np.rs.ba/predstava/ma%d1%98stori-ma%d1%98stori-11/",
-      "description": "Autor: Goran Marković Režija: Marko Misirača Dramaturg: Aleksandar Vasiljević Scenograf: Dragana Purković Macan Kostimograf: Jelena Vidović Kompozitor i video dizajner: Petar Bilbija Dizajnerka svjetla: Anđela Kusić Scenski pokret i koreografija: Anđelko Beroš Lektor: Nataša…",
+      "description": "Autor: Goran Marković. Režija: Marko Misirača. Igraju: Vedrana Mačković i Zoran Stanišić. Markovićevi (anti)junaci se naslanjaju na bogatu komediografsko-satiričnu tradiciju i baštine karaktere i situacije naših najpopularnijih i najčuvenijih dramatičara.",
       "source": "Narodno pozorište RS",
       "score": 45
     },
@@ -4505,7 +4567,7 @@
       "age": "14+",
       "image": "https://drive.google.com/thumbnail?id=1hLE0o0mDCn6kR7CbwGxEHi7PpNIU6qx5&sz=w2000",
       "url": "https://www.np.rs.ba/predstava/martin-udio-9/",
-      "description": "Autorka romana i dramatizacije: Sanja Savić Milosavljević Reditelj: Nikola Bundalo Dramaturg: Goran Starčević Scenografkinja: Dragana Purković Macan Kostimografkinja: Ivana Ristić Kompozitor: Petar Topalović Scenski govor: Biljana Đurović Scenski pokret: Marija Milenković Dizajn…",
+      "description": "Autorka: Sanja Savić Milosavljević. Režija: Nikola Bundalo. Igraju: Nataša Perić, Smiljana Marinković, Aleksandar Stojković, Jovo Maksić i drugi. Narodno pozorište Republike Srpske dugo je tragalo za komadom koji na ovako autentičan način tretira sudbine ljudi s ove strane Drine. Pred nama je epsko djelo i kompleksna struktura u kojoj kroz tri paralelna toka pratimo likove koje prepoznajemo u sopstvenim porodicama.",
       "source": "Narodno pozorište RS",
       "score": 43
     },
@@ -4580,7 +4642,7 @@
       "hall": "Velika scena",
       "image": "https://www.np.rs.ba/wp-content/uploads/2023/12/opera-karmen-11.jpg",
       "url": "https://www.np.rs.ba/predstava/karmen-%d1%98edna-tragedi%d1%98a-opera-u-%d1%98ednom-cinu/",
-      "description": "Autor: Žorž Bize Dirigent: Stefan Zekić Reditelj: Milan Nešković Scenografkinja: Andreja Rondović Kostimografkinja: Jelena Vidović Scenski pokret: Emir Fejzić Koncertmajstor: Dušica Blaženović Zamjenik koncertmajstora: Teodor Ikanović Korepetitor: Vlado Danić Stručni saradnik za…",
+      "description": "Autor: Žorž Bize. Režija: Milan Nešković. Igraju: Sofija Petrović, Marko Živković, Milica Damjanac, Vuk Zekić i drugi. Karmen, prva operska romska heroina, ne priča samo priču o velikoj ljubavi i tragediji, već, pre svega, govori o slobodi, o slobodi bivstvovanja, delovanja i naposletku, o slobodi prava na izbor i slobodnu ljubav.",
       "source": "Narodno pozorište RS",
       "score": 45
     },
