@@ -1094,8 +1094,16 @@ def _form_fields(form_url: str) -> tuple:
     if form_url not in _form_pages:
         page = _download(form_url, "text/html").decode("utf-8", "replace")
         data = json.loads(re.search(r"FB_PUBLIC_LOAD_DATA_\s*=\s*(\[.*?\]);\s*</script>", page, re.S).group(1))
-        fields = {fold(item[1]).strip(): (item[4][0][0], item[3], [c[0] for c in item[4][0][1] or []])
-                  for item in data[1][1] if len(item) > 4 and item[4]}
+        fields = {}
+        for item in data[1][1]:
+            try:  # an optional text question is just [id]; a list to pick from is [id, [[choice], …], …]
+                question = item[4][0]
+                choices = question[1] if len(question) > 1 and isinstance(question[1], list) else []
+                fields[fold(item[1]).strip()] = (question[0], item[3], [c[0] for c in choices if c])
+            except (IndexError, TypeError):
+                continue  # a heading, picture or section break, not a question
+        if "naslov" not in fields:
+            raise ValueError("the form's questions were not found on its page")
         token = re.search(r'value="([^"]+)"', next(iter(re.findall(r'<input[^>]*name="fbzx"[^>]*>', page)), ""))
         action = re.search(r'action="(https://docs\.google\.com/forms/[^"]+/formResponse)"', page)
         _form_pages[form_url] = (fields, token.group(1) if token else None,

@@ -919,7 +919,7 @@ def mailto(subject: str, body: str = "") -> str:
 def footer(sources: list) -> str:
     return f"""<footer><div class="wrap"><span class="logo">kuda<span>.</span></span>
 <p>Nezavisni vodič kroz kulturu Banjaluke. Podaci se preuzimaju sa zvaničnih stranica ustanova, a svaki događaj vodi na izvor.</p>
-<p class="links"><a href="/dodaj/">Dodaj događaj</a> · Kontakt: <a href="mailto:{CONTACT}">{CONTACT}</a></p>
+<p class="links"><a href="/danas/">Danas</a> · <a href="/vikend/">Vikend</a> · <a href="/besplatno/">Besplatno</a> · <a href="/dodaj/">Dodaj događaj</a> · Kontakt: <a href="mailto:{CONTACT}">{CONTACT}</a></p>
 <p>Izvori: {esc(" · ".join(sources))}</p></div></footer>"""
 
 
@@ -1063,6 +1063,137 @@ def add_page(form: str | None, sources: list) -> str:
 </html>
 """
 
+# ------------------------------------------------------------------ lists: kudaugrad.com/danas, /vikend, /besplatno
+# Plain pages with the events of those days, so Google finds kuda. for "šta ima danas u Banjaluci" and the like,
+# and so a story or a bio can link straight to today's, the weekend's or the free events.
+
+LISTS = (("danas", "Danas"), ("vikend", "Vikend"), ("besplatno", "Besplatno"))
+
+LIST_CSS = """
+.lists{padding-top:24px;padding-bottom:56px}
+.lists h1{margin-top:6px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.tab{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line-strong);border-radius:999px;font-size:14px;font-weight:700;text-decoration:none}
+.tab[aria-current]{background:var(--ink);border-color:var(--ink);color:#fff}
+.intro{margin:16px 0 0;max-width:680px;font-size:17px;line-height:1.55;color:var(--muted)}
+.updated{margin:6px 0 0;font-size:13px;color:var(--muted)}
+.day{margin:36px 0 12px;font:800 clamp(22px,3vw,28px)/1.1 var(--display);letter-spacing:-.02em}
+.items{display:grid;gap:12px;margin:0;padding:0;list-style:none}
+.item a{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;align-items:start;height:100%;padding:10px;border:1px solid var(--line);border-radius:16px;text-decoration:none}
+.item a:hover{border-color:var(--line-strong);background:var(--soft)}
+.thumb{position:relative;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--soft-2)}
+.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.thumb .tile{padding:8px;font-size:12px;line-height:1}.thumb .tile:has(~ img){opacity:0}
+.meta{margin:2px 0 0;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.item h3{margin:3px 0 0;font:800 19px/1.15 var(--display);letter-spacing:-.01em}
+.where{margin:3px 0 0;font-size:14px;color:var(--muted)}
+.free{display:inline-block;padding:0 8px;border-radius:999px;background:#F5D90A;color:var(--ink);font-weight:700}
+.sum{margin:6px 0 0;font-size:14px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.films{display:flex;flex-wrap:wrap;gap:8px}
+.empty{margin:28px 0 0;padding:16px;border-radius:14px;background:var(--soft);font-size:16px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin:40px 0 0}
+@media(min-width:720px){.lists{padding-top:36px}.items{grid-template-columns:1fr 1fr}.item a{grid-template-columns:128px minmax(0,1fr)}}
+"""
+
+
+def _day_name(d: dt.date) -> str:
+    return f"{DAYS[d.weekday()]}, {d.day}. {MONTHS[d.month - 1]}"
+
+
+def _list_item(e: dict, day: dt.date) -> str:
+    bg, fg = TILE.get(e.get("category"), TILE["Ostalo"])
+    pic = f'<img src="/{esc(e["thumb"])}" alt="" loading="lazy" width="720" height="540">' if e.get("thumb") else ""
+    when = " · ".join(s["time"] for s in (e.get("showtimes") or [])[:5] if s.get("time")) or _label(e, day)
+    price = e.get("price") or ""
+    price = ('<span class="free">Besplatno</span>' if _free(e) else "" if fold(price).startswith("cijena na sajtu")
+             else esc(clip(price, 40)))
+    summary = f'<p class="sum">{esc(clip(e["description"], 160))}</p>' if e.get("description") else ""
+    return (f'<li class="item"><a href="/{esc(e["page"])}"><div class="thumb"><div class="tile" style="background:{bg};'
+            f'color:{fg}" aria-hidden="true">{esc(e["title"])}</div>{pic}</div><div>'
+            f'<p class="meta">{esc(when)} · {esc(e.get("category") or "Ostalo")}</p><h3>{esc(e["title"])}</h3>'
+            f'<p class="where">{esc(_where(e))}{" · " + price if price else ""}</p>{summary}</div></a></li>')
+
+
+def list_page(kind: str, events: list, today: dt.date, updated: str, sources: list) -> str:
+    if kind == "danas":
+        days = [today]
+    elif kind == "vikend":  # Friday to Sunday; from Friday on, what is left of it
+        first = today + dt.timedelta(days=4 - today.weekday()) if today.weekday() < 4 else today
+        days = [first + dt.timedelta(days=i) for i in range(7 - first.weekday())]
+    else:
+        days = [today + dt.timedelta(days=i) for i in range(7)]
+    first, last = days[0], days[-1]
+    by_day, running, films = {d: [] for d in days}, [], {}
+    for e in events:
+        if kind == "besplatno" and not _free(e):
+            continue
+        start, end = _times(e)
+        if _runs(e):  # exhibitions and the like: one list of what can be seen on these days
+            if start.date() <= last and end.date() >= first:
+                running.append(e)
+        elif first <= start.date() <= last:
+            if e.get("category") == "Kino":  # Cinestar's films: a short list of titles at the end
+                films.setdefault(e["title"], []).append(e)
+            else:
+                by_day[start.date()].append(e)
+    count = sum(len(v) for v in by_day.values()) + len(running)
+    picks = [e["title"] for d in days for e in sorted(by_day[d], key=lambda e: -(e.get("score") or 0))][:3]
+    rng = _day_name(first) if len(days) == 1 else date_range(first, last)
+    word = _plural(count, "događaj", "događaja", "događaja")
+    if kind == "danas":
+        title, h1 = f"Šta ima danas u Banjaluci · {_day_name(today)} | kuda.", "Danas u Banjaluci"
+        intro = "Pozorište, muzika, film, izložbe i program za djecu danas u Banjaluci. Klikni na događaj za detalje, karte i kalendar."
+        description = f"{count} {word} danas u Banjaluci"
+    elif kind == "vikend":
+        title, h1 = f"Gdje za vikend u Banjaluci · {rng} | kuda.", "Vikend u Banjaluci"
+        intro = "Šta raditi za vikend u Banjaluci: predstave, koncerti, filmovi, izložbe i program za djecu. Klikni na događaj za detalje i karte."
+        description = f"Program za vikend u Banjaluci, {rng}"
+    else:
+        title, h1 = "Besplatno u Banjaluci: koncerti, izložbe, projekcije | kuda.", "Besplatno u Banjaluci"
+        intro = "Kultura bez ulaznice u narednih sedam dana: koncerti, izložbe, projekcije, promocije i radionice sa slobodnim ulazom."
+        description = f"{count} {_plural(count, 'besplatan događaj', 'besplatna događaja', 'besplatnih događaja')} u Banjaluci u narednih 7 dana"
+    tail = " Vrijeme, mjesto i karte na jednom mjestu."
+    lead = clip(description + (": " + ", ".join(picks) if picks else ""), 158 - len(tail))
+    description = lead + ("" if lead.endswith("…") else ".") + tail
+    sections = []
+    for d in days:
+        items = sorted(by_day[d], key=lambda e: (not e.get("all_day"), e["start"]))
+        if items:
+            heading = f'<h2 class="day">{esc(_day_name(d).capitalize())}</h2>' if len(days) > 1 else ""
+            sections.append(heading + '<ul class="items">' + "".join(_list_item(e, d) for e in items) + "</ul>")
+    if running:
+        label = "Izložbe sa slobodnim ulazom" if kind == "besplatno" else "Izložbe i program koji traje"
+        sections.append(f'<h2 class="day">{label}</h2><ul class="items">'
+                        + "".join(_list_item(e, first) for e in sorted(running, key=lambda e: _times(e)[1])) + "</ul>")
+    if films:
+        chips = "".join(
+            f'<a class="chip" href="/{esc(group[0]["page"])}">{esc(t)}'
+            + (" · " + esc(" · ".join(s["time"] for s in (group[0].get("showtimes") or [])[:4] if s.get("time")))
+               if kind == "danas" and group[0].get("showtimes") else "") + "</a>"
+            for t, group in sorted(films.items()))
+        sections.append(f'<h2 class="day">U kinu</h2><div class="films">{chips}</div>')
+    if not sections:
+        sections.append('<p class="empty">Za ove dane još nemamo događaja. <a href="/">Pogledaj sve događaje</a> '
+                        'ili nam <a href="/dodaj/">pošalji događaj</a>.</p>')
+    tabs = "".join(f'<a class="tab" href="/{k}/"' + (' aria-current="page"' if k == kind else "") + f">{label}</a>"
+                   for k, label in LISTS)
+    return head(title, description, f"{SITE_URL}/{kind}/", f"{SITE_URL}/og.png", "/") + f"""
+<body>
+<header class="top"><div class="wrap bar"><a class="logo" href="/" aria-label="kuda. — svi događaji">kuda<span>.</span></a>
+<span class="city">Banjaluka</span><a class="back" href="/">{icon("back", 18)}Svi događaji</a></div></header>
+<main class="wrap lists">
+<p class="eyebrow">{esc(rng)}</p><h1>{esc(h1)}</h1>
+<nav class="tabs" aria-label="Liste događaja">{tabs}</nav>
+<p class="intro">{esc(intro)}</p>{f'<p class="updated">Ažurirano: {esc(updated)}</p>' if updated else ""}
+{"".join(sections)}
+<p class="cta"><a class="btn primary" href="/">Svi događaji i filteri</a><a class="btn" href="/dodaj/">Dodaj događaj</a></p>
+</main>
+{footer(sources)}
+<script>document.addEventListener("error", (ev) => {{ if (ev.target.tagName === "IMG") ev.target.remove(); }}, true);</script>
+</body>
+</html>
+"""
+
 # ------------------------------------------------------------------ build
 
 
@@ -1073,7 +1204,7 @@ def main() -> int:
         shutil.rmtree(OUT)
     (OUT / "data").mkdir(parents=True)
     (OUT / "assets").mkdir()
-    (OUT / "assets" / "event.css").write_text(CSS.strip() + "\n", encoding="utf-8")
+    (OUT / "assets" / "event.css").write_text(CSS.strip() + "\n" + LIST_CSS.strip() + "\n", encoding="utf-8")
     apply_image_rules(events)
 
     made = 0
@@ -1103,9 +1234,19 @@ def main() -> int:
     (OUT / "404.html").write_text(not_found_page(sources), encoding="utf-8")
     (OUT / "dodaj").mkdir()
     (OUT / "dodaj" / "index.html").write_text(add_page(data.get("form"), sources), encoding="utf-8")
+    local_today = _local_today()
+    try:
+        made_at = dt.datetime.fromisoformat(data["generated_at"])
+        updated = f"{DAYS[made_at.weekday()]}, {made_at:%H:%M}"
+    except (KeyError, ValueError):
+        updated = ""
+    for kind, _ in LISTS:
+        (OUT / kind).mkdir()
+        (OUT / kind / "index.html").write_text(list_page(kind, events, local_today, updated, sources), encoding="utf-8")
 
     today = dt.date.today().isoformat()
-    urls = [f"{SITE_URL}/", f"{SITE_URL}/dodaj/"] + [f"{SITE_URL}/{e['page']}" for e in events]
+    urls = ([f"{SITE_URL}/"] + [f"{SITE_URL}/{kind}/" for kind, _ in LISTS] + [f"{SITE_URL}/dodaj/"]
+            + [f"{SITE_URL}/{e['page']}" for e in events])
     (OUT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"  <url><loc>{esc(u)}</loc><lastmod>{today}</lastmod></url>\n" for u in urls) + "</urlset>\n",
