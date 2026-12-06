@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T04:02:41+01:00",
+  "generated_at": "2026-12-06T11:27:35+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -107,61 +107,6 @@
       "score": 7
     },
     {
-      "id": "cs-6558-20261206",
-      "kind": "kino",
-      "title": "Hexe: Kraljevstvo čarolije",
-      "category": "Kino",
-      "start": "2026-12-06T11:00:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Animirani",
-      "duration": "1h 50min",
-      "showtimes": [
-        {
-          "time": "11:00",
-          "hall": "Sala 1",
-          "format": "SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/hexe-kraljevstvo-carolije/34D01000023IXUNOEM"
-        },
-        {
-          "time": "11:45",
-          "hall": "Sala 6",
-          "format": "4DX - 3D - SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/hexe-kraljevstvo-carolije/94D01000023IXUNOEM"
-        },
-        {
-          "time": "13:10",
-          "hall": "Sala 1",
-          "format": "3D - SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/hexe-kraljevstvo-carolije/74D01000023IXUNOEM"
-        },
-        {
-          "time": "15:20",
-          "hall": "Sala 1",
-          "format": "SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/hexe-kraljevstvo-carolije/54D01000023IXUNOEM"
-        },
-        {
-          "time": "16:00",
-          "hall": "Sala 6",
-          "format": "4DX - 3D - SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/hexe-kraljevstvo-carolije/D4D01000023IXUNOEM"
-        },
-        {
-          "time": "17:30",
-          "hall": "Sala 1",
-          "format": "SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/hexe-kraljevstvo-carolije/3CD01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/8mBVhEwQOhnT2ee6pQIuDUlMk3.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/hexe-kraljevstvo-carolije/6558",
-      "description": "Walt Disney Animation Studios predstavlja potpuno novu čarobnu pustolovinu o odrastanju, obitelji i otkrivanju vlastite moći. Živahna i nekonvencionalna tinejdžerica Billie iznenada otkriva da posjeduje tajanstvene čarobne moći. Nakon što ih nenamjerno oslobodi, njezin se život…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
       "id": "cs-6599-20261206",
       "kind": "kino",
       "title": "Životinjska farma",
@@ -221,6 +166,55 @@
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/macak-u-sesiru/6512",
       "description": "Animirana suvremena interpretacija klasika dr. Seussa donosi posve novu epsku pustolovinu u kojoj vladaju nestašluk, čarolija i razigranost. Kada u dom dvoje djece neočekivano uđe ekscentrični i šarmantno nepredvidivi Mačak u šeširu, njihov se miran dan pretvara u živahnu…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6558-20261206",
+      "kind": "kino",
+      "title": "Hexe: Kraljevstvo čarolije",
+      "category": "Kino",
+      "start": "2026-12-06T11:45:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Animirani",
+      "duration": "1h 50min",
+      "showtimes": [
+        {
+          "time": "11:45",
+          "hall": "Sala 6",
+          "format": "4DX - 3D - SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/hexe-kraljevstvo-carolije/94D01000023IXUNOEM"
+        },
+        {
+          "time": "13:10",
+          "hall": "Sala 1",
+          "format": "3D - SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/hexe-kraljevstvo-carolije/74D01000023IXUNOEM"
+        },
+        {
+          "time": "15:20",
+          "hall": "Sala 1",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/hexe-kraljevstvo-carolije/54D01000023IXUNOEM"
+        },
+        {
+          "time": "16:00",
+          "hall": "Sala 6",
+          "format": "4DX - 3D - SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/hexe-kraljevstvo-carolije/D4D01000023IXUNOEM"
+        },
+        {
+          "time": "17:30",
+          "hall": "Sala 1",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/hexe-kraljevstvo-carolije/3CD01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/8mBVhEwQOhnT2ee6pQIuDUlMk3.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/hexe-kraljevstvo-carolije/6558",
+      "description": "Walt Disney Animation Studios predstavlja potpuno novu čarobnu pustolovinu o odrastanju, obitelji i otkrivanju vlastite moći. Živahna i nekonvencionalna tinejdžerica Billie iznenada otkriva da posjeduje tajanstvene čarobne moći. Nakon što ih nenamjerno oslobodi, njezin se život…",
       "source": "Cinestar Delta Planet"
     },
     {
