@@ -1,20 +1,20 @@
 window.KUDA_DATA = {
-  "generated_at": "2026-12-05T22:06:46+01:00",
+  "generated_at": "2026-12-06T04:02:41+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
   "log": [
-    "Narodno pozorište RS: REST API, 17 events",
+    "Narodno pozorište RS: REST API, 16 events",
     "Banski dvor: REST API, 3 events",
     "Gradsko pozorište Jazavac: repertoire page, 4 shows (4 with a start time)",
-    "Dječije pozorište RS: repertoire, 8 shows playing, 8 performances coming up",
+    "Dječije pozorište RS: repertoire, 7 shows playing, 7 performances coming up",
     "SC Borik: table on /?page_id=6913, 65 rows with a date",
-    "Gigstix: listing, 4 events in Banja Luka",
-    "Cinestar Delta Planet: programme, 29 films, 88 film-days",
-    "Sheet: 49 events added by hand (0 from the form), 17 picture swaps, 3 rows in Sakrij",
-    "SC Borik: 5 culture events wait for approval in Prijave (5 sent there now)",
+    "Gigstix: listing, 3 events in Banja Luka",
+    "Cinestar Delta Planet: programme, 29 films, 84 film-days",
+    "Sheet: 45 events added by hand (0 from the form), 17 picture swaps, 3 rows in Sakrij",
+    "SC Borik: 5 culture events wait for approval in Prijave (0 sent there now)",
     "Banski dvor: pictures from event pages for 1 of 1 events",
-    "TMDB: sharper pictures for 28 of 30 films (0 looked up now)",
+    "TMDB: sharper pictures for 27 of 29 films (0 looked up now)",
     "Sheet Sakrij: 0 events hidden · rows with nothing on the site now: 2, 3, 4"
   ],
   "problems": [],
@@ -26,7 +26,7 @@ window.KUDA_DATA = {
     "sve mi diraj ocevinu ne 30 godina kasnije|2026-12-11",
     "zene ne idu u raj|2026-12-12"
   ],
-  "count": 164,
+  "count": 154,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -90,203 +90,6 @@ window.KUDA_DATA = {
       "description": "Izložba povodom 20 godina od smrti vajara Slobodana Dragaša: izbor njegovih crteža i skulptura, od prve godine srednje škole u Splitu do prvih studija anatomije na Akademiji u Sarajevu, i elektronska izložba fotografija o nastanku skulptura. Izložbu potpisuje Vanja Šmulja.",
       "source": "kuda.",
       "score": 11
-    },
-    {
-      "id": "dp-51823379-202612051800",
-      "title": "Mjesečev gost",
-      "title_original": "Мјесечев гост",
-      "category": "Za djecu",
-      "start": "2026-12-05T18:00:00+01:00",
-      "all_day": false,
-      "venue": "Dječije pozorište Republike Srpske",
-      "age": "4+",
-      "duration": "45 min",
-      "image": "https://drive.google.com/thumbnail?id=16RJg95ok3W4nQ6bh9mIb3XaAmZBrbSL8&sz=w2000",
-      "url": "https://djecijepozoristers.ba/predstava/%d0%bc%d1%98%d0%b5%d1%81%d0%b5%d1%87%d0%b5%d0%b2-%d0%b3%d0%be%d1%81%d1%82/",
-      "source": "Dječije pozorište RS",
-      "score": 6
-    },
-    {
-      "id": "rucno-20261205-ciklus-spanskog-filma-prednost-putovanja",
-      "title": "Ciklus španskog filma: Prednost putovanja vozom (Ventajas de viajar en tren)",
-      "category": "Film",
-      "start": "2026-12-05T19:00:00+01:00",
-      "all_day": false,
-      "venue": "Cineplexx Banja Luka",
-      "price": "Besplatno",
-      "image": "https://image.tmdb.org/t/p/w780/hWGnq0UgUWpbFLQFAijYpVeIAVP.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/enP0oniuGoWgVe2639Q3TjuYTnd.jpg",
-      "image_credit": "TMDB",
-      "url": "https://www.cineplexxpalas.ba/uskoro/1738-prednost-putovanja-vozom",
-      "description": "Crna komedija po romanu Antonija Orehuda: na putovanju vozom neznanac ženi priča sve neobičnije priče. Režija: Aritz Moreno (2019); igraju Luis Tosar i Pilar Castro. Ciklus španske kinematografije, ulaz slobodan.",
-      "source": "kuda.",
-      "score": 6
-    },
-    {
-      "id": "rucno-20261205-kakva-ti-je-zena-takav-ti-je-zivot",
-      "title": "Kakva ti je žena, takav ti je život",
-      "title_original": "ПРЕДСТАВА: КАКВА ТИ ЈЕ ЖЕНА ТАКАВ ТИ ЈЕ ЖИВОТ",
-      "category": "Pozorište",
-      "start": "2026-12-05T19:00:00+01:00",
-      "all_day": false,
-      "venue": "Pozorišna sala Obilićevo",
-      "price": "Cijena na sajtu izvora",
-      "organizer": "Mondoko",
-      "image": "https://cdn.entr.io/images/events/331/33134_poster_900x1200.png?v=1781516253",
-      "url": "https://www.entrio.ba/event/dragan-marinkovic-maca-kakva-ti-je-zena-takav-ti-je-zivot-33134",
-      "ticket_url": "https://www.entrio.ba/event/dragan-marinkovic-maca-kakva-ti-je-zena-takav-ti-je-zivot-33134",
-      "description": "Dragan Marinković Maca, jedan od najpopularnijih glumaca u regionu, u hit komediji o vječnim pitanjima odnosa muškaraca i žena. Predstavu je u regionu već gledalo više od 100.000 ljudi.",
-      "source": "kuda.",
-      "also_listed_at": [
-        "SC Borik"
-      ],
-      "score": 6
-    },
-    {
-      "id": "rucno-20261205-ubuntu-guitarfest-humans-duo-rusija",
-      "title": "Ubuntu Guitarfest: Humans Duo (Rusija)",
-      "category": "Muzika",
-      "start": "2026-12-05T20:00:00+01:00",
-      "all_day": false,
-      "venue": "Banski dvor Kulturni centar",
-      "hall": "Koncertna dvorana",
-      "price": "Besplatno",
-      "image": "https://drive.google.com/thumbnail?id=1Pn2P3U0ANYiTspNa9fxML8BJcizyXTCt&sz=w2000",
-      "url": "https://ubuntuguitarfest.ba/",
-      "description": "Treće veče Ubuntu Guitarfesta donosi ruski gitarski duo Humans Duo, koji čine Elizaveta Medvedeva i Nikolay Larin. Festival klasične gitare traje do 6. decembra u Banskom dvoru.",
-      "source": "kuda.",
-      "score": 8
-    },
-    {
-      "id": "np-25790",
-      "title": "Ožalošćena porodica",
-      "title_original": "Ожалошћена породица",
-      "category": "Pozorište",
-      "start": "2026-12-05T20:00:00+01:00",
-      "end": "2026-12-05T21:20:00+01:00",
-      "all_day": false,
-      "venue": "Narodno pozorište Republike Srpske",
-      "hall": "Velika scena",
-      "age": "12+",
-      "image": "https://www.np.rs.ba/wp-content/uploads/2013/12/ozaloscena-porodica-predstava-nprs-16.jpg",
-      "url": "https://www.np.rs.ba/predstava/ozaloscena-porodica-4/",
-      "description": "Autori: Branislav Nušić i Nikola Pejaković. Režija: Nikola Pejaković. Igraju: Željko Stjepanović, Nikolina Friganović, Aleksandar Stojković, Slađana Zrnić i drugi. Radeći Narodnog poslanika, prije nekoliko godina, naše Pozorište se poigralo sa nušićevskim arhetipovima, sa njegovom potrebom da označi i potencira neke prepoznatljive, a opet i neobične, groteskne, situacije.",
-      "source": "Narodno pozorište RS",
-      "score": 45
-    },
-    {
-      "id": "rucno-20261205-zoster",
-      "title": "Zoster",
-      "category": "Muzika",
-      "start": "2026-12-05T21:00:00+01:00",
-      "all_day": false,
-      "venue": "KSB – Klub studenata Banjaluka",
-      "image": "https://drive.google.com/thumbnail?id=1GkjUhR0mPU0a-3uK4s_Fx5aPLr_4z3wK&sz=w2000",
-      "url": "https://gigstix.ba/event/zoster-banja-luka-05-decembar-2026/",
-      "description": "Bend ZOSTER održaće koncert u Klubu studenata Banjaluka 05. decembra 2026. godine, sa početkom u 21:00. Zoster, prepoznatljiv po svom jedinstvenom spoju reggae zvuka, rocka i društveno angažovanih tekstova, već gotovo dvije decenije slovi za jedan od najvažnijih bendova…",
-      "source": "kuda.",
-      "also_listed_at": [
-        "Gigstix"
-      ],
-      "score": 6
-    },
-    {
-      "id": "cs-6642-20261205",
-      "kind": "kino",
-      "title": "Dina: Drugi dio Re-release",
-      "category": "Kino",
-      "start": "2026-12-05T22:15:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "SF",
-      "duration": "2h 57min",
-      "showtimes": [
-        {
-          "time": "22:15",
-          "hall": "Sala 2",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dina-drugi-dio-re-release/DAA01000023IXUNOEM"
-        }
-      ],
-      "image": "https://cinestarcinemas.ba/remote/185.155.226.145/movies/Dune%20Part%202/dina2_300x400_HR.jpg?preset=film",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dina-drugi-dio-re-release/6642",
-      "description": "Prije nego što saga dosegne svoj vrhunac, vratite se na Arrakis — ondje gdje spektakl pripada: na velikom platnu. Adaptacija znanstveno-fantastičnog klasika Franka Herberta i nastavak velikog kino spektakla \"Dina\" vraća se u kina uoči završnog poglavlja trilogije Denisa…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cs-6622-20261205",
-      "kind": "kino",
-      "title": "Muž od pruća",
-      "category": "Kino",
-      "start": "2026-12-05T22:25:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Komedija",
-      "duration": "1h 45min",
-      "showtimes": [
-        {
-          "time": "22:25",
-          "hall": "Sala 3",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/muz-od-pruca/2FD01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/wtTiQYmdRsFLLOUeZMxX3e6fcB.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/r4DTGm1f1r23cyjRJ5kFMh7qYlj.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/muz-od-pruca/6622",
-      "description": "U središtu ove apsurdno-komične bajke je posve neobična ljubavna priča o izopćenoj ribarici (Colman) koja naručuje izradu supruga od lokalnog pletača košara (Dinklage). Kada Muž od pruća (Skarsgard) nadmaši sva njezina očekivanja, njegov osebujni duh i iznimne sposobnosti…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cs-6559-20261205",
-      "kind": "kino",
-      "title": "Dozvola za nove Fockere",
-      "category": "Kino",
-      "start": "2026-12-05T22:30:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Komedija",
-      "duration": "1h 46min",
-      "showtimes": [
-        {
-          "time": "22:30",
-          "hall": "Sala 4",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dozvola-za-nove-fockere/70E01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dozvola-za-nove-fockere/6559",
-      "description": "Ovog novembra, ikona komedije i dobitnik nagrade Emmy Ben Stiller i dvostruki dobitnik Oscara Robert De Niro, ponovo udružuju snage u filmu DOZVOLA ZA NOVE FOCKERE, novom poglavlju hit-serijala \"Upoznajte roditelje\". Ovom legendarnom dvojcu, koji publiku širom svijeta zasmijava…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cs-6516-20261205",
-      "kind": "kino",
-      "title": "Igre gladi: Svitanje nad žetvom",
-      "category": "Kino",
-      "start": "2026-12-05T22:35:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Akcijski",
-      "duration": "2h 38min",
-      "showtimes": [
-        {
-          "time": "22:35",
-          "hall": "Sala 1",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/CCD01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/aKmmshfnCfDlFHHx2pA4SMQyC7C.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/6516",
-      "description": "Franšiza Igre gladi do danas je zaradila više od 3,3 milijarde dolara na svjetskim kinoblagajnama, a „Svitanje nad žetvom” predstavlja novo poglavlje jedne od najuspješnijih filmskih saga modernog doba. Redatelj franšize Francis Lawrence donosi adaptaciju bestselera Suzanne…",
-      "source": "Cinestar Delta Planet"
     },
     {
       "id": "dp-58bd7bda-202612061100",
