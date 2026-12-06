@@ -23,6 +23,7 @@ import hashlib
 import html
 import io
 import json
+import math
 import os
 import re
 import shutil
@@ -388,14 +389,71 @@ h1{position:absolute;left:80px;right:80px;top:1176px;font-size:84px;line-height:
     return _page(body, 1080, 1920, css)
 
 
-def slide_cover(first: dt.date, last: dt.date, picked: int, total: int) -> str:
-    days = f"{first.day}–{last.day}. {MONTHS[last.month - 1]}" if first.month == last.month else \
-        f"{first.day}. {MONTHS[first.month - 1]} – {last.day}. {MONTHS[last.month - 1]}"
+# Carousel titles: a different one every week, all of them before any comes back; neighbouring weeks get
+# titles from different groups. Add, remove or change titles freely: the order below is the groups' order.
+FREE_TITLES = [
+    # elegant
+    "Kultura na račun kuće", "Dobra kultura ne košta ništa", "Sedmični kulturni line-up: Ulaz slobodan",
+    "Kulturni cheat code: Gdje besplatno ove sedmice?", "Najbolje iz kulture, a novčanik ostaje u džepu",
+    # playful, a little FOMO
+    "Izgovor „nemam para“ ove sedmice ne prolazi", "Kuda ove sedmice? Tamo gdje se karta ne plaća",
+    "Kulturna doza sedmice – bez ulaznice i bez izgovora", "Sedmica kad kultura časti", "Ovosedmični kulturni ulov za 0 KM",
+    # short and modern
+    "Free kultura ove sedmice", "Kultura bez karte: Ovosedmični izbor", "Ova sedmica u gradu: Kultura na mute za troškove",
+    "Šta gledamo i slušamo besplatno ove sedmice?",
+]
+WEEKEND_TITLES = [
+    # elegant
+    "Vikend u Banjaluci: najbolje iz kulture", "Kulturni vikend po našem izboru", "Vikend line-up: scena, muzika, film",
+    "Tri dana dobre kulture", "Najbolje od petka do nedjelje",
+    # playful, a little FOMO
+    "Kuda za vikend? Evo kuda.", "Izgovor „nemam plan“ ovaj vikend ne prolazi", "Kauč neka sačeka, vikend je u gradu",
+    "O ovome će se pričati u ponedjeljak", "Plan za vikend? Sređen.",
+    # short and modern
+    "Vikend vibe: kultura", "Vikend u gradu: naš izbor", "Petak, subota, nedjelja: kultura",
+    "Šta gledamo i slušamo ovaj vikend?",
+]
+
+
+def _weekly(titles: list, sunday: dt.date, offset: int = 0) -> str:
+    """The title for the week that ends on `sunday`: the same all week, a different one the next."""
+    step = next(k for k in range(5, 5 + len(titles)) if math.gcd(k, len(titles)) == 1)  # visits every title
+    year, week, _ = sunday.isocalendar()
+    return titles[((year * 53 + week) * step + offset) % len(titles)]
+
+
+def _fit(title: str, width: int, height: int, sizes=(150, 136, 124, 112, 100, 90, 80, 72), em: float = 0.54,
+         lh: float = 0.94) -> int:
+    """The biggest font size at which the title fits the box, from a rough count of letters per line."""
+    words = title.split()
+    for size in sizes:
+        per = width / (em * size)
+        lines, used = 1, 0
+        for w in words:
+            if used and used + 1 + len(w) > per:
+                lines, used = lines + 1, len(w)
+            else:
+                used += (1 if used else 0) + len(w)
+        if lines * size * lh <= height and max(map(len, words)) <= per:
+            return size
+    return sizes[-1]
+
+
+def _headline(title: str) -> str:
+    """The title with its last mark in orange, or an orange full stop, like the logo."""
+    title = title.strip()
+    if title[-1] in ".?!":
+        return f"{esc(title[:-1])}<span>{esc(title[-1])}</span>"
+    return f"{esc(title)}<span>.</span>"
+
+
+def slide_cover(first: dt.date, last: dt.date, picked: int, total: int, title: str = "Vikend u Banjaluci") -> str:
+    days = f"{last.day}. {MONTHS[last.month - 1]}" if first == last else date_range(first, last)  # Sunday: "6. decembar"
     css = """body{background:#0F0F0F;color:#fff}.logo{position:absolute;left:80px;top:80px;font-size:56px}
-.eyebrow{position:absolute;left:80px;top:300px;font-size:30px;color:#B5B5AD}h1{position:absolute;left:80px;right:80px;top:360px;font-size:150px;line-height:.92}
+.eyebrow{position:absolute;left:80px;top:300px;font-size:30px;color:#B5B5AD}h1{position:absolute;left:80px;right:80px;top:360px;font-size:150px;line-height:.92}h1 span{color:#FF4D00}
 .days{position:absolute;left:80px;top:690px;font-size:64px;color:#FF4D00}.count{position:absolute;left:80px;top:790px;font-size:34px;color:#E4E4DD}
 .url{position:absolute;left:80px;bottom:72px;font-size:30px;font-weight:600;color:#B5B5AD}"""
-    body = f"""<div class="logo">kuda<span>.</span></div><p class="eyebrow">Kulturna mapa grada</p><h1 class="d">Vikend u<br>Banjaluci</h1>
+    body = f"""<div class="logo">kuda<span>.</span></div><p class="eyebrow">Kulturna mapa grada</p><h1 class="d" style="font-size:{_fit(title, 920, 310)}px">{_headline(title)}</h1>
 <p class="d days">{days}</p><p class="count">{f"{total} {_plural(total, 'događaj', 'događaja', 'događaja')} za vikend" if picked == total else f"Izdvojili smo {picked} od {total} događaja"}</p>
 <div class="dots"><i class="a"></i><i class="b"></i><i class="y"></i></div><p class="url">kudaugrad.com</p>"""
     return _page(body, 1080, 1350, css)
@@ -557,7 +615,7 @@ def free_on_view(items: list, rng: str) -> str:
     return _free_page("Izložbe", pic, rng, inner)
 
 
-def free_cover(rng: str, n: int, pics: list) -> str:
+def free_cover(rng: str, n: int, pics: list, title: str = "Besplatno ove sedmice") -> str:
     rings = [(360, 180, 180, "#FF4D00"), (280, 30, 70, "#2B4BFF"), (180, 300, 30, "#F5D90A")]
     circles = "".join(f'<div class="ring" style="width:{s}px;height:{s}px;right:{r}px;bottom:{b}px;border-color:{c};background:{c}">'
                       f'{pics[i] if i < len(pics) else ""}</div>' for i, (s, r, b, c) in enumerate(rings))
@@ -571,7 +629,7 @@ h1{margin-top:80px;font-size:150px;line-height:.88;letter-spacing:-.045em}h1 spa
 .count{margin-top:72px;max-width:470px;font-size:38px;line-height:1.3;font-weight:600}.swipe{margin-top:auto;font-size:32px;font-weight:700}"""
     count = f"{n} {_plural(n, 'besplatan događaj', 'besplatna događaja', 'besplatnih događaja')} u gradu."
     body = (f'<div class="wrap"><div class="top"><div class="logo">kuda<span>.</span></div><span class="city">Banjaluka</span>'
-            f'<span class="rng">{esc(rng)}</span></div><h1 class="d">Besplatno ove sedmice<span>.</span></h1>'
+            f'<span class="rng">{esc(rng)}</span></div><h1 class="d" style="font-size:{_fit(title, 920, 480)}px">{_headline(title)}</h1>'
             f'<div class="ticket"><small>Ulaz</small><b class="d">0 KM</b><i class="l"></i><i class="rr"></i></div>'
             f'<p class="count">{esc(count)}</p><p class="swipe">Prevuci za program →</p></div><div class="rings">{circles}</div>')
     return _page(body, 1080, 1350, css)
@@ -590,9 +648,12 @@ h1{margin-top:96px;font-size:120px;line-height:.92;letter-spacing:-.04em}h1 span
     return _page(body, 1080, 1350, css)
 
 
-def _free_caption(entries: list, first: dt.date, last: dt.date, n: int, on_view: list = ()) -> str:
-    lines = [f"Ove sedmice kultura ne košta ništa. {n} {_plural(n, 'besplatan događaj', 'besplatna događaja', 'besplatnih događaja')}"
-             f" u Banjaluci, od {first.day}.{first.month}. do {last.day}.{last.month}.", ""]
+def _free_caption(entries: list, first: dt.date, last: dt.date, n: int, on_view: list = (),
+                  title: str = "Ove sedmice kultura ne košta ništa") -> str:
+    title = title if title[-1] in ".?!" else title + "."
+    lines = [f"{title} {n} {_plural(n, 'besplatan događaj', 'besplatna događaja', 'besplatnih događaja')}"
+             + (f" u Banjaluci, {first.day}.{first.month}." if first == last else
+                f" u Banjaluci, od {first.day}.{first.month}. do {last.day}.{last.month}."), ""]
     for name, group in entries:
         e0 = group[0][0]
         days, hours = [], []
@@ -665,14 +726,16 @@ def social(events: list) -> str:
     weekend_text = ""
     if picks:
         of = len(picks) + 2
-        draw(slide_cover(friday, sunday, len(picks), len(weekend)), 1080, 1350, "vikend-1")
+        weekend_title = _weekly(WEEKEND_TITLES, sunday, offset=7)  # not the free carousel's group that week
+        draw(slide_cover(friday, sunday, len(picks), len(weekend), weekend_title), 1080, 1350, "vikend-1")
         for i, e in enumerate(picks, start=2):
             draw(slide_event(e, i, of), 1080, 1350, f"vikend-{i}")
         draw(slide_end(of, of), 1080, 1350, f"vikend-{of}")
         groups = []
         for d in sorted({_times(e)[0].date() for e in weekend}):
             groups.append((DAYS[d.weekday()].capitalize(), [(_label(e, d), e) for e in weekend if _times(e)[0].date() == d]))
-        weekend_text = _caption(f"Vikend u Banjaluci · {friday.day}–{sunday.day}. {MONTHS[sunday.month - 1]}", groups,
+        span = f"{sunday.day}. {MONTHS[sunday.month - 1]}" if friday == sunday else date_range(friday, sunday)
+        weekend_text = _caption(f"{weekend_title} · {span}", groups,
                                 "Sve događaje, filmove i izložbe nađi na kudaugrad.com (link je u opisu profila).",
                                 "#banjaluka #kultura #vikend #kudaugrad")
     # free this week, today to Sunday: each film cycle or festival on one slide, everything else on its own
@@ -712,13 +775,14 @@ def social(events: list) -> str:
     entries = entries[:18 - bool(on_view)]  # Instagram takes 20 pictures: these, the cover and the last one
     free_text = ""
     if entries or on_view:
-        rng = f"{day.day}.{day.month}. – {last.day}.{last.month}."
+        rng = f"{day.day}.{day.month}." if day == last else f"{day.day}.{day.month}. – {last.day}.{last.month}."
         pics, used = [], set()
         for e in [e for _, group in entries for e, _ in group] + on_view:
             if e.get("large") not in used and (p := _photo(e)):
                 used.add(e.get("large"))
                 pics.append(p)
-        draw(free_cover(rng, len(free) + len(on_view), pics[:3]), 1080, 1350, "besplatno-1")
+        free_title = _weekly(FREE_TITLES, last)
+        draw(free_cover(rng, len(free) + len(on_view), pics[:3], free_title), 1080, 1350, "besplatno-1")
         n = 2
         for name, group in entries:
             draw(free_series(name, group, rng) if name else free_slide(group[0][0], rng), 1080, 1350, f"besplatno-{n}")
@@ -727,7 +791,7 @@ def social(events: list) -> str:
             draw(free_on_view(on_view, rng), 1080, 1350, f"besplatno-{n}")
             n += 1
         draw(free_end(), 1080, 1350, f"besplatno-{n}")
-        free_text = _free_caption(entries, day, last, len(free) + len(on_view), on_view)
+        free_text = _free_caption(entries, day, last, len(free) + len(on_view), on_view, free_title)
 
     (folder / "danas.txt").write_text(today_text, encoding="utf-8")
     if weekend_text:
@@ -1073,45 +1137,159 @@ LIST_CSS = """
 .lists{padding-top:24px;padding-bottom:56px}
 .lists h1{margin-top:6px}
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
-.tab{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line-strong);border-radius:999px;font-size:14px;font-weight:700;text-decoration:none}
+.tab{display:inline-flex;align-items:center;min-height:44px;padding:0 15px;border:1px solid var(--line-strong);border-radius:999px;background:#fff;font-size:14px;font-weight:600;text-decoration:none}
 .tab[aria-current]{background:var(--ink);border-color:var(--ink);color:#fff}
-.intro{margin:16px 0 0;max-width:680px;font-size:17px;line-height:1.55;color:var(--muted)}
+.intro{margin:16px 0 0;max-width:680px;font-size:16px;line-height:1.55;color:var(--muted)}
 .updated{margin:6px 0 0;font-size:13px;color:var(--muted)}
-.day{margin:36px 0 12px;font:800 clamp(22px,3vw,28px)/1.1 var(--display);letter-spacing:-.02em}
-.items{display:grid;gap:12px;margin:0;padding:0;list-style:none}
-.item a{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;align-items:start;height:100%;padding:10px;border:1px solid var(--line);border-radius:16px;text-decoration:none}
-.item a:hover{border-color:var(--line-strong);background:var(--soft)}
-.thumb{position:relative;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--soft-2)}
-.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.thumb .tile{padding:8px;font-size:12px;line-height:1}.thumb .tile:has(~ img){opacity:0}
-.meta{margin:2px 0 0;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
-.item h3{margin:3px 0 0;font:800 19px/1.15 var(--display);letter-spacing:-.01em}
-.where{margin:3px 0 0;font-size:14px;color:var(--muted)}
-.free{display:inline-block;padding:0 8px;border-radius:999px;background:#F5D90A;color:var(--ink);font-weight:700}
-.sum{margin:6px 0 0;font-size:14px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.films{display:flex;flex-wrap:wrap;gap:8px}
+.lists .group{margin-top:28px}
+.lists .group h2{margin:0 0 2px;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;font:800 24px/1.1 var(--display);letter-spacing:-.02em}
+.lists .group h2 span{font:600 14px/1.4 var(--text);letter-spacing:0;color:var(--muted)}
+.lists .grid{display:grid;grid-template-columns:1fr}
+.lists .card{position:relative;display:flex;align-items:center;gap:14px;min-width:0;padding:12px 0;border-top:1px solid var(--line)}
+.lists .grid>.card:first-child{border-top:0}
+.lists .thumb{position:relative;flex:none;width:84px;aspect-ratio:1;border-radius:12px;overflow:hidden;background:var(--soft-2)}
+.lists .thumb img,.lists .kthumb img,.lists .nthumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.lists .card:hover .thumb img{transform:scale(1.03)}
+.lists .card-body{display:flex;flex:1;align-items:center;gap:8px;min-width:0}
+.lists .card-text{flex:1;min-width:0}
+.lists .when{margin:0;font-size:12px;font-weight:600;color:var(--muted)}
+.lists .card h3{margin:2px 0 0;font:700 17px/1.2 var(--display);letter-spacing:-.01em}
+.lists .card h3 a,.lists .kcard h4 a,.lists .ncard h3 a{text-decoration:none}
+.lists .card h3 a::after,.lists .kcard h4 a::after,.lists .ncard h3 a::after{content:"";position:absolute;inset:0}
+.lists .card h3 a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.lists .where{margin:2px 0 0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:13px;color:var(--muted)}
+.lists .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.lists .tag{padding:2px 9px;border-radius:999px;background:var(--soft-2);font-size:12px;font-weight:600}
+.lists .tag.free{background:#E3F4E8;color:#14532D}
+.lists .save{position:relative;z-index:1;flex:none;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;border:1px solid var(--line-strong);border-radius:50%;background:#fff;color:var(--ink);cursor:pointer}
+.lists .save[aria-pressed="true"] svg{fill:currentColor}
+.lists .tile{position:absolute;inset:0;overflow:hidden;padding:0;font:inherit;letter-spacing:0}
+.lists .tile:has(~ img){opacity:0}
+.lists .tile::after{content:"";position:absolute;background:currentColor}
+.lists .tile span{position:absolute;left:7px;right:7px;top:5px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere;padding-top:.14em;font:800 12px/.95 var(--display);letter-spacing:-.02em;text-transform:uppercase}
+.lists .m-circle::after{width:48%;aspect-ratio:1;right:-6%;bottom:-16%;border-radius:50%}
+.lists .m-arch::after{left:20%;right:20%;bottom:0;height:44%;border-radius:999px 999px 0 0}
+.lists .m-stripes::after{left:0;right:0;bottom:0;height:42%;background:repeating-linear-gradient(180deg,currentColor 0 6px,transparent 6px 18px)}
+.lists .m-dots::after{left:0;right:0;bottom:0;height:44%;background:radial-gradient(circle,currentColor 2.5px,transparent 3px) 0 0/16px 16px}
+.lists .kino{margin-top:16px}
+.lists .grid+.kino{padding-top:14px;border-top:1px solid var(--line)}
+.lists .kino h3{margin:0 0 10px;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;font:700 18px/1.2 var(--display)}
+.lists .kino h3 span{font:500 13px/1.4 var(--text);color:var(--muted)}
+.lists .kino+.kino{padding-top:14px;border-top:1px solid var(--line)}
+.lists .group>.next-row{margin-top:10px}
+.lists .kino-row,.lists .next-row{display:flex;gap:12px;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:0 16px 4px}
+.lists .kino-row::-webkit-scrollbar,.lists .next-row::-webkit-scrollbar{display:none}
+.lists .kcard{position:relative;flex:none;width:116px}
+.lists .kthumb{position:relative;aspect-ratio:2/3;border-radius:12px;overflow:hidden;background:var(--soft-2)}
+.lists .kcard h4{margin:8px 0 0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font:700 14px/1.2 var(--display)}
+.lists .ktimes{margin:2px 0 0;font-size:12px;color:var(--muted)}
+.lists .ncard{position:relative;flex:none;width:168px}
+.lists .nthumb{position:relative;aspect-ratio:4/3;border-radius:14px;overflow:hidden;background:var(--soft-2)}
+.lists .nthumb .tile span{left:14px;right:14px;top:12px;font-size:17px}
+.lists .ncard .when{margin-top:10px}
+.lists .ncard h3{margin:2px 0 0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font:700 15px/1.2 var(--display);letter-spacing:-.01em}
 .empty{margin:28px 0 0;padding:16px;border-radius:14px;background:var(--soft);font-size:16px}
 .cta{display:flex;flex-wrap:wrap;gap:10px;margin:40px 0 0}
-@media(min-width:720px){.lists{padding-top:36px}.items{grid-template-columns:1fr 1fr}.item a{grid-template-columns:128px minmax(0,1fr)}}
+@media(min-width:720px){.lists{padding-top:36px}.lists .group{margin-top:44px}.lists .group h2{margin-bottom:18px;font-size:32px}
+.lists .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 24px}
+.lists .card{flex-direction:column;align-items:stretch;gap:0;padding:0;border-top:0}
+.lists .thumb{width:auto;aspect-ratio:4/3;border-radius:16px}.lists .thumb .tile span{left:14px;right:14px;top:8px;font-size:22px}
+.lists .card-body{align-items:flex-start;margin-top:12px}.lists .when{font-size:13px}.lists .card h3{margin-top:4px;font-size:20px}
+.lists .where{white-space:normal;font-size:14px}.lists .kino{margin-top:28px}
+.lists .kino-row,.lists .next-row{margin:0;padding:0 0 8px;scrollbar-width:thin}.lists .kcard{width:140px}.lists .ncard{width:200px}}
+@media(min-width:960px){.lists .grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 """
+
+MOTIF = {"Pozorište": "arch", "Muzika": "circle", "Izložbe": "stripes", "Film": "circle", "Kino": "circle",
+         "Za djecu": "dots", "Razgovori": "dots", "Ostalo": "circle"}
+HEART = ('<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" '
+         'stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 '
+         '7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>')
+# the hearts work like on the home page: the same list in the browser (kuda.saved), so a heart here shows there too
+SAVE_JS = """(() => {
+  let saved; try { saved = new Set(JSON.parse(localStorage.getItem("kuda.saved") || "[]")); } catch (_) { saved = new Set(); }
+  const show = () => document.querySelectorAll("[data-save]").forEach((b) => {
+    const on = saved.has(b.dataset.save);
+    b.setAttribute("aria-pressed", on);
+    b.setAttribute("aria-label", (on ? "Ukloni iz sačuvanih: " : "Sačuvaj: ") + b.dataset.title);
+  });
+  show();
+  document.addEventListener("click", (ev) => {
+    const b = ev.target.closest("[data-save]");
+    if (!b) return;
+    ev.preventDefault();
+    saved.has(b.dataset.save) ? saved.delete(b.dataset.save) : saved.add(b.dataset.save);
+    try { localStorage.setItem("kuda.saved", JSON.stringify([...saved])); } catch (_) { /* storage blocked */ }
+    show();
+  });
+  document.addEventListener("error", (ev) => { if (ev.target.tagName === "IMG") ev.target.remove(); }, true);
+})();"""
 
 
 def _day_name(d: dt.date) -> str:
     return f"{DAYS[d.weekday()]}, {d.day}. {MONTHS[d.month - 1]}"
 
 
-def _list_item(e: dict, day: dt.date) -> str:
+def _kino(e: dict) -> bool:
+    return e.get("kind") == "kino" or e.get("category") == "Kino"
+
+
+def _media(e: dict) -> str:
+    """The picture with the colour tile behind it, as on the home page (the tile shows when there is no picture)."""
     bg, fg = TILE.get(e.get("category"), TILE["Ostalo"])
-    pic = f'<img src="/{esc(e["thumb"])}" alt="" loading="lazy" width="720" height="540">' if e.get("thumb") else ""
-    when = " · ".join(s["time"] for s in (e.get("showtimes") or [])[:5] if s.get("time")) or _label(e, day)
-    price = e.get("price") or ""
-    price = ('<span class="free">Besplatno</span>' if _free(e) else "" if fold(price).startswith("cijena na sajtu")
-             else esc(clip(price, 40)))
-    summary = f'<p class="sum">{esc(clip(e["description"], 160))}</p>' if e.get("description") else ""
-    return (f'<li class="item"><a href="/{esc(e["page"])}"><div class="thumb"><div class="tile" style="background:{bg};'
-            f'color:{fg}" aria-hidden="true">{esc(e["title"])}</div>{pic}</div><div>'
-            f'<p class="meta">{esc(when)} · {esc(e.get("category") or "Ostalo")}</p><h3>{esc(e["title"])}</h3>'
-            f'<p class="where">{esc(_where(e))}{" · " + price if price else ""}</p>{summary}</div></a></li>')
+    img = f'/{e["thumb"]}' if e.get("thumb") else e.get("image") if str(e.get("image") or "").startswith(("https://", "http://")) else ""
+    return (f'<div class="tile m-{MOTIF.get(e.get("category"), "circle")}" style="background:{bg};color:{fg}" aria-hidden="true">'
+            f'<span>{esc(e["title"])}</span></div>'
+            + (f'<img src="{esc(img)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">' if img else ""))
+
+
+def _card(e: dict) -> str:
+    start, end = _times(e)
+    if _runs(e):  # the opening day of an exhibition and the like
+        when = ("" if e.get("all_day") else f"Otvaranje {start:%H:%M} · ") + f"do {end.day}. {MON_SHORT[end.month - 1]}"
+    else:
+        when = "cijeli dan" if e.get("all_day") else f"{start:%H:%M}"
+    tags = ([f'<span class="tag{" free" if _free(e) else ""}">{esc(e["price"])}</span>'] if e.get("price") else []) \
+        + ([f'<span class="tag">{esc(e["age"])}</span>'] if e.get("age") else [])
+    where = " · ".join(v for v in (place(e), e.get("hall")) if v)
+    return (f'<article class="card"><div class="thumb">{_media(e)}</div><div class="card-body"><div class="card-text">'
+            f'<p class="when">{esc(when)} · {esc(e.get("category") or "Ostalo")}</p>'
+            f'<h3><a href="/{esc(e["page"])}">{esc(e["title"])}</a></h3><p class="where">{esc(where)}</p>'
+            + (f'<div class="tags">{"".join(tags)}</div>' if tags else "")
+            + f'</div><button class="save" type="button" data-save="{esc(e["id"])}" data-title="{esc(e["title"])}" '
+              f'aria-pressed="false" aria-label="Sačuvaj: {esc(e["title"])}">{HEART}</button></div></article>')
+
+
+def _film_card(e: dict) -> str:
+    times = " · ".join(s["time"] for s in e.get("showtimes") or [] if s.get("time")) or ("" if e.get("all_day") else f"{_times(e)[0]:%H:%M}")
+    return (f'<article class="kcard"><div class="kthumb">{_media(e)}</div><h4><a href="/{esc(e["page"])}">{esc(e["title"])}</a></h4>'
+            f'<p class="ktimes">{esc(times)}</p></article>')
+
+
+def _run_card(e: dict) -> str:
+    end = _times(e)[1]
+    return (f'<article class="ncard"><div class="nthumb">{_media(e)}</div><p class="when">do {end.day}. {MON_SHORT[end.month - 1]}</p>'
+            f'<h3><a href="/{esc(e["page"])}">{esc(e["title"])}</a></h3><p class="where">{esc(place(e))}</p></article>')
+
+
+def _running_label(items: list) -> str:
+    n = len(items)
+    if all(e.get("category") == "Izložbe" for e in items):
+        return f"{n} {_plural(n, 'izložba', 'izložbe', 'izložbi')}"
+    return f"{n} {_plural(n, 'događaj', 'događaja', 'događaja')}"
+
+
+def _rows(running: list, films: list) -> str:
+    """The home page's two swipe rows under a day: "U toku" and "U kinu"."""
+    html = ""
+    if running:
+        html += (f'<div class="kino"><h3>U toku<span>{esc(_running_label(running))}</span></h3>'
+                 f'<div class="next-row run-row">{"".join(_run_card(e) for e in running)}</div></div>')
+    if films:
+        cinemas = ", ".join(dict.fromkeys(place(e) for e in films))
+        html += (f'<div class="kino"><h3>U kinu<span>{esc(cinemas)} · {len(films)} {_plural(len(films), "film", "filma", "filmova")}'
+                 f'</span></h3><div class="kino-row">{"".join(_film_card(e) for e in films)}</div></div>')
+    return html
 
 
 def list_page(kind: str, events: list, today: dt.date, updated: str, sources: list) -> str:
@@ -1123,19 +1301,19 @@ def list_page(kind: str, events: list, today: dt.date, updated: str, sources: li
     else:
         days = [today + dt.timedelta(days=i) for i in range(7)]
     first, last = days[0], days[-1]
-    by_day, running, films = {d: [] for d in days}, [], {}
+    by_day, films, running = {d: [] for d in days}, {d: {} for d in days}, []
     for e in events:
         if kind == "besplatno" and not _free(e):
             continue
         start, end = _times(e)
-        if _runs(e):  # exhibitions and the like: one list of what can be seen on these days
-            if start.date() <= last and end.date() >= first:
-                running.append(e)
+        if _kino(e):  # films get the cinema row of their day, one card a film
+            if start.date() in films:
+                films[start.date()].setdefault(fold(e["title"]), e)
         elif first <= start.date() <= last:
-            if e.get("category") == "Kino":  # Cinestar's films: a short list of titles at the end
-                films.setdefault(e["title"], []).append(e)
-            else:
-                by_day[start.date()].append(e)
+            by_day[start.date()].append(e)  # an exhibition's opening day shows the full card, as on the home page
+        elif _runs(e) and start.date() < first <= end.date():
+            running.append(e)  # opened earlier and still on
+    running.sort(key=lambda e: _times(e)[1].replace(tzinfo=None))
     count = sum(len(v) for v in by_day.values()) + len(running)
     picks = [e["title"] for d in days for e in sorted(by_day[d], key=lambda e: -(e.get("score") or 0))][:3]
     rng = _day_name(first) if len(days) == 1 else date_range(first, last)
@@ -1155,26 +1333,30 @@ def list_page(kind: str, events: list, today: dt.date, updated: str, sources: li
     tail = " Vrijeme, mjesto i karte na jednom mjestu."
     lead = clip(description + (": " + ", ".join(picks) if picks else ""), 158 - len(tail))
     description = lead + ("" if lead.endswith("…") else ".") + tail
-    sections = []
+    groups = []
     for d in days:
         items = sorted(by_day[d], key=lambda e: (not e.get("all_day"), e["start"]))
-        if items:
-            heading = f'<h2 class="day">{esc(_day_name(d).capitalize())}</h2>' if len(days) > 1 else ""
-            sections.append(heading + '<ul class="items">' + "".join(_list_item(e, d) for e in items) + "</ul>")
-    if running:
-        label = "Izložbe sa slobodnim ulazom" if kind == "besplatno" else "Izložbe i program koji traje"
-        sections.append(f'<h2 class="day">{label}</h2><ul class="items">'
-                        + "".join(_list_item(e, first) for e in sorted(running, key=lambda e: _times(e)[1])) + "</ul>")
-    if films:
-        chips = "".join(
-            f'<a class="chip" href="/{esc(group[0]["page"])}">{esc(t)}'
-            + (" · " + esc(" · ".join(s["time"] for s in (group[0].get("showtimes") or [])[:4] if s.get("time")))
-               if kind == "danas" and group[0].get("showtimes") else "") + "</a>"
-            for t, group in sorted(films.items()))
-        sections.append(f'<h2 class="day">U kinu</h2><div class="films">{chips}</div>')
-    if not sections:
-        sections.append('<p class="empty">Za ove dane još nemamo događaja. <a href="/">Pogledaj sve događaje</a> '
-                        'ili nam <a href="/dodaj/">pošalji događaj</a>.</p>')
+        day_films = sorted(films[d].values(), key=lambda e: fold(e["title"]))
+        day_running = running if len(days) == 1 else []
+        if not (items or day_films or day_running):
+            continue
+        if len(days) == 1:
+            heading = ""  # the title above says which day
+        else:
+            rel = "Danas" if d == today else "Sutra" if d == today + dt.timedelta(days=1) else DAYS[d.weekday()].capitalize()
+            counts = " · ".join(x for x in (f"{len(items)} {_plural(len(items), 'događaj', 'događaja', 'događaja')}" if items else "",
+                                            f"{len(day_films)} {_plural(len(day_films), 'film', 'filma', 'filmova')}" if day_films else "") if x)
+            heading = f'<h2>{esc(rel)}<span>{d.day}. {MONTHS[d.month - 1]} · {esc(counts)}</span></h2>'
+        groups.append(f'<section class="group">{heading}'
+                      + (f'<div class="grid">{"".join(_card(e) for e in items)}</div>' if items else "")
+                      + _rows(day_running, day_films) + "</section>")
+    if running and len(days) > 1:
+        label = "Izložbe sa slobodnim ulazom" if kind == "besplatno" else "U toku"
+        groups.append(f'<section class="group"><h2>{label}<span>{esc(_running_label(running))}</span></h2>'
+                      f'<div class="next-row run-row">{"".join(_run_card(e) for e in running)}</div></section>')
+    if not groups:
+        groups.append('<p class="empty">Za ove dane još nemamo događaja. <a href="/">Pogledaj sve događaje</a> '
+                      'ili nam <a href="/dodaj/">pošalji događaj</a>.</p>')
     tabs = "".join(f'<a class="tab" href="/{k}/"' + (' aria-current="page"' if k == kind else "") + f">{label}</a>"
                    for k, label in LISTS)
     return head(title, description, f"{SITE_URL}/{kind}/", f"{SITE_URL}/og.png", "/") + f"""
@@ -1185,11 +1367,11 @@ def list_page(kind: str, events: list, today: dt.date, updated: str, sources: li
 <p class="eyebrow">{esc(rng)}</p><h1>{esc(h1)}</h1>
 <nav class="tabs" aria-label="Liste događaja">{tabs}</nav>
 <p class="intro">{esc(intro)}</p>{f'<p class="updated">Ažurirano: {esc(updated)}</p>' if updated else ""}
-{"".join(sections)}
+{"".join(groups)}
 <p class="cta"><a class="btn primary" href="/">Svi događaji i filteri</a><a class="btn" href="/dodaj/">Dodaj događaj</a></p>
 </main>
 {footer(sources)}
-<script>document.addEventListener("error", (ev) => {{ if (ev.target.tagName === "IMG") ev.target.remove(); }}, true);</script>
+<script>{SAVE_JS}</script>
 </body>
 </html>
 """
