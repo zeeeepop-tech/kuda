@@ -719,6 +719,41 @@ def _meta(page: str, prop: str):
     return None
 
 
+def _landscape(page: str, link: str) -> str | None:
+    """The first wide photo in a show's gallery: each lightbox link holds the full picture, its thumbnail tells the shape."""
+    for attrs, inner in re.findall(r'(?is)<a\b([^>]*qode-aig-lightbox[^>]*)>(.*?)</a>', page):
+        href = re.search(r'href=["\']([^"\']+)', attrs)
+        w, h = re.search(r'\bwidth=["\']?(\d+)', inner), re.search(r'\bheight=["\']?(\d+)', inner)
+        if href and w and h and int(w.group(1)) > int(h.group(1)):
+            return urllib.parse.urljoin(link, html.unescape(href.group(1)))
+    return None
+
+
+def _djecije_blurb(page: str) -> str | None:
+    """Like Narodno pozorište's: the story it is based on or the author, the director, four actors and a sentence or
+    two from the director's word. The actors are the photos under the credits (<div class="ime"><h3>…)."""
+    cast = [to_latin(one_line(strip_html(n))) for n in re.findall(r'(?is)<div[^>]+class="[^"]*\bime\b[^"]*"[^>]*>\s*<h3[^>]*>(.*?)</h3>', page)]
+    text = re.sub(r"(?is)<(script|style|form|noscript)\b.*?</\1>", " ", page)
+    text = text[text.find("</h1>"):] if "</h1>" in text else text
+    text = text[:text.find("qode-aig")] if "qode-aig" in text else text  # the gallery and the footer come after
+    lines = [line for line in (re.sub(r"\s+", " ", to_latin(x)).strip() for x in strip_html(text).split("\n")) if line]
+    based = next((x.rstrip(".") for x in lines if re.match(r"(?i)prema\s", x) and len(x) <= 120), None)
+    author = next(((x.partition(":")[0].strip().capitalize(), x.partition(":")[2].strip()) for x in lines
+                   if re.match(r"(?i)((dramski\s+)?tekst|autor\w*|pisac)\s*:", x)), None)  # "Tekst: Branko Ćopić"
+    director = next((x.partition(":")[2].strip() for x in lines if re.match(r"(?i)(re[žz]ij\w*|reditelj\w*)\s*:", x)), None)
+    if not (based or author or director):
+        return None
+    parts = [based + "."] if based else [f"{author[0]}: {author[1]}."] if author else []
+    parts += [f"Režija: {director}."] if director else []
+    cast = list(dict.fromkeys(c for c in cast if 2 <= len(c.split()) <= 4))
+    if cast:
+        parts.append("Igraju: " + (", ".join(cast[:4]) + " i drugi." if len(cast) > 4 else _names(cast) + "."))
+    about = next((x for x in lines if len(x) >= 100 and not re.match(r"[^:]{1,40}:", x)), "")
+    if about:
+        parts.append(_first_sentences(about, max(140, 420 - len(" ".join(parts))), False))
+    return " ".join(parts)
+
+
 def collect_djecije(src: dict, today: dt.date, horizon: dt.date, log: list) -> list:
     """Dječije pozorište RS: the repertoire page links every current show (/predstava/…). Each show's own page lists
     its dates under "Термини" ("Недјеља 8. новембар у 11.00 часова", maybe "ПРЕМИЈЕРА (РАСПРОДАТО)"), the age
@@ -759,6 +794,7 @@ def collect_djecije(src: dict, today: dt.date, horizon: dt.date, log: list) -> l
         age = re.search(r"(?i)Uzrast\s*:?\s*(\d{1,2}\s*\+)", text)
         length = re.search(r"(?i)Trajanje\s*:?\s*(\d{1,3})\s*min", text)
         image, description = _meta(show, "og:image"), _meta(show, "og:description") or _meta(show, "description")
+        photo, blurb = _landscape(show, link), _djecije_blurb(show)  # a wide stage photo rather than the poster
         found = set()
         for m in re.finditer(r"(\d{1,2})\.\s*([a-z]+)\s+u\s+(\d{1,2})[.:](\d{2})(?=([^0-9]{0,45}))", fold(" ".join(terms))):
             month = next((n for name, n in _MONTHS if m.group(2).startswith(name)), None)
@@ -774,8 +810,8 @@ def collect_djecije(src: dict, today: dt.date, horizon: dt.date, log: list) -> l
                 "age": re.sub(r"\s+", "", age.group(1)) if age else None,
                 "duration": f"{length.group(1)} min" if length else None,
                 "note": " · ".join(notes) or None,
-                "image": urllib.parse.urljoin(link, image) if image else None, "url": link,
-                "description": to_latin(description) if description else None,
+                "image": photo or (urllib.parse.urljoin(link, image) if image else None), "url": link,
+                "description": blurb or (to_latin(description) if description else None),
                 "source_id": hashlib.sha1(link.encode()).hexdigest()[:8] + f"-{day:%Y%m%d}{hour:02d}{minute:02d}",
             })
         shows += bool(found)
@@ -959,9 +995,10 @@ def from_sheet(today: dt.date, horizon: dt.date, log: list) -> tuple:
     Rows starting with "Primjer" (the template's examples) are skipped."""
     sheet = re.search(r"/spreadsheets/d/([\w-]{20,})", os.environ.get("SHEET_URL", ""))
     if not sheet:
-        return [], [], None, [], None
+        return [], [], None, [], None, {}
     base = f"https://docs.google.com/spreadsheets/d/{sheet.group(1)}"
     events, swaps, rows, form_url, hides, asked = [], [], [], None, [], None
+    extras = {"promos": [], "carousel": []}
     tab = lambda name: f"{base}/gviz/tq?tqx=out:csv&headers=1&sheet={urllib.parse.quote(name)}"
     try:
         rows = [("Sheet", n, row, False) for n, row in enumerate(_sheet_rows(tab("Događaji")), start=2)]
@@ -1025,6 +1062,33 @@ def from_sheet(today: dt.date, horizon: dt.date, log: list) -> tuple:
                 hides.append((n, words, day))
     except Exception as ex:
         log.append(f"Sheet Sakrij: not read ({err(ex)})")
+    try:  # Akcije: a promotion (two tickets for one, a discount) on the events it names
+        for n, row in enumerate(_sheet_rows(tab("Akcije")), start=2):
+            name = one_line(_cell(row, "akcija"))
+            if not name or fold(name).startswith("primjer"):
+                continue
+            first, last = (_sheet_date(_cell(row, k), today) if _cell(row, k) else None for k in ("od", "do"))
+            titles = [w for w in (_words(t) for t in re.split(r"[;\n]", _cell(row, "predstave") or _cell(row, "dogadjaji"))) if w]
+            if not titles:
+                log.append(f"Sheet Akcije, row {n}: skipped (no titles in Predstave)")
+                continue
+            extras["promos"].append({"name": name, "tag": one_line(_cell(row, "oznaka")) or None,
+                                     "text": one_line(_cell(row, "opis")) or None, "where": one_line(_cell(row, "gdje")) or None,
+                                     "venue": _words(_cell(row, "mjesto")), "titles": titles, "first": first, "last": last,
+                                     "link": _cell(row, "link") or None, "row": n})
+    except Exception as ex:
+        log.append(f"Sheet Akcije: not read ({err(ex)})")
+    try:  # Karusel: this week's title or cover picture for the Instagram carousels (Besplatno, Vikend)
+        for n, row in enumerate(_sheet_rows(tab("Karusel")), start=2):
+            kind, day = fold(_cell(row, "karusel")).strip(), _sheet_date(_cell(row, "sedmica"), today)
+            if not day or not kind or kind.startswith("primjer"):
+                continue
+            extras["carousel"].append({"week": (day + dt.timedelta(days=6 - day.weekday())).isoformat(),
+                                       "kind": "vikend" if kind.startswith("vikend") else "besplatno",
+                                       "title": one_line(_cell(row, "naslov")) or None,
+                                       "cover": one_line(_cell(row, "naslovna")) or None})
+    except Exception as ex:
+        log.append(f"Sheet Karusel: not read ({err(ex)})")
     try:
         text = _download(tab("Upute"), "text/csv").decode("utf-8-sig", "replace")
         found = re.search(r"https://(?:docs\.google\.com/forms/d/(?:e/)?[\w-]+/viewform|forms\.gle/\w+)", text)
@@ -1033,12 +1097,42 @@ def from_sheet(today: dt.date, horizon: dt.date, log: list) -> tuple:
         log.append(f"Sheet: the form's link not read ({err(ex)})")
     log.append(f"Sheet: {len(events)} events added by hand ({sent} from the form), {len(swaps)} picture swaps, "
                f"{len(hides)} rows in Sakrij" + ("" if form_url else " · no form link in the tab Upute"))
-    return events, swaps, form_url, hides, asked
+    return events, swaps, form_url, hides, asked, extras
 
 
 def _words(text) -> list:
     """A text's folded words, for whole-word matching: "Iva" is a word of „Ethno fusion Iva“, not of „Arhiva“."""
     return re.findall(r"\w+", fold(text or ""))
+
+
+def _has_words(text_words: list, words: list) -> bool:
+    return any(text_words[i:i + len(words)] == words for i in range(len(text_words) - len(words) + 1))
+
+
+def apply_promos(kept: list, promos: list, today: dt.date, log: list) -> list:
+    """The sheet's tab "Akcije": the events a promotion names (by words from their titles, from Od to Do, at Mjesto) get
+    its short tag ("2 za 1") on their cards and a line in their details. Returns the promotions in use, for the carousel."""
+    used = []
+    for p in promos:
+        hits = []
+        for e in kept:
+            day = e["start"].date()
+            if day < today or (p["first"] and day < p["first"]) or (p["last"] and day > p["last"]):
+                continue
+            if p["venue"] and not _has_words(_words(f'{e.get("venue") or ""} {e.get("hall") or ""}'), p["venue"]):
+                continue
+            titles = [_words(t) for t in (e.get("title"), e.get("title_original")) if t]
+            if not any(_has_words(t, w) for t in titles for w in p["titles"]):
+                continue
+            e["promo"] = p["tag"] or p["name"]
+            line = p["name"] + (f": {p['text'][0].lower()}{p['text'][1:]}" if p["text"] else "") + (f" {p['where']}" if p["where"] else "")
+            e["note"] = " · ".join(x for x in (e.get("note"), line) if x)
+            hits.append(e)
+        log.append(f"Sheet Akcije, row {p['row']}: „{p['name']}“ on {len(hits)} events")
+        if hits:
+            used.append({k: p[k] for k in ("name", "tag", "text", "where", "link")} | {"events": [
+                {"title": e["title"], "start": e["start"].isoformat(), "place": e.get("venue")} for e in hits]})
+    return used
 
 
 def hide_events(kept: list, excluded: list, hides: list, log: list) -> list:
@@ -1670,7 +1764,7 @@ def categorize(e: dict, default: str) -> str:
 # ------------------------------------------------------------------ output
 
 FIELDS = ["id", "kind", "title", "title_original", "category", "start", "end", "all_day", "venue", "hall", "price", "age",
-          "organizer", "genre", "duration", "showtimes", "note", "image", "backdrop", "image_credit", "url", "ticket_url",
+          "organizer", "genre", "duration", "showtimes", "note", "promo", "image", "backdrop", "image_credit", "url", "ticket_url",
           "description", "source", "also_listed_at", "highlight", "score", "reason"]
 
 
@@ -1888,8 +1982,8 @@ def main() -> int:
     for e in kept:
         if (e["source"], fold(e["title"])) in kids:
             e["category"] = "Za djecu"
-    sheet_events, swaps, form_url, hides, prijave = (([], [], None, [], None) if args.only or args.offline
-                                                     else from_sheet(today, horizon, log))
+    sheet_events, swaps, form_url, hides, prijave, extras = (([], [], None, [], None, {}) if args.only or args.offline
+                                                             else from_sheet(today, horizon, log))
     kept[:0] = sheet_events  # first, so a correction in the sheet wins over the same event from the venue
     asked = set(_previous_meta(out / "events.json").get("asked") or [])  # sent to Prijave by earlier runs
     kept, held, gone, sent = hold_for_approval(kept, sheet_events, None if prijave is None else prijave | asked,
@@ -1913,6 +2007,7 @@ def main() -> int:
         log.append(f"Events: {len(backwards)} had an end before the start; the end was dropped "
                    f"({', '.join(sorted({e['source'] for e in backwards}))})")
     kept = hide_events(kept, excluded, hides, log)  # the sheet's tab "Sakrij"
+    promos = apply_promos(kept, extras.get("promos") or [], today, log)  # the sheet's tab "Akcije"
     score_events(kept, points)
     review.sort(key=lambda e: e["start"])
     excluded.sort(key=lambda e: e["start"])
@@ -1925,7 +2020,8 @@ def main() -> int:
     meta = {"generated_at": now.isoformat(timespec="seconds"), "timezone": "Europe/Sarajevo",
             "days_ahead": args.days, "offline_rerun": args.offline, "log": log, "problems": problems,
             "form": form_url or _last_run(out / "events.json", today).get("form"),  # kudaugrad.com/dodaj
-            "asked": sorted(k for k in asked if k.rsplit("|", 1)[-1] >= (today - dt.timedelta(days=180)).isoformat())}
+            "asked": sorted(k for k in asked if k.rsplit("|", 1)[-1] >= (today - dt.timedelta(days=180)).isoformat()),
+            "promos": promos, "carousel": extras.get("carousel") or []}  # for the Instagram carousels (build.py)
     for name, items in (("events", kept), ("review", review), ("excluded", excluded)):
         payload = dict(meta, count=len(items), events=[serialize(e) for e in items])
         text = json.dumps(payload, ensure_ascii=False, indent=2)

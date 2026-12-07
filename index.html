@@ -147,6 +147,7 @@ svg { flex: none; }
 .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
 .tag { padding: 2px 9px; border-radius: 999px; background: var(--soft-2); font-size: 12px; font-weight: 600; }
 .tag.free { background: #E3F4E8; color: #14532D; }
+.tag.promo { background: #FFE4D6; color: #8A2C00; }
 .save { position: relative; z-index: 1; flex: none; display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; border: 1px solid var(--line-strong); border-radius: 50%; background: var(--paper); }
 
 /* generated poster when an event has no picture */
@@ -519,6 +520,7 @@ footer .links { margin-top: 12px; }
     const t = [];
     if (e.price) t.push(`<span class="tag${isFree(e) ? " free" : ""}">${esc(e.price)}</span>`);
     if (e.age) t.push(`<span class="tag">${esc(e.age)}</span>`);
+    if (e.promo) t.push(`<span class="tag promo">${esc(e.promo)}</span>`);  // a promotion from the sheet (Akcije)
     return t.length ? `<div class="tags">${t.join("")}</div>` : "";
   }
 

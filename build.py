@@ -415,6 +415,12 @@ WEEKEND_TITLES = [
 ]
 
 
+def _override(meta: dict | None, sunday: dt.date, kind: str) -> dict:
+    """This week's row in the sheet's tab Karusel for the Besplatno or Vikend carousel: {"title", "cover"}."""
+    return next((c for c in (meta or {}).get("carousel") or [] if c.get("week") == sunday.isoformat()
+                 and c.get("kind") == kind), {})
+
+
 def _weekly(titles: list, sunday: dt.date, offset: int = 0) -> str:
     """The title for the week that ends on `sunday`: the same all week, a different one the next."""
     step = next(k for k in range(5, 5 + len(titles)) if math.gcd(k, len(titles)) == 1)  # visits every title
@@ -554,7 +560,7 @@ def _and(words: list) -> str:
     return ", ".join(words[:-1]) + " i " + words[-1] if len(words) > 1 else "".join(words)
 
 
-def _free_page(category, pic: str, rng: str, inner: str) -> str:
+def _free_page(category, pic: str, rng: str, inner: str, badge: str = "Besplatno") -> str:
     """The photo fills the space above the text, tinted with the category colour; the text panel fades in over its foot."""
     bg, fg = TILE.get(category, TILE["Ostalo"])
     back = (f'<div class="bgp">{pic}</div><div class="tint" style="background:{bg}"></div>' if pic else
@@ -563,7 +569,7 @@ def _free_page(category, pic: str, rng: str, inner: str) -> str:
     body = (f'<div class="stack"><div class="ph">{back}</div>'
             f'<div class="panel" style="background:{fade};color:{fg};--line:{_rgba(fg, .35)}">{inner}</div></div>'
             f'<div class="shade"></div><div class="head"><div class="logo">kuda<span>.</span></div>'
-            f'<span class="badge">Besplatno</span><span class="rng">{esc(rng)}</span></div>')
+            f'<span class="badge">{esc(badge)}</span><span class="rng">{esc(rng)}</span></div>')
     return _page(body, 1080, 1350, FREE_CSS + f"body{{background:{bg}}}")
 
 
@@ -615,6 +621,23 @@ def free_on_view(items: list, rng: str) -> str:
     return _free_page("Izložbe", pic, rng, inner)
 
 
+def free_promo(p: dict, rng: str, pic: str, category: str) -> str:
+    """One slide for a promotion from the sheet's tab Akcije (e.g. Narodno pozorište's two tickets for one): what it
+    is and the performances, before the exhibitions."""
+    rows = ""
+    for x in p["events"][:6]:
+        s = dt.datetime.fromisoformat(x["start"])
+        title = re.sub(r"\s*\([^)]*\)\s*$", "", x["title"])  # "Neki važan čovek (Narodno pozorište …, Zaječar)"
+        rows += f'<div class="r"><b>{DAYS[s.weekday()][:3].capitalize()} {s.day}.{s.month}.</b><span>{esc(title)}</span></div>'
+    more = f'<p class="more">I još {len(p["events"]) - 6} u programu.</p>' if len(p["events"]) > 6 else ""
+    inner = (f'<span class="pill">{esc(p.get("tag") or "Akcija")}</span>'
+             f'<h1 class="d title" style="font-size:{_fit(p["name"], 920, 200, (96, 84, 72, 64))}px;margin-top:24px">{esc(p["name"])}</h1>'
+             + (f'<p class="sub">{esc(p["text"])}</p>' if p.get("text") else "")
+             + f'<div class="rows">{rows}</div>{more}<p class="foot">{esc((p.get("where") or "").rstrip("."))}'
+             + (" · " if p.get("where") else "") + "kudaugrad.com</p>")
+    return _free_page(category, pic, rng, inner, badge="Akcija")
+
+
 def free_cover(rng: str, n: int, pics: list, title: str = "Besplatno ove sedmice") -> str:
     rings = [(360, 180, 180, "#FF4D00"), (280, 30, 70, "#2B4BFF"), (180, 300, 30, "#F5D90A")]
     circles = "".join(f'<div class="ring" style="width:{s}px;height:{s}px;right:{r}px;bottom:{b}px;border-color:{c};background:{c}">'
@@ -649,7 +672,7 @@ h1{margin-top:96px;font-size:120px;line-height:.92;letter-spacing:-.04em}h1 span
 
 
 def _free_caption(entries: list, first: dt.date, last: dt.date, n: int, on_view: list = (),
-                  title: str = "Ove sedmice kultura ne košta ništa") -> str:
+                  title: str = "Ove sedmice kultura ne košta ništa", promos: list = ()) -> str:
     title = title if title[-1] in ".?!" else title + "."
     lines = [f"{title} {n} {_plural(n, 'besplatan događaj', 'besplatna događaja', 'besplatnih događaja')}"
              + (f" u Banjaluci, {first.day}.{first.month}." if first == last else
@@ -665,6 +688,10 @@ def _free_caption(entries: list, first: dt.date, last: dt.date, n: int, on_view:
                 hours.append(_hm(start))
         note = " (uz pozivnicu)" if "pozivnic" in fold(e0.get("price")) else ""
         lines.append(f"– {name or e0['title']}, {place(e0)}, {_and(days)}{' u ' + _and(hours) if hours else ''}{note}")
+    for p in promos:  # a promotion from the sheet (Akcije)
+        days = [f"{dt.datetime.fromisoformat(x['start']).day}.{dt.datetime.fromisoformat(x['start']).month}." for x in p["events"]]
+        lines.append(f"– Akcija „{p['name']}“" + (f": {p['text'][0].lower()}{p['text'][1:].rstrip('.')}" if p.get("text") else "")
+                     + f" ({', '.join(days)})" + (f". {p['where']}" if p.get("where") else ""))
     if on_view:
         shows = [f"{e['title']} ({place(e)}, do {_times(e)[1].day}.{_times(e)[1].month}.)" for e in on_view]
         lines.append("– Izložbe u toku: " + "; ".join(shows))
@@ -673,7 +700,11 @@ def _free_caption(entries: list, first: dt.date, last: dt.date, n: int, on_view:
     return "\n".join(lines) + "\n"
 
 
-def social(events: list) -> str:
+def _wordlist(text) -> list:
+    return re.findall(r"\w+", fold(text or ""))
+
+
+def social(events: list, meta: dict | None = None) -> str:
     """Instagram pictures made from the same events as the site, in _site/social/ with a page to save them from:
     two stories for today (the list, then Preporuka dana) and, for the coming weekend, a carousel."""
     if not chrome():
@@ -726,7 +757,8 @@ def social(events: list) -> str:
     weekend_text = ""
     if picks:
         of = len(picks) + 2
-        weekend_title = _weekly(WEEKEND_TITLES, sunday, offset=7)  # not the free carousel's group that week
+        weekend_title = (_override(meta, sunday, "vikend").get("title")
+                         or _weekly(WEEKEND_TITLES, sunday, offset=7))  # not the free carousel's group that week
         draw(slide_cover(friday, sunday, len(picks), len(weekend), weekend_title), 1080, 1350, "vikend-1")
         for i, e in enumerate(picks, start=2):
             draw(slide_event(e, i, of), 1080, 1350, f"vikend-{i}")
@@ -772,26 +804,40 @@ def social(events: list) -> str:
             titles.add(fold(e["title"]))
             on_view.append(e)
     on_view.sort(key=lambda e: _times(e)[1].replace(tzinfo=None))
-    entries = entries[:18 - bool(on_view)]  # Instagram takes 20 pictures: these, the cover and the last one
+    promos = [p for p in (meta or {}).get("promos") or [] if p.get("events")][:1]  # the sheet's Akcije: one slide
+    entries = entries[:18 - bool(on_view) - len(promos)]  # Instagram takes 20 pictures: these, the cover and the last one
     free_text = ""
     if entries or on_view:
         rng = f"{day.day}.{day.month}." if day == last else f"{day.day}.{day.month}. – {last.day}.{last.month}."
         pics, used = [], set()
-        for e in [e for _, group in entries for e, _ in group] + on_view:
+        candidates = [e for _, group in entries for e, _ in group] + on_view
+        pin = _wordlist(_override(meta, last, "besplatno").get("cover"))  # the sheet's Karusel: whose picture goes first
+        if pin:
+            candidates.sort(key=lambda e: not any(_wordlist(e["title"])[i:i + len(pin)] == pin
+                                                  for i in range(len(_wordlist(e["title"])))))
+        for e in candidates:
             if e.get("large") not in used and (p := _photo(e)):
                 used.add(e.get("large"))
                 pics.append(p)
-        free_title = _weekly(FREE_TITLES, last)
+        free_title = _override(meta, last, "besplatno").get("title") or _weekly(FREE_TITLES, last)
         draw(free_cover(rng, len(free) + len(on_view), pics[:3], free_title), 1080, 1350, "besplatno-1")
         n = 2
         for name, group in entries:
             draw(free_series(name, group, rng) if name else free_slide(group[0][0], rng), 1080, 1350, f"besplatno-{n}")
             n += 1
+        for p in promos:  # before the exhibitions
+            by_key = {(e["title"], e["start"][:16]): e for e in events}
+            hits = [by_key.get((x["title"], x["start"][:16])) for x in p["events"]]
+            pic = next((ph for ph in (_photo(e) for e in hits if e) if ph), "")
+            kinds = [e.get("category") for e in hits if e]
+            category = max(set(kinds), key=kinds.count) if kinds else "Pozorište"  # the colour of most of them
+            draw(free_promo(p, rng, pic, category), 1080, 1350, f"besplatno-{n}")
+            n += 1
         if on_view:
             draw(free_on_view(on_view, rng), 1080, 1350, f"besplatno-{n}")
             n += 1
         draw(free_end(), 1080, 1350, f"besplatno-{n}")
-        free_text = _free_caption(entries, day, last, len(free) + len(on_view), on_view, free_title)
+        free_text = _free_caption(entries, day, last, len(free) + len(on_view), on_view, free_title, promos)
 
     (folder / "danas.txt").write_text(today_text, encoding="utf-8")
     if weekend_text:
@@ -1161,6 +1207,7 @@ LIST_CSS = """
 .lists .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
 .lists .tag{padding:2px 9px;border-radius:999px;background:var(--soft-2);font-size:12px;font-weight:600}
 .lists .tag.free{background:#E3F4E8;color:#14532D}
+.lists .tag.promo{background:#FFE4D6;color:#8A2C00}
 .lists .save{position:relative;z-index:1;flex:none;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;border:1px solid var(--line-strong);border-radius:50%;background:#fff;color:var(--ink);cursor:pointer}
 .lists .save[aria-pressed="true"] svg{fill:currentColor}
 .lists .tile{position:absolute;inset:0;overflow:hidden;padding:0;font:inherit;letter-spacing:0}
@@ -1250,7 +1297,8 @@ def _card(e: dict) -> str:
     else:
         when = "cijeli dan" if e.get("all_day") else f"{start:%H:%M}"
     tags = ([f'<span class="tag{" free" if _free(e) else ""}">{esc(e["price"])}</span>'] if e.get("price") else []) \
-        + ([f'<span class="tag">{esc(e["age"])}</span>'] if e.get("age") else [])
+        + ([f'<span class="tag">{esc(e["age"])}</span>'] if e.get("age") else []) \
+        + ([f'<span class="tag promo">{esc(e["promo"])}</span>'] if e.get("promo") else [])
     where = " · ".join(v for v in (place(e), e.get("hall")) if v)
     return (f'<article class="card"><div class="thumb">{_media(e)}</div><div class="card-body"><div class="card-text">'
             f'<p class="when">{esc(when)} · {esc(e.get("category") or "Ostalo")}</p>'
@@ -1446,7 +1494,7 @@ def main() -> int:
             f.unlink()
 
     brand_images()  # no daily numbers on it: Facebook and Viber keep old copies of share images for weeks
-    print(social(events))
+    print(social(events, data))
     for folder, dirs, files in os.walk(OUT):  # GitHub Pages refuses files that aren't readable by everyone
         os.chmod(folder, 0o755)
         for name in files:
