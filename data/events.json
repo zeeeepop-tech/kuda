@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T04:12:31+01:00",
+  "generated_at": "2026-12-07T11:07:54+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -15,7 +15,8 @@
     "SC Borik: 5 culture events wait for approval in Prijave (0 sent there now)",
     "Banski dvor: pictures from event pages for 1 of 1 events",
     "TMDB: sharper pictures for 22 of 23 films (0 looked up now)",
-    "Sheet Sakrij: 0 events hidden · rows with nothing on the site now: 2, 3, 4"
+    "Sheet Sakrij: 0 events hidden · rows with nothing on the site now: 2, 3, 4",
+    "Sheet Akcije, row 2: „Povedi nekog dragog“ on 6 events"
   ],
   "problems": [],
   "form": "https://docs.google.com/forms/d/e/1FAIpQLSflNv7M4L31t8sBUV0ctrHxFMpU8Gq9oHSv1_KasTwuyW5OhA/viewform",
@@ -25,6 +26,55 @@
     "patrolne sape saobracajni junaci|2026-12-13",
     "sve mi diraj ocevinu ne 30 godina kasnije|2026-12-11",
     "zene ne idu u raj|2026-12-12"
+  ],
+  "promos": [
+    {
+      "name": "Povedi nekog dragog",
+      "tag": "2 za 1",
+      "text": "Kupiš jednu ulaznicu, drugu dobiješ gratis.",
+      "where": "Biletarnica Narodnog pozorišta i aplikacija Biletar(T)nica.",
+      "link": "https://www.np.rs.ba/vijesti/25923/povedi-nekog-dragog/",
+      "events": [
+        {
+          "title": "Ciklus koncerata SO NPRS: (Ne)klasični žur",
+          "start": "2026-12-08T20:00:00+01:00",
+          "place": "Narodno pozorište Republike Srpske"
+        },
+        {
+          "title": "Kuća",
+          "start": "2026-12-12T20:30:00+01:00",
+          "place": "Narodno pozorište Republike Srpske"
+        },
+        {
+          "title": "Dan za goste: Neki važan čovek (Narodno pozorište Timočke krajine „Zoran Radmilović“, Zaječar)",
+          "start": "2026-12-14T20:00:00+01:00",
+          "place": "Narodno pozorište Republike Srpske"
+        },
+        {
+          "title": "Arapska noć",
+          "start": "2026-12-15T20:30:00+01:00",
+          "place": "Narodno pozorište Republike Srpske"
+        },
+        {
+          "title": "Šine",
+          "start": "2026-12-16T20:00:00+01:00",
+          "place": "Narodno pozorište Republike Srpske"
+        },
+        {
+          "title": "Gospođa Olga",
+          "start": "2026-12-17T20:00:00+01:00",
+          "place": "Narodno pozorište Republike Srpske"
+        }
+      ]
+    }
+  ],
+  "carousel": [
+    {
+      "week": "2026-12-13",
+      "kind": "besplatno",
+      "title": "Free kultura ove sedmice",
+      "cover": "Artan Lili"
+    }
   ],
   "count": 135,
   "events": [
@@ -748,6 +798,8 @@
       "all_day": false,
       "venue": "Narodno pozorište Republike Srpske",
       "hall": "Velika scena",
+      "note": "Povedi nekog dragog: kupiš jednu ulaznicu, drugu dobiješ gratis. Biletarnica Narodnog pozorišta i aplikacija Biletar(T)nica.",
+      "promo": "2 za 1",
       "image": "https://www.np.rs.ba/wp-content/uploads/2026/11/neklasicni-zur-repertoar.png",
       "url": "https://www.np.rs.ba/predstava/ciklus-koncerata-so-nprs-neklasicni-zur/",
       "description": "Gudački orkestar Narodnog pozorišta Republike Srpske solisti: Marija Pilipović , flauta (Banja Luka) Vladimir Stanišić , klarinet (Beograd) Luka Lopičić , harmonika (Beograd) dirigent: Natalija Mićić (Beograd) na programu: Bartok, Holst, Babić i Di Marino RIJEČ DIRIGENTA: Šta…",
@@ -1416,10 +1468,11 @@
       "all_day": false,
       "venue": "Studentski kulturni centar UNIBL",
       "price": "Besplatno",
+      "image": "https://drive.google.com/thumbnail?id=1oReWa-AWBWsN3ypLDDiZmVaLA8NBwml5&sz=w2000",
       "url": "https://www.instagram.com/p/DgQGIrRRbPg/",
       "description": "Retrospektiva radova studenata arhitekture Univerziteta u Banjoj Luci. Ulaz slobodan.",
       "source": "kuda.",
-      "score": 8
+      "score": 11
     },
     {
       "id": "rucno-20261211-japanski-filmski-festival-rodjen-kost-ro",
@@ -1575,8 +1628,9 @@
       "venue": "Dječije pozorište Republike Srpske",
       "age": "6+",
       "duration": "50 min",
-      "image": "https://djecijepozoristers.ba/wp-content/uploads/2023/06/plakat-bure-scaled.jpg",
+      "image": "https://djecijepozoristers.ba/wp-content/uploads/2023/06/IMG_7082-scaled.jpeg",
       "url": "https://djecijepozoristers.ba/predstava/bure/",
+      "description": "Dramski tekst: Tijana Grumić. Režija: Sonja Petrović. Igraju: Ana Anđelić, Aleksandar Blanić, Dragan Vučić, Božana Bijelić i drugi. Tako i naša priča o djetinjstvu jedne neobične djevojčice koja u običnom buretu, snagom svoje mašte, gradi čaroban svijet igre, susreta i dalekih putovanja, sa vama dijeli tajne odrastanja, ljubavi i … nedostajanja.",
       "source": "Dječije pozorište RS",
       "score": 6
     },
@@ -1622,6 +1676,8 @@
       "venue": "Narodno pozorište Republike Srpske",
       "hall": "Scena „Petar Kočić“",
       "age": "12+",
+      "note": "Povedi nekog dragog: kupiš jednu ulaznicu, drugu dobiješ gratis. Biletarnica Narodnog pozorišta i aplikacija Biletar(T)nica.",
+      "promo": "2 za 1",
       "image": "https://www.np.rs.ba/wp-content/uploads/2025/04/predstava-kuca-10.jpg",
       "url": "https://www.np.rs.ba/predstava/kuca-18/",
       "description": "Autor: Nebojša Ilić. Režija: Nikola Pejaković. Igraju: Anđela Rakočević, Vladimir Đorđević, Željko Stjepanović i Velimir Blanić. Naša teza je jasna, naša poruka je kristalno čista – u Hristu je spas (svih nas), a balkanska zemlja na kojoj Srbi žive vekovima – to je naša kuća i mesto za životne borbe.",
@@ -1653,6 +1709,7 @@
       "duration": "60 min",
       "image": "https://drive.google.com/thumbnail?id=12Dp4wcVNmZjR99wzRlpIzjCfPYPyNqtz&sz=w2000",
       "url": "https://djecijepozoristers.ba/predstava/dozivljaji-macka-tose/",
+      "description": "Tekst: Branko Ćopić. Režija: Nikola Zavišić. Igraju: Nikola Milaković, Branislav Aleksić, Aleksandar Runjić, Svjetlana Andrić i drugi.",
       "source": "Dječije pozorište RS",
       "score": 7
     },
@@ -1778,6 +1835,8 @@
       "all_day": false,
       "venue": "Narodno pozorište Republike Srpske",
       "hall": "Velika scena",
+      "note": "Povedi nekog dragog: kupiš jednu ulaznicu, drugu dobiješ gratis. Biletarnica Narodnog pozorišta i aplikacija Biletar(T)nica.",
+      "promo": "2 za 1",
       "image": "https://www.np.rs.ba/wp-content/uploads/2026/11/neki-vazan-covek-repertoar.jpg",
       "url": "https://www.np.rs.ba/predstava/dan-za-goste-neki-vazan-covek-narodno-pozoriste-timocke-kra%d1%98ine-zoran-radmilovic-za%d1%98ecar/",
       "description": "Režija: Željko Hubač. Igraju: Miloš Tanasković, Marija Nikitović, Branislav Mijatović, Jovan Veljković i drugi. Pripremajući se za pisanje drame o Nikoli Pašiću predamnom se otvorila voluminozna istorijska građa, koja je obilovala kontradiktornim tumačenjima Pašićevog lika i dela kroz bezbroj konkretnih situacija u kojima je on pokazivao svoje političko lice i naličje.",
@@ -1827,6 +1886,8 @@
       "venue": "Narodno pozorište Republike Srpske",
       "hall": "Scena „Petar Kočić“",
       "age": "14+",
+      "note": "Povedi nekog dragog: kupiš jednu ulaznicu, drugu dobiješ gratis. Biletarnica Narodnog pozorišta i aplikacija Biletar(T)nica.",
+      "promo": "2 za 1",
       "image": "https://www.np.rs.ba/wp-content/uploads/2025/03/arapska-noc-predstava-9.jpg.jpg",
       "url": "https://www.np.rs.ba/predstava/arapska-noc-14/",
       "description": "Autor: Roland Šimelpfenig. Režija: Milan Bogdanović. Igraju: Željko Erkić, Nataša Perić, Isidora Davidović, Senad Milanović i drugi. Kroz pet isprepletanih priča smještenih u jednu vrelu ljetnu noć, komad otvara prostor u kojem se stvarnost i iluzija stapaju, a stanari zgrade, povezani slučajnošću, gube orijentaciju u vremenu i prostoru.",
@@ -1920,6 +1981,8 @@
       "venue": "Narodno pozorište Republike Srpske",
       "hall": "Velika scena",
       "age": "16+",
+      "note": "Povedi nekog dragog: kupiš jednu ulaznicu, drugu dobiješ gratis. Biletarnica Narodnog pozorišta i aplikacija Biletar(T)nica.",
+      "promo": "2 za 1",
       "image": "https://www.np.rs.ba/wp-content/uploads/2025/10/sine-1.jpg",
       "url": "https://www.np.rs.ba/predstava/sine-13/",
       "description": "Autorka: Milena Marković. Režija: Milan Nešković. Igraju: Danilo Kerkez, Ilija Ivanović, Vojin Topalović, Senad Milanović i drugi. Drama „Šine“ Milene Marković, napisana 2002. godine, jeste jedna od onih drama koje vrijeme teško gazi i koje svoju aktuelnost održavaju duži niz godina.",
@@ -2060,6 +2123,8 @@
       "venue": "Narodno pozorište Republike Srpske",
       "hall": "Velika scena",
       "age": "14+",
+      "note": "Povedi nekog dragog: kupiš jednu ulaznicu, drugu dobiješ gratis. Biletarnica Narodnog pozorišta i aplikacija Biletar(T)nica.",
+      "promo": "2 za 1",
       "image": "https://www.np.rs.ba/wp-content/uploads/2025/12/gospodja-olga-10.jpg",
       "url": "https://www.np.rs.ba/predstava/gospodja-olga-7/",
       "description": "Autor: Milutin Bojić. Režija: Jug Đorđević. Igraju: Nela Mihailović, Ljubiša Savanović, Slađana Zrnić, Aleksandar Vučković i drugi. Još kao dete voleo sam bajku o kozjim ušima Cara Trojana; o berberinu koji, skrivajući carevu tajnu zakopanu u rupu, zapravo čuvajući sebe – obznanjuje svetu ono što ne sme biti izgovoreno. I u Bojićevom komadu, napisanom pre više od jednog veka, upravo je reč ta koja pokreće lavinu.",
@@ -2328,8 +2393,9 @@
       "venue": "Dječije pozorište Republike Srpske",
       "age": "7+",
       "duration": "60 min",
-      "image": "https://djecijepozoristers.ba/wp-content/uploads/2026/10/Snjezna-kraljica-plakat-scaled.jpg",
+      "image": "https://djecijepozoristers.ba/wp-content/uploads/2026/10/MV1A0092_resized-1.jpeg",
       "url": "https://djecijepozoristers.ba/predstava/%d1%81%d1%9a%d0%b5%d0%b6%d0%bd%d0%b0-%d0%ba%d1%80%d0%b0%d1%99%d0%b8%d1%86%d0%b0/",
+      "description": "prema motivima bajke Hansa Kristijana Andersena. Režija: Aleksandra Spasojević. Igraju: Aleksandar Blanić, Nikola Milaković i Branislav Aleksić. Andersenova „Snježna kraljica“ jedna je od onih bajki koju sam, kao i mnogi, prvi put upoznala kao dijete. A onda joj se, mnogo godina kasnije, vraćam i otkrivam da u njoj ima mnogo više od priče o dječaku i djevojčici, o ledu i ljubavi, o putovanju i povratku.",
       "source": "Dječije pozorište RS",
       "score": 6
     },
@@ -2397,8 +2463,9 @@
       "venue": "Dječije pozorište Republike Srpske",
       "age": "4+",
       "duration": "70 min",
-      "image": "https://djecijepozoristers.ba/wp-content/uploads/2026/06/plakat-ALADIN-scaled.jpg",
+      "image": "https://djecijepozoristers.ba/wp-content/uploads/2026/06/E-¦-¦-113-scaled.jpg",
       "url": "https://djecijepozoristers.ba/predstava/%d0%b0%d0%bb%d0%b0%d0%b4%d0%b8%d0%bd-%d0%b8-%d1%87%d0%b0%d1%80%d0%be%d0%b1%d0%bd%d0%b0-%d0%bb%d0%b0%d0%bc%d0%bf%d0%b0/",
+      "description": "Režija: Biserka Kolevska. Igraju: Slobodan Perišić, Duško Mazalica, Aleksandar Blanić, Aleksandar Runjić i drugi.",
       "source": "Dječije pozorište RS",
       "score": 7
     },
@@ -3058,7 +3125,7 @@
       "venue": "Dječije pozorište Republike Srpske",
       "age": "5+",
       "duration": "60 min",
-      "image": "https://djecijepozoristers.ba/wp-content/uploads/2025/10/plakat-Carobnjak-iz-Oza-scaled.jpg",
+      "image": "https://djecijepozoristers.ba/wp-content/uploads/2025/10/564602202_10231897327998668_3092623040446696214_n.jpg",
       "url": "https://djecijepozoristers.ba/predstava/%d1%87%d0%b0%d1%80%d0%be%d0%b1%d1%9a%d0%b0%d0%ba-%d0%b8%d0%b7-%d0%be%d0%b7-%d0%b0/",
       "source": "Dječije pozorište RS",
       "score": 6
@@ -3105,8 +3172,9 @@
       "venue": "Dječije pozorište Republike Srpske",
       "age": "5+",
       "duration": "40 min",
-      "image": "https://djecijepozoristers.ba/wp-content/uploads/2025/12/IMG_7415.jpg",
+      "image": "https://djecijepozoristers.ba/wp-content/uploads/2025/12/Pepeljuga-scaled.jpg",
       "url": "https://djecijepozoristers.ba/predstava/%d0%bf%d0%b5%d0%bf%d0%b5%d1%99%d1%83%d0%b3%d0%b0/",
+      "description": "Režija: Sara Lustig. Igraju: Svjetlana Andrić, Đorđe Janković, Zorana Šuman, Dragan Vučić i drugi.",
       "source": "Dječije pozorište RS",
       "score": 7
     },
