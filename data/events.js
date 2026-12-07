@@ -1,5 +1,5 @@
 window.KUDA_DATA = {
-  "generated_at": "2026-12-07T11:07:54+01:00",
+  "generated_at": "2026-12-07T17:06:36+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -10,8 +10,8 @@ window.KUDA_DATA = {
     "Dječije pozorište RS: repertoire, 6 shows playing, 6 performances coming up",
     "SC Borik: table on /?page_id=6913, 65 rows with a date",
     "Gigstix: listing, 3 events in Banja Luka",
-    "Cinestar Delta Planet: programme, 24 films, 69 film-days",
-    "Sheet: 42 events added by hand (0 from the form), 17 picture swaps, 3 rows in Sakrij",
+    "Cinestar Delta Planet: programme, 24 films, 66 film-days",
+    "Sheet: 43 events added by hand (0 from the form), 17 picture swaps, 3 rows in Sakrij",
     "SC Borik: 5 culture events wait for approval in Prijave (0 sent there now)",
     "Banski dvor: pictures from event pages for 1 of 1 events",
     "TMDB: sharper pictures for 22 of 23 films (0 looked up now)",
@@ -76,7 +76,7 @@ window.KUDA_DATA = {
       "cover": "Artan Lili"
     }
   ],
-  "count": 135,
+  "count": 133,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -129,18 +129,12 @@ window.KUDA_DATA = {
       "kind": "kino",
       "title": "Hexe: Kraljevstvo čarolije",
       "category": "Kino",
-      "start": "2026-12-07T16:00:00+01:00",
+      "start": "2026-12-07T17:10:00+01:00",
       "all_day": false,
       "venue": "Cinestar Delta Planet",
       "genre": "Animirani",
       "duration": "1h 50min",
       "showtimes": [
-        {
-          "time": "16:00",
-          "hall": "Sala 6",
-          "format": "4DX - 3D - SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/hexe-kraljevstvo-carolije/E4D01000023IXUNOEM"
-        },
         {
           "time": "17:10",
           "hall": "Sala 1",
@@ -153,82 +147,6 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/hexe-kraljevstvo-carolije/6558",
       "description": "Walt Disney Animation Studios predstavlja potpuno novu čarobnu pustolovinu o odrastanju, obitelji i otkrivanju vlastite moći. Živahna i nekonvencionalna tinejdžerica Billie iznenada otkriva da posjeduje tajanstvene čarobne moći. Nakon što ih nenamjerno oslobodi, njezin se život…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cs-382-20261207",
-      "kind": "kino",
-      "title": "Oče naš",
-      "category": "Kino",
-      "start": "2026-12-07T16:00:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Drama",
-      "duration": "1h 30min",
-      "showtimes": [
-        {
-          "time": "16:00",
-          "hall": "Sala 4",
-          "format": null,
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/oce-nas/04E01000023IXUNOEM"
-        }
-      ],
-      "note": "Domaći film",
-      "image": "https://image.tmdb.org/t/p/w780/2KuYvk8uwqsVO9DPzXd1PrCO8Og.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/hQ0KvIYb6QRe7ccZqN4fJCXHNDJ.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/oce-nas/382",
-      "description": "Nakon dugogodišnje borbe s ovisnošću, 32-godišnji Dejan dolazi u izoliranu manastirsku komunu kojom upravlja strogi, ali karizmatični otac Branko. Komuna funkcioniše kao zatvoreni sistem liječenja zasnovan na radu, disciplini, poslušnosti i vjeri. Uz podršku skromnog čuvara…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cs-6512-20261207",
-      "kind": "kino",
-      "title": "Mačak u šeširu",
-      "category": "Kino",
-      "start": "2026-12-07T16:15:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Animirani",
-      "duration": "1h 47min",
-      "showtimes": [
-        {
-          "time": "16:15",
-          "hall": "Sala 3",
-          "format": "SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/macak-u-sesiru/85D01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/yq7YRlxVU59bcg1GbzrTTJj5P1P.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/56Bepb58k71UUTVwKN1SxHmfzPK.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/macak-u-sesiru/6512",
-      "description": "Animirana suvremena interpretacija klasika dr. Seussa donosi posve novu epsku pustolovinu u kojoj vladaju nestašluk, čarolija i razigranost. Kada u dom dvoje djece neočekivano uđe ekscentrični i šarmantno nepredvidivi Mačak u šeširu, njihov se miran dan pretvara u živahnu…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cs-6511-20261207",
-      "kind": "kino",
-      "title": "Spider-Man: Novo doba",
-      "category": "Kino",
-      "start": "2026-12-07T16:30:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Akcijski",
-      "duration": "2h 25min",
-      "showtimes": [
-        {
-          "time": "16:30",
-          "hall": "Sala 2",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/spider-man-novo-doba/3DD01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/yV3PP0kYPf9rLxvRKNRO2I3rkK3.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/spider-man-novo-doba/6511",
-      "description": "Nakon rekordnog globalnog uspjeha filma Spider-Man: Put bez povratka, Spider-Man: Novo doba označava potpuno novo poglavlje za Petera Parkera i Spider-Mana. Prošle su četiri godine od događaja iz Puta bez povratka, a Peter je sada odrastao čovjek koji živi potpuno sam, nakon što…",
       "source": "Cinestar Delta Planet"
     },
     {
@@ -1461,6 +1379,21 @@ window.KUDA_DATA = {
       "score": 7
     },
     {
+      "id": "rucno-20261211-koncert-neven-sobajic-klavir",
+      "title": "Koncert Neven Šobajić - klavir",
+      "category": "Muzika",
+      "start": "2026-12-11T18:30:00+01:00",
+      "all_day": false,
+      "venue": "Akademija umjetnosti UNIBL",
+      "hall": "Kamerna sala",
+      "price": "Besplatno",
+      "image": "https://drive.google.com/thumbnail?id=1HPnBrt3XezhwpVDtDNTxIJuzwzviWNcP&sz=w2000",
+      "url": "https://au.unibl.org/sr-latn/oglasnaploca/novosti/koncert-neven-sobajic-klavir",
+      "description": "Uživajte u djelima velikana klasične muzike u izvođenju jednog od najistaknutijih pijanista i pedagoga u regionu (FMU Beograd / Royal College of Music London).",
+      "source": "kuda.",
+      "score": 6
+    },
+    {
       "id": "rucno-20261211-otvaranje-izlozbe-morfologije-likovnih-p",
       "title": "Otvaranje izložbe „Morfologije likovnih prostora“",
       "category": "Izložbe",
@@ -1534,21 +1467,6 @@ window.KUDA_DATA = {
       "description": "Techno noć do 4 ujutro: Asarri, Deeda, Panopticon i Sodoma. Organizuje Blend, banjalučko udruženje koje od 2020. pravi techno večeri, izložbe i radionice za alternativnu scenu. Samo za punoljetne (18+).",
       "source": "kuda.",
       "score": 6
-    },
-    {
-      "id": "rucno-20261212-mladen-tomic-all-night-long",
-      "title": "Mladen Tomić: All Night Long",
-      "category": "Muzika",
-      "start": "2026-12-12T00:00:00+01:00",
-      "all_day": true,
-      "venue": "K.S.E.T.",
-      "price": "10 KM",
-      "image": "https://drive.google.com/thumbnail?id=10XFuAEHNoF2Xg6oJhE4DMweuYsJoKS6b&sz=w2000",
-      "url": "https://www.instagram.com/p/DfKnn3SIF32/",
-      "description": "Banjalučki DJ Mladen Tomić svira All Night Long set u rodnom gradu: cijela noć muzike, od housea do techna.",
-      "source": "kuda.",
-      "highlight": true,
-      "score": 106
     },
     {
       "id": "cs-6558-20261212",
@@ -1683,6 +1601,21 @@ window.KUDA_DATA = {
       "description": "Autor: Nebojša Ilić. Režija: Nikola Pejaković. Igraju: Anđela Rakočević, Vladimir Đorđević, Željko Stjepanović i Velimir Blanić. Naša teza je jasna, naša poruka je kristalno čista – u Hristu je spas (svih nas), a balkanska zemlja na kojoj Srbi žive vekovima – to je naša kuća i mesto za životne borbe.",
       "source": "Narodno pozorište RS",
       "score": 45
+    },
+    {
+      "id": "rucno-20261212-mladen-tomic-all-night-long",
+      "title": "Mladen Tomić: All Night Long",
+      "category": "Muzika",
+      "start": "2026-12-12T21:00:00+01:00",
+      "all_day": false,
+      "venue": "K.S.E.T.",
+      "price": "10 KM",
+      "image": "https://drive.google.com/thumbnail?id=10XFuAEHNoF2Xg6oJhE4DMweuYsJoKS6b&sz=w2000",
+      "url": "https://www.instagram.com/p/DfKnn3SIF32/",
+      "description": "Banjalučki DJ Mladen Tomić svira All Night Long set u rodnom gradu: cijela noć muzike, od housea do techna.",
+      "source": "kuda.",
+      "highlight": true,
+      "score": 106
     },
     {
       "id": "rucno-20261212-maja-tatic-u-pratnji-sanje-zelic",
@@ -1907,15 +1840,15 @@ window.KUDA_DATA = {
       "showtimes": [
         {
           "time": "00:05",
-          "hall": "Sala 6",
-          "format": "4DX - 3D - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/F3701000023IXUNOEM"
-        },
-        {
-          "time": "00:05",
           "hall": "Sala 1",
           "format": "3D - TITL",
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/E3701000023IXUNOEM"
+        },
+        {
+          "time": "00:05",
+          "hall": "Sala 6",
+          "format": "4DX - 3D - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/F3701000023IXUNOEM"
         },
         {
           "time": "19:00",
