@@ -1,5 +1,5 @@
 window.KUDA_DATA = {
-  "generated_at": "2026-12-08T04:12:15+01:00",
+  "generated_at": "2026-12-08T17:10:09+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -10,11 +10,11 @@ window.KUDA_DATA = {
     "Dječije pozorište RS: repertoire, 6 shows playing, 6 performances coming up",
     "SC Borik: table on /?page_id=6913, 65 rows with a date",
     "Gigstix: listing, 3 events in Banja Luka",
-    "Cinestar Delta Planet: programme, 24 films, 57 film-days",
+    "Cinestar Delta Planet: programme, 30 films, 122 film-days",
     "Sheet: 39 events added by hand (0 from the form), 17 picture swaps, 3 rows in Sakrij",
     "SC Borik: 5 culture events wait for approval in Prijave (0 sent there now)",
     "Banski dvor: pictures from event pages for 1 of 1 events",
-    "TMDB: sharper pictures for 21 of 22 films (0 looked up now)",
+    "TMDB: sharper pictures for 25 of 27 films (3 looked up now)",
     "Sheet Sakrij: 0 events hidden · rows with nothing on the site now: 2, 3, 4",
     "Sheet Akcije, row 2: „Povedi nekog dragog“ on 6 events"
   ],
@@ -76,7 +76,7 @@ window.KUDA_DATA = {
       "cover": "Artan Lili"
     }
   ],
-  "count": 120,
+  "count": 185,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -92,21 +92,6 @@ window.KUDA_DATA = {
       "description": "Izložba predstavlja djela iz Zbirke Viktora Majdandžića u Muzeju savremene umjetnosti Republike Srpske. Najveći dio zbirke čini 70 djela koja je umjetnik poklonio Muzeju 2012. godine, dok je jedno djelo ranije otkupljeno za muzejski fundus. Zahvaljujući ovako formiranoj cjelini, moguće je pratiti razvojni put autora – od najranijih slikarskih istraživanja u domenu figuracije tokom druge polovine pedesetih godina do formiranja osobenog likovnog jezika u polju geometrijske apstrakcije tokom šezdesetih i sedamdesetih godina, zasnovanog na matematičkim postulatima. Ovaj pristup ostao je dominantan i prepoznatljiv u njegovom daljem umjetničkom djelovanju.",
       "source": "kuda.",
       "score": 7
-    },
-    {
-      "id": "rucno-20261118-dear-alexa-you-don-t-wear-makeup-3",
-      "title": "Dear Alexa, you don’t wear makeup <3",
-      "category": "Izložbe",
-      "start": "2026-11-18T00:00:00+01:00",
-      "end": "2027-01-05T23:59:00+01:00",
-      "all_day": true,
-      "venue": "Vagon Galerija",
-      "price": "Besplatno",
-      "image": "https://drive.google.com/thumbnail?id=1a6I4bu2vHvz8QqyGJHWIaFwk2NnUtvbT&sz=w2000",
-      "url": "https://www.instagram.com/vagongallery/p/DfzGzFRILUz/",
-      "description": "U saradnji sa kustoskinjom Anom Kršljanin predstavljamo izložbu \"Dear Alexa, you don’t wear makeup <3 \" umjetnice Ane Simić. Anin umetnički diskurs se razvio ka sajberfeminističkim praksama jer se problematika ženskog tela i identiteta (koji početno istražuje u starijim ciklusima) premešta u sferu virtuelne realnosti i interneta. „Kiberfeminizam na samom početku prepoznala je savremena umetnička praksa koja je imala potrebu za sopstvenim redefinisanjem i razvojem kroz interdisciplinarni, multimedijski i hibridni koncept. Umetnički radovi realizovani kroz upotrebu novih tehnologija kao što su: digitalna umetnost, net i veb art, umetnost virtuelne realnosti, veštačke inteligencije, hibridnih instalacija i sl. doneli su nove probleme identiteta, ženskog tela, seksualnosti i rodnih odnosa moći u virtuelnom svetu interneta, video igara i društvenih mreža.",
-      "source": "kuda.",
-      "score": 6
     },
     {
       "id": "rucno-20261130-izlozba-oslobadjanje-forme-slobodan-drag",
@@ -129,18 +114,12 @@ window.KUDA_DATA = {
       "kind": "kino",
       "title": "Hexe: Kraljevstvo čarolije",
       "category": "Kino",
-      "start": "2026-12-08T16:00:00+01:00",
+      "start": "2026-12-08T17:10:00+01:00",
       "all_day": false,
       "venue": "Cinestar Delta Planet",
       "genre": "Animirani",
       "duration": "1h 50min",
       "showtimes": [
-        {
-          "time": "16:00",
-          "hall": "Sala 6",
-          "format": "4DX - 3D - SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/hexe-kraljevstvo-carolije/F4D01000023IXUNOEM"
-        },
         {
           "time": "17:10",
           "hall": "Sala 1",
@@ -153,82 +132,6 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/hexe-kraljevstvo-carolije/6558",
       "description": "Walt Disney Animation Studios predstavlja potpuno novu čarobnu pustolovinu o odrastanju, obitelji i otkrivanju vlastite moći. Živahna i nekonvencionalna tinejdžerica Billie iznenada otkriva da posjeduje tajanstvene čarobne moći. Nakon što ih nenamjerno oslobodi, njezin se život…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cs-382-20261208",
-      "kind": "kino",
-      "title": "Oče naš",
-      "category": "Kino",
-      "start": "2026-12-08T16:00:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Drama",
-      "duration": "1h 30min",
-      "showtimes": [
-        {
-          "time": "16:00",
-          "hall": "Sala 4",
-          "format": null,
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/oce-nas/14E01000023IXUNOEM"
-        }
-      ],
-      "note": "Domaći film",
-      "image": "https://image.tmdb.org/t/p/w780/2KuYvk8uwqsVO9DPzXd1PrCO8Og.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/hQ0KvIYb6QRe7ccZqN4fJCXHNDJ.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/oce-nas/382",
-      "description": "Nakon dugogodišnje borbe s ovisnošću, 32-godišnji Dejan dolazi u izoliranu manastirsku komunu kojom upravlja strogi, ali karizmatični otac Branko. Komuna funkcioniše kao zatvoreni sistem liječenja zasnovan na radu, disciplini, poslušnosti i vjeri. Uz podršku skromnog čuvara…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cs-6512-20261208",
-      "kind": "kino",
-      "title": "Mačak u šeširu",
-      "category": "Kino",
-      "start": "2026-12-08T16:15:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Animirani",
-      "duration": "1h 47min",
-      "showtimes": [
-        {
-          "time": "16:15",
-          "hall": "Sala 3",
-          "format": "SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/macak-u-sesiru/95D01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/yq7YRlxVU59bcg1GbzrTTJj5P1P.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/56Bepb58k71UUTVwKN1SxHmfzPK.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/macak-u-sesiru/6512",
-      "description": "Animirana suvremena interpretacija klasika dr. Seussa donosi posve novu epsku pustolovinu u kojoj vladaju nestašluk, čarolija i razigranost. Kada u dom dvoje djece neočekivano uđe ekscentrični i šarmantno nepredvidivi Mačak u šeširu, njihov se miran dan pretvara u živahnu…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cs-6511-20261208",
-      "kind": "kino",
-      "title": "Spider-Man: Novo doba",
-      "category": "Kino",
-      "start": "2026-12-08T16:30:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Akcijski",
-      "duration": "2h 25min",
-      "showtimes": [
-        {
-          "time": "16:30",
-          "hall": "Sala 2",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/spider-man-novo-doba/4DD01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/yV3PP0kYPf9rLxvRKNRO2I3rkK3.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/spider-man-novo-doba/6511",
-      "description": "Nakon rekordnog globalnog uspjeha filma Spider-Man: Put bez povratka, Spider-Man: Novo doba označava potpuno novo poglavlje za Petera Parkera i Spider-Mana. Prošle su četiri godine od događaja iz Puta bez povratka, a Peter je sada odrastao čovjek koji živi potpuno sam, nakon što…",
       "source": "Cinestar Delta Planet"
     },
     {
@@ -940,6 +843,18 @@ window.KUDA_DATA = {
           "hall": "Sala 1",
           "format": "SINK",
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/29C01000023IXUNOEM"
+        },
+        {
+          "time": "17:05",
+          "hall": "Sala 6",
+          "format": "4DX - SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/9AE01000023IXUNOEM"
+        },
+        {
+          "time": "17:50",
+          "hall": "Sala 1",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/24E01000023IXUNOEM"
         }
       ],
       "image": "https://image.tmdb.org/t/p/w780/qiJcTzvbjbqDNa4paTkOpRrzH6x.jpg",
@@ -947,6 +862,66 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/asterix-kraljevstvo-nubije/6607",
       "description": "Najhrabriji galski junaci ponovno kreću u nezaboravnu pustolovinu – samo što su ovog puta neustrašivi ratnici pretvoreni u nestašnu djecu! Kada rijedak eliksir mladosti slučajno završi u čarobnom napitku, nepokorivi Gali pretvore se u bezopasne mališane. Kako bi pronašli…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6558-20261210",
+      "kind": "kino",
+      "title": "Hexe: Kraljevstvo čarolije",
+      "category": "Kino",
+      "start": "2026-12-10T16:00:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Animirani",
+      "duration": "1h 50min",
+      "showtimes": [
+        {
+          "time": "16:00",
+          "hall": "Sala 2",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/hexe-kraljevstvo-carolije/C5E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/8mBVhEwQOhnT2ee6pQIuDUlMk3.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/hexe-kraljevstvo-carolije/6558",
+      "description": "Walt Disney Animation Studios predstavlja potpuno novu čarobnu pustolovinu o odrastanju, obitelji i otkrivanju vlastite moći. Živahna i nekonvencionalna tinejdžerica Billie iznenada otkriva da posjeduje tajanstvene čarobne moći. Nakon što ih nenamjerno oslobodi, njezin se život…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6560-20261210",
+      "kind": "kino",
+      "title": "Godina nulta: Kristovo rođenje",
+      "category": "Kino",
+      "start": "2026-12-10T16:45:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Drama",
+      "duration": "1h 55min",
+      "showtimes": [
+        {
+          "time": "16:45",
+          "hall": "Sala 3",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/godina-nulta-kristovo-roenje/17E01000023IXUNOEM"
+        },
+        {
+          "time": "19:40",
+          "hall": "Sala 1",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/godina-nulta-kristovo-roenje/34E01000023IXUNOEM"
+        },
+        {
+          "time": "22:00",
+          "hall": "Sala 1",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/godina-nulta-kristovo-roenje/44E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://cinestarcinemas.ba/remote/185.155.226.145/movies/Zero%20AD/300x400_ZERO_AD_FINAL_NOVI_TT_v2_HR.jpg?preset=film",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/godina-nulta-kristovo-roenje/6560",
+      "description": "Od redatelja Alejandra Monteverdea, autora velikog filmskog hita Zvuk slobode, stiže epski povijesni spektakl koji iz nove perspektive oživljava jednu od najvažnijih priča u povijesti čovječanstva. Dok se carstvo nalazi na rubu propasti, a okrutni kralj, obuzet strahom od…",
       "source": "Cinestar Delta Planet"
     },
     {
@@ -964,6 +939,118 @@ window.KUDA_DATA = {
       "description": "Japanski filmski festival u Studentskom kulturnom centru traje od 9. do 11. decembra. Ulaz slobodan.",
       "source": "kuda.",
       "score": 9
+    },
+    {
+      "id": "cs-6559-20261210",
+      "kind": "kino",
+      "title": "Dozvola za nove Fockere",
+      "category": "Kino",
+      "start": "2026-12-10T17:15:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Komedija",
+      "duration": "1h 46min",
+      "showtimes": [
+        {
+          "time": "17:15",
+          "hall": "Sala 4",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dozvola-za-nove-fockere/E8E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dozvola-za-nove-fockere/6559",
+      "description": "Ovog novembra, ikona komedije i dobitnik nagrade Emmy Ben Stiller i dvostruki dobitnik Oscara Robert De Niro, ponovo udružuju snage u filmu DOZVOLA ZA NOVE FOCKERE, novom poglavlju hit-serijala \"Upoznajte roditelje\". Ovom legendarnom dvojcu, koji publiku širom svijeta zasmijava…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6516-20261210",
+      "kind": "kino",
+      "title": "Igre gladi: Svitanje nad žetvom",
+      "category": "Kino",
+      "start": "2026-12-10T18:15:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Akcijski",
+      "duration": "2h 38min",
+      "showtimes": [
+        {
+          "time": "18:15",
+          "hall": "Sala 2",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/D5E01000023IXUNOEM"
+        },
+        {
+          "time": "19:00",
+          "hall": "Sala 6",
+          "format": "4DX - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/AAE01000023IXUNOEM"
+        },
+        {
+          "time": "21:15",
+          "hall": "Sala 2",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/E5E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/aKmmshfnCfDlFHHx2pA4SMQyC7C.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/6516",
+      "description": "Franšiza Igre gladi do danas je zaradila više od 3,3 milijarde dolara na svjetskim kinoblagajnama, a „Svitanje nad žetvom” predstavlja novo poglavlje jedne od najuspješnijih filmskih saga modernog doba. Redatelj franšize Francis Lawrence donosi adaptaciju bestselera Suzanne…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6615-20261210",
+      "kind": "kino",
+      "title": "Oni koje volimo",
+      "category": "Kino",
+      "start": "2026-12-10T19:00:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Drama",
+      "duration": "2h 15min",
+      "showtimes": [
+        {
+          "time": "19:00",
+          "hall": "Sala 3",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/oni-koje-volimo/27E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/jIoT0J2fNXXCYZst6OkKStQIPw9.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/5v7vW8fRA70Y02FMB0W8ubCQebc.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/oni-koje-volimo/6615",
+      "description": "Proslavljeni filmski redatelj Esteban Martínez stekao je status legende i zbog svojih filmova i zbog prošlosti obilježene nasiljem i neumjerenošću. Svojoj kćerki Emiliji nudi ulogu u svom novom filmu pod izgovorom da želi potaknuti razvoj njene dosad stagnirajuće glumačke…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6623-20261210",
+      "kind": "kino",
+      "title": "Boiúna demon Amazone",
+      "category": "Kino",
+      "start": "2026-12-10T19:25:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Horor",
+      "duration": "1h 44min",
+      "showtimes": [
+        {
+          "time": "19:25",
+          "hall": "Sala 4",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/boiuna-demon-amazone/F8E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/tENVMxKvOkslv8kagVNdIEQ13RT.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/grYvFUiuzBdKQjtcuV7UWRRvAyr.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/boiuna-demon-amazone/6623",
+      "description": "Ogromna zmija. Još veći teror. Ovo se gleda na velikom platnu. Duboko u Amazoni, medicinska misija pretvara se u borbu za opstanak kada se probudi Boiúna, golema drevna grabežljivica, kako bi ponovno zavladala svojim teritorijem. U džungli u kojoj priroda ima apsolutnu moć, ona…",
+      "source": "Cinestar Delta Planet"
     },
     {
       "id": "rucno-20261210-japanski-filmski-festival-samo-macka-zna",
@@ -999,6 +1086,81 @@ window.KUDA_DATA = {
       "score": 43
     },
     {
+      "id": "cs-6577-20261210",
+      "kind": "kino",
+      "title": "Behemoth!",
+      "category": "Kino",
+      "start": "2026-12-10T21:30:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Drama",
+      "duration": "2h 6min",
+      "showtimes": [
+        {
+          "time": "21:30",
+          "hall": "Sala 4",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/behemoth/09E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/behemoth/6577",
+      "description": "Pedro Pascal u jednoj od najiščekivanijih uloga godine, a Tony Gilroy donosi emotivno i vizualno očaravajuće filmsko ostvarenje. Velikim tiskanim slovima. U središtu priče nalazi se Alex Serian, vrhunski violončelist kojeg utjelovljuje Pedro Pascal. Nakon dvadeset godina…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6606-20261210",
+      "kind": "kino",
+      "title": "Iznad ponora",
+      "category": "Kino",
+      "start": "2026-12-10T21:45:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Akcijski",
+      "duration": "1h 27min",
+      "showtimes": [
+        {
+          "time": "21:45",
+          "hall": "Sala 3",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/iznad-ponora/37E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/1qrZh5Y24l8wKUCD1EFr7Nf71cN.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ncNMAhxUTpiX42NWbudCwGnIuip.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/iznad-ponora/6606",
+      "description": "Idris Elba predvodi i surežira napeti triler o troje astronauta koji su preživjeli povratak iz svemira – da bi ostali zarobljeni na dnu oceana. Nakon što njihova oštećena svemirska letjelica nekontrolirano proleti kroz atmosferu i potone u morske dubine, troje astronauta ostaje…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6610-20261210",
+      "kind": "kino",
+      "title": "Divlja noć 2",
+      "category": "Kino",
+      "start": "2026-12-10T22:00:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Akcijski",
+      "duration": "1h 50min",
+      "showtimes": [
+        {
+          "time": "22:00",
+          "hall": "Sala 6",
+          "format": "4DX - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/divlja-noc-2/BAE01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/xg3NC48ajkI6in4M6NbvYKg7Z4o.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/divlja-noc-2/6610",
+      "description": "Ako ste dobri, Djed Mraz će vas nagraditi poklonima. Ako ste nestašni, dijeliće pravdu. Kada Djed Mraz zaboravi pravo značenje Božića i Nove Godine , postaće dio vrlo neobične grupe radnika i posjetilaca tržnog centra, kojoj je očajnički potrebna njegova pomoć. Lišen svoje…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
       "id": "rucno-20261211-japanski-filmski-festival-ljubav-je-tesk",
       "title": "Japanski filmski festival: Ljubav je teška za otaku",
       "category": "Film",
@@ -1030,6 +1192,18 @@ window.KUDA_DATA = {
           "hall": "Sala 1",
           "format": "SINK",
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/39C01000023IXUNOEM"
+        },
+        {
+          "time": "17:05",
+          "hall": "Sala 6",
+          "format": "4DX - SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/CAE01000023IXUNOEM"
+        },
+        {
+          "time": "17:50",
+          "hall": "Sala 1",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/84E01000023IXUNOEM"
         }
       ],
       "image": "https://image.tmdb.org/t/p/w780/qiJcTzvbjbqDNa4paTkOpRrzH6x.jpg",
@@ -1037,6 +1211,31 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/asterix-kraljevstvo-nubije/6607",
       "description": "Najhrabriji galski junaci ponovno kreću u nezaboravnu pustolovinu – samo što su ovog puta neustrašivi ratnici pretvoreni u nestašnu djecu! Kada rijedak eliksir mladosti slučajno završi u čarobnom napitku, nepokorivi Gali pretvore se u bezopasne mališane. Kako bi pronašli…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6558-20261211",
+      "kind": "kino",
+      "title": "Hexe: Kraljevstvo čarolije",
+      "category": "Kino",
+      "start": "2026-12-11T16:00:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Animirani",
+      "duration": "1h 50min",
+      "showtimes": [
+        {
+          "time": "16:00",
+          "hall": "Sala 2",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/hexe-kraljevstvo-carolije/F5E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/8mBVhEwQOhnT2ee6pQIuDUlMk3.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/hexe-kraljevstvo-carolije/6558",
+      "description": "Walt Disney Animation Studios predstavlja potpuno novu čarobnu pustolovinu o odrastanju, obitelji i otkrivanju vlastite moći. Živahna i nekonvencionalna tinejdžerica Billie iznenada otkriva da posjeduje tajanstvene čarobne moći. Nakon što ih nenamjerno oslobodi, njezin se život…",
       "source": "Cinestar Delta Planet"
     },
     {
@@ -1054,6 +1253,37 @@ window.KUDA_DATA = {
       "score": 9
     },
     {
+      "id": "cs-6610-20261211",
+      "kind": "kino",
+      "title": "Divlja noć 2",
+      "category": "Kino",
+      "start": "2026-12-11T17:15:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Akcijski",
+      "duration": "1h 50min",
+      "showtimes": [
+        {
+          "time": "17:15",
+          "hall": "Sala 4",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/divlja-noc-2/19E01000023IXUNOEM"
+        },
+        {
+          "time": "22:00",
+          "hall": "Sala 6",
+          "format": "4DX - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/divlja-noc-2/8BE01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/xg3NC48ajkI6in4M6NbvYKg7Z4o.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/divlja-noc-2/6610",
+      "description": "Ako ste dobri, Djed Mraz će vas nagraditi poklonima. Ako ste nestašni, dijeliće pravdu. Kada Djed Mraz zaboravi pravo značenje Božića i Nove Godine , postaće dio vrlo neobične grupe radnika i posjetilaca tržnog centra, kojoj je očajnički potrebna njegova pomoć. Lišen svoje…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
       "id": "rucno-20261211-promocija-knjige-avanture-trbe-i-dugog-k",
       "title": "Promocija knjige Avanture Trbe i Dugog „Kad žohar umisli da je zmaj“ i radionica za djecu",
       "category": "Za djecu",
@@ -1065,6 +1295,43 @@ window.KUDA_DATA = {
       "description": "Kreativna radionica za djecu i promocija šeste knjige iz serijala Avanture Trbe i Dugog. Zmaj sprema kolače za takmičenje, ali mu sanitarna inspekcija zapečati kuhinju, a iza svega stoji žohar Dramijel, uvjeren da je bolji poslastičar od Zmaja. Knjigu je napisala Jelena Kojović Tepić, a ilustrovao Igor Đurić. Ko je knjigu naručio uz preuzimanje u Banjaluci, može je uzeti na promociji.",
       "source": "kuda.",
       "score": 7
+    },
+    {
+      "id": "cs-6516-20261211",
+      "kind": "kino",
+      "title": "Igre gladi: Svitanje nad žetvom",
+      "category": "Kino",
+      "start": "2026-12-11T18:15:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Akcijski",
+      "duration": "2h 38min",
+      "showtimes": [
+        {
+          "time": "18:15",
+          "hall": "Sala 2",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/36E01000023IXUNOEM"
+        },
+        {
+          "time": "19:00",
+          "hall": "Sala 6",
+          "format": "4DX - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/2BE01000023IXUNOEM"
+        },
+        {
+          "time": "21:15",
+          "hall": "Sala 2",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/96E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/aKmmshfnCfDlFHHx2pA4SMQyC7C.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/6516",
+      "description": "Franšiza Igre gladi do danas je zaradila više od 3,3 milijarde dolara na svjetskim kinoblagajnama, a „Svitanje nad žetvom” predstavlja novo poglavlje jedne od najuspješnijih filmskih saga modernog doba. Redatelj franšize Francis Lawrence donosi adaptaciju bestselera Suzanne…",
+      "source": "Cinestar Delta Planet"
     },
     {
       "id": "rucno-20261211-koncert-neven-sobajic-klavir",
@@ -1094,6 +1361,85 @@ window.KUDA_DATA = {
       "description": "Retrospektiva radova studenata arhitekture Univerziteta u Banjoj Luci. Ulaz slobodan.",
       "source": "kuda.",
       "score": 11
+    },
+    {
+      "id": "cs-6623-20261211",
+      "kind": "kino",
+      "title": "Boiúna demon Amazone",
+      "category": "Kino",
+      "start": "2026-12-11T19:25:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Horor",
+      "duration": "1h 44min",
+      "showtimes": [
+        {
+          "time": "19:25",
+          "hall": "Sala 4",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/boiuna-demon-amazone/79E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/tENVMxKvOkslv8kagVNdIEQ13RT.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/grYvFUiuzBdKQjtcuV7UWRRvAyr.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/boiuna-demon-amazone/6623",
+      "description": "Ogromna zmija. Još veći teror. Ovo se gleda na velikom platnu. Duboko u Amazoni, medicinska misija pretvara se u borbu za opstanak kada se probudi Boiúna, golema drevna grabežljivica, kako bi ponovno zavladala svojim teritorijem. U džungli u kojoj priroda ima apsolutnu moć, ona…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6560-20261211",
+      "kind": "kino",
+      "title": "Godina nulta: Kristovo rođenje",
+      "category": "Kino",
+      "start": "2026-12-11T19:40:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Drama",
+      "duration": "1h 55min",
+      "showtimes": [
+        {
+          "time": "19:40",
+          "hall": "Sala 1",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/godina-nulta-kristovo-roenje/E4E01000023IXUNOEM"
+        },
+        {
+          "time": "22:00",
+          "hall": "Sala 1",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/godina-nulta-kristovo-roenje/45E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://cinestarcinemas.ba/remote/185.155.226.145/movies/Zero%20AD/300x400_ZERO_AD_FINAL_NOVI_TT_v2_HR.jpg?preset=film",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/godina-nulta-kristovo-roenje/6560",
+      "description": "Od redatelja Alejandra Monteverdea, autora velikog filmskog hita Zvuk slobode, stiže epski povijesni spektakl koji iz nove perspektive oživljava jednu od najvažnijih priča u povijesti čovječanstva. Dok se carstvo nalazi na rubu propasti, a okrutni kralj, obuzet strahom od…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6615-20261211",
+      "kind": "kino",
+      "title": "Oni koje volimo",
+      "category": "Kino",
+      "start": "2026-12-11T19:55:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Drama",
+      "duration": "2h 15min",
+      "showtimes": [
+        {
+          "time": "19:55",
+          "hall": "Sala 3",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/oni-koje-volimo/C8E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/jIoT0J2fNXXCYZst6OkKStQIPw9.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/5v7vW8fRA70Y02FMB0W8ubCQebc.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/oni-koje-volimo/6615",
+      "description": "Proslavljeni filmski redatelj Esteban Martínez stekao je status legende i zbog svojih filmova i zbog prošlosti obilježene nasiljem i neumjerenošću. Svojoj kćerki Emiliji nudi ulogu u svom novom filmu pod izgovorom da želi potaknuti razvoj njene dosad stagnirajuće glumačke…",
+      "source": "Cinestar Delta Planet"
     },
     {
       "id": "rucno-20261211-japanski-filmski-festival-rodjen-kost-ro",
@@ -1143,6 +1489,31 @@ window.KUDA_DATA = {
       "score": 6
     },
     {
+      "id": "cs-6577-20261211",
+      "kind": "kino",
+      "title": "Behemoth!",
+      "category": "Kino",
+      "start": "2026-12-11T21:30:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Drama",
+      "duration": "2h 6min",
+      "showtimes": [
+        {
+          "time": "21:30",
+          "hall": "Sala 4",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/behemoth/D9E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/behemoth/6577",
+      "description": "Pedro Pascal u jednoj od najiščekivanijih uloga godine, a Tony Gilroy donosi emotivno i vizualno očaravajuće filmsko ostvarenje. Velikim tiskanim slovima. U središtu priče nalazi se Alex Serian, vrhunski violončelist kojeg utjelovljuje Pedro Pascal. Nakon dvadeset godina…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
       "id": "rucno-20261211-alterego-x-blend",
       "title": "Alterego x Blend",
       "category": "Muzika",
@@ -1155,6 +1526,91 @@ window.KUDA_DATA = {
       "description": "Techno noć do 4 ujutro: Asarri, Deeda, Panopticon i Sodoma. Organizuje Blend, banjalučko udruženje koje od 2020. pravi techno večeri, izložbe i radionice za alternativnu scenu. Samo za punoljetne (18+).",
       "source": "kuda.",
       "score": 6
+    },
+    {
+      "id": "cs-6626-20261211",
+      "kind": "kino",
+      "title": "Hajka",
+      "category": "Kino",
+      "start": "2026-12-11T22:30:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Krimi komedija",
+      "duration": "1h 38min",
+      "showtimes": [
+        {
+          "time": "22:30",
+          "hall": "Sala 3",
+          "format": null,
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/hajka/D8E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/voN4VH2vpfkQzHTbSAZoj6EEHII.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/hajka/6626",
+      "description": "Biologinja Marta iz Interventnog tima za medvjede (da, to stvarno postoji), dolazi uoči Božića u goranski gradić Veliki Dabar da uz pomoć dobrodušnog, ali smotanog policajca Bolfa riješi lokalni slučaj. Neočekivano se u priču upliću i njen zgodni bivši muž Mauro i njegov…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6607-20261212",
+      "kind": "kino",
+      "title": "Asterix: Kraljevstvo Nubije",
+      "category": "Kino",
+      "start": "2026-12-12T11:00:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Animirani",
+      "duration": "1h 26min",
+      "showtimes": [
+        {
+          "time": "11:00",
+          "hall": "Sala 6",
+          "format": "4DX - SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/FBE01000023IXUNOEM"
+        },
+        {
+          "time": "11:45",
+          "hall": "Sala 1",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/49C01000023IXUNOEM"
+        },
+        {
+          "time": "12:55",
+          "hall": "Sala 6",
+          "format": "4DX - SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/0CE01000023IXUNOEM"
+        },
+        {
+          "time": "14:00",
+          "hall": "Sala 1",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/79C01000023IXUNOEM"
+        },
+        {
+          "time": "16:00",
+          "hall": "Sala 1",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/ABC01000023IXUNOEM"
+        },
+        {
+          "time": "17:05",
+          "hall": "Sala 6",
+          "format": "4DX - SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/DAE01000023IXUNOEM"
+        },
+        {
+          "time": "17:50",
+          "hall": "Sala 1",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/94E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/qiJcTzvbjbqDNa4paTkOpRrzH6x.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/sXkqpLj3Ew146Qxuq7SSodKW0xv.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/asterix-kraljevstvo-nubije/6607",
+      "description": "Najhrabriji galski junaci ponovno kreću u nezaboravnu pustolovinu – samo što su ovog puta neustrašivi ratnici pretvoreni u nestašnu djecu! Kada rijedak eliksir mladosti slučajno završi u čarobnom napitku, nepokorivi Gali pretvore se u bezopasne mališane. Kako bi pronašli…",
+      "source": "Cinestar Delta Planet"
     },
     {
       "id": "cs-6558-20261212",
@@ -1174,6 +1630,18 @@ window.KUDA_DATA = {
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/hexe-kraljevstvo-carolije/C5D01000023IXUNOEM"
         },
         {
+          "time": "13:30",
+          "hall": "Sala 2",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/hexe-kraljevstvo-carolije/F6E01000023IXUNOEM"
+        },
+        {
+          "time": "14:45",
+          "hall": "Sala 6",
+          "format": "4DX - 3D - SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/hexe-kraljevstvo-carolije/1CE01000023IXUNOEM"
+        },
+        {
           "time": "16:00",
           "hall": "Sala 2",
           "format": "SINK",
@@ -1188,40 +1656,192 @@ window.KUDA_DATA = {
       "source": "Cinestar Delta Planet"
     },
     {
-      "id": "cs-6607-20261212",
+      "id": "cs-6533-20261212",
       "kind": "kino",
-      "title": "Asterix: Kraljevstvo Nubije",
+      "title": "Kristalni planet",
       "category": "Kino",
-      "start": "2026-12-12T11:45:00+01:00",
+      "start": "2026-12-12T11:00:00+01:00",
       "all_day": false,
       "venue": "Cinestar Delta Planet",
       "genre": "Animirani",
-      "duration": "1h 26min",
+      "duration": "1h 37min",
       "showtimes": [
         {
-          "time": "11:45",
-          "hall": "Sala 1",
+          "time": "11:00",
+          "hall": "Sala 3",
           "format": "SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/49C01000023IXUNOEM"
-        },
-        {
-          "time": "14:00",
-          "hall": "Sala 1",
-          "format": "SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/79C01000023IXUNOEM"
-        },
-        {
-          "time": "16:00",
-          "hall": "Sala 1",
-          "format": "SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/ABC01000023IXUNOEM"
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/kristalni-planet/68E01000023IXUNOEM"
         }
       ],
-      "image": "https://image.tmdb.org/t/p/w780/qiJcTzvbjbqDNa4paTkOpRrzH6x.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/sXkqpLj3Ew146Qxuq7SSodKW0xv.jpg",
+      "image": "https://image.tmdb.org/t/p/w780/vFAvVXRyqzpf3GXp1mPp5TuLEFR.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/8DP7O3xpTbNsk6v9CnRKNQrApvQ.jpg",
       "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/asterix-kraljevstvo-nubije/6607",
-      "description": "Najhrabriji galski junaci ponovno kreću u nezaboravnu pustolovinu – samo što su ovog puta neustrašivi ratnici pretvoreni u nestašnu djecu! Kada rijedak eliksir mladosti slučajno završi u čarobnom napitku, nepokorivi Gali pretvore se u bezopasne mališane. Kako bi pronašli…",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/kristalni-planet/6533",
+      "description": "U režiji Arsena Antona Ostojića i prema originalnom scenariju legendarnog Dušana Vukotića, prvog hrvatskog dobitnika Oscara, u kina dolazi jedan od najvećih i najambicioznijih projekata suvremene hrvatske animacije – nezaboravna avantura za sve generacije. Na nedavno naseljenom…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6512-20261212",
+      "kind": "kino",
+      "title": "Mačak u šeširu",
+      "category": "Kino",
+      "start": "2026-12-12T11:15:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Animirani",
+      "duration": "1h 47min",
+      "showtimes": [
+        {
+          "time": "11:15",
+          "hall": "Sala 4",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/macak-u-sesiru/3AE01000023IXUNOEM"
+        },
+        {
+          "time": "14:40",
+          "hall": "Sala 3",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/macak-u-sesiru/88E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/yq7YRlxVU59bcg1GbzrTTJj5P1P.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/56Bepb58k71UUTVwKN1SxHmfzPK.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/macak-u-sesiru/6512",
+      "description": "Animirana suvremena interpretacija klasika dr. Seussa donosi posve novu epsku pustolovinu u kojoj vladaju nestašluk, čarolija i razigranost. Kada u dom dvoje djece neočekivano uđe ekscentrični i šarmantno nepredvidivi Mačak u šeširu, njihov se miran dan pretvara u živahnu…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6539-20261212",
+      "kind": "kino",
+      "title": "Janko Strižić film: Bundevasti kaos",
+      "category": "Kino",
+      "start": "2026-12-12T13:00:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Animirani",
+      "duration": "1h 21min",
+      "showtimes": [
+        {
+          "time": "13:00",
+          "hall": "Sala 3",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/janko-strizic-film-bundevasti-kaos/78E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/luhCgKwlISVg583ZB68QeIceOEH.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/mG8tVv1RPAKnARWxKTND5dRgMpw.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/janko-strizic-film-bundevasti-kaos/6539",
+      "description": "Od studija Aardman Animations, višestrukih dobitnika Oscara i autora nezaboravnih hitova Wallace i Gromit te Bijeg iz kokošinjca, stiže treći nastavak urnebesne animirane avanture za cijelu obitelj! Stanovnici farme Mossy Bottom s veseljem iščekuju Noć vještica, no njihove…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6518-20261212",
+      "kind": "kino",
+      "title": "Malci i monstrumi",
+      "category": "Kino",
+      "start": "2026-12-12T13:25:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Animirani",
+      "duration": "1h 30min",
+      "showtimes": [
+        {
+          "time": "13:25",
+          "hall": "Sala 4",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/malci-i-monstrumi/4AE01000023IXUNOEM"
+        }
+      ],
+      "image": "https://cinestarcinemas.ba/remote/185.155.226.145/movies/Minions%20and%20Monsters/minions_300x400_bih.jpg?preset=film",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/malci-i-monstrumi/6518",
+      "description": "Ubrzo nakon ogromnog svjetskog uspeha blockbustera GROZAN JA 4, najduhovitije letnje komedije u 2024. godini, Ilummination proširuje svoj veseli animirani univerzum novim urnebesnim poglavljem, uz potpuno nove likove, u najvećoj globalnoj animiranoj franšizi u istoriji: MALCI I…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6599-20261212",
+      "kind": "kino",
+      "title": "Životinjska farma",
+      "category": "Kino",
+      "start": "2026-12-12T15:20:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Animirani",
+      "duration": "1h 35min",
+      "showtimes": [
+        {
+          "time": "15:20",
+          "hall": "Sala 4",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/zivotinjska-farma/5AE01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/yM9xRTolPXSjhyQWXwmkcV3Wtne.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/kGGYjn3KpB2FUa5X7wAGs7MZQFD.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/zivotinjska-farma/6599",
+      "description": "Iz maštovitog svijeta Andyja Serkisa stiže nova, zabavna i pustolovna ekranizacija Orwellova bezvremenskoga klasika. Kada životinje preuzmu upravljanje farmom, vjeruju da ih očekuje pravedniji i bolji život. No njihove se velike zamisli ubrzo počinju mijenjati, a zajedništvo…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6560-20261212",
+      "kind": "kino",
+      "title": "Godina nulta: Kristovo rođenje",
+      "category": "Kino",
+      "start": "2026-12-12T16:45:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Drama",
+      "duration": "1h 55min",
+      "showtimes": [
+        {
+          "time": "16:45",
+          "hall": "Sala 3",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/godina-nulta-kristovo-roenje/57E01000023IXUNOEM"
+        },
+        {
+          "time": "19:40",
+          "hall": "Sala 1",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/godina-nulta-kristovo-roenje/F4E01000023IXUNOEM"
+        },
+        {
+          "time": "22:00",
+          "hall": "Sala 1",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/godina-nulta-kristovo-roenje/55E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://cinestarcinemas.ba/remote/185.155.226.145/movies/Zero%20AD/300x400_ZERO_AD_FINAL_NOVI_TT_v2_HR.jpg?preset=film",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/godina-nulta-kristovo-roenje/6560",
+      "description": "Od redatelja Alejandra Monteverdea, autora velikog filmskog hita Zvuk slobode, stiže epski povijesni spektakl koji iz nove perspektive oživljava jednu od najvažnijih priča u povijesti čovječanstva. Dok se carstvo nalazi na rubu propasti, a okrutni kralj, obuzet strahom od…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6559-20261212",
+      "kind": "kino",
+      "title": "Dozvola za nove Fockere",
+      "category": "Kino",
+      "start": "2026-12-12T17:15:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Komedija",
+      "duration": "1h 46min",
+      "showtimes": [
+        {
+          "time": "17:15",
+          "hall": "Sala 4",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dozvola-za-nove-fockere/29E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dozvola-za-nove-fockere/6559",
+      "description": "Ovog novembra, ikona komedije i dobitnik nagrade Emmy Ben Stiller i dvostruki dobitnik Oscara Robert De Niro, ponovo udružuju snage u filmu DOZVOLA ZA NOVE FOCKERE, novom poglavlju hit-serijala \"Upoznajte roditelje\". Ovom legendarnom dvojcu, koji publiku širom svijeta zasmijava…",
       "source": "Cinestar Delta Planet"
     },
     {
@@ -1239,6 +1859,93 @@ window.KUDA_DATA = {
       "description": "Dramski tekst: Tijana Grumić. Režija: Sonja Petrović. Igraju: Ana Anđelić, Aleksandar Blanić, Dragan Vučić, Božana Bijelić i drugi. Tako i naša priča o djetinjstvu jedne neobične djevojčice koja u običnom buretu, snagom svoje mašte, gradi čaroban svijet igre, susreta i dalekih putovanja, sa vama dijeli tajne odrastanja, ljubavi i … nedostajanja.",
       "source": "Dječije pozorište RS",
       "score": 6
+    },
+    {
+      "id": "cs-6516-20261212",
+      "kind": "kino",
+      "title": "Igre gladi: Svitanje nad žetvom",
+      "category": "Kino",
+      "start": "2026-12-12T18:15:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Akcijski",
+      "duration": "2h 38min",
+      "showtimes": [
+        {
+          "time": "18:15",
+          "hall": "Sala 2",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/46E01000023IXUNOEM"
+        },
+        {
+          "time": "19:00",
+          "hall": "Sala 6",
+          "format": "4DX - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/3BE01000023IXUNOEM"
+        },
+        {
+          "time": "21:15",
+          "hall": "Sala 2",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/A6E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/aKmmshfnCfDlFHHx2pA4SMQyC7C.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/6516",
+      "description": "Franšiza Igre gladi do danas je zaradila više od 3,3 milijarde dolara na svjetskim kinoblagajnama, a „Svitanje nad žetvom” predstavlja novo poglavlje jedne od najuspješnijih filmskih saga modernog doba. Redatelj franšize Francis Lawrence donosi adaptaciju bestselera Suzanne…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6615-20261212",
+      "kind": "kino",
+      "title": "Oni koje volimo",
+      "category": "Kino",
+      "start": "2026-12-12T19:00:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Drama",
+      "duration": "2h 15min",
+      "showtimes": [
+        {
+          "time": "19:00",
+          "hall": "Sala 3",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/oni-koje-volimo/B7E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/jIoT0J2fNXXCYZst6OkKStQIPw9.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/5v7vW8fRA70Y02FMB0W8ubCQebc.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/oni-koje-volimo/6615",
+      "description": "Proslavljeni filmski redatelj Esteban Martínez stekao je status legende i zbog svojih filmova i zbog prošlosti obilježene nasiljem i neumjerenošću. Svojoj kćerki Emiliji nudi ulogu u svom novom filmu pod izgovorom da želi potaknuti razvoj njene dosad stagnirajuće glumačke…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6623-20261212",
+      "kind": "kino",
+      "title": "Boiúna demon Amazone",
+      "category": "Kino",
+      "start": "2026-12-12T19:25:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Horor",
+      "duration": "1h 44min",
+      "showtimes": [
+        {
+          "time": "19:25",
+          "hall": "Sala 4",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/boiuna-demon-amazone/89E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/tENVMxKvOkslv8kagVNdIEQ13RT.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/grYvFUiuzBdKQjtcuV7UWRRvAyr.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/boiuna-demon-amazone/6623",
+      "description": "Ogromna zmija. Još veći teror. Ovo se gleda na velikom platnu. Duboko u Amazoni, medicinska misija pretvara se u borbu za opstanak kada se probudi Boiúna, golema drevna grabežljivica, kako bi ponovno zavladala svojim teritorijem. U džungli u kojoj priroda ima apsolutnu moć, ona…",
+      "source": "Cinestar Delta Planet"
     },
     {
       "id": "rucno-20261212-jubilarni-koncert-aggf-a-artan-lili-i-so",
@@ -1319,6 +2026,81 @@ window.KUDA_DATA = {
       "score": 6
     },
     {
+      "id": "cs-6577-20261212",
+      "kind": "kino",
+      "title": "Behemoth!",
+      "category": "Kino",
+      "start": "2026-12-12T21:30:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Drama",
+      "duration": "2h 6min",
+      "showtimes": [
+        {
+          "time": "21:30",
+          "hall": "Sala 4",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/behemoth/E9E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/behemoth/6577",
+      "description": "Pedro Pascal u jednoj od najiščekivanijih uloga godine, a Tony Gilroy donosi emotivno i vizualno očaravajuće filmsko ostvarenje. Velikim tiskanim slovima. U središtu priče nalazi se Alex Serian, vrhunski violončelist kojeg utjelovljuje Pedro Pascal. Nakon dvadeset godina…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6606-20261212",
+      "kind": "kino",
+      "title": "Iznad ponora",
+      "category": "Kino",
+      "start": "2026-12-12T21:45:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Akcijski",
+      "duration": "1h 27min",
+      "showtimes": [
+        {
+          "time": "21:45",
+          "hall": "Sala 3",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/iznad-ponora/18E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/1qrZh5Y24l8wKUCD1EFr7Nf71cN.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ncNMAhxUTpiX42NWbudCwGnIuip.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/iznad-ponora/6606",
+      "description": "Idris Elba predvodi i surežira napeti triler o troje astronauta koji su preživjeli povratak iz svemira – da bi ostali zarobljeni na dnu oceana. Nakon što njihova oštećena svemirska letjelica nekontrolirano proleti kroz atmosferu i potone u morske dubine, troje astronauta ostaje…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6610-20261212",
+      "kind": "kino",
+      "title": "Divlja noć 2",
+      "category": "Kino",
+      "start": "2026-12-12T22:00:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Akcijski",
+      "duration": "1h 50min",
+      "showtimes": [
+        {
+          "time": "22:00",
+          "hall": "Sala 6",
+          "format": "4DX - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/divlja-noc-2/9BE01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/xg3NC48ajkI6in4M6NbvYKg7Z4o.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/divlja-noc-2/6610",
+      "description": "Ako ste dobri, Djed Mraz će vas nagraditi poklonima. Ako ste nestašni, dijeliće pravdu. Kada Djed Mraz zaboravi pravo značenje Božića i Nove Godine , postaće dio vrlo neobične grupe radnika i posjetilaca tržnog centra, kojoj je očajnički potrebna njegova pomoć. Lišen svoje…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
       "id": "dp-c52680da-202612131100",
       "title": "Doživljaji mačka Toše",
       "title_original": "Доживљаји мачка Тоше",
@@ -1333,6 +2115,67 @@ window.KUDA_DATA = {
       "description": "Tekst: Branko Ćopić. Režija: Nikola Zavišić. Igraju: Nikola Milaković, Branislav Aleksić, Aleksandar Runjić, Svjetlana Andrić i drugi.",
       "source": "Dječije pozorište RS",
       "score": 7
+    },
+    {
+      "id": "cs-6607-20261213",
+      "kind": "kino",
+      "title": "Asterix: Kraljevstvo Nubije",
+      "category": "Kino",
+      "start": "2026-12-13T11:00:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Animirani",
+      "duration": "1h 26min",
+      "showtimes": [
+        {
+          "time": "11:00",
+          "hall": "Sala 6",
+          "format": "4DX - SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/2CE01000023IXUNOEM"
+        },
+        {
+          "time": "11:45",
+          "hall": "Sala 1",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/59C01000023IXUNOEM"
+        },
+        {
+          "time": "12:55",
+          "hall": "Sala 6",
+          "format": "4DX - SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/3CE01000023IXUNOEM"
+        },
+        {
+          "time": "14:00",
+          "hall": "Sala 1",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/69C01000023IXUNOEM"
+        },
+        {
+          "time": "16:00",
+          "hall": "Sala 1",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/BBC01000023IXUNOEM"
+        },
+        {
+          "time": "17:05",
+          "hall": "Sala 6",
+          "format": "4DX - SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/EAE01000023IXUNOEM"
+        },
+        {
+          "time": "17:50",
+          "hall": "Sala 1",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/A4E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/qiJcTzvbjbqDNa4paTkOpRrzH6x.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/sXkqpLj3Ew146Qxuq7SSodKW0xv.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/asterix-kraljevstvo-nubije/6607",
+      "description": "Najhrabriji galski junaci ponovno kreću u nezaboravnu pustolovinu – samo što su ovog puta neustrašivi ratnici pretvoreni u nestašnu djecu! Kada rijedak eliksir mladosti slučajno završi u čarobnom napitku, nepokorivi Gali pretvore se u bezopasne mališane. Kako bi pronašli…",
+      "source": "Cinestar Delta Planet"
     },
     {
       "id": "cs-6558-20261213",
@@ -1352,6 +2195,18 @@ window.KUDA_DATA = {
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/hexe-kraljevstvo-carolije/E5D01000023IXUNOEM"
         },
         {
+          "time": "13:30",
+          "hall": "Sala 2",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/hexe-kraljevstvo-carolije/07E01000023IXUNOEM"
+        },
+        {
+          "time": "14:45",
+          "hall": "Sala 6",
+          "format": "4DX - 3D - SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/hexe-kraljevstvo-carolije/4CE01000023IXUNOEM"
+        },
+        {
           "time": "16:00",
           "hall": "Sala 2",
           "format": "SINK",
@@ -1366,40 +2221,243 @@ window.KUDA_DATA = {
       "source": "Cinestar Delta Planet"
     },
     {
-      "id": "cs-6607-20261213",
+      "id": "cs-6533-20261213",
       "kind": "kino",
-      "title": "Asterix: Kraljevstvo Nubije",
+      "title": "Kristalni planet",
       "category": "Kino",
-      "start": "2026-12-13T11:45:00+01:00",
+      "start": "2026-12-13T11:00:00+01:00",
       "all_day": false,
       "venue": "Cinestar Delta Planet",
       "genre": "Animirani",
-      "duration": "1h 26min",
+      "duration": "1h 37min",
       "showtimes": [
         {
-          "time": "11:45",
-          "hall": "Sala 1",
+          "time": "11:00",
+          "hall": "Sala 3",
           "format": "SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/59C01000023IXUNOEM"
-        },
-        {
-          "time": "14:00",
-          "hall": "Sala 1",
-          "format": "SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/69C01000023IXUNOEM"
-        },
-        {
-          "time": "16:00",
-          "hall": "Sala 1",
-          "format": "SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/BBC01000023IXUNOEM"
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/kristalni-planet/98E01000023IXUNOEM"
         }
       ],
-      "image": "https://image.tmdb.org/t/p/w780/qiJcTzvbjbqDNa4paTkOpRrzH6x.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/sXkqpLj3Ew146Qxuq7SSodKW0xv.jpg",
+      "image": "https://image.tmdb.org/t/p/w780/vFAvVXRyqzpf3GXp1mPp5TuLEFR.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/8DP7O3xpTbNsk6v9CnRKNQrApvQ.jpg",
       "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/asterix-kraljevstvo-nubije/6607",
-      "description": "Najhrabriji galski junaci ponovno kreću u nezaboravnu pustolovinu – samo što su ovog puta neustrašivi ratnici pretvoreni u nestašnu djecu! Kada rijedak eliksir mladosti slučajno završi u čarobnom napitku, nepokorivi Gali pretvore se u bezopasne mališane. Kako bi pronašli…",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/kristalni-planet/6533",
+      "description": "U režiji Arsena Antona Ostojića i prema originalnom scenariju legendarnog Dušana Vukotića, prvog hrvatskog dobitnika Oscara, u kina dolazi jedan od najvećih i najambicioznijih projekata suvremene hrvatske animacije – nezaboravna avantura za sve generacije. Na nedavno naseljenom…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6512-20261213",
+      "kind": "kino",
+      "title": "Mačak u šeširu",
+      "category": "Kino",
+      "start": "2026-12-13T11:15:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Animirani",
+      "duration": "1h 47min",
+      "showtimes": [
+        {
+          "time": "11:15",
+          "hall": "Sala 4",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/macak-u-sesiru/6AE01000023IXUNOEM"
+        },
+        {
+          "time": "14:40",
+          "hall": "Sala 3",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/macak-u-sesiru/B8E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/yq7YRlxVU59bcg1GbzrTTJj5P1P.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/56Bepb58k71UUTVwKN1SxHmfzPK.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/macak-u-sesiru/6512",
+      "description": "Animirana suvremena interpretacija klasika dr. Seussa donosi posve novu epsku pustolovinu u kojoj vladaju nestašluk, čarolija i razigranost. Kada u dom dvoje djece neočekivano uđe ekscentrični i šarmantno nepredvidivi Mačak u šeširu, njihov se miran dan pretvara u živahnu…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6539-20261213",
+      "kind": "kino",
+      "title": "Janko Strižić film: Bundevasti kaos",
+      "category": "Kino",
+      "start": "2026-12-13T13:00:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Animirani",
+      "duration": "1h 21min",
+      "showtimes": [
+        {
+          "time": "13:00",
+          "hall": "Sala 3",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/janko-strizic-film-bundevasti-kaos/A8E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/luhCgKwlISVg583ZB68QeIceOEH.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/mG8tVv1RPAKnARWxKTND5dRgMpw.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/janko-strizic-film-bundevasti-kaos/6539",
+      "description": "Od studija Aardman Animations, višestrukih dobitnika Oscara i autora nezaboravnih hitova Wallace i Gromit te Bijeg iz kokošinjca, stiže treći nastavak urnebesne animirane avanture za cijelu obitelj! Stanovnici farme Mossy Bottom s veseljem iščekuju Noć vještica, no njihove…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6518-20261213",
+      "kind": "kino",
+      "title": "Malci i monstrumi",
+      "category": "Kino",
+      "start": "2026-12-13T13:25:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Animirani",
+      "duration": "1h 30min",
+      "showtimes": [
+        {
+          "time": "13:25",
+          "hall": "Sala 4",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/malci-i-monstrumi/7AE01000023IXUNOEM"
+        }
+      ],
+      "image": "https://cinestarcinemas.ba/remote/185.155.226.145/movies/Minions%20and%20Monsters/minions_300x400_bih.jpg?preset=film",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/malci-i-monstrumi/6518",
+      "description": "Ubrzo nakon ogromnog svjetskog uspeha blockbustera GROZAN JA 4, najduhovitije letnje komedije u 2024. godini, Ilummination proširuje svoj veseli animirani univerzum novim urnebesnim poglavljem, uz potpuno nove likove, u najvećoj globalnoj animiranoj franšizi u istoriji: MALCI I…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6599-20261213",
+      "kind": "kino",
+      "title": "Životinjska farma",
+      "category": "Kino",
+      "start": "2026-12-13T15:20:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Animirani",
+      "duration": "1h 35min",
+      "showtimes": [
+        {
+          "time": "15:20",
+          "hall": "Sala 4",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/zivotinjska-farma/8AE01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/yM9xRTolPXSjhyQWXwmkcV3Wtne.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/kGGYjn3KpB2FUa5X7wAGs7MZQFD.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/zivotinjska-farma/6599",
+      "description": "Iz maštovitog svijeta Andyja Serkisa stiže nova, zabavna i pustolovna ekranizacija Orwellova bezvremenskoga klasika. Kada životinje preuzmu upravljanje farmom, vjeruju da ih očekuje pravedniji i bolji život. No njihove se velike zamisli ubrzo počinju mijenjati, a zajedništvo…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6560-20261213",
+      "kind": "kino",
+      "title": "Godina nulta: Kristovo rođenje",
+      "category": "Kino",
+      "start": "2026-12-13T16:45:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Drama",
+      "duration": "1h 55min",
+      "showtimes": [
+        {
+          "time": "16:45",
+          "hall": "Sala 3",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/godina-nulta-kristovo-roenje/67E01000023IXUNOEM"
+        },
+        {
+          "time": "19:40",
+          "hall": "Sala 1",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/godina-nulta-kristovo-roenje/05E01000023IXUNOEM"
+        },
+        {
+          "time": "22:00",
+          "hall": "Sala 1",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/godina-nulta-kristovo-roenje/65E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://cinestarcinemas.ba/remote/185.155.226.145/movies/Zero%20AD/300x400_ZERO_AD_FINAL_NOVI_TT_v2_HR.jpg?preset=film",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/godina-nulta-kristovo-roenje/6560",
+      "description": "Od redatelja Alejandra Monteverdea, autora velikog filmskog hita Zvuk slobode, stiže epski povijesni spektakl koji iz nove perspektive oživljava jednu od najvažnijih priča u povijesti čovječanstva. Dok se carstvo nalazi na rubu propasti, a okrutni kralj, obuzet strahom od…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6559-20261213",
+      "kind": "kino",
+      "title": "Dozvola za nove Fockere",
+      "category": "Kino",
+      "start": "2026-12-13T17:15:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Komedija",
+      "duration": "1h 46min",
+      "showtimes": [
+        {
+          "time": "17:15",
+          "hall": "Sala 4",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dozvola-za-nove-fockere/39E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dozvola-za-nove-fockere/6559",
+      "description": "Ovog novembra, ikona komedije i dobitnik nagrade Emmy Ben Stiller i dvostruki dobitnik Oscara Robert De Niro, ponovo udružuju snage u filmu DOZVOLA ZA NOVE FOCKERE, novom poglavlju hit-serijala \"Upoznajte roditelje\". Ovom legendarnom dvojcu, koji publiku širom svijeta zasmijava…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "rucno-20261213-koncert-izvodjackog-ansambla-kud-cajavec",
+      "title": "Koncert izvođačkog ansambla KUD „Čajavec“",
+      "category": "Muzika",
+      "start": "2026-12-13T18:00:00+01:00",
+      "all_day": false,
+      "venue": "Narodno pozorište Republike Srpske",
+      "price": "15 KM",
+      "image": "https://drive.google.com/thumbnail?id=1HFZZEpf-CfbZB8vx0bOr4CI-YauZ-ZMD&sz=w2000",
+      "url": "https://www.instagram.com/p/DgkTtCHRhyr/",
+      "description": "KUD „Čajavec“ iz Banje Luke poziva na koncert svog izvođačkog ansambla na sceni Narodnog pozorišta Republike Srpske. Ulaznice se kupuju u prostorijama KUD-a (Teniski centar, Olimpijskih pobjednika, sprat -2, ulaz sa glavne ulice), od utorka do petka od 18.30 do 21 čas. Rezervacija ulaznica nije moguća.",
+      "source": "kuda.",
+      "score": 45
+    },
+    {
+      "id": "cs-6516-20261213",
+      "kind": "kino",
+      "title": "Igre gladi: Svitanje nad žetvom",
+      "category": "Kino",
+      "start": "2026-12-13T18:15:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Akcijski",
+      "duration": "2h 38min",
+      "showtimes": [
+        {
+          "time": "18:15",
+          "hall": "Sala 2",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/56E01000023IXUNOEM"
+        },
+        {
+          "time": "19:00",
+          "hall": "Sala 6",
+          "format": "4DX - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/4BE01000023IXUNOEM"
+        },
+        {
+          "time": "21:15",
+          "hall": "Sala 2",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/B6E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/aKmmshfnCfDlFHHx2pA4SMQyC7C.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/6516",
+      "description": "Franšiza Igre gladi do danas je zaradila više od 3,3 milijarde dolara na svjetskim kinoblagajnama, a „Svitanje nad žetvom” predstavlja novo poglavlje jedne od najuspješnijih filmskih saga modernog doba. Redatelj franšize Francis Lawrence donosi adaptaciju bestselera Suzanne…",
       "source": "Cinestar Delta Planet"
     },
     {
@@ -1414,6 +2472,258 @@ window.KUDA_DATA = {
       "description": "Starija grupa Dramskog studija Atrijum igra Molijerove „Učene žene“. Mentorka je Aleksandra Spasojević.",
       "source": "kuda.",
       "score": 10
+    },
+    {
+      "id": "cs-6615-20261213",
+      "kind": "kino",
+      "title": "Oni koje volimo",
+      "category": "Kino",
+      "start": "2026-12-13T19:00:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Drama",
+      "duration": "2h 15min",
+      "showtimes": [
+        {
+          "time": "19:00",
+          "hall": "Sala 3",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/oni-koje-volimo/C7E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/jIoT0J2fNXXCYZst6OkKStQIPw9.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/5v7vW8fRA70Y02FMB0W8ubCQebc.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/oni-koje-volimo/6615",
+      "description": "Proslavljeni filmski redatelj Esteban Martínez stekao je status legende i zbog svojih filmova i zbog prošlosti obilježene nasiljem i neumjerenošću. Svojoj kćerki Emiliji nudi ulogu u svom novom filmu pod izgovorom da želi potaknuti razvoj njene dosad stagnirajuće glumačke…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6623-20261213",
+      "kind": "kino",
+      "title": "Boiúna demon Amazone",
+      "category": "Kino",
+      "start": "2026-12-13T19:25:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Horor",
+      "duration": "1h 44min",
+      "showtimes": [
+        {
+          "time": "19:25",
+          "hall": "Sala 4",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/boiuna-demon-amazone/99E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/tENVMxKvOkslv8kagVNdIEQ13RT.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/grYvFUiuzBdKQjtcuV7UWRRvAyr.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/boiuna-demon-amazone/6623",
+      "description": "Ogromna zmija. Još veći teror. Ovo se gleda na velikom platnu. Duboko u Amazoni, medicinska misija pretvara se u borbu za opstanak kada se probudi Boiúna, golema drevna grabežljivica, kako bi ponovno zavladala svojim teritorijem. U džungli u kojoj priroda ima apsolutnu moć, ona…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6577-20261213",
+      "kind": "kino",
+      "title": "Behemoth!",
+      "category": "Kino",
+      "start": "2026-12-13T21:30:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Drama",
+      "duration": "2h 6min",
+      "showtimes": [
+        {
+          "time": "21:30",
+          "hall": "Sala 4",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/behemoth/F9E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/behemoth/6577",
+      "description": "Pedro Pascal u jednoj od najiščekivanijih uloga godine, a Tony Gilroy donosi emotivno i vizualno očaravajuće filmsko ostvarenje. Velikim tiskanim slovima. U središtu priče nalazi se Alex Serian, vrhunski violončelist kojeg utjelovljuje Pedro Pascal. Nakon dvadeset godina…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6626-20261213",
+      "kind": "kino",
+      "title": "Hajka",
+      "category": "Kino",
+      "start": "2026-12-13T21:45:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Krimi komedija",
+      "duration": "1h 38min",
+      "showtimes": [
+        {
+          "time": "21:45",
+          "hall": "Sala 3",
+          "format": null,
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/hajka/28E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/voN4VH2vpfkQzHTbSAZoj6EEHII.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/hajka/6626",
+      "description": "Biologinja Marta iz Interventnog tima za medvjede (da, to stvarno postoji), dolazi uoči Božića u goranski gradić Veliki Dabar da uz pomoć dobrodušnog, ali smotanog policajca Bolfa riješi lokalni slučaj. Neočekivano se u priču upliću i njen zgodni bivši muž Mauro i njegov…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6610-20261213",
+      "kind": "kino",
+      "title": "Divlja noć 2",
+      "category": "Kino",
+      "start": "2026-12-13T22:00:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Akcijski",
+      "duration": "1h 50min",
+      "showtimes": [
+        {
+          "time": "22:00",
+          "hall": "Sala 6",
+          "format": "4DX - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/divlja-noc-2/ABE01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/xg3NC48ajkI6in4M6NbvYKg7Z4o.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/divlja-noc-2/6610",
+      "description": "Ako ste dobri, Djed Mraz će vas nagraditi poklonima. Ako ste nestašni, dijeliće pravdu. Kada Djed Mraz zaboravi pravo značenje Božića i Nove Godine , postaće dio vrlo neobične grupe radnika i posjetilaca tržnog centra, kojoj je očajnički potrebna njegova pomoć. Lišen svoje…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6607-20261214",
+      "kind": "kino",
+      "title": "Asterix: Kraljevstvo Nubije",
+      "category": "Kino",
+      "start": "2026-12-14T16:00:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Animirani",
+      "duration": "1h 26min",
+      "showtimes": [
+        {
+          "time": "16:00",
+          "hall": "Sala 1",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/54E01000023IXUNOEM"
+        },
+        {
+          "time": "17:05",
+          "hall": "Sala 6",
+          "format": "4DX - SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/FAE01000023IXUNOEM"
+        },
+        {
+          "time": "17:50",
+          "hall": "Sala 1",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/B4E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/qiJcTzvbjbqDNa4paTkOpRrzH6x.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/sXkqpLj3Ew146Qxuq7SSodKW0xv.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/asterix-kraljevstvo-nubije/6607",
+      "description": "Najhrabriji galski junaci ponovno kreću u nezaboravnu pustolovinu – samo što su ovog puta neustrašivi ratnici pretvoreni u nestašnu djecu! Kada rijedak eliksir mladosti slučajno završi u čarobnom napitku, nepokorivi Gali pretvore se u bezopasne mališane. Kako bi pronašli…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6558-20261214",
+      "kind": "kino",
+      "title": "Hexe: Kraljevstvo čarolije",
+      "category": "Kino",
+      "start": "2026-12-14T16:00:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Animirani",
+      "duration": "1h 50min",
+      "showtimes": [
+        {
+          "time": "16:00",
+          "hall": "Sala 2",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/hexe-kraljevstvo-carolije/06E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/8mBVhEwQOhnT2ee6pQIuDUlMk3.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/hexe-kraljevstvo-carolije/6558",
+      "description": "Walt Disney Animation Studios predstavlja potpuno novu čarobnu pustolovinu o odrastanju, obitelji i otkrivanju vlastite moći. Živahna i nekonvencionalna tinejdžerica Billie iznenada otkriva da posjeduje tajanstvene čarobne moći. Nakon što ih nenamjerno oslobodi, njezin se život…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6560-20261214",
+      "kind": "kino",
+      "title": "Godina nulta: Kristovo rođenje",
+      "category": "Kino",
+      "start": "2026-12-14T16:45:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Drama",
+      "duration": "1h 55min",
+      "showtimes": [
+        {
+          "time": "16:45",
+          "hall": "Sala 3",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/godina-nulta-kristovo-roenje/77E01000023IXUNOEM"
+        },
+        {
+          "time": "19:40",
+          "hall": "Sala 1",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/godina-nulta-kristovo-roenje/15E01000023IXUNOEM"
+        },
+        {
+          "time": "22:00",
+          "hall": "Sala 1",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/godina-nulta-kristovo-roenje/75E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://cinestarcinemas.ba/remote/185.155.226.145/movies/Zero%20AD/300x400_ZERO_AD_FINAL_NOVI_TT_v2_HR.jpg?preset=film",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/godina-nulta-kristovo-roenje/6560",
+      "description": "Od redatelja Alejandra Monteverdea, autora velikog filmskog hita Zvuk slobode, stiže epski povijesni spektakl koji iz nove perspektive oživljava jednu od najvažnijih priča u povijesti čovječanstva. Dok se carstvo nalazi na rubu propasti, a okrutni kralj, obuzet strahom od…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6610-20261214",
+      "kind": "kino",
+      "title": "Divlja noć 2",
+      "category": "Kino",
+      "start": "2026-12-14T17:15:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Akcijski",
+      "duration": "1h 50min",
+      "showtimes": [
+        {
+          "time": "17:15",
+          "hall": "Sala 4",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/divlja-noc-2/49E01000023IXUNOEM"
+        },
+        {
+          "time": "22:00",
+          "hall": "Sala 6",
+          "format": "4DX - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/divlja-noc-2/BBE01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/xg3NC48ajkI6in4M6NbvYKg7Z4o.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/divlja-noc-2/6610",
+      "description": "Ako ste dobri, Djed Mraz će vas nagraditi poklonima. Ako ste nestašni, dijeliće pravdu. Kada Djed Mraz zaboravi pravo značenje Božića i Nove Godine , postaće dio vrlo neobične grupe radnika i posjetilaca tržnog centra, kojoj je očajnički potrebna njegova pomoć. Lišen svoje…",
+      "source": "Cinestar Delta Planet"
     },
     {
       "id": "rucno-20261214-cica-mica-i-njihova-prica",
@@ -1435,6 +2745,43 @@ window.KUDA_DATA = {
       "score": 28
     },
     {
+      "id": "cs-6516-20261214",
+      "kind": "kino",
+      "title": "Igre gladi: Svitanje nad žetvom",
+      "category": "Kino",
+      "start": "2026-12-14T18:15:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Akcijski",
+      "duration": "2h 38min",
+      "showtimes": [
+        {
+          "time": "18:15",
+          "hall": "Sala 2",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/66E01000023IXUNOEM"
+        },
+        {
+          "time": "19:00",
+          "hall": "Sala 6",
+          "format": "4DX - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/5BE01000023IXUNOEM"
+        },
+        {
+          "time": "21:15",
+          "hall": "Sala 2",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/C6E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/aKmmshfnCfDlFHHx2pA4SMQyC7C.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/6516",
+      "description": "Franšiza Igre gladi do danas je zaradila više od 3,3 milijarde dolara na svjetskim kinoblagajnama, a „Svitanje nad žetvom” predstavlja novo poglavlje jedne od najuspješnijih filmskih saga modernog doba. Redatelj franšize Francis Lawrence donosi adaptaciju bestselera Suzanne…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
       "id": "rucno-20261214-koncert-ansambla-prijatelji-s-vrbasa",
       "title": "Koncert ansambla „Prijatelji s Vrbasa“",
       "category": "Muzika",
@@ -1445,6 +2792,56 @@ window.KUDA_DATA = {
       "url": "https://banskidvor.org/program-za-mjesec-decembar-2026-godine/",
       "source": "kuda.",
       "score": 5
+    },
+    {
+      "id": "cs-6615-20261214",
+      "kind": "kino",
+      "title": "Oni koje volimo",
+      "category": "Kino",
+      "start": "2026-12-14T19:00:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Drama",
+      "duration": "2h 15min",
+      "showtimes": [
+        {
+          "time": "19:00",
+          "hall": "Sala 3",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/oni-koje-volimo/D7E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/jIoT0J2fNXXCYZst6OkKStQIPw9.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/5v7vW8fRA70Y02FMB0W8ubCQebc.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/oni-koje-volimo/6615",
+      "description": "Proslavljeni filmski redatelj Esteban Martínez stekao je status legende i zbog svojih filmova i zbog prošlosti obilježene nasiljem i neumjerenošću. Svojoj kćerki Emiliji nudi ulogu u svom novom filmu pod izgovorom da želi potaknuti razvoj njene dosad stagnirajuće glumačke…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6623-20261214",
+      "kind": "kino",
+      "title": "Boiúna demon Amazone",
+      "category": "Kino",
+      "start": "2026-12-14T19:25:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Horor",
+      "duration": "1h 44min",
+      "showtimes": [
+        {
+          "time": "19:25",
+          "hall": "Sala 4",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/boiuna-demon-amazone/A9E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/tENVMxKvOkslv8kagVNdIEQ13RT.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/grYvFUiuzBdKQjtcuV7UWRRvAyr.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/boiuna-demon-amazone/6623",
+      "description": "Ogromna zmija. Još veći teror. Ovo se gleda na velikom platnu. Duboko u Amazoni, medicinska misija pretvara se u borbu za opstanak kada se probudi Boiúna, golema drevna grabežljivica, kako bi ponovno zavladala svojim teritorijem. U džungli u kojoj priroda ima apsolutnu moć, ona…",
+      "source": "Cinestar Delta Planet"
     },
     {
       "id": "np-25808",
@@ -1463,6 +2860,172 @@ window.KUDA_DATA = {
       "description": "Režija: Željko Hubač. Igraju: Miloš Tanasković, Marija Nikitović, Branislav Mijatović, Jovan Veljković i drugi. Pripremajući se za pisanje drame o Nikoli Pašiću predamnom se otvorila voluminozna istorijska građa, koja je obilovala kontradiktornim tumačenjima Pašićevog lika i dela kroz bezbroj konkretnih situacija u kojima je on pokazivao svoje političko lice i naličje.",
       "source": "Narodno pozorište RS",
       "score": 45
+    },
+    {
+      "id": "cs-6577-20261214",
+      "kind": "kino",
+      "title": "Behemoth!",
+      "category": "Kino",
+      "start": "2026-12-14T21:30:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Drama",
+      "duration": "2h 6min",
+      "showtimes": [
+        {
+          "time": "21:30",
+          "hall": "Sala 4",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/behemoth/0AE01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/behemoth/6577",
+      "description": "Pedro Pascal u jednoj od najiščekivanijih uloga godine, a Tony Gilroy donosi emotivno i vizualno očaravajuće filmsko ostvarenje. Velikim tiskanim slovima. U središtu priče nalazi se Alex Serian, vrhunski violončelist kojeg utjelovljuje Pedro Pascal. Nakon dvadeset godina…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6606-20261214",
+      "kind": "kino",
+      "title": "Iznad ponora",
+      "category": "Kino",
+      "start": "2026-12-14T21:45:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Akcijski",
+      "duration": "1h 27min",
+      "showtimes": [
+        {
+          "time": "21:45",
+          "hall": "Sala 3",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/iznad-ponora/38E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/1qrZh5Y24l8wKUCD1EFr7Nf71cN.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ncNMAhxUTpiX42NWbudCwGnIuip.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/iznad-ponora/6606",
+      "description": "Idris Elba predvodi i surežira napeti triler o troje astronauta koji su preživjeli povratak iz svemira – da bi ostali zarobljeni na dnu oceana. Nakon što njihova oštećena svemirska letjelica nekontrolirano proleti kroz atmosferu i potone u morske dubine, troje astronauta ostaje…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6607-20261215",
+      "kind": "kino",
+      "title": "Asterix: Kraljevstvo Nubije",
+      "category": "Kino",
+      "start": "2026-12-15T16:00:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Animirani",
+      "duration": "1h 26min",
+      "showtimes": [
+        {
+          "time": "16:00",
+          "hall": "Sala 1",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/64E01000023IXUNOEM"
+        },
+        {
+          "time": "16:40",
+          "hall": "Sala 6",
+          "format": "4DX - SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/0BE01000023IXUNOEM"
+        },
+        {
+          "time": "18:30",
+          "hall": "Sala 6",
+          "format": "4DX - SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/5CE01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/qiJcTzvbjbqDNa4paTkOpRrzH6x.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/sXkqpLj3Ew146Qxuq7SSodKW0xv.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/asterix-kraljevstvo-nubije/6607",
+      "description": "Najhrabriji galski junaci ponovno kreću u nezaboravnu pustolovinu – samo što su ovog puta neustrašivi ratnici pretvoreni u nestašnu djecu! Kada rijedak eliksir mladosti slučajno završi u čarobnom napitku, nepokorivi Gali pretvore se u bezopasne mališane. Kako bi pronašli…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6558-20261215",
+      "kind": "kino",
+      "title": "Hexe: Kraljevstvo čarolije",
+      "category": "Kino",
+      "start": "2026-12-15T16:00:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Animirani",
+      "duration": "1h 50min",
+      "showtimes": [
+        {
+          "time": "16:00",
+          "hall": "Sala 2",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/hexe-kraljevstvo-carolije/16E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/8mBVhEwQOhnT2ee6pQIuDUlMk3.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/hexe-kraljevstvo-carolije/6558",
+      "description": "Walt Disney Animation Studios predstavlja potpuno novu čarobnu pustolovinu o odrastanju, obitelji i otkrivanju vlastite moći. Živahna i nekonvencionalna tinejdžerica Billie iznenada otkriva da posjeduje tajanstvene čarobne moći. Nakon što ih nenamjerno oslobodi, njezin se život…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6560-20261215",
+      "kind": "kino",
+      "title": "Godina nulta: Kristovo rođenje",
+      "category": "Kino",
+      "start": "2026-12-15T16:45:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Drama",
+      "duration": "1h 55min",
+      "showtimes": [
+        {
+          "time": "16:45",
+          "hall": "Sala 3",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/godina-nulta-kristovo-roenje/87E01000023IXUNOEM"
+        },
+        {
+          "time": "18:15",
+          "hall": "Sala 2",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/godina-nulta-kristovo-roenje/76E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://cinestarcinemas.ba/remote/185.155.226.145/movies/Zero%20AD/300x400_ZERO_AD_FINAL_NOVI_TT_v2_HR.jpg?preset=film",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/godina-nulta-kristovo-roenje/6560",
+      "description": "Od redatelja Alejandra Monteverdea, autora velikog filmskog hita Zvuk slobode, stiže epski povijesni spektakl koji iz nove perspektive oživljava jednu od najvažnijih priča u povijesti čovječanstva. Dok se carstvo nalazi na rubu propasti, a okrutni kralj, obuzet strahom od…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6559-20261215",
+      "kind": "kino",
+      "title": "Dozvola za nove Fockere",
+      "category": "Kino",
+      "start": "2026-12-15T17:15:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Komedija",
+      "duration": "1h 46min",
+      "showtimes": [
+        {
+          "time": "17:15",
+          "hall": "Sala 4",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dozvola-za-nove-fockere/59E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dozvola-za-nove-fockere/6559",
+      "description": "Ovog novembra, ikona komedije i dobitnik nagrade Emmy Ben Stiller i dvostruki dobitnik Oscara Robert De Niro, ponovo udružuju snage u filmu DOZVOLA ZA NOVE FOCKERE, novom poglavlju hit-serijala \"Upoznajte roditelje\". Ovom legendarnom dvojcu, koji publiku širom svijeta zasmijava…",
+      "source": "Cinestar Delta Planet"
     },
     {
       "id": "cs-6359-20261215",
@@ -1497,6 +3060,56 @@ window.KUDA_DATA = {
       "source": "Cinestar Delta Planet"
     },
     {
+      "id": "cs-6615-20261215",
+      "kind": "kino",
+      "title": "Oni koje volimo",
+      "category": "Kino",
+      "start": "2026-12-15T19:00:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Drama",
+      "duration": "2h 15min",
+      "showtimes": [
+        {
+          "time": "19:00",
+          "hall": "Sala 3",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/oni-koje-volimo/E7E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/jIoT0J2fNXXCYZst6OkKStQIPw9.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/5v7vW8fRA70Y02FMB0W8ubCQebc.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/oni-koje-volimo/6615",
+      "description": "Proslavljeni filmski redatelj Esteban Martínez stekao je status legende i zbog svojih filmova i zbog prošlosti obilježene nasiljem i neumjerenošću. Svojoj kćerki Emiliji nudi ulogu u svom novom filmu pod izgovorom da želi potaknuti razvoj njene dosad stagnirajuće glumačke…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6623-20261215",
+      "kind": "kino",
+      "title": "Boiúna demon Amazone",
+      "category": "Kino",
+      "start": "2026-12-15T19:25:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Horor",
+      "duration": "1h 44min",
+      "showtimes": [
+        {
+          "time": "19:25",
+          "hall": "Sala 4",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/boiuna-demon-amazone/B9E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/tENVMxKvOkslv8kagVNdIEQ13RT.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/grYvFUiuzBdKQjtcuV7UWRRvAyr.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/boiuna-demon-amazone/6623",
+      "description": "Ogromna zmija. Još veći teror. Ovo se gleda na velikom platnu. Duboko u Amazoni, medicinska misija pretvara se u borbu za opstanak kada se probudi Boiúna, golema drevna grabežljivica, kako bi ponovno zavladala svojim teritorijem. U džungli u kojoj priroda ima apsolutnu moć, ona…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
       "id": "np-25802",
       "title": "Arapska noć",
       "title_original": "Арапска ноћ",
@@ -1516,6 +3129,80 @@ window.KUDA_DATA = {
       "score": 45
     },
     {
+      "id": "cs-6516-20261215",
+      "kind": "kino",
+      "title": "Igre gladi: Svitanje nad žetvom",
+      "category": "Kino",
+      "start": "2026-12-15T20:30:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Akcijski",
+      "duration": "2h 38min",
+      "showtimes": [
+        {
+          "time": "20:30",
+          "hall": "Sala 2",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/D6E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/aKmmshfnCfDlFHHx2pA4SMQyC7C.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/6516",
+      "description": "Franšiza Igre gladi do danas je zaradila više od 3,3 milijarde dolara na svjetskim kinoblagajnama, a „Svitanje nad žetvom” predstavlja novo poglavlje jedne od najuspješnijih filmskih saga modernog doba. Redatelj franšize Francis Lawrence donosi adaptaciju bestselera Suzanne…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6577-20261215",
+      "kind": "kino",
+      "title": "Behemoth!",
+      "category": "Kino",
+      "start": "2026-12-15T21:30:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Drama",
+      "duration": "2h 6min",
+      "showtimes": [
+        {
+          "time": "21:30",
+          "hall": "Sala 4",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/behemoth/1AE01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/behemoth/6577",
+      "description": "Pedro Pascal u jednoj od najiščekivanijih uloga godine, a Tony Gilroy donosi emotivno i vizualno očaravajuće filmsko ostvarenje. Velikim tiskanim slovima. U središtu priče nalazi se Alex Serian, vrhunski violončelist kojeg utjelovljuje Pedro Pascal. Nakon dvadeset godina…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6626-20261215",
+      "kind": "kino",
+      "title": "Hajka",
+      "category": "Kino",
+      "start": "2026-12-15T21:45:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Krimi komedija",
+      "duration": "1h 38min",
+      "showtimes": [
+        {
+          "time": "21:45",
+          "hall": "Sala 3",
+          "format": null,
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/hajka/48E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/voN4VH2vpfkQzHTbSAZoj6EEHII.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/hajka/6626",
+      "description": "Biologinja Marta iz Interventnog tima za medvjede (da, to stvarno postoji), dolazi uoči Božića u goranski gradić Veliki Dabar da uz pomoć dobrodušnog, ali smotanog policajca Bolfa riješi lokalni slučaj. Neočekivano se u priču upliću i njen zgodni bivši muž Mauro i njegov…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
       "id": "cs-6612-20261216",
       "kind": "kino",
       "title": "Osvetnici: Uspon Doktora Dooma - Infinity Vision",
@@ -1528,15 +3215,15 @@ window.KUDA_DATA = {
       "showtimes": [
         {
           "time": "00:05",
-          "hall": "Sala 1",
-          "format": "3D - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/E3701000023IXUNOEM"
-        },
-        {
-          "time": "00:05",
           "hall": "Sala 6",
           "format": "4DX - 3D - TITL",
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/F3701000023IXUNOEM"
+        },
+        {
+          "time": "00:05",
+          "hall": "Sala 1",
+          "format": "3D - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/E3701000023IXUNOEM"
         },
         {
           "time": "19:00",
@@ -1549,6 +3236,12 @@ window.KUDA_DATA = {
           "hall": "Sala 6",
           "format": "4DX - 3D - TITL",
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/42901000023IXUNOEM"
+        },
+        {
+          "time": "22:00",
+          "hall": "Sala 1",
+          "format": "3D - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/B5E01000023IXUNOEM"
         }
       ],
       "note": "Pretpremijera",
@@ -1557,6 +3250,85 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/6612",
       "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6607-20261216",
+      "kind": "kino",
+      "title": "Asterix: Kraljevstvo Nubije",
+      "category": "Kino",
+      "start": "2026-12-16T16:00:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Animirani",
+      "duration": "1h 26min",
+      "showtimes": [
+        {
+          "time": "16:00",
+          "hall": "Sala 1",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/A5E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/qiJcTzvbjbqDNa4paTkOpRrzH6x.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/sXkqpLj3Ew146Qxuq7SSodKW0xv.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/asterix-kraljevstvo-nubije/6607",
+      "description": "Najhrabriji galski junaci ponovno kreću u nezaboravnu pustolovinu – samo što su ovog puta neustrašivi ratnici pretvoreni u nestašnu djecu! Kada rijedak eliksir mladosti slučajno završi u čarobnom napitku, nepokorivi Gali pretvore se u bezopasne mališane. Kako bi pronašli…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6516-20261216",
+      "kind": "kino",
+      "title": "Igre gladi: Svitanje nad žetvom",
+      "category": "Kino",
+      "start": "2026-12-16T16:15:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Akcijski",
+      "duration": "2h 38min",
+      "showtimes": [
+        {
+          "time": "16:15",
+          "hall": "Sala 2",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/26E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/aKmmshfnCfDlFHHx2pA4SMQyC7C.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/6516",
+      "description": "Franšiza Igre gladi do danas je zaradila više od 3,3 milijarde dolara na svjetskim kinoblagajnama, a „Svitanje nad žetvom” predstavlja novo poglavlje jedne od najuspješnijih filmskih saga modernog doba. Redatelj franšize Francis Lawrence donosi adaptaciju bestselera Suzanne…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6560-20261216",
+      "kind": "kino",
+      "title": "Godina nulta: Kristovo rođenje",
+      "category": "Kino",
+      "start": "2026-12-16T16:45:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Drama",
+      "duration": "1h 55min",
+      "showtimes": [
+        {
+          "time": "16:45",
+          "hall": "Sala 3",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/godina-nulta-kristovo-roenje/97E01000023IXUNOEM"
+        },
+        {
+          "time": "17:05",
+          "hall": "Sala 4",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/godina-nulta-kristovo-roenje/69E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://cinestarcinemas.ba/remote/185.155.226.145/movies/Zero%20AD/300x400_ZERO_AD_FINAL_NOVI_TT_v2_HR.jpg?preset=film",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/godina-nulta-kristovo-roenje/6560",
+      "description": "Od redatelja Alejandra Monteverdea, autora velikog filmskog hita Zvuk slobode, stiže epski povijesni spektakl koji iz nove perspektive oživljava jednu od najvažnijih priča u povijesti čovječanstva. Dok se carstvo nalazi na rubu propasti, a okrutni kralj, obuzet strahom od…",
       "source": "Cinestar Delta Planet"
     },
     {
@@ -1581,6 +3353,12 @@ window.KUDA_DATA = {
           "hall": "Sala 2",
           "format": "TITL",
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dina-treci-dio/22901000023IXUNOEM"
+        },
+        {
+          "time": "22:30",
+          "hall": "Sala 2",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dina-treci-dio/E6E01000023IXUNOEM"
         }
       ],
       "note": "Pretpremijera",
@@ -1589,6 +3367,56 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dina-treci-dio/6359",
       "description": "Finale trilogije donosi snažniji, brži i vizualno impresivniji spektakl. Radnja se odvija 17 godina nakon prethodnog poglavlja i baca nas ravno u sudbonosni uspon Paula Atreidesa – čovjeka koji više nije samo nasljednik, već arhitekt vlastite, gotovo božanske sudbine. Drevni…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6615-20261216",
+      "kind": "kino",
+      "title": "Oni koje volimo",
+      "category": "Kino",
+      "start": "2026-12-16T19:00:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Drama",
+      "duration": "2h 15min",
+      "showtimes": [
+        {
+          "time": "19:00",
+          "hall": "Sala 3",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/oni-koje-volimo/F7E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/jIoT0J2fNXXCYZst6OkKStQIPw9.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/5v7vW8fRA70Y02FMB0W8ubCQebc.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/oni-koje-volimo/6615",
+      "description": "Proslavljeni filmski redatelj Esteban Martínez stekao je status legende i zbog svojih filmova i zbog prošlosti obilježene nasiljem i neumjerenošću. Svojoj kćerki Emiliji nudi ulogu u svom novom filmu pod izgovorom da želi potaknuti razvoj njene dosad stagnirajuće glumačke…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6623-20261216",
+      "kind": "kino",
+      "title": "Boiúna demon Amazone",
+      "category": "Kino",
+      "start": "2026-12-16T19:25:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Horor",
+      "duration": "1h 44min",
+      "showtimes": [
+        {
+          "time": "19:25",
+          "hall": "Sala 4",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/boiuna-demon-amazone/C9E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/tENVMxKvOkslv8kagVNdIEQ13RT.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/grYvFUiuzBdKQjtcuV7UWRRvAyr.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/boiuna-demon-amazone/6623",
+      "description": "Ogromna zmija. Još veći teror. Ovo se gleda na velikom platnu. Duboko u Amazoni, medicinska misija pretvara se u borbu za opstanak kada se probudi Boiúna, golema drevna grabežljivica, kako bi ponovno zavladala svojim teritorijem. U džungli u kojoj priroda ima apsolutnu moć, ona…",
       "source": "Cinestar Delta Planet"
     },
     {
@@ -1625,6 +3453,56 @@ window.KUDA_DATA = {
       "description": "U Koncertnoj dvorani Banskog dvora 16. decembra (srijeda) 2026. godine, u 20.00 časova, biće održan koncert „VEČE SONATA“, na kojem će nastupiti Filip Orlović (saksofon) i Sonja Bobrek Savić (klavir). Besplatne pozivnice za koncert mogu se preuzeti na biletarnici Banskog dvora…",
       "source": "Banski dvor",
       "score": 8
+    },
+    {
+      "id": "cs-6577-20261216",
+      "kind": "kino",
+      "title": "Behemoth!",
+      "category": "Kino",
+      "start": "2026-12-16T21:30:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Drama",
+      "duration": "2h 6min",
+      "showtimes": [
+        {
+          "time": "21:30",
+          "hall": "Sala 4",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/behemoth/2AE01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/behemoth/6577",
+      "description": "Pedro Pascal u jednoj od najiščekivanijih uloga godine, a Tony Gilroy donosi emotivno i vizualno očaravajuće filmsko ostvarenje. Velikim tiskanim slovima. U središtu priče nalazi se Alex Serian, vrhunski violončelist kojeg utjelovljuje Pedro Pascal. Nakon dvadeset godina…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6606-20261216",
+      "kind": "kino",
+      "title": "Iznad ponora",
+      "category": "Kino",
+      "start": "2026-12-16T21:45:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Akcijski",
+      "duration": "1h 27min",
+      "showtimes": [
+        {
+          "time": "21:45",
+          "hall": "Sala 3",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/iznad-ponora/58E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/1qrZh5Y24l8wKUCD1EFr7Nf71cN.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ncNMAhxUTpiX42NWbudCwGnIuip.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/iznad-ponora/6606",
+      "description": "Idris Elba predvodi i surežira napeti triler o troje astronauta koji su preživjeli povratak iz svemira – da bi ostali zarobljeni na dnu oceana. Nakon što njihova oštećena svemirska letjelica nekontrolirano proleti kroz atmosferu i potone u morske dubine, troje astronauta ostaje…",
+      "source": "Cinestar Delta Planet"
     },
     {
       "id": "cs-6359-20261217",
