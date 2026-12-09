@@ -1,5 +1,5 @@
 window.KUDA_DATA = {
-  "generated_at": "2026-12-09T11:12:34+01:00",
+  "generated_at": "2026-12-09T11:17:37+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -11,7 +11,7 @@ window.KUDA_DATA = {
     "SC Borik: table on /?page_id=6913, 73 rows with a date",
     "Gigstix: listing, 3 events in Banja Luka",
     "Cinestar Delta Planet: programme, 29 films, 113 film-days",
-    "Sheet: 37 events added by hand (0 from the form), 18 picture swaps, 3 rows in Sakrij",
+    "Sheet: 36 events added by hand (0 from the form), 18 picture swaps, 3 rows in Sakrij",
     "SC Borik: 5 culture events wait for approval in Prijave (0 sent there now)",
     "Banski dvor: pictures from event pages for 1 of 1 events",
     "TMDB: sharper pictures for 24 of 26 films (0 looked up now)",
@@ -71,7 +71,7 @@ window.KUDA_DATA = {
       "cover": "Artan Lili"
     }
   ],
-  "count": 173,
+  "count": 172,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -1029,21 +1029,6 @@ window.KUDA_DATA = {
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/6516",
       "description": "Franšiza Igre gladi do danas je zaradila više od 3,3 milijarde dolara na svjetskim kinoblagajnama, a „Svitanje nad žetvom” predstavlja novo poglavlje jedne od najuspješnijih filmskih saga modernog doba. Redatelj franšize Francis Lawrence donosi adaptaciju bestselera Suzanne…",
       "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "rucno-20261211-koncert-neven-sobajic-klavir",
-      "title": "Koncert Neven Šobajić - klavir",
-      "category": "Muzika",
-      "start": "2026-12-11T18:30:00+01:00",
-      "all_day": false,
-      "venue": "Akademija umjetnosti UNIBL",
-      "hall": "Kamerna sala",
-      "price": "Besplatno",
-      "image": "https://drive.google.com/thumbnail?id=1HPnBrt3XezhwpVDtDNTxIJuzwzviWNcP&sz=w2000",
-      "url": "https://au.unibl.org/sr-latn/oglasnaploca/novosti/koncert-neven-sobajic-klavir",
-      "description": "Uživajte u djelima velikana klasične muzike u izvođenju jednog od najistaknutijih pijanista i pedagoga u regionu (FMU Beograd / Royal College of Music London).",
-      "source": "kuda.",
-      "score": 6
     },
     {
       "id": "rucno-20261211-otvaranje-izlozbe-morfologije-likovnih-p",
