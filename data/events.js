@@ -1,5 +1,5 @@
 window.KUDA_DATA = {
-  "generated_at": "2026-12-09T04:30:35+01:00",
+  "generated_at": "2026-12-09T11:12:34+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -8,10 +8,10 @@ window.KUDA_DATA = {
     "Banski dvor: REST API, 3 events",
     "Gradsko pozorište Jazavac: repertoire page, 2 shows (2 with a start time)",
     "Dječije pozorište RS: repertoire, 6 shows playing, 6 performances coming up",
-    "SC Borik: table on /?page_id=6913, 65 rows with a date",
+    "SC Borik: table on /?page_id=6913, 73 rows with a date",
     "Gigstix: listing, 3 events in Banja Luka",
     "Cinestar Delta Planet: programme, 29 films, 113 film-days",
-    "Sheet: 36 events added by hand (0 from the form), 17 picture swaps, 3 rows in Sakrij",
+    "Sheet: 37 events added by hand (0 from the form), 18 picture swaps, 3 rows in Sakrij",
     "SC Borik: 5 culture events wait for approval in Prijave (0 sent there now)",
     "Banski dvor: pictures from event pages for 1 of 1 events",
     "TMDB: sharper pictures for 24 of 26 films (0 looked up now)",
@@ -71,7 +71,7 @@ window.KUDA_DATA = {
       "cover": "Artan Lili"
     }
   ],
-  "count": 172,
+  "count": 173,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -684,6 +684,20 @@ window.KUDA_DATA = {
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/6516",
       "description": "Franšiza Igre gladi do danas je zaradila više od 3,3 milijarde dolara na svjetskim kinoblagajnama, a „Svitanje nad žetvom” predstavlja novo poglavlje jedne od najuspješnijih filmskih saga modernog doba. Redatelj franšize Francis Lawrence donosi adaptaciju bestselera Suzanne…",
       "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "rucno-20261210-promocija-albuma-jazz-poesy-cabaret",
+      "title": "Promocija albuma \"Jazz Poesy Cabaret\"",
+      "category": "Muzika",
+      "start": "2026-12-10T19:00:00+01:00",
+      "all_day": false,
+      "venue": "Kuća Milanovića",
+      "price": "Besplatno",
+      "image": "https://drive.google.com/thumbnail?id=1veRebkfEw35sdivz-3LQVb9SnZZJEnwz&sz=w2000",
+      "url": "https://www.instagram.com/jazzpoesy/p/DgkseC3Izcb/",
+      "description": "O albumu \"Volio bih da ovo ostane među nama\", njegovom nastanku i značaju ovog formata govoriće Arsen Čarkić, pijanista i profesor na Akademiji umjetnosti Univerziteta u Banjaluci, Milan Rakulj, pjesnik i novinar, i Jelena Kojić Tepić, književnica i novinarka.",
+      "source": "kuda.",
+      "score": 6
     },
     {
       "id": "cs-6615-20261210",
@@ -2898,15 +2912,15 @@ window.KUDA_DATA = {
       "showtimes": [
         {
           "time": "00:05",
-          "hall": "Sala 1",
-          "format": "3D - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/E3701000023IXUNOEM"
-        },
-        {
-          "time": "00:05",
           "hall": "Sala 6",
           "format": "4DX - 3D - TITL",
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/F3701000023IXUNOEM"
+        },
+        {
+          "time": "00:05",
+          "hall": "Sala 1",
+          "format": "3D - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/E3701000023IXUNOEM"
         },
         {
           "time": "19:00",
