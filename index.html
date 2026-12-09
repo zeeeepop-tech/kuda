@@ -19,6 +19,8 @@
 <meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="apple-mobile-web-app-title" content="kuda.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Inter:wght@400;500;600;700&display=swap">
@@ -260,6 +262,19 @@ footer .links { margin-top: 12px; }
 .toast { position: fixed; left: 50%; bottom: 24px; z-index: 60; transform: translate(-50%, 20px); padding: 10px 16px; border-radius: 999px; background: var(--ink); color: #fff; font-size: 14px; font-weight: 600; opacity: 0; pointer-events: none; transition: opacity 0.2s, transform 0.2s; }
 .toast.show { opacity: 1; transform: translate(-50%, 0); }
 
+/* offer to add the site to the phone's home screen (appOffer in the script) */
+.appbar { position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 55; display: flex; align-items: center; gap: 12px; max-width: 480px; margin: 0 auto; padding: 12px 4px 12px 12px; border-radius: 18px; background: var(--ink); color: #fff; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.14), 0 12px 32px rgba(15, 15, 15, 0.28); }
+.appbar img { flex: none; width: 44px; height: 44px; border-radius: 11px; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.16); }
+.appbar div { flex: 1; min-width: 0; }
+.appbar b { display: block; font: 700 15px/1.25 var(--display); letter-spacing: -0.01em; }
+.appbar p { margin: 3px 0 0; font-size: 13px; line-height: 1.4; color: #B5B5AD; }
+.appbar p svg { vertical-align: -3px; color: #fff; }
+.appbar-go { flex: none; min-height: 44px; padding: 0 18px; border: 0; border-radius: 999px; background: var(--accent); color: var(--ink); font-size: 14px; font-weight: 700; }
+.appbar-x { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; background: none; color: #B5B5AD; }
+.appbar-x:hover { color: #fff; }
+@media (prefers-reduced-motion: no-preference) { .appbar { animation: appbar-in 0.35s cubic-bezier(0.2, 0.7, 0.2, 1); } }
+@keyframes appbar-in { from { opacity: 0; transform: translateY(16px); } }
+
 /* ---------- tablet ---------- */
 @media (min-width: 720px) {
   .wrap { padding-left: 24px; padding-right: 24px; }
@@ -366,7 +381,7 @@ footer .links { margin-top: 12px; }
     <div>
       <span class="logo">kuda<span>.</span></span>
       <p>Nezavisni vodič kroz kulturu Banjaluke. Podaci se preuzimaju sa zvaničnih stranica ustanova, a svaki događaj vodi na izvor.</p>
-      <p class="links"><a href="/danas/">Danas</a> · <a href="/vikend/">Vikend</a> · <a href="/besplatno/">Besplatno</a> · <a href="/dodaj/">Dodaj događaj</a> · Kontakt: <a href="mailto:info@kudaugrad.com">info@kudaugrad.com</a></p>
+      <p class="links"><a href="/danas/">Danas</a> · <a href="/vikend/">Vikend</a> · <a href="/besplatno/">Besplatno</a> · <a href="/dodaj/">Dodaj događaj</a> · <a href="#app">Aplikacija</a> · Kontakt: <a href="mailto:info@kudaugrad.com">info@kudaugrad.com</a></p>
     </div>
     <div>
       <p class="status" id="status"></p>
@@ -1021,9 +1036,71 @@ footer .links { margin-top: 12px; }
     document.documentElement.classList.toggle("at-top", scrollY < max / 2);
   }, { passive: true });
 
+  // The site as a phone app (manifest.webmanifest, sw.js): kept on the phone for offline use, and an offer to add it to
+  // the home screen, from the second visit on, at most three times; "Aplikacija" in the footer (#app) shows it any time
+  if ("serviceWorker" in navigator) addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(() => {}));
+  const asApp = matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+  const app = Object.assign({ visits: 0, shown: 0, done: false }, store.get("kuda.app", {}));
+  let newVisit = false;
+  try { newVisit = !sessionStorage.getItem("kuda.visit"); sessionStorage.setItem("kuda.visit", "1"); } catch (_) { /* blocked: no automatic offer */ }
+  if (newVisit) {
+    app.visits++;
+    store.set("kuda.app", app);
+    if (asApp) stat("app/otvorena", "Otvorena kao aplikacija", true);
+  }
+  const ua = navigator.userAgent;
+  const ios = /iP(hone|ad|od)/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  const embedded = /Instagram|FBAN|FBAV|FB_IAB|FBIOS|Messenger|Viber|TikTok|musical_ly|Snapchat|LinkedInApp|GSA\//.test(ua);  // browsers inside other apps can't add it
+  let installer = null;  // Chrome's own install dialog (Android, computers)
+  function appOffer(asked) {
+    if ($("#appbar")) return;
+    if (asApp) { if (asked) toast("kuda. je već na tvom početnom ekranu"); return; }
+    const how = installer ? "button" : ios && !embedded ? "ios" : "";
+    if (!asked && (!how || !newVisit || app.done || app.visits < 2 || app.shown >= 3 || !matchMedia("(pointer: coarse)").matches)) return;
+    if (dlg.open) { dlg.addEventListener("close", () => setTimeout(() => appOffer(asked), 400), { once: true }); return; }
+    const bar = document.createElement("aside");
+    bar.className = "appbar";
+    bar.id = "appbar";
+    bar.setAttribute("aria-label", "kuda. kao aplikacija");
+    bar.innerHTML = `<img src="/apple-touch-icon.png" alt="" width="44" height="44"><div><b>Dodaj kuda. na početni ekran</b><p>${
+      how === "button" ? "Otvara se kao aplikacija i radi i bez interneta."
+        : how === "ios" ? `Otvori meni za dijeljenje ${svg('<path d="M12 3v12M8 7l4-4 4 4"/><path d="M8 10H5v11h14V10h-3"/>', 16)} i izaberi „Dodaj na početni ekran“.`
+        : "Otvori kudaugrad.com u Safariju ili Chrome-u i u meniju izaberi „Dodaj na početni ekran“."}</p></div>`
+      + (how === "button" ? '<button class="appbar-go" type="button">Dodaj</button>' : "")
+      + `<button class="appbar-x" type="button" aria-label="Zatvori">${ICON.close}</button>`;
+    document.body.append(bar);
+    if (!asked) { app.shown++; store.set("kuda.app", app); }
+    bar.querySelector(".appbar-x").addEventListener("click", () => { app.done = true; store.set("kuda.app", app); bar.remove(); });
+    const go = bar.querySelector(".appbar-go");
+    if (go) go.addEventListener("click", async () => {
+      const dialog = installer;
+      installer = null;
+      bar.remove();
+      if (!dialog) return;
+      dialog.prompt();
+      try { if ((await dialog.userChoice).outcome === "accepted") { app.done = true; store.set("kuda.app", app); } } catch (_) { /* no answer */ }
+    });
+  }
+  addEventListener("beforeinstallprompt", (ev) => { ev.preventDefault(); installer = ev; setTimeout(() => appOffer(false), 2500); });
+  addEventListener("appinstalled", () => {
+    app.done = true;
+    store.set("kuda.app", app);
+    if ($("#appbar")) $("#appbar").remove();
+    stat("app/instalirana", "Instalirana kao aplikacija", true);
+  });
+  function appLink() {
+    if (location.hash !== "#app") return;
+    try { history.replaceState(null, "", location.pathname + location.search); } catch (_) { /* old browser: the hash stays */ }
+    setTimeout(() => appOffer(true), installer || ios ? 0 : 1500);  // Chrome offers its install dialog a moment after loading
+  }
+  addEventListener("hashchange", appLink);
+  if (ios && !embedded) setTimeout(() => appOffer(false), 2500);
+  if (navigator.onLine === false) setTimeout(() => toast("Bez interneta: prikazan je sačuvani program"), 600);
+
   renderStatus();
   render();
   route();
+  appLink();
 })();
 </script>
 </body>

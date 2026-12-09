@@ -10,6 +10,7 @@ Writes _site/ with:
   e/<event>/kalendar.ics        "add to calendar" file for that event
   img/                          pictures resized for the site; posters keep their whole design
   og.png, favicon-32.png, apple-touch-icon.png   share image and icons
+  manifest.webmanifest, sw.js, icon-*.png        the site as a phone app: home-screen icon, opens offline
   sitemap.xml, robots.txt, 404.html
 
 Runs on GitHub every morning after collect.py. Pictures need Pillow (pip install pillow) and the
@@ -279,10 +280,17 @@ def brand_images() -> None:
 <div class="tag">{esc(TAGLINE)}</div><div class="url">kudaugrad.com · ažurira se svako jutro</div>
 <div class="shapes"><div class="c a"></div><div class="c b"></div><div class="c y"></div></div></div></body></html>"""
     render_png(og, 1200, 630, OUT / "og.png")
-    icon = base + """<style>body{display:flex;align-items:center;justify-content:center}.logo{font-size:118px;transform:translateY(-6px)}</style>
+
+    def mark(size: int, share: float = 118 / 180) -> str:  # "k." on black; share = letter size against the square
+        font = size * share
+        return base + f"""<style>body{{display:flex;align-items:center;justify-content:center}}.logo{{font-size:{font:.0f}px;transform:translateY(-{font / 20:.1f}px)}}</style>
 </head><body><div class="logo">k<span>.</span></div></body></html>"""
-    if render_png(icon, 180, 180, OUT / "apple-touch-icon.png") and Image is not None:
+
+    if render_png(mark(180), 180, 180, OUT / "apple-touch-icon.png") and Image is not None:
         Image.open(OUT / "apple-touch-icon.png").convert("RGB").resize((32, 32), Image.LANCZOS).save(OUT / "favicon-32.png")
+    for size in (192, 512):  # the phone app's icons (manifest.webmanifest)
+        render_png(mark(size), size, size, OUT / f"icon-{size}.png")
+    render_png(mark(512, 0.5), 512, 512, OUT / "icon-maskable.png")  # Android trims this one to a circle or a squircle
 
 # ------------------------------------------------------------------ pictures for Instagram: today's stories, a weekend carousel
 
@@ -990,6 +998,20 @@ def schema(e: dict, start: dt.datetime, end: dt.datetime | None, page_url: str, 
 
 
 GOATCOUNTER = '<script data-goatcounter="https://kudaugrad.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'  # visitor stats, no cookies
+# The site as a phone app: "add to home screen" gives it its own icon, and sw.js keeps the program for offline use
+APP_HEAD = """<link rel="manifest" href="/manifest.webmanifest">
+<meta name="apple-mobile-web-app-title" content="kuda.">
+<script>if ("serviceWorker" in navigator) addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(() => {}));</script>"""
+MANIFEST = {
+    "id": "/", "name": "kuda. — kultura u Banjaluci", "short_name": "kuda.", "description": TAGLINE, "lang": "sr-Latn",
+    "start_url": "/", "scope": "/", "display": "standalone", "background_color": "#FFFFFF", "theme_color": "#FFFFFF",
+    "categories": ["entertainment", "events", "lifestyle"],
+    "icons": [{"src": "/icon-192.png", "sizes": "192x192", "type": "image/png"},
+              {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png"},
+              {"src": "/icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}],
+    "shortcuts": [{"name": name, "url": f"/{kind}/", "icons": [{"src": "/icon-192.png", "sizes": "192x192"}]}
+                  for kind, name in (("danas", "Danas"), ("vikend", "Vikend"), ("besplatno", "Besplatno"))],
+}
 
 
 def head(title: str, description: str, url: str, image: str, prefix: str, extra: str = "") -> str:
@@ -1014,6 +1036,7 @@ def head(title: str, description: str, url: str, image: str, prefix: str, extra:
 <meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="{prefix}favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="{prefix}apple-touch-icon.png">
+{APP_HEAD}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{FONTS.replace('&', '&amp;')}">
@@ -1029,7 +1052,7 @@ def mailto(subject: str, body: str = "") -> str:
 def footer(sources: list) -> str:
     return f"""<footer><div class="wrap"><span class="logo">kuda<span>.</span></span>
 <p>Nezavisni vodič kroz kulturu Banjaluke. Podaci se preuzimaju sa zvaničnih stranica ustanova, a svaki događaj vodi na izvor.</p>
-<p class="links"><a href="/danas/">Danas</a> · <a href="/vikend/">Vikend</a> · <a href="/besplatno/">Besplatno</a> · <a href="/dodaj/">Dodaj događaj</a> · Kontakt: <a href="mailto:{CONTACT}">{CONTACT}</a></p>
+<p class="links"><a href="/danas/">Danas</a> · <a href="/vikend/">Vikend</a> · <a href="/besplatno/">Besplatno</a> · <a href="/dodaj/">Dodaj događaj</a> · <a href="/#app">Aplikacija</a> · Kontakt: <a href="mailto:{CONTACT}">{CONTACT}</a></p>
 <p>Izvori: {esc(" · ".join(sources))}</p></div></footer>"""
 
 
@@ -1461,6 +1484,9 @@ def main() -> int:
     (OUT / "data" / "events.json").write_text(text, encoding="utf-8")
     (OUT / "data" / "events.js").write_text(f"window.KUDA_DATA = {text};\n", encoding="utf-8")
     shutil.copyfile(ROOT / "index.html", OUT / "index.html")
+    (OUT / "manifest.webmanifest").write_text(json.dumps(MANIFEST, ensure_ascii=False, indent=1), encoding="utf-8")
+    if (ROOT / "sw.js").exists():  # keeps the program on the phone for offline use
+        shutil.copyfile(ROOT / "sw.js", OUT / "sw.js")
     (OUT / "404.html").write_text(not_found_page(sources), encoding="utf-8")
     (OUT / "dodaj").mkdir()
     (OUT / "dodaj" / "index.html").write_text(add_page(data.get("form"), sources), encoding="utf-8")
