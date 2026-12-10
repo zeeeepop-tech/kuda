@@ -1,5 +1,5 @@
 window.KUDA_DATA = {
-  "generated_at": "2026-12-10T09:55:05+01:00",
+  "generated_at": "2026-12-10T10:04:56+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -10,17 +10,14 @@ window.KUDA_DATA = {
     "Dječije pozorište RS: repertoire, 6 shows playing, 6 performances coming up",
     "SC Borik: table on /?page_id=6913, 73 rows with a date",
     "Gigstix: listing, 3 events in Banja Luka",
-    "Cinestar Delta Planet: programme failed (TimeoutError: The read operation timed out)",
-    "WARNING: Cinestar Delta Planet gave 0 events; kept 101 from the run of 2026-12-10.",
+    "Cinestar Delta Planet: programme, 27 films, 101 film-days",
     "Sheet: 36 events added by hand (1 from the form), 18 picture swaps, 3 rows in Sakrij",
     "SC Borik: 5 culture events wait for approval in Prijave (0 sent there now)",
     "TMDB: sharper pictures for 22 of 24 films (0 looked up now)",
     "Sheet Sakrij: 0 events hidden · rows with nothing on the site now: 2, 3, 4",
     "Sheet Akcije, row 2: „Povedi nekog dragog“ on 5 events"
   ],
-  "problems": [
-    "WARNING: Cinestar Delta Planet gave 0 events; kept 101 from the run of 2026-12-10."
-  ],
+  "problems": [],
   "form": "https://docs.google.com/forms/d/e/1FAIpQLSflNv7M4L31t8sBUV0ctrHxFMpU8Gq9oHSv1_KasTwuyW5OhA/viewform",
   "asked": [
     "banja luka dance fest 2026|2026-12-12",
