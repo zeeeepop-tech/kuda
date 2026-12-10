@@ -1,26 +1,26 @@
 window.KUDA_DATA = {
-  "generated_at": "2026-12-09T16:29:16+01:00",
+  "generated_at": "2026-12-10T04:53:00+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
   "log": [
-    "Narodno pozorište RS: REST API, 15 events",
-    "Banski dvor: REST API, 3 events",
+    "Narodno pozorište RS: REST API, 14 events",
+    "Banski dvor: REST API, 2 events",
     "Gradsko pozorište Jazavac: repertoire page, 2 shows (2 with a start time)",
     "Dječije pozorište RS: repertoire, 6 shows playing, 6 performances coming up",
     "SC Borik: table on /?page_id=6913, 73 rows with a date",
     "Gigstix: listing, 3 events in Banja Luka",
-    "Cinestar Delta Planet: programme, 30 films, 112 film-days",
-    "Sheet: 38 events added by hand (0 from the form), 19 picture swaps, 3 rows in Sakrij",
+    "Cinestar Delta Planet: programme, 27 films, 101 film-days",
+    "Sheet: 35 events added by hand (0 from the form), 19 picture swaps, 3 rows in Sakrij",
     "SC Borik: 5 culture events wait for approval in Prijave (0 sent there now)",
-    "Banski dvor: pictures from event pages for 1 of 1 events",
-    "TMDB: sharper pictures for 25 of 27 films (1 looked up now)",
+    "TMDB: sharper pictures for 22 of 24 films (0 looked up now)",
     "Sheet Sakrij: 0 events hidden · rows with nothing on the site now: 2, 3, 4",
     "Sheet Akcije, row 2: „Povedi nekog dragog“ on 5 events"
   ],
   "problems": [],
   "form": "https://docs.google.com/forms/d/e/1FAIpQLSflNv7M4L31t8sBUV0ctrHxFMpU8Gq9oHSv1_KasTwuyW5OhA/viewform",
   "asked": [
+    "banja luka dance fest 2026|2026-12-12",
     "karadjordje poslednja ispoved|2026-12-13",
     "novogodisnja predstava|2026-12-10",
     "patrolne sape saobracajni junaci|2026-12-13",
@@ -71,7 +71,7 @@ window.KUDA_DATA = {
       "cover": "Artan Lili"
     }
   ],
-  "count": 173,
+  "count": 158,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -103,369 +103,6 @@ window.KUDA_DATA = {
       "description": "Izložba povodom 20 godina od smrti vajara Slobodana Dragaša: izbor njegovih crteža i skulptura, od prve godine srednje škole u Splitu do prvih studija anatomije na Akademiji u Sarajevu, i elektronska izložba fotografija o nastanku skulptura. Izložbu potpisuje Vanja Šmulja.",
       "source": "kuda.",
       "score": 11
-    },
-    {
-      "id": "cs-6512-20261209",
-      "kind": "kino",
-      "title": "Mačak u šeširu",
-      "category": "Kino",
-      "start": "2026-12-09T16:15:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Animirani",
-      "duration": "1h 47min",
-      "showtimes": [
-        {
-          "time": "16:15",
-          "hall": "Sala 3",
-          "format": "SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/macak-u-sesiru/EBC01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/yq7YRlxVU59bcg1GbzrTTJj5P1P.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/56Bepb58k71UUTVwKN1SxHmfzPK.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/macak-u-sesiru/6512",
-      "description": "Animirana suvremena interpretacija klasika dr. Seussa donosi posve novu epsku pustolovinu u kojoj vladaju nestašluk, čarolija i razigranost. Kada u dom dvoje djece neočekivano uđe ekscentrični i šarmantno nepredvidivi Mačak u šeširu, njihov se miran dan pretvara u živahnu…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cs-6511-20261209",
-      "kind": "kino",
-      "title": "Spider-Man: Novo doba",
-      "category": "Kino",
-      "start": "2026-12-09T16:30:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Akcijski",
-      "duration": "2h 25min",
-      "showtimes": [
-        {
-          "time": "16:30",
-          "hall": "Sala 2",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/spider-man-novo-doba/5DD01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/yV3PP0kYPf9rLxvRKNRO2I3rkK3.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/spider-man-novo-doba/6511",
-      "description": "Nakon rekordnog globalnog uspjeha filma Spider-Man: Put bez povratka, Spider-Man: Novo doba označava potpuno novo poglavlje za Petera Parkera i Spider-Mana. Prošle su četiri godine od događaja iz Puta bez povratka, a Peter je sada odrastao čovjek koji živi potpuno sam, nakon što…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "rucno-20261209-japanski-filmski-festival-samo-macka-zna",
-      "title": "Japanski filmski festival: Samo mačka zna",
-      "category": "Film",
-      "start": "2026-12-09T17:00:00+01:00",
-      "all_day": false,
-      "venue": "Studentski kulturni centar UNIBL",
-      "price": "Besplatno",
-      "image": "https://image.tmdb.org/t/p/w780/hX2h0usqdY801jIimsO0EvXLIg.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/uNwJfK94Izy8GgXylekOM8VyTFe.jpg",
-      "image_credit": "TMDB",
-      "url": "https://www.instagram.com/p/DgQGIrRRbPg/",
-      "description": "Japanski filmski festival u Studentskom kulturnom centru traje od 9. do 11. decembra. Ulaz slobodan.",
-      "source": "kuda.",
-      "score": 9
-    },
-    {
-      "id": "cs-6558-20261209",
-      "kind": "kino",
-      "title": "Hexe: Kraljevstvo čarolije",
-      "category": "Kino",
-      "start": "2026-12-09T17:10:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Animirani",
-      "duration": "1h 50min",
-      "showtimes": [
-        {
-          "time": "17:10",
-          "hall": "Sala 1",
-          "format": "SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/hexe-kraljevstvo-carolije/6CD01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/8mBVhEwQOhnT2ee6pQIuDUlMk3.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/hexe-kraljevstvo-carolije/6558",
-      "description": "Walt Disney Animation Studios predstavlja potpuno novu čarobnu pustolovinu o odrastanju, obitelji i otkrivanju vlastite moći. Živahna i nekonvencionalna tinejdžerica Billie iznenada otkriva da posjeduje tajanstvene čarobne moći. Nakon što ih nenamjerno oslobodi, njezin se život…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cs-6610-20261209",
-      "kind": "kino",
-      "title": "Divlja noć 2",
-      "category": "Kino",
-      "start": "2026-12-09T17:50:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Akcijski",
-      "duration": "1h 50min",
-      "showtimes": [
-        {
-          "time": "17:50",
-          "hall": "Sala 4",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/divlja-noc-2/FFD01000023IXUNOEM"
-        },
-        {
-          "time": "21:15",
-          "hall": "Sala 6",
-          "format": "4DX - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/divlja-noc-2/F3E01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/xg3NC48ajkI6in4M6NbvYKg7Z4o.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/divlja-noc-2/6610",
-      "description": "Ako ste dobri, Djed Mraz će vas nagraditi poklonima. Ako ste nestašni, dijeliće pravdu. Kada Djed Mraz zaboravi pravo značenje Božića i Nove Godine , postaće dio vrlo neobične grupe radnika i posjetilaca tržnog centra, kojoj je očajnički potrebna njegova pomoć. Lišen svoje…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cs-6516-20261209",
-      "kind": "kino",
-      "title": "Igre gladi: Svitanje nad žetvom",
-      "category": "Kino",
-      "start": "2026-12-09T18:15:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Akcijski",
-      "duration": "2h 38min",
-      "showtimes": [
-        {
-          "time": "18:15",
-          "hall": "Sala 6",
-          "format": "4DX - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/93E01000023IXUNOEM"
-        },
-        {
-          "time": "19:20",
-          "hall": "Sala 1",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/BCD01000023IXUNOEM"
-        },
-        {
-          "time": "22:15",
-          "hall": "Sala 1",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/0DD01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/aKmmshfnCfDlFHHx2pA4SMQyC7C.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/6516",
-      "description": "Franšiza Igre gladi do danas je zaradila više od 3,3 milijarde dolara na svjetskim kinoblagajnama, a „Svitanje nad žetvom” predstavlja novo poglavlje jedne od najuspješnijih filmskih saga modernog doba. Redatelj franšize Francis Lawrence donosi adaptaciju bestselera Suzanne…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cs-6606-20261209",
-      "kind": "kino",
-      "title": "Iznad ponora",
-      "category": "Kino",
-      "start": "2026-12-09T18:30:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Akcijski",
-      "duration": "1h 27min",
-      "showtimes": [
-        {
-          "time": "18:30",
-          "hall": "Sala 3",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/iznad-ponora/AED01000023IXUNOEM"
-        },
-        {
-          "time": "22:00",
-          "hall": "Sala 2",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/iznad-ponora/FDD01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/1qrZh5Y24l8wKUCD1EFr7Nf71cN.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/ncNMAhxUTpiX42NWbudCwGnIuip.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/iznad-ponora/6606",
-      "description": "Idris Elba predvodi i surežira napeti triler o troje astronauta koji su preživjeli povratak iz svemira – da bi ostali zarobljeni na dnu oceana. Nakon što njihova oštećena svemirska letjelica nekontrolirano proleti kroz atmosferu i potone u morske dubine, troje astronauta ostaje…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cs-6603-20261209",
-      "kind": "kino",
-      "title": "Ja sam Rocky",
-      "category": "Kino",
-      "start": "2026-12-09T19:30:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Biografski",
-      "duration": "2h 8min",
-      "showtimes": [
-        {
-          "time": "19:30",
-          "hall": "Sala 2",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/ja-sam-rocky/CDD01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/sPID7NqwpNdSAEMhazCvidxxeNo.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/ja-sam-rocky/6603",
-      "description": "Pedeset godina nakon što je ROCKY osvojio publiku i postao jedan od najslavnijih filmova svih vremena, stiže nevjerojatna istinita priča o borbi koja se odvijala iza kamera. Prije nego je osvojio nominacije za čak tri Oscara®, Zlatni globus i svjetsku slavu, Sylvester Stallone…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "rucno-20261209-japanski-filmski-festival-rodjen-kost-ro",
-      "title": "Japanski filmski festival: Rođen kost rođen",
-      "category": "Film",
-      "start": "2026-12-09T20:00:00+01:00",
-      "all_day": false,
-      "venue": "Studentski kulturni centar UNIBL",
-      "price": "Besplatno",
-      "image": "https://image.tmdb.org/t/p/w780/1GEZJpkpAtzogNQXBKtpjocRT79.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/AdpgGFPu2GGgb6fAIVcqy8qV5fp.jpg",
-      "image_credit": "TMDB",
-      "url": "https://www.instagram.com/p/DgQGIrRRbPg/",
-      "description": "Japanski filmski festival u Studentskom kulturnom centru traje od 9. do 11. decembra. Ulaz slobodan.",
-      "source": "kuda.",
-      "score": 9
-    },
-    {
-      "id": "rucno-20261209-koncert-muzicke-metamorfoze-ethno-fusion",
-      "title": "Koncert „Muzičke metamorfoze“ – Ethno fusion „Iva“",
-      "category": "Muzika",
-      "start": "2026-12-09T20:00:00+01:00",
-      "all_day": false,
-      "venue": "Banski dvor Kulturni centar",
-      "hall": "Koncertna dvorana",
-      "price": "Besplatno, uz pozivnicu",
-      "image": "https://drive.google.com/thumbnail?id=1SO3yDrR0uwpOM_1zwQZwynWT1y9-K4i8&sz=w2000",
-      "url": "https://banskidvor.org/event/koncert-muzicke-metamorfoze-ethno-fusion-iva/",
-      "description": "Godišnji koncert ansambla Iva, muzičko putovanje od izvornih oblika tradicionalne muzike do savremenih obrada u kojima se miješa sa džezom, rokom i drugim žanrovima. Gosti su Combine Quartet i prijatelji. Besplatne pozivnice dijele se na biletarnici Banskog dvora od 2. decembra, radnim danima od 12 do 18 časova.",
-      "source": "kuda.",
-      "highlight": true,
-      "score": 108
-    },
-    {
-      "id": "cs-6577-20261209",
-      "kind": "kino",
-      "title": "Behemoth!",
-      "category": "Kino",
-      "start": "2026-12-09T20:00:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Drama",
-      "duration": "2h 6min",
-      "showtimes": [
-        {
-          "time": "20:00",
-          "hall": "Sala 4",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/behemoth/50E01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/behemoth/6577",
-      "description": "Pedro Pascal u jednoj od najiščekivanijih uloga godine, a Tony Gilroy donosi emotivno i vizualno očaravajuće filmsko ostvarenje. Velikim tiskanim slovima. U središtu priče nalazi se Alex Serian, vrhunski violončelist kojeg utjelovljuje Pedro Pascal. Nakon dvadeset godina…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cs-6626-20261209",
-      "kind": "kino",
-      "title": "Hajka",
-      "category": "Kino",
-      "start": "2026-12-09T20:25:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Krimi komedija",
-      "duration": "1h 38min",
-      "showtimes": [
-        {
-          "time": "20:25",
-          "hall": "Sala 3",
-          "format": null,
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/hajka/0FD01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/voN4VH2vpfkQzHTbSAZoj6EEHII.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/hajka/6626",
-      "description": "Biologinja Marta iz Interventnog tima za medvjede (da, to stvarno postoji), dolazi uoči Božića u goranski gradić Veliki Dabar da uz pomoć dobrodušnog, ali smotanog policajca Bolfa riješi lokalni slučaj. Neočekivano se u priču upliću i njen zgodni bivši muž Mauro i njegov…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "np-25794",
-      "title": "Sin",
-      "title_original": "Син",
-      "category": "Pozorište",
-      "start": "2026-12-09T20:30:00+01:00",
-      "end": "2026-12-09T22:00:00+01:00",
-      "all_day": false,
-      "venue": "Narodno pozorište Republike Srpske",
-      "hall": "Scena „Petar Kočić“",
-      "age": "16+",
-      "image": "https://www.np.rs.ba/wp-content/uploads/2026/11/sin-predstava-11.jpg",
-      "url": "https://www.np.rs.ba/predstava/sin-2/",
-      "description": "Autor: Florijan Zeler. Režija: Belinda Stijak. Igraju: Ilija Ivanović, Boris Šavija, Nataša Perić, Snježana Mišić i drugi. Postoje trenuci kada shvatimo da više ne poznajemo svoje dijete. Ne zato što se ono preko noći promijenilo, nego zato što smo možda predugo gledali ono što smo željeli da vidimo. Najteže je prihvatiti da nekoga možemo beskrajno voljeti, a ipak ne znati kako da mu pomognemo.",
-      "source": "Narodno pozorište RS",
-      "score": 45
-    },
-    {
-      "id": "cs-6622-20261209",
-      "kind": "kino",
-      "title": "Muž od pruća",
-      "category": "Kino",
-      "start": "2026-12-09T22:25:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Komedija",
-      "duration": "1h 45min",
-      "showtimes": [
-        {
-          "time": "22:25",
-          "hall": "Sala 3",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/muz-od-pruca/6FD01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/wtTiQYmdRsFLLOUeZMxX3e6fcB.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/r4DTGm1f1r23cyjRJ5kFMh7qYlj.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/muz-od-pruca/6622",
-      "description": "U središtu ove apsurdno-komične bajke je posve neobična ljubavna priča o izopćenoj ribarici (Colman) koja naručuje izradu supruga od lokalnog pletača košara (Dinklage). Kada Muž od pruća (Skarsgard) nadmaši sva njezina očekivanja, njegov osebujni duh i iznimne sposobnosti…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cs-6559-20261209",
-      "kind": "kino",
-      "title": "Dozvola za nove Fockere",
-      "category": "Kino",
-      "start": "2026-12-09T22:30:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Komedija",
-      "duration": "1h 46min",
-      "showtimes": [
-        {
-          "time": "22:30",
-          "hall": "Sala 4",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dozvola-za-nove-fockere/B0E01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dozvola-za-nove-fockere/6559",
-      "description": "Ovog novembra, ikona komedije i dobitnik nagrade Emmy Ben Stiller i dvostruki dobitnik Oscara Robert De Niro, ponovo udružuju snage u filmu DOZVOLA ZA NOVE FOCKERE, novom poglavlju hit-serijala \"Upoznajte roditelje\". Ovom legendarnom dvojcu, koji publiku širom svijeta zasmijava…",
-      "source": "Cinestar Delta Planet"
     },
     {
       "id": "rucno-20261210-japanski-filmski-festival-filmovi-takesi",
@@ -734,7 +371,7 @@ window.KUDA_DATA = {
       "url": "https://www.instagram.com/p/DgQGIrRRbPg/",
       "description": "Japanski filmski festival u Studentskom kulturnom centru traje od 9. do 11. decembra. Ulaz slobodan.",
       "source": "kuda.",
-      "score": 9
+      "score": 11
     },
     {
       "id": "np-25796",
@@ -1108,7 +745,7 @@ window.KUDA_DATA = {
       "url": "https://www.instagram.com/p/DgQGIrRRbPg/",
       "description": "Japanski filmski festival u Studentskom kulturnom centru traje od 9. do 11. decembra. Ulaz slobodan.",
       "source": "kuda.",
-      "score": 9
+      "score": 11
     },
     {
       "id": "np-25798",
@@ -2418,9 +2055,12 @@ window.KUDA_DATA = {
       "all_day": false,
       "venue": "Banski dvor Kulturni centar",
       "hall": "Vijećnica",
-      "url": "https://banskidvor.org/program-za-mjesec-decembar-2026-godine/",
+      "price": "Besplatno",
+      "image": "https://drive.google.com/thumbnail?id=1XZexGsq9pYG-EfCANh3JJCFtNjQOT9Xm&sz=w2000",
+      "url": "https://www.facebook.com/photo/?fbid=122184395096687290&set=a.122096782772687290",
+      "description": "Ansambl „Prijatelji sa Vrbasa“ iz Banjaluke održaće praznični koncert u ponedeljak, 14. decembra 2026. godine, u 19:00 časova u Vijećnici Kulturnog centra Banski dvor",
       "source": "kuda.",
-      "score": 5
+      "score": 8
     },
     {
       "id": "cs-6615-20261214",
@@ -3260,10 +2900,12 @@ window.KUDA_DATA = {
       "all_day": false,
       "venue": "Banski dvor Kulturni centar",
       "hall": "Vijećnica",
-      "url": "https://banskidvor.org/program-za-mjesec-decembar-2026-godine/",
+      "price": "Besplatno",
+      "image": "https://drive.google.com/thumbnail?id=1ZdyToZB6nfcANkFaV8gNeG9-advPgDBl&sz=w2000",
+      "url": "https://www.instagram.com/p/DglEfG0p6oP/",
       "description": "Horsko putovanje kroz muzičke tradicije svijeta. Pjeva ansambl „Aleksandar Nevski“ iz Banjaluke, a diriguje Lazar Radoja.",
       "source": "kuda.",
-      "score": 5
+      "score": 8
     },
     {
       "id": "np-25806",
@@ -3885,10 +3527,12 @@ window.KUDA_DATA = {
       "all_day": false,
       "venue": "Banski dvor Kulturni centar",
       "hall": "Mali izložbeni salon",
+      "price": "Besplatno",
+      "image": "https://drive.google.com/thumbnail?id=1gbLP6VOyL16_bF0lCIGQ6ZdYAeCEbJ_g&sz=w2000",
       "url": "https://banskidvor.org/program-za-mjesec-decembar-2026-godine/",
       "description": "Tematska izložba Slobodana Rašića Bobare.",
       "source": "kuda.",
-      "score": 10
+      "score": 13
     },
     {
       "id": "np-25636",
@@ -4176,9 +3820,10 @@ window.KUDA_DATA = {
       "all_day": false,
       "venue": "Banski dvor Kulturni centar",
       "hall": "Veliki izložbeni salon",
+      "image": "https://drive.google.com/thumbnail?id=1jESpmcQ27Q4eQk42-BTk6ghaVT2-0nXr&sz=w2000",
       "url": "https://banskidvor.org/program-za-mjesec-decembar-2026-godine/",
       "source": "kuda.",
-      "score": 10
+      "score": 13
     },
     {
       "id": "cs-6631-20261223",
@@ -4368,10 +4013,11 @@ window.KUDA_DATA = {
       "all_day": false,
       "venue": "Banski dvor Kulturni centar",
       "hall": "Koncertna dvorana",
+      "image": "https://drive.google.com/thumbnail?id=1h23J0uujkZ5RVGRPiQ8WcQ8RO8NXsCOf&sz=w2000",
       "url": "https://banskidvor.org/program-za-mjesec-decembar-2026-godine/",
       "description": "Koncert pijaniste Arsena Čarkića posvećen jubilejima Mocarta i Lista.",
       "source": "kuda.",
-      "score": 10
+      "score": 13
     },
     {
       "id": "rucno-20261229-cica-mica-i-njihova-prica",
