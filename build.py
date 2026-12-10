@@ -54,6 +54,7 @@ DAYS = ["ponedjeljak", "utorak", "srijeda", "četvrtak", "petak", "subota", "ned
 MONTHS = ["januar", "februar", "mart", "april", "maj", "jun", "jul", "avgust", "septembar", "oktobar", "novembar",
           "decembar"]
 SHORT_VENUE = {"Narodno pozorište Republike Srpske": "Narodno pozorište RS", "Banski dvor Kulturni centar": "Banski dvor"}
+CINEMA = {"Cinestar Delta Planet": "Cinestar", "Cineplexx Palas": "Palas"}  # short names on the film cards
 SCHEMA_TYPE = {"Pozorište": "TheaterEvent", "Muzika": "MusicEvent", "Film": "ScreeningEvent", "Kino": "ScreeningEvent",
                "Izložbe": "ExhibitionEvent", "Za djecu": "ChildrensEvent", "Razgovori": "EducationEvent"}
 TILE = {"Pozorište": ("#FF4D00", "#0F0F0F"), "Muzika": ("#2B4BFF", "#FFFFFF"), "Izložbe": ("#F5D90A", "#0F0F0F"),
@@ -93,6 +94,15 @@ def date_range(start: dt.datetime, end: dt.datetime) -> str:
 
 def place(e: dict) -> str:
     return SHORT_VENUE.get(e.get("venue"), e.get("venue") or e.get("source") or "")
+
+
+def cinema(e: dict) -> str:
+    return CINEMA.get(e.get("venue"), place(e))
+
+
+def film_of(e: dict) -> str:
+    """The film's own title (collect.py's "film"): one card a film, whichever cinema and screening."""
+    return e.get("film") or e["title"]
 
 
 def utc(d: dt.datetime) -> str:
@@ -737,7 +747,7 @@ def social(events: list, meta: dict | None = None) -> str:
     # today: what's on, then the day's pick (same choice as "Preporuka dana" on the site)
     on = [e for e in culture if _times(e)[0].date() == day]
     running = [e for e in culture if _runs(e) and _times(e)[0].date() < day <= _times(e)[1].date()]
-    films = len({fold(e["title"]) for e in events if e.get("kind") == "kino" and _times(e)[0].date() == day})
+    films = len({fold(film_of(e)) for e in events if e.get("kind") == "kino" and _times(e)[0].date() == day})
     on.sort(key=lambda e: (e.get("all_day", False), _times(e)[0]))
     shown = (on or running)[:4]
     if shown:
@@ -1056,7 +1066,8 @@ def footer(sources: list) -> str:
 <p>Izvori: {esc(" · ".join(sources))}</p></div></footer>"""
 
 
-def event_page(e: dict, others: list, sources: list) -> str:
+def event_page(e: dict, others: list, sources: list, twins: list = ()) -> str:
+    """twins: the same film that day at the other cinema (or another screening of it, e.g. "pauza 15 min")."""
     start, end = dt.datetime.fromisoformat(e["start"]), dt.datetime.fromisoformat(e["end"]) if e.get("end") else None
     end_or_guess = end or start + dt.timedelta(hours=2)
     page_url = f"{SITE_URL}/{e['page']}"
@@ -1097,10 +1108,18 @@ def event_page(e: dict, others: list, sources: list) -> str:
     actions.append(f'<a class="btn" href="{esc(gcal(e, start, end_or_guess))}" target="_blank" rel="noopener">Google Kalendar {icon("out", 16)}</a>')
     actions.append(f'<button class="btn" type="button" data-share>{icon("share", 18)}<span>Podijeli</span></button>')
     blocks = []
-    if shows:
-        blocks.append('<div><h2 class="mini">Karte za projekciju</h2><div class="chips">' + "".join(
-            f'<a class="chip" href="{esc(safe(s.get("ticket")) or "#")}" target="_blank" rel="noopener">'
-            f'{esc(" · ".join(x for x in (s.get("time"), s.get("hall"), s.get("format")) if x))}</a>' for s in shows) + "</div></div>")
+    if shows:  # Palas's times come without ticket links: plain chips, under "Projekcije"
+        label = lambda s: esc(" · ".join(x for x in (s.get("time"), s.get("hall"), s.get("format")) if x))
+        blocks.append(f'<div><h2 class="mini">{"Karte za projekciju" if any(safe(s.get("ticket")) for s in shows) else "Projekcije"}'
+                      '</h2><div class="chips">' + "".join(
+            f'<a class="chip" href="{esc(safe(s["ticket"]))}" target="_blank" rel="noopener">{label(s)}</a>' if safe(s.get("ticket"))
+            else f'<span class="chip">{label(s)}</span>' for s in shows) + "</div></div>")
+    if twins:
+        extra = lambda o: o["title"][len(o["film"]):].strip(" –—-") if o.get("film") and o["title"] != o["film"] else ""
+        blocks.append('<div><h2 class="mini">Isti film tog dana</h2><div class="chips">' + "".join(
+            f'<a class="chip" href="../../{esc(o["page"])}">'
+            f'{esc(" · ".join(x for x in (cinema(o), extra(o), ", ".join(s["time"] for s in o.get("showtimes") or [])) if x))}</a>'
+            for o in twins) + "</div></div>")
     if others:
         label = "Drugi dani" if shows else "Druga izvođenja"
         blocks.append(f'<div><h2 class="mini">{label}</h2><div class="chips">' + "".join(
@@ -1252,7 +1271,7 @@ LIST_CSS = """
 .lists .kcard{position:relative;flex:none;width:116px}
 .lists .kthumb{position:relative;aspect-ratio:2/3;border-radius:12px;overflow:hidden;background:var(--soft-2)}
 .lists .kcard h4{margin:8px 0 0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font:700 14px/1.2 var(--display)}
-.lists .ktimes{margin:2px 0 0;font-size:12px;color:var(--muted)}
+.lists .ktimes{margin:2px 0 0;font-size:12px;color:var(--muted)}.lists .ktimes b{font-weight:700;color:var(--ink)}
 .lists .ncard{position:relative;flex:none;width:168px}
 .lists .nthumb{position:relative;aspect-ratio:4/3;border-radius:14px;overflow:hidden;background:var(--soft-2)}
 .lists .nthumb .tile span{left:14px;right:14px;top:12px;font-size:17px}
@@ -1331,10 +1350,17 @@ def _card(e: dict) -> str:
               f'aria-pressed="false" aria-label="Sačuvaj: {esc(e["title"])}">{HEART}</button></div></article>')
 
 
-def _film_card(e: dict) -> str:
-    times = " · ".join(s["time"] for s in e.get("showtimes") or [] if s.get("time")) or ("" if e.get("all_day") else f"{_times(e)[0]:%H:%M}")
-    return (f'<article class="kcard"><div class="kthumb">{_media(e)}</div><h4><a href="/{esc(e["page"])}">{esc(e["title"])}</a></h4>'
-            f'<p class="ktimes">{esc(times)}</p></article>')
+def _film_card(group: list, named: bool) -> str:
+    """One film on one day: its poster once, then a line a cinema ("Palas 18:45 · 21:15"; the name when two show)."""
+    e = group[0]
+    look = next((x for x in group if x.get("thumb") or safe(x.get("image"))), e)
+    by: dict = {}
+    for x in group:
+        times = [s["time"] for s in x.get("showtimes") or [] if s.get("time")] or ([] if x.get("all_day") else [f"{_times(x)[0]:%H:%M}"])
+        by.setdefault(cinema(x), set()).update(times)
+    lines = "".join(f'<p class="ktimes">{f"<b>{esc(c)}</b> " if named else ""}{esc(" · ".join(sorted(by[c])))}</p>' for c in sorted(by))
+    return (f'<article class="kcard"><div class="kthumb">{_media(look)}</div><h4><a href="/{esc(e["page"])}">{esc(film_of(e))}</a></h4>'
+            f'{lines}</article>')
 
 
 def _run_card(e: dict) -> str:
@@ -1356,10 +1382,11 @@ def _rows(running: list, films: list) -> str:
     if running:
         html += (f'<div class="kino"><h3>U toku<span>{esc(_running_label(running))}</span></h3>'
                  f'<div class="next-row run-row">{"".join(_run_card(e) for e in running)}</div></div>')
-    if films:
-        cinemas = ", ".join(dict.fromkeys(place(e) for e in films))
+    if films:  # a list of films, each the day's screenings of one film at one or both cinemas
+        names = sorted({cinema(e) for g in films for e in g})
+        cinemas = " i ".join(names) if len(names) > 1 else ", ".join(dict.fromkeys(place(g[0]) for g in films))
         html += (f'<div class="kino"><h3>U kinu<span>{esc(cinemas)} · {len(films)} {_plural(len(films), "film", "filma", "filmova")}'
-                 f'</span></h3><div class="kino-row">{"".join(_film_card(e) for e in films)}</div></div>')
+                 f'</span></h3><div class="kino-row">{"".join(_film_card(g, len(names) > 1) for g in films)}</div></div>')
     return html
 
 
@@ -1377,9 +1404,9 @@ def list_page(kind: str, events: list, today: dt.date, updated: str, sources: li
         if kind == "besplatno" and not _free(e):
             continue
         start, end = _times(e)
-        if _kino(e):  # films get the cinema row of their day, one card a film
+        if _kino(e):  # films get the cinema row of their day, one card a film (both cinemas' times on it)
             if start.date() in films:
-                films[start.date()].setdefault(fold(e["title"]), e)
+                films[start.date()].setdefault(fold(film_of(e)), []).append(e)
         elif first <= start.date() <= last:
             by_day[start.date()].append(e)  # an exhibition's opening day shows the full card, as on the home page
         elif _runs(e) and start.date() < first <= end.date():
@@ -1407,7 +1434,7 @@ def list_page(kind: str, events: list, today: dt.date, updated: str, sources: li
     groups = []
     for d in days:
         items = sorted(by_day[d], key=lambda e: (not e.get("all_day"), e["start"]))
-        day_films = sorted(films[d].values(), key=lambda e: fold(e["title"]))
+        day_films = sorted(films[d].values(), key=lambda g: fold(film_of(g[0])))
         day_running = running if len(days) == 1 else []
         if not (items or day_films or day_running):
             continue
@@ -1469,13 +1496,17 @@ def main() -> int:
 
     sources = sorted({e["source"] for e in events if e.get("source")})
     groups: dict = {}
+    same_day: dict = {}  # a film's screenings on one day, at both cinemas
     for e in events:
         groups.setdefault((fold(e["title"]), e.get("venue")), []).append(e)
+        if e.get("kind") == "kino":
+            same_day.setdefault((fold(film_of(e)), e["start"][:10]), []).append(e)
     for e in events:
         others = [o for o in groups[(fold(e["title"]), e.get("venue"))] if o is not e]
+        twins = [o for o in same_day.get((fold(film_of(e)), e["start"][:10]), []) if o is not e]
         folder = OUT / e["page"]
         folder.mkdir(parents=True, exist_ok=True)
-        (folder / "index.html").write_text(event_page(e, others, sources), encoding="utf-8")
+        (folder / "index.html").write_text(event_page(e, others, sources, twins), encoding="utf-8")
         start = dt.datetime.fromisoformat(e["start"])
         end = dt.datetime.fromisoformat(e["end"]) if e.get("end") else start + dt.timedelta(hours=2)
         (folder / "kalendar.ics").write_text(ics(e, start, end, f"{SITE_URL}/{e['page']}"), encoding="utf-8")

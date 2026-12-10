@@ -96,7 +96,8 @@ SOURCES = [
         "base": "https://cinestarcinemas.ba", "kind": "cinestar", "trust": "culture", "default_category": "Kino",
         "html": ["/banja-luka-delta-planet"],
     },
-    # Cineplexx Palas is left out on purpose: its robots.txt asks bots not to collect from the site.
+    # Cineplexx Palas is left out on purpose: its robots.txt asks bots not to collect from the site. Its weekly
+    # programme is pasted into the sheet's tab "Palas" by hand instead (palas_from_tab).
 ]
 
 # ------------------------------------------------------------------ fetching
@@ -862,6 +863,25 @@ def _tmdb_match(titles: list, year, language: str = "hr-HR") -> dict | None:
     return None
 
 
+def _tmdb_by_director(names: str | None, near: dt.date) -> dict | None:
+    """A film whose local title TMDB doesn't know: the film by its director (the first one named) that came out
+    nearest to the screening, within about a year and a half."""
+    for name in [n.strip() for n in re.split(r",|&|\bi\b", names or "") if n.strip()][:2]:
+        people = [p for p in _tmdb("/search/person", query=name).get("results", []) if fold(p.get("name")) == fold(name)]
+        for person in people[:2]:
+            films = []
+            for m in _tmdb(f"/person/{person['id']}/movie_credits").get("crew", []):
+                try:
+                    gap = abs((dt.date.fromisoformat(m.get("release_date") or "") - near).days)
+                except ValueError:
+                    continue
+                if m.get("job") == "Director" and m.get("poster_path") and gap <= 550:
+                    films.append((gap, m))
+            if films:
+                return min(films, key=lambda x: x[0])[1]
+    return None
+
+
 def _tmdb_pictures(movie_id: int) -> tuple:
     """A poster (the local one when TMDB has it) and a wide still without text."""
     m = _tmdb(f"/movie/{movie_id}", append_to_response="images", include_image_language="hr,sr,bs,en,null")
@@ -904,7 +924,8 @@ def film_pictures(events: list, log: list, offline: bool = False) -> None:
                 wish = items[0].get("tmdb")
                 if wish:
                     hit = ({"id": wish["id"]} if wish.get("id") else _tmdb_match(wish["titles"], wish.get("year"))
-                           or _tmdb_match(wish["titles"], wish.get("year"), language="en-US"))
+                           or _tmdb_match(wish["titles"], wish.get("year"), language="en-US")
+                           or _tmdb_by_director(wish.get("director"), items[0]["start"].date()))
                 else:
                     original, year = _film_page_facts(url)
                     hit = _tmdb_match([original, items[0]["title"]], year)
@@ -919,7 +940,9 @@ def film_pictures(events: list, log: list, offline: bool = False) -> None:
         if known:
             known["seen"] = today.isoformat()
             if items[0].get("tmdb") and not known.get("poster"):
-                log.append(f"Sheet: could not find \"{items[0]['title']}\" on TMDB; check the film in its Slika column")
+                log.append(f"Sheet Palas: could not find a picture for \"{items[0]['title']}\" on TMDB (add one in the tab Slike)"
+                           if items[0]["tmdb"].get("palas") else
+                           f"Sheet: could not find \"{items[0]['title']}\" on TMDB; check the film in its Slika column")
             if known.get("poster"):
                 found += 1
                 for e in items:
@@ -930,6 +953,197 @@ def film_pictures(events: list, log: list, offline: bool = False) -> None:
     FILMS_CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=1), encoding="utf-8")
     log.append(f"TMDB: sharper pictures for {found} of {len(films)} films ({asked} looked up now)"
                + ("" if os.environ.get("TMDB_API_KEY") or offline else " · add TMDB_API_KEY to look up new films"))
+
+# ------------------------------------------------------------------ Cineplexx Palas: its weekly programme, pasted by hand
+
+PALAS = {"key": "cp", "name": "Cineplexx Palas"}
+# what cinemas add to a film's title about the screening: "- pauza 15 min", "(sinh)", "– NOVO NA REPERTOARU"
+_FILM_NOTES = re.compile(
+    r"(?:\s*[–—-]\s*(?:novo na repertoaru|pretpremijern\w*.*|premijern\w*.*|pauza\b.*|infinity vision|4dx\b.*|imax\b.*"
+    r"|[23]d|sinh\w*\.?|sink\w*|titl\w*)|\s*\((?:sinh|sink|[23]d|titl)[^)]*\)|\s+(?:sinh|sink)\.?)\s*$", re.I)
+_FILM_LABEL = re.compile(r"^(reditelj(?:ka)?|redatelj|rezija|uloge|zanr|trajanje filma|trajanje|termini)\s*:")
+_FILM_FIELD = {"reditelj": "director", "rediteljka": "director", "redatelj": "director", "rezija": "director",
+               "uloge": "cast", "zanr": "genre", "trajanje filma": "duration", "trajanje": "duration", "termini": "times"}
+_WEEKDAY = {"pon": 0, "uto": 1, "sri": 2, "sre": 2, "cet": 3, "pet": 4, "sub": 5, "ned": 6}
+
+
+def film_title(title: str) -> str:
+    """The film's own title, without the cinema's notes: "Dina: Treći dio - pauza 15 min" → "Dina: Treći dio"."""
+    out = (title or "").strip()
+    while True:
+        cut = _FILM_NOTES.sub("", out).strip()
+        if cut == out or not cut:
+            return out
+        out = cut
+
+
+def film_key(title: str) -> str:
+    """One key for a film at both cinemas: its own title, folded."""
+    return re.sub(r"[^a-z0-9]+", " ", fold(film_title(title))).strip()
+
+
+def _palas_days(part: str, week: list, today: dt.date) -> list | None:
+    """The days a part of "Termini" names: dates ("15.12."), a run of weekdays ("čet – pon") or weekdays
+    ("sub/ned"); None when it names none."""
+    low = fold(part)
+    dates = [d for dm, mm, yy in re.findall(r"\b(\d{1,2})\.\s*(\d{1,2})\.(\d{4})?", low)
+             if (d := _safe_date(int(yy) if yy else _guess_year(int(mm), int(dm), today), int(mm), int(dm)))
+             and week[0] <= d <= week[-1] + dt.timedelta(days=7)]
+    if dates:
+        return dates
+    name = r"(pon|uto|sri|sre|cet|pet|sub|ned)[a-z]*\.?"
+    run = re.search(rf"\b{name}\s*[–—-]\s*{name}", low)
+    if run:
+        a, b = _WEEKDAY[run.group(1)], _WEEKDAY[run.group(2)]
+        wanted = {(a + i) % 7 for i in range((b - a) % 7 + 1)}
+    else:
+        wanted = {_WEEKDAY[w] for w in re.findall(rf"\b{name}", low)} | ({5, 6} if "vikend" in low else set())
+    if wanted:
+        return [d for d in week if d.weekday() in wanted]
+    return list(week) if re.search(r"svak\w* dan|svakodnevno", low) else None
+
+
+def _palas_shows(text: str, week: list, today: dt.date) -> dict:
+    """{day: [(time, format, premiere)]} from a film's "Termini". "18:45, 21:15": every day of the week;
+    "+sub/ned 11:45": also those days; "čet – pon 21:00": only those; "pretpremijerno 16.12. – 2D u 00:05 | 3D u 19:00":
+    one date, two formats. A "+" starts new days; a format ("2D") holds until the line ends or another is named."""
+    shows: dict = {}
+    for line in (text or "").splitlines():
+        fmt = None
+        for seg in line.split("+"):
+            days, premiere = None, False
+            for part in seg.split("|"):
+                f = re.search(r"\b(2D|3D|4DX|IMAX)\b", part, re.I)
+                fmt = f.group(1).upper() if f else fmt
+                days = _palas_days(part, week, today) or days
+                premiere = premiere or "pretpremijer" in fold(part)
+                for h, m in re.findall(r"\b([01]?\d|2[0-3]):([0-5]\d)\b", part):
+                    for d in days or week:
+                        shows.setdefault(d, set()).add((f"{int(h):02d}:{m}", fmt, premiere))
+    return {d: sorted(v) for d, v in shows.items()}
+
+
+def palas_program(lines: list, first: dt.date, last: dt.date, today: dt.date, link: str | None = None) -> list:
+    """Films from the weekly programme of Cineplexx Palas as pasted into the sheet: a title line, then "Reditelj:"
+    (or "Režija:"), "Uloge:", "Žanr:", "Trajanje:" and "Termini:"; a long line may go on in the next row.
+    One event a film a day, its times in "showtimes", as Cinestar's."""
+    lines = [one_line(x) for x in lines]
+    label = lambda x: _FILM_LABEL.match(fold(x))
+    starts = []
+    for i, x in enumerate(lines):  # a film's title is the line just before its director
+        m = label(x)
+        if m and _FILM_FIELD[m.group(1)] == "director":
+            t = i - 1
+            while t >= 0 and not lines[t]:
+                t -= 1
+            if t >= 0 and not label(lines[t]) and (not starts or t > starts[-1]):
+                starts.append(t)
+    week = [first + dt.timedelta(days=i) for i in range((last - first).days + 1)]
+    events = []
+    for n, start in enumerate(starts):
+        film, field = {}, None
+        for x in lines[start + 1:starts[n + 1] if n + 1 < len(starts) else len(lines)]:
+            m = label(x)
+            if m:
+                field, x = _FILM_FIELD[m.group(1)], x.split(":", 1)[1].strip()
+            if field and x:  # a line that goes on: names join with a space, times keep their own line
+                film[field] = (film[field] + ("\n" if field == "times" else " ") + x) if film.get(field) else x
+        raw = lines[start]
+        title = smart_case(film_title(raw), sentence=True, context=film.get("cast", ""))
+        notes = fold(raw)
+        dubbed = bool(re.search(r"\b(sinh|sink)", notes)) or fold(film.get("cast", "")).startswith("sinhron")
+        times = film.get("times") or (raw if "pretpremijer" in notes else "")
+        minutes = re.search(r"(\d{2,3})\s*min", film.get("duration", ""))
+        minutes = int(minutes.group(1)) if minutes else 0
+        duration = (f"{minutes // 60}h {minutes % 60}min" if minutes % 60 else f"{minutes // 60}h") if minutes >= 60 else (
+            f"{minutes}min" if minutes else None)
+        genre = film.get("genre", "").strip(" .")
+        cast = "" if dubbed else film.get("cast", "").strip(" .")
+        about = " ".join(x for x in (f"Režija: {film['director'].strip(' .')}." if film.get("director") else "",
+                                     f"Uloge: {cast}." if cast else "") if x)
+        slug = re.sub(r"[^a-z0-9]+", "-", fold(title)).strip("-")[:40]
+        for day, items in sorted(_palas_shows(times, week, today).items()):
+            if day < today:
+                continue
+            only_premiere = all(p for _, _, p in items)
+            shows = [{"time": t, **({"format": f} if (f := " · ".join(x for x in (fmt, "pretpremijera" if p and not only_premiere
+                                                                                     else "") if x)) else {})}
+                     for t, fmt, p in items]
+            note = " · ".join(x for x in ("Pretpremijera" if only_premiere else "", "Sinhronizovano" if dubbed else "",
+                                          "Novo na repertoaru" if "novo na repertoaru" in notes and not only_premiere
+                                          else "") if x)
+            events.append({"title": title, "kind": "kino", "category": "Kino", "start": _day_start(day, tuple(
+                map(int, items[0][0].split(":")))), "end": None, "all_day": False, "venue": PALAS["name"],
+                "genre": genre[:1].upper() + genre[1:] or None, "duration": duration, "showtimes": shows,
+                "description": about or None, "note": note or None, "url": link, "director": film.get("director"),
+                "source_id": f"{slug}-{day:%Y%m%d}"})
+    return events
+
+
+def palas_from_tab(raw: str, today: dt.date, horizon: dt.date, log: list) -> list:
+    """The sheet's tab "Palas": the programme pasted under "Program" (a line a row, or all in one cell), the week in
+    "Od" and "Do" (or "od 10.12. do 16.12." in the text), and "Link", the cinema's page, if wanted."""
+    rows = list(csv.reader(io.StringIO(raw)))
+    if not rows:
+        return []
+    head = [fold(h).strip() for h in rows[0]]
+    col = lambda name: next((i for i, h in enumerate(head) if h.startswith(name)), None)
+    prog, od, do, link = col("program"), col("od"), col("do"), col("link")
+    body = rows[1:] if prog is not None else rows  # the heading overwritten by the paste: read it as programme too
+    cell = lambda r, i: r[i].strip() if i is not None and i < len(r) else ""
+    lines = [x for r in body for x in cell(r, prog or 0).splitlines()]
+    if not any(_FILM_LABEL.match(fold(x.strip())) for x in lines):
+        return []  # an empty tab
+    first = next((d for r in body if (d := _sheet_date(cell(r, od), today))), None)
+    last = next((d for r in body if (d := _sheet_date(cell(r, do), today))), None)
+    if not (first and last):
+        span = re.search(r"(\d{1,2}\.\s*\d{1,2}\.(?:\s*\d{4})?)\.?\s*(?:do|–|—|-)\s*(\d{1,2}\.\s*\d{1,2}\.(?:\s*\d{4})?)",
+                         " ".join(lines[:8]))
+        first, last = (date_from_text(span.group(1), today), date_from_text(span.group(2), today)) if span else (None, None)
+    if not (first and last) or last < first:
+        log.append("Sheet Palas: skipped (write the week in Od and Do, e.g. 10.12.2026 and 16.12.2026)")
+        return []
+    if last < today:
+        log.append(f"Sheet Palas: skipped, the programme ended on {last:%d.%m.%Y} (paste the new one)")
+        return []
+    url = next((cell(r, link) for r in body if re.match(r"https?://", cell(r, link))), None)
+    films = palas_program(lines, first, min(last, horizon), today, url)
+    log.append(f"Sheet Palas: {len({e['title'] for e in films})} films, {len(films)} film-days, {first:%d.%m.}–{last:%d.%m.}")
+    return films
+
+
+def palas_events(films: list, kept: list, title_fixes: dict) -> list:
+    """Palas's films ready for the page: a film Cinestar shows too takes Cinestar's title, so both cinemas share one
+    card (and, in share_film_pictures, its poster); a film only Palas shows is looked up on TMDB."""
+    twins = {film_key(e["title"]): film_title(e["title"]) for e in kept if e.get("kind") == "kino"}
+    for e in films:
+        key = film_key(e["title"])
+        e["title"] = twins.get(key) or title_fixes.get(title_key(e["title"]), e["title"])
+        e["source"] = PALAS["name"]
+        e["id"] = make_id(PALAS["key"], e)
+        if key not in twins:
+            e["tmdb"] = {"titles": [e["title"]], "year": e["start"].year, "director": e.get("director"), "palas": True}
+    return films
+
+
+def share_film_pictures(events: list) -> None:
+    """A film both cinemas show: the copy without a poster (Palas's) gets the other's poster, still and synopsis."""
+    pics, texts = {}, {}
+    for e in events:
+        if e.get("kind") == "kino":
+            k = fold(e.get("film") or e["title"])
+            if e.get("image"):
+                pics.setdefault(k, e)
+            if e.get("description") and e.get("source") != PALAS["name"]:
+                texts.setdefault(k, e["description"])
+    for e in events:
+        if e.get("kind") != "kino":
+            continue
+        k = fold(e.get("film") or e["title"])
+        if not e.get("image") and k in pics:
+            e["image"], e["backdrop"], e["image_credit"] = pics[k]["image"], pics[k].get("backdrop"), pics[k].get("image_credit")
+        if e.get("source") == PALAS["name"] and k in texts and texts[k] not in (e.get("description") or ""):
+            e["description"] = texts[k] + (f"\n\n{e['description']}" if e.get("description") else "")
 
 # ------------------------------------------------------------------ your Google Sheet: events and pictures by hand
 
@@ -1089,6 +1303,14 @@ def from_sheet(today: dt.date, horizon: dt.date, log: list) -> tuple:
                                        "cover": one_line(_cell(row, "naslovna")) or None})
     except Exception as ex:
         log.append(f"Sheet Karusel: not read ({err(ex)})")
+    try:  # Palas: Cineplexx Palas's weekly programme, pasted by hand (its site asks bots not to collect)
+        text = _download(tab("Palas"), "text/csv").decode("utf-8-sig", "replace")
+        if text.lstrip()[:200].lower().startswith(("<!doctype", "<html")):
+            raise ValueError("the sheet is not shared as 'Anyone with the link can view'")
+        extras["palas"] = palas_from_tab(text, today, horizon, log)
+    except Exception as ex:
+        extras["palas"] = None  # unread: main() keeps the last run's films
+        log.append(f"Sheet Palas: not read ({err(ex)})")
     try:
         text = _download(tab("Upute"), "text/csv").decode("utf-8-sig", "replace")
         found = re.search(r"https://(?:docs\.google\.com/forms/d/(?:e/)?[\w-]+/viewform|forms\.gle/\w+)", text)
@@ -1763,7 +1985,7 @@ def categorize(e: dict, default: str) -> str:
 
 # ------------------------------------------------------------------ output
 
-FIELDS = ["id", "kind", "title", "title_original", "category", "start", "end", "all_day", "venue", "hall", "price", "age",
+FIELDS = ["id", "kind", "title", "film", "title_original", "category", "start", "end", "all_day", "venue", "hall", "price", "age",
           "organizer", "genre", "duration", "showtimes", "note", "promo", "image", "backdrop", "image_credit", "url", "ticket_url",
           "description", "source", "also_listed_at", "highlight", "score", "reason"]
 
@@ -1835,7 +2057,8 @@ def _same_event(a: dict, b: dict) -> bool:
 def dedupe(events: list) -> list:
     seen, out = {}, []
     for e in events:
-        key = (re.sub(r"[^a-z0-9]+", " ", fold(e["title"])).strip(), e["start"].date().isoformat())
+        key = (re.sub(r"[^a-z0-9]+", " ", fold(e["title"])).strip(), e["start"].date().isoformat(),
+               e.get("venue") if e.get("kind") == "kino" else "")  # a film at two cinemas stays two events
         first = seen.get(key) or next((f for f in out if _same_event(f, e)), None)
         if first is None:
             seen[key] = e
@@ -1991,10 +2214,23 @@ def main() -> int:
     review += held
     excluded += gone
     asked |= set(sent) | (prijave or set())
+    # Cineplexx Palas from the sheet's tab "Palas"; if the tab can't be read, the last run's films stay
+    palas = extras.get("palas")
+    if palas is None and not (args.only or args.offline):
+        palas = previous["events"].get(PALAS["name"], [])
+        if palas:
+            log.append(f"WARNING: Sheet Palas not read; kept {len(palas)} film-days from the run of {previous['when']}.")
+    else:
+        palas = palas_events(palas or [], kept, title_fixes)
+    kept += palas
+    for e in kept:
+        if e.get("kind") == "kino":
+            e["film"] = film_title(e["title"])  # one card a film, whichever cinema and screening
     for src in SOURCES:
         if src.get("enrich_images") and not (args.only and src["key"] != args.only):
             enrich_images(src, kept + review, log)
     film_pictures(kept, log, args.offline)
+    share_film_pictures(kept)
     swap_pictures(kept, swaps)
     if args.probe and not args.offline:
         probe(log)

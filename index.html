@@ -183,6 +183,7 @@ svg { flex: none; }
 .kcard h4 a { text-decoration: none; }
 .kcard h4 a::after { content: ""; position: absolute; inset: 0; }
 .ktimes { margin: 2px 0 0; font-size: 12px; color: var(--muted); }
+.ktimes b { font-weight: 700; color: var(--ink); }
 .group > .kino-row, .group > .kino-grid, .group > .next-row { margin-top: 10px; }
 .kino-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 16px 12px; }
 .kino-grid .kcard { width: auto; }
@@ -418,6 +419,7 @@ footer .links { margin-top: 12px; }
     "Ostalo": { bg: "#0F0F0F", fg: "#FFFFFF", m: "circle" },
   };
   const SHORT_VENUE = { "Narodno pozorište Republike Srpske": "Narodno pozorište RS", "Banski dvor Kulturni centar": "Banski dvor" };
+  const CINEMA = { "Cinestar Delta Planet": "Cinestar", "Cineplexx Palas": "Palas" };  // short names on the film cards
   const svg = (d, size) => `<svg width="${size || 20}" height="${size || 20}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
   const ICON = {
     heart: svg('<path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>'),
@@ -446,6 +448,9 @@ footer .links { margin-top: 12px; }
   const plural = (n) => (n % 10 === 1 && n % 100 !== 11 ? "događaj" : "događaja");
   const pluralFilm = (n) => (n % 10 === 1 && n % 100 !== 11 ? "film" : [2, 3, 4].includes(n % 10) && ![12, 13, 14].includes(n % 100) ? "filma" : "filmova");
   const isKino = (e) => e.kind === "kino";
+  const cinemaOf = (e) => CINEMA[e.venue] || e.place;
+  const filmOf = (e) => e.film || e.title;  // the film's own title: one card a film, whichever cinema shows it
+  const filmKey = (e) => fold(filmOf(e));
   const utc = (d) => d.toISOString().replace(/[-:]/g, "").replace(/\.\d{3}Z$/, "Z");
   // Theatre credits arrive as one long line ("Autor: … Režija: … Uloge: …"); put each role on its own line.
   const ROLES = "Autor|Autorka|Pisac|Režija|Reditelj|Rediteljka|Dramaturg|Dramaturškinja|Dramatizacija|Adaptacija|Prevod|Prevodilac|Scenograf|Scenografkinja|Scenografija|Kostimograf|Kostimografkinja|Kostimografija|Kompozitor|Kompozitorka|Koreograf|Koreografkinja|Koreografija|Dizajn svjetla|Lektor|Lektorka|Producent|Producentkinja|Sufler i inspicijent|Inspicijent|Asistent režije|Dirigent|Uloge|Igraju";
@@ -482,6 +487,7 @@ footer .links { margin-top: 12px; }
   const isFree = (e) => /^(ulaz (je )?slobodan|slobodan ulaz|besplat|free\b)/i.test((e.price || "").trim());
   const state = { day: todayKey, cat: "Sve", free: false, savedOnly: false, q: "" };
   const saved = new Set(store.get("kuda.saved", []));
+  const CINEMAS = [...new Set(all.filter(isKino).map(cinemaOf))].sort();  // both cinemas share one cinema row
   const dlg = $("#detail");
 
   // Which dates the tabs show: one day (today first), or everything after this week (the arrow tab).
@@ -564,13 +570,37 @@ footer .links { margin-top: 12px; }
     </article>`;
   }
 
-  function kinoCard(e) {
-    const times = (e.showtimes || []).map((s) => s.time).join(" · ");
+  // A film's screenings, a line a cinema ("Palas 18:45 · 21:15"); the cinema's name when there are two.
+  function cinemaLines(group, text) {
+    const by = new Map();
+    group.forEach((e) => { const c = cinemaOf(e); if (!by.has(c)) by.set(c, []); by.get(c).push(e); });
+    const named = CINEMAS.length > 1;
+    return [...by.keys()].sort().map((c) => `<p class="ktimes">${named ? `<b>${esc(c)}</b> ` : ""}${esc(text(by.get(c)))}</p>`).join("");
+  }
+
+  function groupFilms(films) {
+    const by = new Map();
+    films.forEach((e) => { const k = filmKey(e); if (!by.has(k)) by.set(k, []); by.get(k).push(e); });
+    return [...by.values()];
+  }
+
+  // One film on one day: its poster once, then its times at each cinema
+  function kinoCard(group) {
+    const e = group[0], look = group.find((x) => pic(x)) || e;
+    const times = (list) => [...new Set(list.flatMap((x) => (x.showtimes || []).map((s) => s.time)))].sort().join(" · ");
     return `<article class="kcard">
-      <div class="kthumb">${media(e)}</div>
-      <h4><a href="#e=${encodeURIComponent(e.id)}">${esc(e.title)}</a></h4>
-      <p class="ktimes">${esc(times)}</p>
+      <div class="kthumb">${media(look)}</div>
+      <h4><a href="#e=${encodeURIComponent(e.id)}">${esc(filmOf(e))}</a></h4>
+      ${cinemaLines(group, times)}
     </article>`;
+  }
+
+  // "Cinestar i Palas · 16 filmova"; with one cinema its full name, as before
+  function kinoLabel(groups, films) {
+    const n = groups.length;
+    const names = CINEMAS.length > 1 ? [...new Set(films.map(cinemaOf))].sort() : [...new Set(films.map((e) => e.place))];
+    const list = names.length > 1 ? `${names.slice(0, -1).join(", ")} i ${names[names.length - 1]}` : names[0] || "";
+    return `${list} · ${n} ${pluralFilm(n)}`;
   }
 
   function renderStatus() {
@@ -659,7 +689,7 @@ footer .links { margin-top: 12px; }
     const present = CATS.filter((c) => all.some((e) => e.category === c));
     const count = (c) => {
       const items = all.filter((e) => (c === "Sve" || e.category === c) && matches(e, "cat"));
-      return c === "Kino" ? new Set(items.map((e) => fold(e.title))).size : items.filter((e) => !isKino(e)).length;
+      return c === "Kino" ? new Set(items.map(filmKey)).size : items.filter((e) => !isKino(e)).length;
     };
     $("#filters").innerHTML = ["Sve"].concat(present).map((c) =>
       `<button class="chip" type="button" data-cat="${esc(c)}" aria-pressed="${state.cat === c}">${esc(c)}<span class="n">${count(c)}</span></button>`).join("")
@@ -703,15 +733,15 @@ footer .links { margin-top: 12px; }
       const day = list.filter((e) => (bare || e.key === key) && !isKino(e));
       const running = strip ? day.filter((e) => e.span && keyOf(e.start) !== key).sort((a, b) => a.end - b.end) : [];
       const items = day.filter((e) => !running.includes(e));
-      const films = withFilms ? list.filter((e) => e.key === key && isKino(e)) : [];
+      const dayFilms = withFilms ? list.filter((e) => e.key === key && isKino(e)) : [];
+      const films = groupFilms(dayFilms);
       if (!items.length && !running.length && !films.length) return "";
       const counts = [items.length ? `${items.length} ${plural(items.length)}` : "", films.length ? `${films.length} ${pluralFilm(films.length)}` : ""].filter(Boolean).join(" · ");
-      const cinemas = [...new Set(films.map((e) => e.place))].join(", ");
       return `<section class="group" aria-labelledby="g-${key}">
         <h2 id="g-${key}">${d.rel}<span>${d.date}${bare ? "" : ` · ${counts}`}</span></h2>
         ${items.length ? `<div class="grid">${items.map(card).join("")}</div>` : ""}
         ${running.length ? `<div class="kino"><h3>U toku<span>${runningLabel(running)}</span></h3><div class="next-row run-row">${running.map(runCard).join("")}</div></div>` : ""}
-        ${films.length ? `<div class="kino"><h3>U kinu<span>${esc(cinemas)} · ${films.length} ${pluralFilm(films.length)}</span></h3><div class="kino-row">${films.map(kinoCard).join("")}</div></div>` : ""}
+        ${films.length ? `<div class="kino"><h3>U kinu<span>${esc(kinoLabel(films, dayFilms))}</span></h3><div class="kino-row">${films.map(kinoCard).join("")}</div></div>` : ""}
       </section>`;
     }).join("");
   }
@@ -745,23 +775,20 @@ footer .links { margin-top: 12px; }
   }
 
   function filmCard(group) {
-    const e = group[0];
+    const e = group[0], look = group.find((x) => pic(x)) || e;
     return `<article class="kcard">
-      <div class="kthumb">${media(e)}</div>
-      <h4><a href="#e=${encodeURIComponent(e.id)}">${esc(e.title)}</a></h4>
-      <p class="ktimes">${esc(daysText(group.map((x) => x.key)))}</p>
+      <div class="kthumb">${media(look)}</div>
+      <h4><a href="#e=${encodeURIComponent(e.id)}">${esc(filmOf(e))}</a></h4>
+      ${cinemaLines(group, (list) => daysText(list.map((x) => x.key)))}
     </article>`;
   }
 
   // One cinema row for the whole week (a grid when Kino is the chosen category), each film with its days.
   function filmSection(films) {
-    const byTitle = new Map();
-    films.forEach((e) => { const k = fold(e.title); if (!byTitle.has(k)) byTitle.set(k, []); byTitle.get(k).push(e); });
-    const n = byTitle.size;
-    const cinemas = [...new Set(films.map((e) => e.place))].join(", ");
+    const groups = groupFilms(films);
     return `<section class="group" aria-labelledby="g-films">
-      <h2 id="g-films">${state.day === "later" ? "U kinu kasnije" : "U kinu ove sedmice"}<span>${esc(cinemas)} · ${n} ${pluralFilm(n)}</span></h2>
-      <div class="${state.cat === "Kino" ? "kino-grid" : "kino-row"}">${[...byTitle.values()].map(filmCard).join("")}</div>
+      <h2 id="g-films">${state.day === "later" ? "U kinu kasnije" : "U kinu ove sedmice"}<span>${esc(kinoLabel(groups, films))}</span></h2>
+      <div class="${state.cat === "Kino" ? "kino-grid" : "kino-row"}">${groups.map(filmCard).join("")}</div>
     </section>`;
   }
 
@@ -881,6 +908,9 @@ footer .links { margin-top: 12px; }
     const url = safeUrl(e.url), ticket = safeUrl(e.ticket_url);
     const others = all.filter((x) => x.id !== e.id && fold(x.title) === fold(e.title) && x.venue === e.venue);
     const shows = Array.isArray(e.showtimes) ? e.showtimes : [];
+    // the same film that day at the other cinema (or Cinestar's other screening, e.g. "pauza 15 min")
+    const twins = isKino(e) ? all.filter((x) => isKino(x) && x.id !== e.id && x.key === e.key && filmKey(x) === filmKey(e)) : [];
+    const variant = (x) => (x.film && x.title !== x.film ? x.title.slice(x.film.length).replace(/^[\s–—-]+/, "") : "");
     const span = e.end && e.end - e.start > 864e5;  // runs over several days, e.g. an exhibition
     const days = span && (e.start.getMonth() === e.end.getMonth() && e.start.getFullYear() === e.end.getFullYear()
       ? `${e.start.getDate()}–${e.end.getDate()}. ${MONTHS[e.end.getMonth()]}`
@@ -917,8 +947,12 @@ footer .links { margin-top: 12px; }
         </div>
         </div>
         <div class="body-rest">
-        ${shows.length ? `<div><h3 class="mini">Karte za projekciju</h3><div class="others">${shows.map((s) =>
-          `<a class="chip" href="${esc(safeUrl(s.ticket) || "#")}" target="_blank" rel="noopener">${esc([s.time, s.hall, s.format].filter(Boolean).join(" · "))}</a>`).join("")}</div></div>` : ""}
+        ${shows.length ? `<div><h3 class="mini">${shows.some((s) => safeUrl(s.ticket)) ? "Karte za projekciju" : "Projekcije"}</h3><div class="others">${shows.map((s) => {
+          const label = esc([s.time, s.hall, s.format].filter(Boolean).join(" · "));
+          return safeUrl(s.ticket) ? `<a class="chip" href="${esc(safeUrl(s.ticket))}" target="_blank" rel="noopener">${label}</a>` : `<span class="chip">${label}</span>`;
+        }).join("")}</div></div>` : ""}
+        ${twins.length ? `<div><h3 class="mini">Isti film tog dana</h3><div class="others">${twins.map((o) =>
+          `<a class="chip" href="#e=${encodeURIComponent(o.id)}">${esc([cinemaOf(o), variant(o), (o.showtimes || []).map((s) => s.time).join(", ")].filter(Boolean).join(" · "))}</a>`).join("")}</div></div>` : ""}
         ${others.length ? `<div><h3 class="mini">${shows.length ? "Drugi dani" : "Druga izvođenja"}</h3><div class="others">${others.map((o) =>
           `<a class="chip" href="#e=${encodeURIComponent(o.id)}">${esc(shortDate(o.start))}${o.all_day ? "" : " · " + hhmm(o.start)}</a>`).join("")}</div></div>` : ""}
         <p class="source">Izvor: <b>${esc(e.source)}</b>${url ? ` · <a href="${esc(url)}" target="_blank" rel="noopener">originalna objava</a>` : ""}${pic(e, true) ? " · foto: " + esc(e.image_credit || e.source) : ""}${e.page ? ` · <a href="${esc(e.page)}">stranica događaja</a>` : ""}. Podaci se preuzimaju automatski, pa konačne informacije provjeri kod izvora.${e.image_credit === "TMDB" ? " Poster i fotografija filma: TMDB." : ""} Nešto nije tačno? <a href="${esc(fixMail(e))}">Javi nam</a>.</p>
