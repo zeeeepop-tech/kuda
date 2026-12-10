@@ -1,5 +1,5 @@
 window.KUDA_DATA = {
-  "generated_at": "2026-12-10T10:04:56+01:00",
+  "generated_at": "2026-12-10T10:24:52+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -11,8 +11,8 @@ window.KUDA_DATA = {
     "SC Borik: table on /?page_id=6913, 73 rows with a date",
     "Gigstix: listing, 3 events in Banja Luka",
     "Cinestar Delta Planet: programme, 27 films, 101 film-days",
-    "Sheet: 36 events added by hand (1 from the form), 18 picture swaps, 3 rows in Sakrij",
-    "SC Borik: 5 culture events wait for approval in Prijave (0 sent there now)",
+    "Sheet: 37 events added by hand (2 from the form), 18 picture swaps, 3 rows in Sakrij",
+    "SC Borik: 4 culture events wait for approval in Prijave (0 sent there now)",
     "TMDB: sharper pictures for 22 of 24 films (0 looked up now)",
     "Sheet Sakrij: 0 events hidden · rows with nothing on the site now: 2, 3, 4",
     "Sheet Akcije, row 2: „Povedi nekog dragog“ on 5 events"
@@ -71,7 +71,7 @@ window.KUDA_DATA = {
       "cover": "Artan Lili"
     }
   ],
-  "count": 159,
+  "count": 160,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -1268,6 +1268,24 @@ window.KUDA_DATA = {
       "score": 11
     },
     {
+      "id": "rucno-20261212-zene-ne-idu-u-raj",
+      "title": "Žene (ne) idu u raj",
+      "title_original": "ПРЕДСТАВА: ЖЕНЕ (НЕ) ИДУ У РАЈ",
+      "category": "Pozorište",
+      "start": "2026-12-12T20:00:00+01:00",
+      "all_day": false,
+      "venue": "Pozorišna sala Obilićevo",
+      "organizer": "Krasiva",
+      "image": "https://drive.google.com/thumbnail?id=1OGFarjPli5eabeIvHqzXXp8mrwuIghrS&sz=w2000",
+      "url": "https://www.instagram.com/p/DgOJaQGNnz6/",
+      "description": "\"Žene (ne) idu u raj\" je savremeni pozorišni mjuzikl sa snažnom emocionalnom i humorističnom notom koji kroz životne priče četiri različite žene - Dušicu, Lilu, Bubu i Sofiju, na duhovit i parodijski način oslikava svakodnevne izazove koje prepoznaje i dijeli savremena ženska publika. Karte mozete kupiti na Trgu Krajine.",
+      "source": "kuda.",
+      "also_listed_at": [
+        "SC Borik"
+      ],
+      "score": 6
+    },
+    {
       "id": "bd-40365",
       "title": "Koncert Klavirski trio Kontrast Zerina Šabotić (klavir) – Sonja Vojvodić (violina) – Lidija Paulin (violončelo)",
       "title_original": "Концерт Клавирски трио КОНТРАСТ ЗЕРИНА ШАБОТИЋ (клавир) – СОЊА ВОЈВОДИЋ (виолина) – ЛИДИЈА ПАУЛИН (виолончело)",
@@ -2052,7 +2070,7 @@ window.KUDA_DATA = {
       "venue": "Gradsko pozorište Jazavac",
       "hall": "Dječija Juhu scena",
       "organizer": "GP Jazavac",
-      "image": "https://drive.google.com/thumbnail?id=1fjBypv7FEgTnlJj-nGVoTFxKfaaIHsl0&sz=w2000",
+      "image": "https://drive.google.com/thumbnail?id=1svnbARjZuqAQUP60DB80lTuBMeyp2T9f&sz=w2000",
       "url": "https://gpj.ba/repertoar/",
       "description": "Premijera lutkarske predstave za djecu u dramatizaciji Aleksandra Vasiljevića i režiji Belinde Stijak. Igraju Slobodan Perišić, Velimir Blanić i, prvi put u profesionalnom angažmanu, Mila Stanojević. Scenografija i kostimi: Zorana Klječanin.",
       "source": "kuda.",
@@ -4043,7 +4061,7 @@ window.KUDA_DATA = {
       "venue": "Gradsko pozorište Jazavac",
       "hall": "Dječija Juhu scena",
       "organizer": "GP Jazavac",
-      "image": "https://drive.google.com/thumbnail?id=1fjBypv7FEgTnlJj-nGVoTFxKfaaIHsl0&sz=w2000",
+      "image": "https://drive.google.com/thumbnail?id=1svnbARjZuqAQUP60DB80lTuBMeyp2T9f&sz=w2000",
       "url": "https://gpj.ba/repertoar/",
       "description": "Lutkarska predstava za djecu u dramatizaciji Aleksandra Vasiljevića i režiji Belinde Stijak, uz dodjelu paketića sa Deda Mrazom. Igraju Slobodan Perišić, Velimir Blanić i Mila Stanojević.",
       "source": "kuda.",
