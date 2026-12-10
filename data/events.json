@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T04:53:00+01:00",
+  "generated_at": "2026-12-10T09:44:17+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -11,7 +11,7 @@
     "SC Borik: table on /?page_id=6913, 73 rows with a date",
     "Gigstix: listing, 3 events in Banja Luka",
     "Cinestar Delta Planet: programme, 27 films, 101 film-days",
-    "Sheet: 35 events added by hand (0 from the form), 19 picture swaps, 3 rows in Sakrij",
+    "Sheet: 36 events added by hand (1 from the form), 18 picture swaps, 3 rows in Sakrij",
     "SC Borik: 5 culture events wait for approval in Prijave (0 sent there now)",
     "TMDB: sharper pictures for 22 of 24 films (0 looked up now)",
     "Sheet Sakrij: 0 events hidden · rows with nothing on the site now: 2, 3, 4",
@@ -71,7 +71,7 @@
       "cover": "Artan Lili"
     }
   ],
-  "count": 158,
+  "count": 159,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -840,6 +840,21 @@
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/hajka/6626",
       "description": "Biologinja Marta iz Interventnog tima za medvjede (da, to stvarno postoji), dolazi uoči Božića u goranski gradić Veliki Dabar da uz pomoć dobrodušnog, ali smotanog policajca Bolfa riješi lokalni slučaj. Neočekivano se u priču upliću i njen zgodni bivši muž Mauro i njegov…",
       "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "rucno-20261212-banja-luka-dance-fest-2026",
+      "title": "BANJA LUKA DANCE FEST 2026",
+      "category": "Ostalo",
+      "start": "2026-12-12T08:30:00+01:00",
+      "end": "2026-12-13T23:59:00+01:00",
+      "all_day": false,
+      "venue": "Sportska dvorana OŠ \"Borisav Stanković\"",
+      "price": "10KM",
+      "image": "https://drive.google.com/thumbnail?id=1HEtCPeB_fcpTZKTsyk_aBLBHScyiAX1M&sz=w2000",
+      "url": "https://www.instagram.com/banja_luka_dance_fest?knvt=MXVybXUyeGhoa3BsdA==",
+      "description": "Međunarodni plesni festival koji okuplja preko hiljadu plesača iz regiona. Za sve ljubitelje plesa. Subota je dan za latino plesove i hip hop, a nedjelja za moderni balet. Takmičiće se aktuelni finalisti Svjetskog prvenstva.",
+      "source": "kuda.",
+      "score": 11
     },
     {
       "id": "cs-6607-20261212",
