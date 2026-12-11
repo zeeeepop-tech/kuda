@@ -865,17 +865,18 @@ def _tmdb_match(titles: list, year, language: str = "hr-HR") -> dict | None:
 
 def _tmdb_by_director(names: str | None, near: dt.date) -> dict | None:
     """A film whose local title TMDB doesn't know: the film by its director (the first one named) that came out
-    nearest to the screening, within about a year and a half."""
+    nearest to the screening, within under three years (a festival premiere often comes long before our cinemas)."""
     for name in [n.strip() for n in re.split(r",|&|\bi\b", names or "") if n.strip()][:2]:
-        people = [p for p in _tmdb("/search/person", query=name).get("results", []) if fold(p.get("name")) == fold(name)]
-        for person in people[:2]:
+        people = [p for p in _tmdb("/search/person", query=name).get("results", []) if fold(p.get("name") or "") == fold(name)]
+        people.sort(key=lambda p: p.get("known_for_department") != "Directing")  # the director before namesakes
+        for person in people[:3]:
             films = []
             for m in _tmdb(f"/person/{person['id']}/movie_credits").get("crew", []):
                 try:
                     gap = abs((dt.date.fromisoformat(m.get("release_date") or "") - near).days)
                 except ValueError:
                     continue
-                if m.get("job") == "Director" and m.get("poster_path") and gap <= 550:
+                if m.get("job") == "Director" and m.get("poster_path") and gap <= 1000:
                     films.append((gap, m))
             if films:
                 return min(films, key=lambda x: x[0])[1]
@@ -901,11 +902,12 @@ def film_pictures(events: list, log: list, offline: bool = False) -> None:
     once and remembered in .cache/films.json; a film TMDB doesn't know yet is asked about again after a week."""
     films: dict = {}
     for e in events:
-        if e.get("kind") == "kino" and e.get("url"):
-            films.setdefault(e["url"], []).append(e)
-        elif e.get("tmdb"):  # a film from the sheet: "tmdb: Original title 2019" or a TMDB link in the Slika column
+        if e.get("tmdb"):  # a film from the sheet ("tmdb: Original title 2019", a TMDB link) or one only Palas shows
             wish = e["tmdb"]
             films.setdefault(f"tmdb:{wish['id']}" if wish.get("id") else f"tmdb:{fold('/'.join(wish['titles']))}:{wish.get('year') or ''}", []).append(e)
+        elif e.get("kind") == "kino" and e.get("url") and e.get("source") != PALAS["name"]:
+            films.setdefault(e["url"], []).append(e)  # Cinestar: the film's own page. Palas's link is only its home
+            # page (and its robots.txt says no), so Palas's films get pictures from TMDB or from Cinestar's copy
     if not films:
         return
     try:
