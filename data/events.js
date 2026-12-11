@@ -1,5 +1,5 @@
 window.KUDA_DATA = {
-  "generated_at": "2026-12-11T10:59:23+01:00",
+  "generated_at": "2026-12-11T12:37:28+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -12,9 +12,9 @@ window.KUDA_DATA = {
     "Gigstix: listing, 3 events in Banja Luka",
     "Cinestar Delta Planet: programme, 27 films, 91 film-days",
     "Sheet Palas: 19 films, 83 film-days, 10.12.–16.12.",
-    "Sheet: 33 events added by hand (2 from the form), 18 picture swaps, 3 rows in Sakrij",
+    "Sheet: 45 events added by hand (2 from the form), 18 picture swaps, 3 rows in Sakrij",
     "SC Borik: 3 culture events wait for approval in Prijave (0 sent there now)",
-    "TMDB: sharper pictures for 28 of 30 films (0 looked up now)",
+    "TMDB: sharper pictures for 30 of 32 films (2 looked up now)",
     "Sheet Sakrij: 0 events hidden · rows with nothing on the site now: 2, 3, 4",
     "Sheet Akcije, row 2: „Povedi nekog dragog“ on 5 events"
   ],
@@ -72,7 +72,7 @@ window.KUDA_DATA = {
       "cover": "Artan Lili"
     }
   ],
-  "count": 228,
+  "count": 240,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -3427,6 +3427,19 @@ window.KUDA_DATA = {
       "source": "Cinestar Delta Planet"
     },
     {
+      "id": "rucno-20261215-otvaranje-snjeskova-aladin-i-carobna-lam",
+      "title": "Otvaranje Snješkova: Aladin i čarobna lampa",
+      "category": "Za djecu",
+      "start": "2026-12-15T12:00:00+01:00",
+      "all_day": false,
+      "venue": "Dječije pozorište Republike Srpske",
+      "image": "https://drive.google.com/thumbnail?id=1-kAD2hKD1CKZfsPRi_kvHjTxMb8-SBQZ&sz=w2000",
+      "url": "https://www.instagram.com/p/DgzZGjhorum/",
+      "description": "Dječije pozorište Republike Srpske otvara Snješkovo, svoj praznični program za djecu i porodice, predstavom „Aladin i čarobna lampa“. Režija: Biserka Kolevska. Igraju: Slobodan Perišić, Duško Mazalica, Aleksandar Blanić, Aleksandar Runjić i drugi. Do 30. decembra Snješkovo je otvoreno svakog radnog dana od 17 do 20 časova, uz radionice, predstave i crtane filmove.",
+      "source": "kuda.",
+      "score": 11
+    },
+    {
       "id": "cp-hexe-kraljevstvo-carolije-20261215",
       "kind": "kino",
       "title": "Hexe: Kraljevstvo čarolije",
@@ -4439,6 +4452,19 @@ window.KUDA_DATA = {
       "source": "Cineplexx Palas"
     },
     {
+      "id": "rucno-20261216-snjeskovo-kraljica-srca-oslikava-djecija",
+      "title": "Snješkovo: Kraljica Srca oslikava dječija lica",
+      "category": "Za djecu",
+      "start": "2026-12-16T19:00:00+01:00",
+      "all_day": false,
+      "venue": "Dječije pozorište Republike Srpske",
+      "image": "https://drive.google.com/thumbnail?id=1v693kqpKRt8lXF7I_dYGccrLn2AmhrdE&sz=w2000",
+      "url": "https://www.instagram.com/p/DgzZGjhorum/",
+      "description": "Mila Prosan, kao Kraljica Srca, oslikava dječija lica na Snješkovu, prazničnom programu Dječijeg pozorišta Republike Srpske. Snješkovo je do 30. decembra otvoreno svakog radnog dana od 17 do 20 časova.",
+      "source": "kuda.",
+      "score": 4
+    },
+    {
       "id": "cs-6615-20261216",
       "kind": "kino",
       "title": "Oni koje volimo",
@@ -4744,6 +4770,19 @@ window.KUDA_DATA = {
       "source": "Cinestar Delta Planet"
     },
     {
+      "id": "rucno-20261217-snjeskovo-radionica-sve-sumbabine-tajne-",
+      "title": "Snješkovo: radionica „Sve Šumbabine tajne: od korice do pozornice“",
+      "category": "Za djecu",
+      "start": "2026-12-17T19:00:00+01:00",
+      "all_day": false,
+      "venue": "Dječije pozorište Republike Srpske",
+      "image": "https://drive.google.com/thumbnail?id=1-tbTlJKXDJUKRRCIpzYQ0GWSMq7ybDPu&sz=w2000",
+      "url": "https://www.instagram.com/p/DgzZGjhorum/",
+      "description": "Radionica banjalučke književnice Aleksandre Čvorović, koja piše poeziju, priče i knjige za djecu. Dio Snješkova, prazničnog programa Dječijeg pozorišta Republike Srpske, otvorenog do 30. decembra svakog radnog dana od 17 do 20 časova.",
+      "source": "kuda.",
+      "score": 4
+    },
+    {
       "id": "rucno-20261217-koncert-pod-istim-nebom-ansambla-aleksan",
       "title": "Koncert „Pod istim nebom“ ansambla „Aleksandar Nevski“",
       "category": "Muzika",
@@ -4940,6 +4979,19 @@ window.KUDA_DATA = {
       "image": "https://drive.google.com/thumbnail?id=1D3Rx6C4SNei4dOBWkX8LJcG8JDS-8hP9&sz=w2000",
       "url": "https://www.instagram.com/p/Dgo5ImaMX_U/?hl=en",
       "description": "O čemu piše Vojislav Milutin u knjizi „Brat, opis uma“? Piše o stidu, o strahu, o ljubavi, tišini, o duši čovjekovoj, o sukobu tijela i duše („kardinal“ i „Isus“ tu igraju važne uloge). Piše o gladi, o licemjerju, o Rimu, o sporednim vratima koja su uvijek otvorena, piše i o glavnim vratima na kojima je reza uvijek spuštena.",
+      "source": "kuda.",
+      "score": 6
+    },
+    {
+      "id": "rucno-20261218-snjeskovo-radionica-glume-moje-novo-lice",
+      "title": "Snješkovo: radionica glume „Moje novo lice“",
+      "category": "Za djecu",
+      "start": "2026-12-18T19:00:00+01:00",
+      "all_day": false,
+      "venue": "Dječije pozorište Republike Srpske",
+      "image": "https://drive.google.com/thumbnail?id=10N9tBogR-OQbNUxv17_1HDzE7iOiIo_V&sz=w2000",
+      "url": "https://www.instagram.com/p/DgzZGjhorum/",
+      "description": "Radionica glume Dječijeg pozorišta Republike Srpske koju vodi glumica i rediteljka Aleksandra Spasojević. Dio Snješkova, prazničnog programa pozorišta, otvorenog do 30. decembra svakog radnog dana od 17 do 20 časova.",
       "source": "kuda.",
       "score": 6
     },
@@ -5397,6 +5449,21 @@ window.KUDA_DATA = {
       "source": "Cinestar Delta Planet"
     },
     {
+      "id": "rucno-20261221-snjeskovo-projekcije-ruskih-animiranih-f",
+      "title": "Snješkovo: Projekcije ruskih animiranih filmova",
+      "category": "Za djecu",
+      "start": "2026-12-21T17:00:00+01:00",
+      "all_day": false,
+      "venue": "Dječije pozorište Republike Srpske",
+      "image": "https://image.tmdb.org/t/p/w780/4I4OzVEygHZcP7bt7J9q3FQBx3C.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ggDZHgNwsyud9zhh7D6Xa825IHh.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.instagram.com/p/DgzZGjhorum/",
+      "description": "Projekcije ruskih crtanih filmova od 17 do 20 časova: „Lepinja“, „Odvažna mama“, „Leteći dječak“, „Leteći tata“, „Jelka“, „Oganj“, „Topola“, „Najstrašniji prijatelj“ i „Čaj“. Svi filmovi su sinhronizovani na srpski jezik. Dio Snješkova, prazničnog programa Dječijeg pozorišta Republike Srpske.",
+      "source": "kuda.",
+      "score": 3
+    },
+    {
       "id": "rucno-20261221-otvaranje-izlozbe-djed-mraz-kuca-na-vasa",
       "title": "Otvaranje izložbe „Djed Mraz kuca na vaša vrata“ Slobodana Rašića Bobare",
       "category": "Izložbe",
@@ -5549,6 +5616,19 @@ window.KUDA_DATA = {
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/6612",
       "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
       "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "rucno-20261222-snjeskovo-vrijeme-za-bajku-lutkajuceg-po",
+      "title": "Snješkovo: „Vrijeme za bajku“ Lutkajućeg pozorišta",
+      "category": "Za djecu",
+      "start": "2026-12-22T19:00:00+01:00",
+      "all_day": false,
+      "venue": "Dječije pozorište Republike Srpske",
+      "image": "https://drive.google.com/thumbnail?id=1ZAl1ThzEdf17Vz9Oq58aMPf9Xm4rqvc5&sz=w2000",
+      "url": "https://www.instagram.com/p/DgzZGjhorum/",
+      "description": "„Vrijeme za bajku“ Lutkajućeg pozorišta na Snješkovu, prazničnom programu Dječijeg pozorišta Republike Srpske. Snješkovo je do 30. decembra otvoreno svakog radnog dana od 17 do 20 časova.",
+      "source": "kuda.",
+      "score": 6
     },
     {
       "id": "rucno-20261222-koncert-ucenika-umjetnicke-skole-vlado-m",
@@ -5709,6 +5789,19 @@ window.KUDA_DATA = {
       "score": 13
     },
     {
+      "id": "rucno-20261223-snjeskovo-kraljica-srca-oslikava-djecija",
+      "title": "Snješkovo: Kraljica Srca oslikava dječija lica",
+      "category": "Za djecu",
+      "start": "2026-12-23T19:00:00+01:00",
+      "all_day": false,
+      "venue": "Dječije pozorište Republike Srpske",
+      "image": "https://drive.google.com/thumbnail?id=1v693kqpKRt8lXF7I_dYGccrLn2AmhrdE&sz=w2000",
+      "url": "https://www.instagram.com/p/DgzZGjhorum/",
+      "description": "Mila Prosan, kao Kraljica Srca, oslikava dječija lica na Snješkovu, prazničnom programu Dječijeg pozorišta Republike Srpske. Snješkovo je do 30. decembra otvoreno svakog radnog dana od 17 do 20 časova.",
+      "source": "kuda.",
+      "score": 4
+    },
+    {
       "id": "cs-6631-20261223",
       "kind": "kino",
       "title": "Jumanji: Otvoreni svijet",
@@ -5780,6 +5873,19 @@ window.KUDA_DATA = {
       "source": "Cinestar Delta Planet"
     },
     {
+      "id": "rucno-20261224-snjeskovo-radionica-sve-sumbabine-tajne-",
+      "title": "Snješkovo: radionica „Sve Šumbabine tajne: od korice do pozornice“",
+      "category": "Za djecu",
+      "start": "2026-12-24T19:00:00+01:00",
+      "all_day": false,
+      "venue": "Dječije pozorište Republike Srpske",
+      "image": "https://drive.google.com/thumbnail?id=1-tbTlJKXDJUKRRCIpzYQ0GWSMq7ybDPu&sz=w2000",
+      "url": "https://www.instagram.com/p/DgzZGjhorum/",
+      "description": "Radionica banjalučke književnice Aleksandre Čvorović, koja piše poeziju, priče i knjige za djecu. Dio Snješkova, prazničnog programa Dječijeg pozorišta Republike Srpske, otvorenog do 30. decembra svakog radnog dana od 17 do 20 časova.",
+      "source": "kuda.",
+      "score": 4
+    },
+    {
       "id": "np-25817",
       "title": "Čelične magnolije",
       "title_original": "Челичне магнолије",
@@ -5795,6 +5901,19 @@ window.KUDA_DATA = {
       "description": "Pisac: Robert Harling. Režija: Ana Grigorović. Igraju: Snježana Mišić, Nataša Ostojić, Dragana Marić, Dana Poletan i drugi. Niko od nas nije sam. Niko ne sme očekivati od sebe da sam može sve. Ideja ženske solidarnosti je, posebno danas, vrlo važna.",
       "source": "Narodno pozorište RS",
       "score": 45
+    },
+    {
+      "id": "rucno-20261225-snjeskovo-radionica-glume-predmet-koji-p",
+      "title": "Snješkovo: radionica glume „Predmet koji priča“",
+      "category": "Za djecu",
+      "start": "2026-12-25T19:00:00+01:00",
+      "all_day": false,
+      "venue": "Dječije pozorište Republike Srpske",
+      "image": "https://drive.google.com/thumbnail?id=10N9tBogR-OQbNUxv17_1HDzE7iOiIo_V&sz=w2000",
+      "url": "https://www.instagram.com/p/DgzZGjhorum/",
+      "description": "Radionica glume Dječijeg pozorišta Republike Srpske koju vodi glumica i rediteljka Aleksandra Spasojević. Dio Snješkova, prazničnog programa pozorišta, otvorenog do 30. decembra svakog radnog dana od 17 do 20 časova.",
+      "source": "kuda.",
+      "score": 6
     },
     {
       "id": "np-25819",
@@ -5891,6 +6010,21 @@ window.KUDA_DATA = {
       "score": 7
     },
     {
+      "id": "rucno-20261228-snjeskovo-projekcije-ruskih-animiranih-f",
+      "title": "Snješkovo: Projekcije ruskih animiranih filmova",
+      "category": "Za djecu",
+      "start": "2026-12-28T17:00:00+01:00",
+      "all_day": false,
+      "venue": "Dječije pozorište Republike Srpske",
+      "image": "https://image.tmdb.org/t/p/w780/pmYVBMAa7XShTjOcb2sSJpZRdvO.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/q82sUL9rIy379QstkFITQ505LpN.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.instagram.com/p/DgzZGjhorum/",
+      "description": "Projekcije ruskih crtanih filmova od 17 do 20 časova: „Kani i Simba“, „Tiha večera bez soli“, „Starica izlazi iz kuće“, „Iz almanaha Zelena jabuka“ i „Zvijezde padalice“. Svi filmovi su sinhronizovani na srpski jezik. Dio Snješkova, prazničnog programa Dječijeg pozorišta Republike Srpske.",
+      "source": "kuda.",
+      "score": 3
+    },
+    {
       "id": "rucno-20261228-jubilej-mocart-list-koncert-arsena-carki",
       "title": "Jubilej Mocart/List: koncert Arsena Čarkića (klavir)",
       "category": "Muzika",
@@ -5903,6 +6037,19 @@ window.KUDA_DATA = {
       "description": "Koncert pijaniste Arsena Čarkića posvećen jubilejima Mocarta i Lista.",
       "source": "kuda.",
       "score": 13
+    },
+    {
+      "id": "rucno-20261229-snjeskovo-projekcije-ruskih-animiranih-f",
+      "title": "Snješkovo: Projekcije ruskih animiranih filmova",
+      "category": "Za djecu",
+      "start": "2026-12-29T17:00:00+01:00",
+      "all_day": false,
+      "venue": "Dječije pozorište Republike Srpske",
+      "image": "https://drive.google.com/thumbnail?id=1bg_jkY93b4kLLhMFucI9sYE67bKrNYOj&sz=w2000",
+      "url": "https://www.instagram.com/p/DgzZGjhorum/",
+      "description": "Projekcije ruskih crtanih filmova od 17 do 20 časova: „Jelka“, „Oganj“, „Topola“, „Najstrašniji prijatelj“ i „Čaj“. Svi filmovi su sinhronizovani na srpski jezik. Dio Snješkova, prazničnog programa Dječijeg pozorišta Republike Srpske.",
+      "source": "kuda.",
+      "score": 3
     },
     {
       "id": "rucno-20261229-cica-mica-i-njihova-prica",
@@ -5922,6 +6069,21 @@ window.KUDA_DATA = {
         "SC Borik"
       ],
       "score": 23
+    },
+    {
+      "id": "rucno-20261230-snjeskovo-projekcije-ruskih-animiranih-f",
+      "title": "Snješkovo: Projekcije ruskih animiranih filmova",
+      "category": "Za djecu",
+      "start": "2026-12-30T17:00:00+01:00",
+      "all_day": false,
+      "venue": "Dječije pozorište Republike Srpske",
+      "image": "https://image.tmdb.org/t/p/w780/4I4OzVEygHZcP7bt7J9q3FQBx3C.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ggDZHgNwsyud9zhh7D6Xa825IHh.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.instagram.com/p/DgzZGjhorum/",
+      "description": "Projekcije ruskih crtanih filmova od 17 do 20 časova: „Lepinja“, „Odvažna mama“, „Leteći dječak“ i „Leteći tata“. Svi filmovi su sinhronizovani na srpski jezik. Dio Snješkova, prazničnog programa Dječijeg pozorišta Republike Srpske.",
+      "source": "kuda.",
+      "score": 3
     },
     {
       "id": "rucno-20261230-koncert-ansambla-banjalucki-vez",
