@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T04:53:04+01:00",
+  "generated_at": "2026-12-11T10:00:27+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -9,14 +9,13 @@
     "Gradsko pozorište Jazavac: repertoire page, 2 shows (2 with a start time)",
     "Dječije pozorište RS: repertoire, 6 shows playing, 6 performances coming up",
     "SC Borik: table on /?page_id=6913, 73 rows with a date",
-    "Gigstix: event page https://gigstix.ba/event/docek-nove-godine-banja-luka-31-decembar-2026/ failed (HTTP 522)",
     "Gigstix: listing, 3 events in Banja Luka",
     "Cinestar Delta Planet: programme, 27 films, 91 film-days",
     "Sheet Palas: 19 films, 83 film-days, 10.12.–16.12.",
     "Sheet: 33 events added by hand (2 from the form), 18 picture swaps, 3 rows in Sakrij",
     "SC Borik: 3 culture events wait for approval in Prijave (0 sent there now)",
     "TMDB: Dina: Treći dio not looked up (PermissionError: robots.txt asks bots not to fetch this page)",
-    "TMDB: sharper pictures for 21 of 24 films (2 looked up now)",
+    "TMDB: sharper pictures for 21 of 24 films (1 looked up now)",
     "Sheet Sakrij: 0 events hidden · rows with nothing on the site now: 2, 3, 4",
     "Sheet Akcije, row 2: „Povedi nekog dragog“ on 5 events"
   ],
@@ -678,20 +677,6 @@
       "description": "Autor: Jovan Sterija Popović. Režija: Željko Đukić. Igraju: Nikolina Friganović, Tara Jovanić, Ljubiša Savanović, Isidora Davidović i drugi. „Pokondirena tikva“ (1838) Jovana Sterije Popovića ima tu sreću u nesreći da bude jedan klasik nacionalne književnosti.",
       "source": "Narodno pozorište RS",
       "score": 45
-    },
-    {
-      "id": "rucno-20261211-band-x-ac-dc-real-tribute-band",
-      "title": "BAND X – AC/DC Real Tribute Band",
-      "category": "Muzika",
-      "start": "2026-12-11T21:00:00+01:00",
-      "all_day": false,
-      "venue": "K.S.E.T.",
-      "price": "20 KM u pretprodaji, 30 KM na ulazu",
-      "image": "https://drive.google.com/thumbnail?id=1OIleKOT4mDvue4_b96S-CET78TVHVEWU&sz=w2000",
-      "url": "https://www.instagram.com/p/DgUgbkYRxEJ/",
-      "description": "Više od dvije decenije na sceni, autentičan zvuk, moćni gitarski rifovi i eksplozivna energija u čast jednog od najvećih rock bendova svih vremena! Thunderstruck, Highway to Hell, Back in Black, T.N.T., Hells Bells i mnogi drugi bezvremenski hitovi uživo, glasno i bez kompromisa! Ulaznice u pretprodaji mogu se kupiti u Gatsby-u.",
-      "source": "kuda.",
-      "score": 6
     },
     {
       "id": "cp-igre-gladi-svitanje-nad-zetvom-20261211",
@@ -4738,7 +4723,7 @@
       "price": "Besplatno",
       "image": "https://drive.google.com/thumbnail?id=12VvKQHblZHaK8gjj-KXN2vp5eZ6F1t8Q&sz=w2000",
       "url": "https://www.instagram.com/p/DgrpK6-MHRI/?hl=en",
-      "description": "Posjetite izložbu, pogledajte portrete i upoznajte 13 braniteljica ljudskih prava koje svojim djelovanjem, hrabrošću i posvećenošću doprinose zaštiti i promociji ljudskih prava u različitim oblastima. U Vagon Gallery izložbu možete posjetiti svakog dana od 12 do 18 časova.",
+      "description": "Posjetite izložbu, pogledajte portrete i upoznajte 13 braniteljica ljudskih prava koje svojim djelovanjem, hrabrošću i posvećenošću doprinose zaštiti i promociji ljudskih prava u različitim oblastima.\nNjihove priče i motivacija podsjećaju nas na važnost solidarnosti, hrabrosti i istrajnosti u borbi za ljudska prava.",
       "source": "kuda.",
       "score": 11
     },
@@ -4837,6 +4822,20 @@
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/6612",
       "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
       "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "rucno-20261218-hor-na-1-dan",
+      "title": "Hor na 1 dan",
+      "category": "Ostalo",
+      "start": "2026-12-18T18:00:00+01:00",
+      "all_day": false,
+      "venue": "Grčka 7 joga studio",
+      "price": "20 KM",
+      "image": "https://drive.google.com/thumbnail?id=1GGzjalpZx6WiuMFt7MaqTkOiUwIIeXqY&sz=w2000",
+      "url": "https://www.instagram.com/p/Dgw-_doxy8_/",
+      "description": "U Grčkoj 7 joga studiju organizuju veče druženja i zajedničkog pjevanja, bez pritiska da se pjeva dobro ili „pravilno“. Dovoljna je želja da se zajedno pusti glas i uživa u osjećaju zajedništva koji grupno pjevanje donosi. Ovo je jednostavno, toplo i opušteno veče za sve koji vole muziku i ljudsku bliskost. Radionicu vodi Zlatan Popović Furtunić, vokalni pedagog i etnomuzikolog sa višegodišnjim iskustvom pjevanja u horskim ansamblima, kao i rada s pjevačkim družinama i ansamblima.",
+      "source": "kuda.",
+      "score": 6
     },
     {
       "id": "rucno-20261218-promocija-romana-brat-vojislava-milutina",
