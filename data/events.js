@@ -1,20 +1,22 @@
 window.KUDA_DATA = {
-  "generated_at": "2026-12-10T11:07:09+01:00",
+  "generated_at": "2026-12-11T04:53:04+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
   "log": [
-    "Narodno pozorište RS: REST API, 14 events",
+    "Narodno pozorište RS: REST API, 13 events",
     "Banski dvor: REST API, 2 events",
     "Gradsko pozorište Jazavac: repertoire page, 2 shows (2 with a start time)",
     "Dječije pozorište RS: repertoire, 6 shows playing, 6 performances coming up",
     "SC Borik: table on /?page_id=6913, 73 rows with a date",
+    "Gigstix: event page https://gigstix.ba/event/docek-nove-godine-banja-luka-31-decembar-2026/ failed (HTTP 522)",
     "Gigstix: listing, 3 events in Banja Luka",
-    "Cinestar Delta Planet: programme, 27 films, 101 film-days",
-    "Sheet Palas: 19 films, 96 film-days, 10.12.–16.12.",
-    "Sheet: 37 events added by hand (2 from the form), 18 picture swaps, 3 rows in Sakrij",
-    "SC Borik: 4 culture events wait for approval in Prijave (0 sent there now)",
-    "TMDB: sharper pictures for 29 of 31 films (7 looked up now)",
+    "Cinestar Delta Planet: programme, 27 films, 91 film-days",
+    "Sheet Palas: 19 films, 83 film-days, 10.12.–16.12.",
+    "Sheet: 33 events added by hand (2 from the form), 18 picture swaps, 3 rows in Sakrij",
+    "SC Borik: 3 culture events wait for approval in Prijave (0 sent there now)",
+    "TMDB: Dina: Treći dio not looked up (PermissionError: robots.txt asks bots not to fetch this page)",
+    "TMDB: sharper pictures for 21 of 24 films (2 looked up now)",
     "Sheet Sakrij: 0 events hidden · rows with nothing on the site now: 2, 3, 4",
     "Sheet Akcije, row 2: „Povedi nekog dragog“ on 5 events"
   ],
@@ -72,7 +74,7 @@ window.KUDA_DATA = {
       "cover": "Artan Lili"
     }
   ],
-  "count": 256,
+  "count": 228,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -106,688 +108,6 @@ window.KUDA_DATA = {
       "score": 11
     },
     {
-      "id": "rucno-20261210-japanski-filmski-festival-filmovi-takesi",
-      "title": "Japanski filmski festival: filmovi Takeši Jašira (stop-animacija)",
-      "category": "Film",
-      "start": "2026-12-10T14:00:00+01:00",
-      "all_day": false,
-      "venue": "Studentski kulturni centar UNIBL",
-      "price": "Besplatno",
-      "image": "https://drive.google.com/thumbnail?id=1CHO6aX5wWLIk7PDKnPb7T5bX7K4oVfhm&sz=w2000",
-      "url": "https://www.instagram.com/p/DgQGIrRRbPg/",
-      "description": "Program stop-animacije Takeši Jašira na Japanskom filmskom festivalu, koji traje od 9. do 11. decembra. Ulaz slobodan.",
-      "source": "kuda.",
-      "score": 9
-    },
-    {
-      "id": "cp-hexe-kraljevstvo-carolije-20261210",
-      "kind": "kino",
-      "title": "Hexe: Kraljevstvo čarolije",
-      "film": "Hexe: Kraljevstvo čarolije",
-      "category": "Kino",
-      "start": "2026-12-10T15:50:00+01:00",
-      "all_day": false,
-      "venue": "Cineplexx Palas",
-      "genre": "Animirana avantura",
-      "duration": "1h 45min",
-      "showtimes": [
-        {
-          "time": "15:50",
-          "format": "2D"
-        }
-      ],
-      "note": "Sinhronizovano",
-      "image": "https://image.tmdb.org/t/p/w780/8mBVhEwQOhnT2ee6pQIuDUlMk3.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
-      "image_credit": "TMDB",
-      "description": "Walt Disney Animation Studios predstavlja potpuno novu čarobnu pustolovinu o odrastanju, obitelji i otkrivanju vlastite moći. Živahna i nekonvencionalna tinejdžerica Billie iznenada otkriva da posjeduje tajanstvene čarobne moći. Nakon što ih nenamjerno oslobodi, njezin se život…\n\nRežija: Jason Hand, Josie Trinidad.",
-      "source": "Cineplexx Palas"
-    },
-    {
-      "id": "cs-6607-20261210",
-      "kind": "kino",
-      "title": "Asterix: Kraljevstvo Nubije",
-      "film": "Asterix: Kraljevstvo Nubije",
-      "category": "Kino",
-      "start": "2026-12-10T16:00:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Animirani",
-      "duration": "1h 26min",
-      "showtimes": [
-        {
-          "time": "16:00",
-          "hall": "Sala 1",
-          "format": "SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/29C01000023IXUNOEM"
-        },
-        {
-          "time": "17:05",
-          "hall": "Sala 6",
-          "format": "4DX - SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/9AE01000023IXUNOEM"
-        },
-        {
-          "time": "17:50",
-          "hall": "Sala 1",
-          "format": "SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/24E01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/qiJcTzvbjbqDNa4paTkOpRrzH6x.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/sXkqpLj3Ew146Qxuq7SSodKW0xv.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/asterix-kraljevstvo-nubije/6607",
-      "description": "Najhrabriji galski junaci ponovno kreću u nezaboravnu pustolovinu – samo što su ovog puta neustrašivi ratnici pretvoreni u nestašnu djecu! Kada rijedak eliksir mladosti slučajno završi u čarobnom napitku, nepokorivi Gali pretvore se u bezopasne mališane. Kako bi pronašli…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cs-6558-20261210",
-      "kind": "kino",
-      "title": "Hexe: Kraljevstvo čarolije",
-      "film": "Hexe: Kraljevstvo čarolije",
-      "category": "Kino",
-      "start": "2026-12-10T16:00:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Animirani",
-      "duration": "1h 50min",
-      "showtimes": [
-        {
-          "time": "16:00",
-          "hall": "Sala 2",
-          "format": "SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/hexe-kraljevstvo-carolije/C5E01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/8mBVhEwQOhnT2ee6pQIuDUlMk3.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/hexe-kraljevstvo-carolije/6558",
-      "description": "Walt Disney Animation Studios predstavlja potpuno novu čarobnu pustolovinu o odrastanju, obitelji i otkrivanju vlastite moći. Živahna i nekonvencionalna tinejdžerica Billie iznenada otkriva da posjeduje tajanstvene čarobne moći. Nakon što ih nenamjerno oslobodi, njezin se život…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cp-asterix-kraljevstvo-nubije-20261210",
-      "kind": "kino",
-      "title": "Asterix: Kraljevstvo Nubije",
-      "film": "Asterix: Kraljevstvo Nubije",
-      "category": "Kino",
-      "start": "2026-12-10T16:00:00+01:00",
-      "all_day": false,
-      "venue": "Cineplexx Palas",
-      "genre": "Animirana avantura",
-      "duration": "1h 26min",
-      "showtimes": [
-        {
-          "time": "16:00"
-        },
-        {
-          "time": "17:50"
-        }
-      ],
-      "note": "Sinhronizovano · Novo na repertoaru",
-      "image": "https://image.tmdb.org/t/p/w780/qiJcTzvbjbqDNa4paTkOpRrzH6x.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/sXkqpLj3Ew146Qxuq7SSodKW0xv.jpg",
-      "image_credit": "TMDB",
-      "description": "Najhrabriji galski junaci ponovno kreću u nezaboravnu pustolovinu – samo što su ovog puta neustrašivi ratnici pretvoreni u nestašnu djecu! Kada rijedak eliksir mladosti slučajno završi u čarobnom napitku, nepokorivi Gali pretvore se u bezopasne mališane. Kako bi pronašli…\n\nRežija: Alexandre Heboyan.",
-      "source": "Cineplexx Palas"
-    },
-    {
-      "id": "cp-divlja-noc-2-20261210",
-      "kind": "kino",
-      "title": "Divlja noć 2",
-      "film": "Divlja noć 2",
-      "category": "Kino",
-      "start": "2026-12-10T16:30:00+01:00",
-      "all_day": false,
-      "venue": "Cineplexx Palas",
-      "genre": "Komedija, akcija",
-      "duration": "1h 50min",
-      "showtimes": [
-        {
-          "time": "16:30"
-        },
-        {
-          "time": "19:45"
-        },
-        {
-          "time": "22:00"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/xg3NC48ajkI6in4M6NbvYKg7Z4o.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
-      "image_credit": "TMDB",
-      "description": "Ako ste dobri, Djed Mraz će vas nagraditi poklonima. Ako ste nestašni, dijeliće pravdu. Kada Djed Mraz zaboravi pravo značenje Božića i Nove Godine , postaće dio vrlo neobične grupe radnika i posjetilaca tržnog centra, kojoj je očajnički potrebna njegova pomoć. Lišen svoje…\n\nRežija: Tommy Wirkola. Uloge: Kristen Bell, David Harbour, Jared Harris, Daniela Melchior, Andrew Bachelor, Joe Pantoliano.",
-      "source": "Cineplexx Palas"
-    },
-    {
-      "id": "cs-6560-20261210",
-      "kind": "kino",
-      "title": "Godina nulta: Kristovo rođenje",
-      "film": "Godina nulta: Kristovo rođenje",
-      "category": "Kino",
-      "start": "2026-12-10T16:45:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Drama",
-      "duration": "1h 55min",
-      "showtimes": [
-        {
-          "time": "16:45",
-          "hall": "Sala 3",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/godina-nulta-kristovo-roenje/17E01000023IXUNOEM"
-        },
-        {
-          "time": "19:40",
-          "hall": "Sala 1",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/godina-nulta-kristovo-roenje/34E01000023IXUNOEM"
-        },
-        {
-          "time": "22:00",
-          "hall": "Sala 1",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/godina-nulta-kristovo-roenje/44E01000023IXUNOEM"
-        }
-      ],
-      "image": "https://cinestarcinemas.ba/remote/185.155.226.145/movies/Zero%20AD/300x400_ZERO_AD_FINAL_NOVI_TT_v2_HR.jpg?preset=film",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/godina-nulta-kristovo-roenje/6560",
-      "description": "Od redatelja Alejandra Monteverdea, autora velikog filmskog hita Zvuk slobode, stiže epski povijesni spektakl koji iz nove perspektive oživljava jednu od najvažnijih priča u povijesti čovječanstva. Dok se carstvo nalazi na rubu propasti, a okrutni kralj, obuzet strahom od…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cp-hajka-20261210",
-      "kind": "kino",
-      "title": "Hajka",
-      "film": "Hajka",
-      "category": "Kino",
-      "start": "2026-12-10T16:45:00+01:00",
-      "all_day": false,
-      "venue": "Cineplexx Palas",
-      "genre": "Komedija, porodični",
-      "duration": "1h 38min",
-      "showtimes": [
-        {
-          "time": "16:45"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/voN4VH2vpfkQzHTbSAZoj6EEHII.jpg",
-      "image_credit": "TMDB",
-      "description": "Biologinja Marta iz Interventnog tima za medvjede (da, to stvarno postoji), dolazi uoči Božića u goranski gradić Veliki Dabar da uz pomoć dobrodušnog, ali smotanog policajca Bolfa riješi lokalni slučaj. Neočekivano se u priču upliću i njen zgodni bivši muž Mauro i njegov…\n\nRežija: Nevio Marasović. Uloge: Lana Barić, Petar Benčina, Goran Navojec, Ugo Korani.",
-      "source": "Cineplexx Palas"
-    },
-    {
-      "id": "rucno-20261210-japanski-filmski-festival-ljubav-je-tesk",
-      "title": "Japanski filmski festival: Ljubav je teška za otaku",
-      "category": "Film",
-      "start": "2026-12-10T17:00:00+01:00",
-      "all_day": false,
-      "venue": "Studentski kulturni centar UNIBL",
-      "price": "Besplatno",
-      "image": "https://image.tmdb.org/t/p/w780/8Im0EqH9PmgurlbmZ0P2xSPTclu.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/uNA8FrsbAYQaHp960FMgJv4p0mV.jpg",
-      "image_credit": "TMDB",
-      "url": "https://www.instagram.com/p/DgQGIrRRbPg/",
-      "description": "Japanski filmski festival u Studentskom kulturnom centru traje od 9. do 11. decembra. Ulaz slobodan.",
-      "source": "kuda.",
-      "score": 9
-    },
-    {
-      "id": "cp-behemoth-20261210",
-      "kind": "kino",
-      "title": "Behemoth!",
-      "film": "Behemoth!",
-      "category": "Kino",
-      "start": "2026-12-10T17:00:00+01:00",
-      "all_day": false,
-      "venue": "Cineplexx Palas",
-      "genre": "Drama",
-      "duration": "2h 7min",
-      "showtimes": [
-        {
-          "time": "17:00"
-        },
-        {
-          "time": "21:20"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
-      "image_credit": "TMDB",
-      "description": "Pedro Pascal u jednoj od najiščekivanijih uloga godine, a Tony Gilroy donosi emotivno i vizualno očaravajuće filmsko ostvarenje. Velikim tiskanim slovima. U središtu priče nalazi se Alex Serian, vrhunski violončelist kojeg utjelovljuje Pedro Pascal. Nakon dvadeset godina…\n\nRežija: Tony Gilroy. Uloge: Pedro Pascal, Olivia Wilde, Will Arnett, Eva Victor, JoBeth Williams, Alexa Swinton, Kaya Ralls.",
-      "source": "Cineplexx Palas"
-    },
-    {
-      "id": "cs-6559-20261210",
-      "kind": "kino",
-      "title": "Dozvola za nove Fockere",
-      "film": "Dozvola za nove Fockere",
-      "category": "Kino",
-      "start": "2026-12-10T17:15:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Komedija",
-      "duration": "1h 46min",
-      "showtimes": [
-        {
-          "time": "17:15",
-          "hall": "Sala 4",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dozvola-za-nove-fockere/E8E01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dozvola-za-nove-fockere/6559",
-      "description": "Ovog novembra, ikona komedije i dobitnik nagrade Emmy Ben Stiller i dvostruki dobitnik Oscara Robert De Niro, ponovo udružuju snage u filmu DOZVOLA ZA NOVE FOCKERE, novom poglavlju hit-serijala \"Upoznajte roditelje\". Ovom legendarnom dvojcu, koji publiku širom svijeta zasmijava…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cp-tri-nedelje-poslije-20261210",
-      "kind": "kino",
-      "title": "Tri nedelje poslije",
-      "film": "Tri nedelje poslije",
-      "category": "Kino",
-      "start": "2026-12-10T17:40:00+01:00",
-      "all_day": false,
-      "venue": "Cineplexx Palas",
-      "genre": "Drama",
-      "duration": "1h 35min",
-      "showtimes": [
-        {
-          "time": "17:40"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/8rg7qtZlcd4NgvMpIo7Gd74aOie.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/5r3qgclNgAFeJuHYlkQJvVJwNrW.jpg",
-      "image_credit": "TMDB",
-      "description": "Režija: Miroslav Terzić. Uloge: Tihana Lazović, Branislav Trifunović, Klara Hrvanović, Anđela Alavirević, Jovan Ginić.",
-      "source": "Cineplexx Palas"
-    },
-    {
-      "id": "cp-dozvola-za-nove-fockere-20261210",
-      "kind": "kino",
-      "title": "Dozvola za nove Fockere",
-      "film": "Dozvola za nove Fockere",
-      "category": "Kino",
-      "start": "2026-12-10T18:00:00+01:00",
-      "all_day": false,
-      "venue": "Cineplexx Palas",
-      "genre": "Komedija",
-      "duration": "1h 45min",
-      "showtimes": [
-        {
-          "time": "18:00"
-        },
-        {
-          "time": "20:00"
-        },
-        {
-          "time": "22:10"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
-      "image_credit": "TMDB",
-      "description": "Ovog novembra, ikona komedije i dobitnik nagrade Emmy Ben Stiller i dvostruki dobitnik Oscara Robert De Niro, ponovo udružuju snage u filmu DOZVOLA ZA NOVE FOCKERE, novom poglavlju hit-serijala \"Upoznajte roditelje\". Ovom legendarnom dvojcu, koji publiku širom svijeta zasmijava…\n\nRežija: John Hamburg. Uloge: Owen Wilson, Ben Stiller, Robert De Niro, Beanie Feldstein, Ariana Grande, Eduardo Franco, Blythe Danner, Teri Polo, Skyler Gisondo.",
-      "source": "Cineplexx Palas"
-    },
-    {
-      "id": "cs-6516-20261210",
-      "kind": "kino",
-      "title": "Igre gladi: Svitanje nad žetvom",
-      "film": "Igre gladi: Svitanje nad žetvom",
-      "category": "Kino",
-      "start": "2026-12-10T18:15:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Akcijski",
-      "duration": "2h 38min",
-      "showtimes": [
-        {
-          "time": "18:15",
-          "hall": "Sala 2",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/D5E01000023IXUNOEM"
-        },
-        {
-          "time": "19:00",
-          "hall": "Sala 6",
-          "format": "4DX - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/AAE01000023IXUNOEM"
-        },
-        {
-          "time": "21:15",
-          "hall": "Sala 2",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/E5E01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/aKmmshfnCfDlFHHx2pA4SMQyC7C.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/6516",
-      "description": "Franšiza Igre gladi do danas je zaradila više od 3,3 milijarde dolara na svjetskim kinoblagajnama, a „Svitanje nad žetvom” predstavlja novo poglavlje jedne od najuspješnijih filmskih saga modernog doba. Redatelj franšize Francis Lawrence donosi adaptaciju bestselera Suzanne…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cp-ebenezer-bozicna-prica-20261210",
-      "kind": "kino",
-      "title": "Ebenezer: Božićna priča",
-      "film": "Ebenezer: Božićna priča",
-      "category": "Kino",
-      "start": "2026-12-10T18:40:00+01:00",
-      "all_day": false,
-      "venue": "Cineplexx Palas",
-      "genre": "Fantazija",
-      "duration": "1h 56min",
-      "showtimes": [
-        {
-          "time": "18:40"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/aIa9MXUMp0kfyVjD9AokUfaOsgA.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-      "image_credit": "TMDB",
-      "description": "Režija: Ti West. Uloge: Johnny Depp, Sam Claflin, Daisy Ridley, Andrea Riseborough, Ian McKellen, Rupert Grint, Arthur Conti, Tramell Tillman, Ellie Bamber, Henry Lloyd-Hughes, Charlie Murphy.",
-      "source": "Cineplexx Palas"
-    },
-    {
-      "id": "cp-oni-koje-volimo-20261210",
-      "kind": "kino",
-      "title": "Oni koje volimo",
-      "film": "Oni koje volimo",
-      "category": "Kino",
-      "start": "2026-12-10T18:45:00+01:00",
-      "all_day": false,
-      "venue": "Cineplexx Palas",
-      "genre": "Drama",
-      "duration": "2h 15min",
-      "showtimes": [
-        {
-          "time": "18:45"
-        },
-        {
-          "time": "21:15"
-        }
-      ],
-      "note": "Novo na repertoaru",
-      "image": "https://image.tmdb.org/t/p/w780/jIoT0J2fNXXCYZst6OkKStQIPw9.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/5v7vW8fRA70Y02FMB0W8ubCQebc.jpg",
-      "image_credit": "TMDB",
-      "description": "Proslavljeni filmski redatelj Esteban Martínez stekao je status legende i zbog svojih filmova i zbog prošlosti obilježene nasiljem i neumjerenošću. Svojoj kćerki Emiliji nudi ulogu u svom novom filmu pod izgovorom da želi potaknuti razvoj njene dosad stagnirajuće glumačke…\n\nRežija: Rodrigo Sorogoyen. Uloge: Javier Bardem Victoria Luengo Melina Matthews Marina Foïs Malena Villa.",
-      "source": "Cineplexx Palas"
-    },
-    {
-      "id": "rucno-20261210-promocija-albuma-jazz-poesy-cabaret",
-      "title": "Promocija albuma \"Jazz Poesy Cabaret\"",
-      "category": "Muzika",
-      "start": "2026-12-10T19:00:00+01:00",
-      "all_day": false,
-      "venue": "Kuća Milanovića",
-      "price": "Besplatno",
-      "image": "https://drive.google.com/thumbnail?id=1veRebkfEw35sdivz-3LQVb9SnZZJEnwz&sz=w2000",
-      "url": "https://www.instagram.com/jazzpoesy/p/DgkseC3Izcb/",
-      "description": "O albumu \"Volio bih da ovo ostane među nama\", njegovom nastanku i značaju ovog formata govoriće Arsen Čarkić, pijanista i profesor na Akademiji umjetnosti Univerziteta u Banjaluci, Milan Rakulj, pjesnik i novinar, i Jelena Kojić Tepić, književnica i novinarka.",
-      "source": "kuda.",
-      "score": 6
-    },
-    {
-      "id": "cs-6615-20261210",
-      "kind": "kino",
-      "title": "Oni koje volimo",
-      "film": "Oni koje volimo",
-      "category": "Kino",
-      "start": "2026-12-10T19:00:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Drama",
-      "duration": "2h 15min",
-      "showtimes": [
-        {
-          "time": "19:00",
-          "hall": "Sala 3",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/oni-koje-volimo/27E01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/jIoT0J2fNXXCYZst6OkKStQIPw9.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/5v7vW8fRA70Y02FMB0W8ubCQebc.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/oni-koje-volimo/6615",
-      "description": "Proslavljeni filmski redatelj Esteban Martínez stekao je status legende i zbog svojih filmova i zbog prošlosti obilježene nasiljem i neumjerenošću. Svojoj kćerki Emiliji nudi ulogu u svom novom filmu pod izgovorom da želi potaknuti razvoj njene dosad stagnirajuće glumačke…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cs-6623-20261210",
-      "kind": "kino",
-      "title": "Boiúna demon Amazone",
-      "film": "Boiúna demon Amazone",
-      "category": "Kino",
-      "start": "2026-12-10T19:25:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Horor",
-      "duration": "1h 44min",
-      "showtimes": [
-        {
-          "time": "19:25",
-          "hall": "Sala 4",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/boiuna-demon-amazone/F8E01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/tENVMxKvOkslv8kagVNdIEQ13RT.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/grYvFUiuzBdKQjtcuV7UWRRvAyr.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/boiuna-demon-amazone/6623",
-      "description": "Ogromna zmija. Još veći teror. Ovo se gleda na velikom platnu. Duboko u Amazoni, medicinska misija pretvara se u borbu za opstanak kada se probudi Boiúna, golema drevna grabežljivica, kako bi ponovno zavladala svojim teritorijem. U džungli u kojoj priroda ima apsolutnu moć, ona…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cp-oce-nas-20261210",
-      "kind": "kino",
-      "title": "Oče naš",
-      "film": "Oče naš",
-      "category": "Kino",
-      "start": "2026-12-10T19:30:00+01:00",
-      "all_day": false,
-      "venue": "Cineplexx Palas",
-      "genre": "Drama",
-      "duration": "1h 30min",
-      "showtimes": [
-        {
-          "time": "19:30"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/2KuYvk8uwqsVO9DPzXd1PrCO8Og.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/hQ0KvIYb6QRe7ccZqN4fJCXHNDJ.jpg",
-      "image_credit": "TMDB",
-      "description": "Režija: Goran Stanković. Uloge: Dado Ćosić, Toni Mihajlovski, Boris Isaković, Goran Marković, Vučić Perović, Jasna Žalica.",
-      "source": "Cineplexx Palas"
-    },
-    {
-      "id": "cp-medju-bogovima-20261210",
-      "kind": "kino",
-      "title": "Među bogovima",
-      "film": "Među bogovima",
-      "category": "Kino",
-      "start": "2026-12-10T19:40:00+01:00",
-      "all_day": false,
-      "venue": "Cineplexx Palas",
-      "genre": "Drama",
-      "duration": "1h 41min",
-      "showtimes": [
-        {
-          "time": "19:40"
-        }
-      ],
-      "note": "Novo na repertoaru",
-      "image": "https://image.tmdb.org/t/p/w780/1p1nbKsfaLo4y0T8ODfvWXupQau.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/jSYoK09Sye2vkLLwN27yIXZgOIi.jpg",
-      "image_credit": "TMDB",
-      "description": "Režija: Vuk Ršumović. Uloge: Fereshteh Hosseini, Nikola Ristanovski, Reza Akhlaghirad, Vule Marković, Ivona Kustudić, Branka Katić.",
-      "source": "Cineplexx Palas"
-    },
-    {
-      "id": "rucno-20261210-japanski-filmski-festival-samo-macka-zna",
-      "title": "Japanski filmski festival: Samo mačka zna",
-      "category": "Film",
-      "start": "2026-12-10T20:00:00+01:00",
-      "all_day": false,
-      "venue": "Studentski kulturni centar UNIBL",
-      "price": "Besplatno",
-      "image": "https://image.tmdb.org/t/p/w780/hX2h0usqdY801jIimsO0EvXLIg.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/uNwJfK94Izy8GgXylekOM8VyTFe.jpg",
-      "image_credit": "TMDB",
-      "url": "https://www.instagram.com/p/DgQGIrRRbPg/",
-      "description": "Japanski filmski festival u Studentskom kulturnom centru traje od 9. do 11. decembra. Ulaz slobodan.",
-      "source": "kuda.",
-      "score": 11
-    },
-    {
-      "id": "np-25796",
-      "title": "Pokondirena tikva",
-      "title_original": "Покондирена тиква",
-      "category": "Pozorište",
-      "start": "2026-12-10T20:00:00+01:00",
-      "end": "2026-12-10T22:00:00+01:00",
-      "all_day": false,
-      "venue": "Narodno pozorište Republike Srpske",
-      "hall": "Velika scena",
-      "age": "12+",
-      "image": "https://www.np.rs.ba/wp-content/uploads/2026/10/pokondirena-tikva-8.jpg",
-      "url": "https://www.np.rs.ba/predstava/pokondirena-tikva-5/",
-      "description": "Autor: Jovan Sterija Popović. Režija: Željko Đukić. Igraju: Nikolina Friganović, Tara Jovanić, Ljubiša Savanović, Isidora Davidović i drugi. „Pokondirena tikva“ (1838) Jovana Sterije Popovića ima tu sreću u nesreći da bude jedan klasik nacionalne književnosti.",
-      "source": "Narodno pozorište RS",
-      "score": 43
-    },
-    {
-      "id": "cp-igre-gladi-svitanje-nad-zetvom-20261210",
-      "kind": "kino",
-      "title": "Igre gladi: Svitanje nad žetvom",
-      "film": "Igre gladi: Svitanje nad žetvom",
-      "category": "Kino",
-      "start": "2026-12-10T21:00:00+01:00",
-      "all_day": false,
-      "venue": "Cineplexx Palas",
-      "genre": "Fantazija, akcija, avantura",
-      "duration": "2h 38min",
-      "showtimes": [
-        {
-          "time": "21:00"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/aKmmshfnCfDlFHHx2pA4SMQyC7C.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-      "image_credit": "TMDB",
-      "description": "Franšiza Igre gladi do danas je zaradila više od 3,3 milijarde dolara na svjetskim kinoblagajnama, a „Svitanje nad žetvom” predstavlja novo poglavlje jedne od najuspješnijih filmskih saga modernog doba. Redatelj franšize Francis Lawrence donosi adaptaciju bestselera Suzanne…\n\nRežija: Francis Lawrence. Uloge: Elle Fanning, Mckenna Grace, Glenn Close, Ralph Fiennes, Jesse Plemons, Maya Hawke, Kieran Culkin, Joseph Zada.",
-      "source": "Cineplexx Palas"
-    },
-    {
-      "id": "cs-6577-20261210",
-      "kind": "kino",
-      "title": "Behemoth!",
-      "film": "Behemoth!",
-      "category": "Kino",
-      "start": "2026-12-10T21:30:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Drama",
-      "duration": "2h 6min",
-      "showtimes": [
-        {
-          "time": "21:30",
-          "hall": "Sala 4",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/behemoth/09E01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/behemoth/6577",
-      "description": "Pedro Pascal u jednoj od najiščekivanijih uloga godine, a Tony Gilroy donosi emotivno i vizualno očaravajuće filmsko ostvarenje. Velikim tiskanim slovima. U središtu priče nalazi se Alex Serian, vrhunski violončelist kojeg utjelovljuje Pedro Pascal. Nakon dvadeset godina…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cp-tigar-od-papira-20261210",
-      "kind": "kino",
-      "title": "Tigar od papira",
-      "film": "Tigar od papira",
-      "category": "Kino",
-      "start": "2026-12-10T21:40:00+01:00",
-      "all_day": false,
-      "venue": "Cineplexx Palas",
-      "genre": "Kriminalistički triler",
-      "duration": "1h 55min",
-      "showtimes": [
-        {
-          "time": "21:40"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/w1Sudg2NKOO8hSiSa2IehObEHGt.jpg",
-      "image_credit": "TMDB",
-      "description": "Režija: James Gray. Uloge: Adam Driver, Scarlett Johansson, Miles Teller.",
-      "source": "Cineplexx Palas"
-    },
-    {
-      "id": "cs-6606-20261210",
-      "kind": "kino",
-      "title": "Iznad ponora",
-      "film": "Iznad ponora",
-      "category": "Kino",
-      "start": "2026-12-10T21:45:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Akcijski",
-      "duration": "1h 27min",
-      "showtimes": [
-        {
-          "time": "21:45",
-          "hall": "Sala 3",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/iznad-ponora/37E01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/1qrZh5Y24l8wKUCD1EFr7Nf71cN.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/ncNMAhxUTpiX42NWbudCwGnIuip.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/iznad-ponora/6606",
-      "description": "Idris Elba predvodi i surežira napeti triler o troje astronauta koji su preživjeli povratak iz svemira – da bi ostali zarobljeni na dnu oceana. Nakon što njihova oštećena svemirska letjelica nekontrolirano proleti kroz atmosferu i potone u morske dubine, troje astronauta ostaje…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cs-6610-20261210",
-      "kind": "kino",
-      "title": "Divlja noć 2",
-      "film": "Divlja noć 2",
-      "category": "Kino",
-      "start": "2026-12-10T22:00:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Akcijski",
-      "duration": "1h 50min",
-      "showtimes": [
-        {
-          "time": "22:00",
-          "hall": "Sala 6",
-          "format": "4DX - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/divlja-noc-2/BAE01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/xg3NC48ajkI6in4M6NbvYKg7Z4o.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/divlja-noc-2/6610",
-      "description": "Ako ste dobri, Djed Mraz će vas nagraditi poklonima. Ako ste nestašni, dijeliće pravdu. Kada Djed Mraz zaboravi pravo značenje Božića i Nove Godine , postaće dio vrlo neobične grupe radnika i posjetilaca tržnog centra, kojoj je očajnički potrebna njegova pomoć. Lišen svoje…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
       "id": "rucno-20261211-japanski-filmski-festival-ljubav-je-tesk",
       "title": "Japanski filmski festival: Ljubav je teška za otaku",
       "category": "Film",
@@ -801,7 +121,7 @@ window.KUDA_DATA = {
       "url": "https://www.instagram.com/p/DgQGIrRRbPg/",
       "description": "Japanski filmski festival u Studentskom kulturnom centru traje od 9. do 11. decembra. Ulaz slobodan.",
       "source": "kuda.",
-      "score": 9
+      "score": 11
     },
     {
       "id": "cp-hexe-kraljevstvo-carolije-20261211",
@@ -824,6 +144,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/8mBVhEwQOhnT2ee6pQIuDUlMk3.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Walt Disney Animation Studios predstavlja potpuno novu čarobnu pustolovinu o odrastanju, obitelji i otkrivanju vlastite moći. Živahna i nekonvencionalna tinejdžerica Billie iznenada otkriva da posjeduje tajanstvene čarobne moći. Nakon što ih nenamjerno oslobodi, njezin se život…\n\nRežija: Jason Hand, Josie Trinidad.",
       "source": "Cineplexx Palas"
     },
@@ -914,6 +235,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/qiJcTzvbjbqDNa4paTkOpRrzH6x.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/sXkqpLj3Ew146Qxuq7SSodKW0xv.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Najhrabriji galski junaci ponovno kreću u nezaboravnu pustolovinu – samo što su ovog puta neustrašivi ratnici pretvoreni u nestašnu djecu! Kada rijedak eliksir mladosti slučajno završi u čarobnom napitku, nepokorivi Gali pretvore se u bezopasne mališane. Kako bi pronašli…\n\nRežija: Alexandre Heboyan.",
       "source": "Cineplexx Palas"
     },
@@ -942,6 +264,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/xg3NC48ajkI6in4M6NbvYKg7Z4o.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Ako ste dobri, Djed Mraz će vas nagraditi poklonima. Ako ste nestašni, dijeliće pravdu. Kada Djed Mraz zaboravi pravo značenje Božića i Nove Godine , postaće dio vrlo neobične grupe radnika i posjetilaca tržnog centra, kojoj je očajnički potrebna njegova pomoć. Lišen svoje…\n\nRežija: Tommy Wirkola. Uloge: Kristen Bell, David Harbour, Jared Harris, Daniela Melchior, Andrew Bachelor, Joe Pantoliano.",
       "source": "Cineplexx Palas"
     },
@@ -963,6 +286,7 @@ window.KUDA_DATA = {
       ],
       "image": "https://image.tmdb.org/t/p/w780/voN4VH2vpfkQzHTbSAZoj6EEHII.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Biologinja Marta iz Interventnog tima za medvjede (da, to stvarno postoji), dolazi uoči Božića u goranski gradić Veliki Dabar da uz pomoć dobrodušnog, ali smotanog policajca Bolfa riješi lokalni slučaj. Neočekivano se u priču upliću i njen zgodni bivši muž Mauro i njegov…\n\nRežija: Nevio Marasović. Uloge: Lana Barić, Petar Benčina, Goran Navojec, Ugo Korani.",
       "source": "Cineplexx Palas"
     },
@@ -978,7 +302,7 @@ window.KUDA_DATA = {
       "url": "https://www.instagram.com/p/DgQGIrRRbPg/",
       "description": "Program stop-animacije Takeši Jašira na Japanskom filmskom festivalu, koji traje od 9. do 11. decembra. Ulaz slobodan.",
       "source": "kuda.",
-      "score": 9
+      "score": 11
     },
     {
       "id": "cp-behemoth-20261211",
@@ -1002,6 +326,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Pedro Pascal u jednoj od najiščekivanijih uloga godine, a Tony Gilroy donosi emotivno i vizualno očaravajuće filmsko ostvarenje. Velikim tiskanim slovima. U središtu priče nalazi se Alex Serian, vrhunski violončelist kojeg utjelovljuje Pedro Pascal. Nakon dvadeset godina…\n\nRežija: Tony Gilroy. Uloge: Pedro Pascal, Olivia Wilde, Will Arnett, Eva Victor, JoBeth Williams, Alexa Swinton, Kaya Ralls.",
       "source": "Cineplexx Palas"
     },
@@ -1053,9 +378,7 @@ window.KUDA_DATA = {
           "time": "17:40"
         }
       ],
-      "image": "https://image.tmdb.org/t/p/w780/8rg7qtZlcd4NgvMpIo7Gd74aOie.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/5r3qgclNgAFeJuHYlkQJvVJwNrW.jpg",
-      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: Miroslav Terzić. Uloge: Tihana Lazović, Branislav Trifunović, Klara Hrvanović, Anđela Alavirević, Jovan Ginić.",
       "source": "Cineplexx Palas"
     },
@@ -1097,6 +420,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Ovog novembra, ikona komedije i dobitnik nagrade Emmy Ben Stiller i dvostruki dobitnik Oscara Robert De Niro, ponovo udružuju snage u filmu DOZVOLA ZA NOVE FOCKERE, novom poglavlju hit-serijala \"Upoznajte roditelje\". Ovom legendarnom dvojcu, koji publiku širom svijeta zasmijava…\n\nRežija: John Hamburg. Uloge: Owen Wilson, Ben Stiller, Robert De Niro, Beanie Feldstein, Ariana Grande, Eduardo Franco, Blythe Danner, Teri Polo, Skyler Gisondo.",
       "source": "Cineplexx Palas"
     },
@@ -1154,9 +478,7 @@ window.KUDA_DATA = {
           "time": "18:40"
         }
       ],
-      "image": "https://image.tmdb.org/t/p/w780/aIa9MXUMp0kfyVjD9AokUfaOsgA.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: Ti West. Uloge: Johnny Depp, Sam Claflin, Daisy Ridley, Andrea Riseborough, Ian McKellen, Rupert Grint, Arthur Conti, Tramell Tillman, Ellie Bamber, Henry Lloyd-Hughes, Charlie Murphy.",
       "source": "Cineplexx Palas"
     },
@@ -1183,6 +505,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/jIoT0J2fNXXCYZst6OkKStQIPw9.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/5v7vW8fRA70Y02FMB0W8ubCQebc.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Proslavljeni filmski redatelj Esteban Martínez stekao je status legende i zbog svojih filmova i zbog prošlosti obilježene nasiljem i neumjerenošću. Svojoj kćerki Emiliji nudi ulogu u svom novom filmu pod izgovorom da želi potaknuti razvoj njene dosad stagnirajuće glumačke…\n\nRežija: Rodrigo Sorogoyen. Uloge: Javier Bardem Victoria Luengo Melina Matthews Marina Foïs Malena Villa.",
       "source": "Cineplexx Palas"
     },
@@ -1242,9 +565,7 @@ window.KUDA_DATA = {
           "time": "19:30"
         }
       ],
-      "image": "https://image.tmdb.org/t/p/w780/2KuYvk8uwqsVO9DPzXd1PrCO8Og.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/hQ0KvIYb6QRe7ccZqN4fJCXHNDJ.jpg",
-      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: Goran Stanković. Uloge: Dado Ćosić, Toni Mihajlovski, Boris Isaković, Goran Marković, Vučić Perović, Jasna Žalica.",
       "source": "Cineplexx Palas"
     },
@@ -1295,9 +616,7 @@ window.KUDA_DATA = {
         }
       ],
       "note": "Novo na repertoaru",
-      "image": "https://image.tmdb.org/t/p/w780/1p1nbKsfaLo4y0T8ODfvWXupQau.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/jSYoK09Sye2vkLLwN27yIXZgOIi.jpg",
-      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: Vuk Ršumović. Uloge: Fereshteh Hosseini, Nikola Ristanovski, Reza Akhlaghirad, Vule Marković, Ivona Kustudić, Branka Katić.",
       "source": "Cineplexx Palas"
     },
@@ -1358,7 +677,7 @@ window.KUDA_DATA = {
       "url": "https://www.np.rs.ba/predstava/pokondirena-tikva-6/",
       "description": "Autor: Jovan Sterija Popović. Režija: Željko Đukić. Igraju: Nikolina Friganović, Tara Jovanić, Ljubiša Savanović, Isidora Davidović i drugi. „Pokondirena tikva“ (1838) Jovana Sterije Popovića ima tu sreću u nesreći da bude jedan klasik nacionalne književnosti.",
       "source": "Narodno pozorište RS",
-      "score": 43
+      "score": 45
     },
     {
       "id": "rucno-20261211-band-x-ac-dc-real-tribute-band",
@@ -1393,6 +712,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/aKmmshfnCfDlFHHx2pA4SMQyC7C.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Franšiza Igre gladi do danas je zaradila više od 3,3 milijarde dolara na svjetskim kinoblagajnama, a „Svitanje nad žetvom” predstavlja novo poglavlje jedne od najuspješnijih filmskih saga modernog doba. Redatelj franšize Francis Lawrence donosi adaptaciju bestselera Suzanne…\n\nRežija: Francis Lawrence. Uloge: Elle Fanning, Mckenna Grace, Glenn Close, Ralph Fiennes, Jesse Plemons, Maya Hawke, Kieran Culkin, Joseph Zada.",
       "source": "Cineplexx Palas"
     },
@@ -1438,9 +758,7 @@ window.KUDA_DATA = {
           "time": "21:40"
         }
       ],
-      "image": "https://image.tmdb.org/t/p/w780/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/w1Sudg2NKOO8hSiSa2IehObEHGt.jpg",
-      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: James Gray. Uloge: Adam Driver, Scarlett Johansson, Miles Teller.",
       "source": "Cineplexx Palas"
     },
@@ -1649,9 +967,7 @@ window.KUDA_DATA = {
           "time": "13:50"
         }
       ],
-      "image": "https://image.tmdb.org/t/p/w780/yV3PP0kYPf9rLxvRKNRO2I3rkK3.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
-      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: Destin Daniel Cretton. Uloge: Tom Holland, Zendaya, Sadie Sink.",
       "source": "Cineplexx Palas"
     },
@@ -1704,9 +1020,7 @@ window.KUDA_DATA = {
         }
       ],
       "note": "Sinhronizovano",
-      "image": "https://image.tmdb.org/t/p/w780/wthDp7BMEDDMsXNFUK5chHfuiiy.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/6TSxLmwT7j1ugtKi8NyMmdzWAGj.jpg",
-      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: Cal Brunker.",
       "source": "Cineplexx Palas"
     },
@@ -1747,6 +1061,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/8mBVhEwQOhnT2ee6pQIuDUlMk3.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Walt Disney Animation Studios predstavlja potpuno novu čarobnu pustolovinu o odrastanju, obitelji i otkrivanju vlastite moći. Živahna i nekonvencionalna tinejdžerica Billie iznenada otkriva da posjeduje tajanstvene čarobne moći. Nakon što ih nenamjerno oslobodi, njezin se život…\n\nRežija: Jason Hand, Josie Trinidad.",
       "source": "Cineplexx Palas"
     },
@@ -1779,6 +1094,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/qiJcTzvbjbqDNa4paTkOpRrzH6x.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/sXkqpLj3Ew146Qxuq7SSodKW0xv.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Najhrabriji galski junaci ponovno kreću u nezaboravnu pustolovinu – samo što su ovog puta neustrašivi ratnici pretvoreni u nestašnu djecu! Kada rijedak eliksir mladosti slučajno završi u čarobnom napitku, nepokorivi Gali pretvore se u bezopasne mališane. Kako bi pronašli…\n\nRežija: Alexandre Heboyan.",
       "source": "Cineplexx Palas"
     },
@@ -1805,6 +1121,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/yq7YRlxVU59bcg1GbzrTTJj5P1P.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/56Bepb58k71UUTVwKN1SxHmfzPK.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Animirana suvremena interpretacija klasika dr. Seussa donosi posve novu epsku pustolovinu u kojoj vladaju nestašluk, čarolija i razigranost. Kada u dom dvoje djece neočekivano uđe ekscentrični i šarmantno nepredvidivi Mačak u šeširu, njihov se miran dan pretvara u živahnu…\n\nRežija: Alessandro Carloni, Erica Rivinoja.",
       "source": "Cineplexx Palas"
     },
@@ -1852,6 +1169,7 @@ window.KUDA_DATA = {
       ],
       "note": "Sinhronizovano",
       "image": "https://cinestarcinemas.ba/remote/185.155.226.145/movies/Minions%20and%20Monsters/minions_300x400_bih.jpg?preset=film",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Ubrzo nakon ogromnog svjetskog uspeha blockbustera GROZAN JA 4, najduhovitije letnje komedije u 2024. godini, Ilummination proširuje svoj veseli animirani univerzum novim urnebesnim poglavljem, uz potpuno nove likove, u najvećoj globalnoj animiranoj franšizi u istoriji: MALCI I…\n\nRežija: Pierre Coffin.",
       "source": "Cineplexx Palas"
     },
@@ -1930,6 +1248,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/xg3NC48ajkI6in4M6NbvYKg7Z4o.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Ako ste dobri, Djed Mraz će vas nagraditi poklonima. Ako ste nestašni, dijeliće pravdu. Kada Djed Mraz zaboravi pravo značenje Božića i Nove Godine , postaće dio vrlo neobične grupe radnika i posjetilaca tržnog centra, kojoj je očajnički potrebna njegova pomoć. Lišen svoje…\n\nRežija: Tommy Wirkola. Uloge: Kristen Bell, David Harbour, Jared Harris, Daniela Melchior, Andrew Bachelor, Joe Pantoliano.",
       "source": "Cineplexx Palas"
     },
@@ -1987,6 +1306,7 @@ window.KUDA_DATA = {
       ],
       "image": "https://image.tmdb.org/t/p/w780/voN4VH2vpfkQzHTbSAZoj6EEHII.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Biologinja Marta iz Interventnog tima za medvjede (da, to stvarno postoji), dolazi uoči Božića u goranski gradić Veliki Dabar da uz pomoć dobrodušnog, ali smotanog policajca Bolfa riješi lokalni slučaj. Neočekivano se u priču upliću i njen zgodni bivši muž Mauro i njegov…\n\nRežija: Nevio Marasović. Uloge: Lana Barić, Petar Benčina, Goran Navojec, Ugo Korani.",
       "source": "Cineplexx Palas"
     },
@@ -2012,6 +1332,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Pedro Pascal u jednoj od najiščekivanijih uloga godine, a Tony Gilroy donosi emotivno i vizualno očaravajuće filmsko ostvarenje. Velikim tiskanim slovima. U središtu priče nalazi se Alex Serian, vrhunski violončelist kojeg utjelovljuje Pedro Pascal. Nakon dvadeset godina…\n\nRežija: Tony Gilroy. Uloge: Pedro Pascal, Olivia Wilde, Will Arnett, Eva Victor, JoBeth Williams, Alexa Swinton, Kaya Ralls.",
       "source": "Cineplexx Palas"
     },
@@ -2057,9 +1378,7 @@ window.KUDA_DATA = {
           "time": "17:40"
         }
       ],
-      "image": "https://image.tmdb.org/t/p/w780/8rg7qtZlcd4NgvMpIo7Gd74aOie.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/5r3qgclNgAFeJuHYlkQJvVJwNrW.jpg",
-      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: Miroslav Terzić. Uloge: Tihana Lazović, Branislav Trifunović, Klara Hrvanović, Anđela Alavirević, Jovan Ginić.",
       "source": "Cineplexx Palas"
     },
@@ -2104,6 +1423,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Ovog novembra, ikona komedije i dobitnik nagrade Emmy Ben Stiller i dvostruki dobitnik Oscara Robert De Niro, ponovo udružuju snage u filmu DOZVOLA ZA NOVE FOCKERE, novom poglavlju hit-serijala \"Upoznajte roditelje\". Ovom legendarnom dvojcu, koji publiku širom svijeta zasmijava…\n\nRežija: John Hamburg. Uloge: Owen Wilson, Ben Stiller, Robert De Niro, Beanie Feldstein, Ariana Grande, Eduardo Franco, Blythe Danner, Teri Polo, Skyler Gisondo.",
       "source": "Cineplexx Palas"
     },
@@ -2161,9 +1481,7 @@ window.KUDA_DATA = {
           "time": "18:40"
         }
       ],
-      "image": "https://image.tmdb.org/t/p/w780/aIa9MXUMp0kfyVjD9AokUfaOsgA.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: Ti West. Uloge: Johnny Depp, Sam Claflin, Daisy Ridley, Andrea Riseborough, Ian McKellen, Rupert Grint, Arthur Conti, Tramell Tillman, Ellie Bamber, Henry Lloyd-Hughes, Charlie Murphy.",
       "source": "Cineplexx Palas"
     },
@@ -2190,6 +1508,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/jIoT0J2fNXXCYZst6OkKStQIPw9.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/5v7vW8fRA70Y02FMB0W8ubCQebc.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Proslavljeni filmski redatelj Esteban Martínez stekao je status legende i zbog svojih filmova i zbog prošlosti obilježene nasiljem i neumjerenošću. Svojoj kćerki Emiliji nudi ulogu u svom novom filmu pod izgovorom da želi potaknuti razvoj njene dosad stagnirajuće glumačke…\n\nRežija: Rodrigo Sorogoyen. Uloge: Javier Bardem Victoria Luengo Melina Matthews Marina Foïs Malena Villa.",
       "source": "Cineplexx Palas"
     },
@@ -2261,9 +1580,7 @@ window.KUDA_DATA = {
           "time": "19:30"
         }
       ],
-      "image": "https://image.tmdb.org/t/p/w780/2KuYvk8uwqsVO9DPzXd1PrCO8Og.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/hQ0KvIYb6QRe7ccZqN4fJCXHNDJ.jpg",
-      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: Goran Stanković. Uloge: Dado Ćosić, Toni Mihajlovski, Boris Isaković, Goran Marković, Vučić Perović, Jasna Žalica.",
       "source": "Cineplexx Palas"
     },
@@ -2284,9 +1601,7 @@ window.KUDA_DATA = {
         }
       ],
       "note": "Novo na repertoaru",
-      "image": "https://image.tmdb.org/t/p/w780/1p1nbKsfaLo4y0T8ODfvWXupQau.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/jSYoK09Sye2vkLLwN27yIXZgOIi.jpg",
-      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: Vuk Ršumović. Uloge: Fereshteh Hosseini, Nikola Ristanovski, Reza Akhlaghirad, Vule Marković, Ivona Kustudić, Branka Katić.",
       "source": "Cineplexx Palas"
     },
@@ -2405,6 +1720,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/aKmmshfnCfDlFHHx2pA4SMQyC7C.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Franšiza Igre gladi do danas je zaradila više od 3,3 milijarde dolara na svjetskim kinoblagajnama, a „Svitanje nad žetvom” predstavlja novo poglavlje jedne od najuspješnijih filmskih saga modernog doba. Redatelj franšize Francis Lawrence donosi adaptaciju bestselera Suzanne…\n\nRežija: Francis Lawrence. Uloge: Elle Fanning, Mckenna Grace, Glenn Close, Ralph Fiennes, Jesse Plemons, Maya Hawke, Kieran Culkin, Joseph Zada.",
       "source": "Cineplexx Palas"
     },
@@ -2450,9 +1766,7 @@ window.KUDA_DATA = {
           "time": "21:40"
         }
       ],
-      "image": "https://image.tmdb.org/t/p/w780/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/w1Sudg2NKOO8hSiSa2IehObEHGt.jpg",
-      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: James Gray. Uloge: Adam Driver, Scarlett Johansson, Miles Teller.",
       "source": "Cineplexx Palas"
     },
@@ -2675,9 +1989,7 @@ window.KUDA_DATA = {
           "time": "13:50"
         }
       ],
-      "image": "https://image.tmdb.org/t/p/w780/yV3PP0kYPf9rLxvRKNRO2I3rkK3.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
-      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: Destin Daniel Cretton. Uloge: Tom Holland, Zendaya, Sadie Sink.",
       "source": "Cineplexx Palas"
     },
@@ -2730,9 +2042,7 @@ window.KUDA_DATA = {
         }
       ],
       "note": "Sinhronizovano",
-      "image": "https://image.tmdb.org/t/p/w780/wthDp7BMEDDMsXNFUK5chHfuiiy.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/6TSxLmwT7j1ugtKi8NyMmdzWAGj.jpg",
-      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: Cal Brunker.",
       "source": "Cineplexx Palas"
     },
@@ -2773,6 +2083,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/8mBVhEwQOhnT2ee6pQIuDUlMk3.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Walt Disney Animation Studios predstavlja potpuno novu čarobnu pustolovinu o odrastanju, obitelji i otkrivanju vlastite moći. Živahna i nekonvencionalna tinejdžerica Billie iznenada otkriva da posjeduje tajanstvene čarobne moći. Nakon što ih nenamjerno oslobodi, njezin se život…\n\nRežija: Jason Hand, Josie Trinidad.",
       "source": "Cineplexx Palas"
     },
@@ -2805,6 +2116,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/qiJcTzvbjbqDNa4paTkOpRrzH6x.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/sXkqpLj3Ew146Qxuq7SSodKW0xv.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Najhrabriji galski junaci ponovno kreću u nezaboravnu pustolovinu – samo što su ovog puta neustrašivi ratnici pretvoreni u nestašnu djecu! Kada rijedak eliksir mladosti slučajno završi u čarobnom napitku, nepokorivi Gali pretvore se u bezopasne mališane. Kako bi pronašli…\n\nRežija: Alexandre Heboyan.",
       "source": "Cineplexx Palas"
     },
@@ -2831,6 +2143,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/yq7YRlxVU59bcg1GbzrTTJj5P1P.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/56Bepb58k71UUTVwKN1SxHmfzPK.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Animirana suvremena interpretacija klasika dr. Seussa donosi posve novu epsku pustolovinu u kojoj vladaju nestašluk, čarolija i razigranost. Kada u dom dvoje djece neočekivano uđe ekscentrični i šarmantno nepredvidivi Mačak u šeširu, njihov se miran dan pretvara u živahnu…\n\nRežija: Alessandro Carloni, Erica Rivinoja.",
       "source": "Cineplexx Palas"
     },
@@ -2878,6 +2191,7 @@ window.KUDA_DATA = {
       ],
       "note": "Sinhronizovano",
       "image": "https://cinestarcinemas.ba/remote/185.155.226.145/movies/Minions%20and%20Monsters/minions_300x400_bih.jpg?preset=film",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Ubrzo nakon ogromnog svjetskog uspeha blockbustera GROZAN JA 4, najduhovitije letnje komedije u 2024. godini, Ilummination proširuje svoj veseli animirani univerzum novim urnebesnim poglavljem, uz potpuno nove likove, u najvećoj globalnoj animiranoj franšizi u istoriji: MALCI I…\n\nRežija: Pierre Coffin.",
       "source": "Cineplexx Palas"
     },
@@ -2956,6 +2270,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/xg3NC48ajkI6in4M6NbvYKg7Z4o.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Ako ste dobri, Djed Mraz će vas nagraditi poklonima. Ako ste nestašni, dijeliće pravdu. Kada Djed Mraz zaboravi pravo značenje Božića i Nove Godine , postaće dio vrlo neobične grupe radnika i posjetilaca tržnog centra, kojoj je očajnički potrebna njegova pomoć. Lišen svoje…\n\nRežija: Tommy Wirkola. Uloge: Kristen Bell, David Harbour, Jared Harris, Daniela Melchior, Andrew Bachelor, Joe Pantoliano.",
       "source": "Cineplexx Palas"
     },
@@ -3013,6 +2328,7 @@ window.KUDA_DATA = {
       ],
       "image": "https://image.tmdb.org/t/p/w780/voN4VH2vpfkQzHTbSAZoj6EEHII.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Biologinja Marta iz Interventnog tima za medvjede (da, to stvarno postoji), dolazi uoči Božića u goranski gradić Veliki Dabar da uz pomoć dobrodušnog, ali smotanog policajca Bolfa riješi lokalni slučaj. Neočekivano se u priču upliću i njen zgodni bivši muž Mauro i njegov…\n\nRežija: Nevio Marasović. Uloge: Lana Barić, Petar Benčina, Goran Navojec, Ugo Korani.",
       "source": "Cineplexx Palas"
     },
@@ -3038,6 +2354,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Pedro Pascal u jednoj od najiščekivanijih uloga godine, a Tony Gilroy donosi emotivno i vizualno očaravajuće filmsko ostvarenje. Velikim tiskanim slovima. U središtu priče nalazi se Alex Serian, vrhunski violončelist kojeg utjelovljuje Pedro Pascal. Nakon dvadeset godina…\n\nRežija: Tony Gilroy. Uloge: Pedro Pascal, Olivia Wilde, Will Arnett, Eva Victor, JoBeth Williams, Alexa Swinton, Kaya Ralls.",
       "source": "Cineplexx Palas"
     },
@@ -3083,9 +2400,7 @@ window.KUDA_DATA = {
           "time": "17:40"
         }
       ],
-      "image": "https://image.tmdb.org/t/p/w780/8rg7qtZlcd4NgvMpIo7Gd74aOie.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/5r3qgclNgAFeJuHYlkQJvVJwNrW.jpg",
-      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: Miroslav Terzić. Uloge: Tihana Lazović, Branislav Trifunović, Klara Hrvanović, Anđela Alavirević, Jovan Ginić.",
       "source": "Cineplexx Palas"
     },
@@ -3128,6 +2443,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Ovog novembra, ikona komedije i dobitnik nagrade Emmy Ben Stiller i dvostruki dobitnik Oscara Robert De Niro, ponovo udružuju snage u filmu DOZVOLA ZA NOVE FOCKERE, novom poglavlju hit-serijala \"Upoznajte roditelje\". Ovom legendarnom dvojcu, koji publiku širom svijeta zasmijava…\n\nRežija: John Hamburg. Uloge: Owen Wilson, Ben Stiller, Robert De Niro, Beanie Feldstein, Ariana Grande, Eduardo Franco, Blythe Danner, Teri Polo, Skyler Gisondo.",
       "source": "Cineplexx Palas"
     },
@@ -3185,9 +2501,7 @@ window.KUDA_DATA = {
           "time": "18:40"
         }
       ],
-      "image": "https://image.tmdb.org/t/p/w780/aIa9MXUMp0kfyVjD9AokUfaOsgA.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: Ti West. Uloge: Johnny Depp, Sam Claflin, Daisy Ridley, Andrea Riseborough, Ian McKellen, Rupert Grint, Arthur Conti, Tramell Tillman, Ellie Bamber, Henry Lloyd-Hughes, Charlie Murphy.",
       "source": "Cineplexx Palas"
     },
@@ -3214,6 +2528,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/jIoT0J2fNXXCYZst6OkKStQIPw9.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/5v7vW8fRA70Y02FMB0W8ubCQebc.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Proslavljeni filmski redatelj Esteban Martínez stekao je status legende i zbog svojih filmova i zbog prošlosti obilježene nasiljem i neumjerenošću. Svojoj kćerki Emiliji nudi ulogu u svom novom filmu pod izgovorom da želi potaknuti razvoj njene dosad stagnirajuće glumačke…\n\nRežija: Rodrigo Sorogoyen. Uloge: Javier Bardem Victoria Luengo Melina Matthews Marina Foïs Malena Villa.",
       "source": "Cineplexx Palas"
     },
@@ -3299,9 +2614,7 @@ window.KUDA_DATA = {
           "time": "19:30"
         }
       ],
-      "image": "https://image.tmdb.org/t/p/w780/2KuYvk8uwqsVO9DPzXd1PrCO8Og.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/hQ0KvIYb6QRe7ccZqN4fJCXHNDJ.jpg",
-      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: Goran Stanković. Uloge: Dado Ćosić, Toni Mihajlovski, Boris Isaković, Goran Marković, Vučić Perović, Jasna Žalica.",
       "source": "Cineplexx Palas"
     },
@@ -3322,9 +2635,7 @@ window.KUDA_DATA = {
         }
       ],
       "note": "Novo na repertoaru",
-      "image": "https://image.tmdb.org/t/p/w780/1p1nbKsfaLo4y0T8ODfvWXupQau.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/jSYoK09Sye2vkLLwN27yIXZgOIi.jpg",
-      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: Vuk Ršumović. Uloge: Fereshteh Hosseini, Nikola Ristanovski, Reza Akhlaghirad, Vule Marković, Ivona Kustudić, Branka Katić.",
       "source": "Cineplexx Palas"
     },
@@ -3347,6 +2658,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/aKmmshfnCfDlFHHx2pA4SMQyC7C.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Franšiza Igre gladi do danas je zaradila više od 3,3 milijarde dolara na svjetskim kinoblagajnama, a „Svitanje nad žetvom” predstavlja novo poglavlje jedne od najuspješnijih filmskih saga modernog doba. Redatelj franšize Francis Lawrence donosi adaptaciju bestselera Suzanne…\n\nRežija: Francis Lawrence. Uloge: Elle Fanning, Mckenna Grace, Glenn Close, Ralph Fiennes, Jesse Plemons, Maya Hawke, Kieran Culkin, Joseph Zada.",
       "source": "Cineplexx Palas"
     },
@@ -3392,9 +2704,7 @@ window.KUDA_DATA = {
           "time": "21:40"
         }
       ],
-      "image": "https://image.tmdb.org/t/p/w780/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/w1Sudg2NKOO8hSiSa2IehObEHGt.jpg",
-      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: James Gray. Uloge: Adam Driver, Scarlett Johansson, Miles Teller.",
       "source": "Cineplexx Palas"
     },
@@ -3470,6 +2780,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/8mBVhEwQOhnT2ee6pQIuDUlMk3.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Walt Disney Animation Studios predstavlja potpuno novu čarobnu pustolovinu o odrastanju, obitelji i otkrivanju vlastite moći. Živahna i nekonvencionalna tinejdžerica Billie iznenada otkriva da posjeduje tajanstvene čarobne moći. Nakon što ih nenamjerno oslobodi, njezin se život…\n\nRežija: Jason Hand, Josie Trinidad.",
       "source": "Cineplexx Palas"
     },
@@ -3534,6 +2845,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/qiJcTzvbjbqDNa4paTkOpRrzH6x.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/sXkqpLj3Ew146Qxuq7SSodKW0xv.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Najhrabriji galski junaci ponovno kreću u nezaboravnu pustolovinu – samo što su ovog puta neustrašivi ratnici pretvoreni u nestašnu djecu! Kada rijedak eliksir mladosti slučajno završi u čarobnom napitku, nepokorivi Gali pretvore se u bezopasne mališane. Kako bi pronašli…\n\nRežija: Alexandre Heboyan.",
       "source": "Cineplexx Palas"
     },
@@ -3562,6 +2874,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/xg3NC48ajkI6in4M6NbvYKg7Z4o.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Ako ste dobri, Djed Mraz će vas nagraditi poklonima. Ako ste nestašni, dijeliće pravdu. Kada Djed Mraz zaboravi pravo značenje Božića i Nove Godine , postaće dio vrlo neobične grupe radnika i posjetilaca tržnog centra, kojoj je očajnički potrebna njegova pomoć. Lišen svoje…\n\nRežija: Tommy Wirkola. Uloge: Kristen Bell, David Harbour, Jared Harris, Daniela Melchior, Andrew Bachelor, Joe Pantoliano.",
       "source": "Cineplexx Palas"
     },
@@ -3619,6 +2932,7 @@ window.KUDA_DATA = {
       ],
       "image": "https://image.tmdb.org/t/p/w780/voN4VH2vpfkQzHTbSAZoj6EEHII.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Biologinja Marta iz Interventnog tima za medvjede (da, to stvarno postoji), dolazi uoči Božića u goranski gradić Veliki Dabar da uz pomoć dobrodušnog, ali smotanog policajca Bolfa riješi lokalni slučaj. Neočekivano se u priču upliću i njen zgodni bivši muž Mauro i njegov…\n\nRežija: Nevio Marasović. Uloge: Lana Barić, Petar Benčina, Goran Navojec, Ugo Korani.",
       "source": "Cineplexx Palas"
     },
@@ -3682,6 +2996,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Pedro Pascal u jednoj od najiščekivanijih uloga godine, a Tony Gilroy donosi emotivno i vizualno očaravajuće filmsko ostvarenje. Velikim tiskanim slovima. U središtu priče nalazi se Alex Serian, vrhunski violončelist kojeg utjelovljuje Pedro Pascal. Nakon dvadeset godina…\n\nRežija: Tony Gilroy. Uloge: Pedro Pascal, Olivia Wilde, Will Arnett, Eva Victor, JoBeth Williams, Alexa Swinton, Kaya Ralls.",
       "source": "Cineplexx Palas"
     },
@@ -3733,9 +3048,7 @@ window.KUDA_DATA = {
           "time": "17:40"
         }
       ],
-      "image": "https://image.tmdb.org/t/p/w780/8rg7qtZlcd4NgvMpIo7Gd74aOie.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/5r3qgclNgAFeJuHYlkQJvVJwNrW.jpg",
-      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: Miroslav Terzić. Uloge: Tihana Lazović, Branislav Trifunović, Klara Hrvanović, Anđela Alavirević, Jovan Ginić.",
       "source": "Cineplexx Palas"
     },
@@ -3783,6 +3096,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Ovog novembra, ikona komedije i dobitnik nagrade Emmy Ben Stiller i dvostruki dobitnik Oscara Robert De Niro, ponovo udružuju snage u filmu DOZVOLA ZA NOVE FOCKERE, novom poglavlju hit-serijala \"Upoznajte roditelje\". Ovom legendarnom dvojcu, koji publiku širom svijeta zasmijava…\n\nRežija: John Hamburg. Uloge: Owen Wilson, Ben Stiller, Robert De Niro, Beanie Feldstein, Ariana Grande, Eduardo Franco, Blythe Danner, Teri Polo, Skyler Gisondo.",
       "source": "Cineplexx Palas"
     },
@@ -3809,6 +3123,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/jIoT0J2fNXXCYZst6OkKStQIPw9.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/5v7vW8fRA70Y02FMB0W8ubCQebc.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Proslavljeni filmski redatelj Esteban Martínez stekao je status legende i zbog svojih filmova i zbog prošlosti obilježene nasiljem i neumjerenošću. Svojoj kćerki Emiliji nudi ulogu u svom novom filmu pod izgovorom da želi potaknuti razvoj njene dosad stagnirajuće glumačke…\n\nRežija: Rodrigo Sorogoyen. Uloge: Javier Bardem Victoria Luengo Melina Matthews Marina Foïs Malena Villa.",
       "source": "Cineplexx Palas"
     },
@@ -3895,9 +3210,7 @@ window.KUDA_DATA = {
           "time": "19:30"
         }
       ],
-      "image": "https://image.tmdb.org/t/p/w780/2KuYvk8uwqsVO9DPzXd1PrCO8Og.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/hQ0KvIYb6QRe7ccZqN4fJCXHNDJ.jpg",
-      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: Goran Stanković. Uloge: Dado Ćosić, Toni Mihajlovski, Boris Isaković, Goran Marković, Vučić Perović, Jasna Žalica.",
       "source": "Cineplexx Palas"
     },
@@ -3918,9 +3231,7 @@ window.KUDA_DATA = {
         }
       ],
       "note": "Novo na repertoaru",
-      "image": "https://image.tmdb.org/t/p/w780/1p1nbKsfaLo4y0T8ODfvWXupQau.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/jSYoK09Sye2vkLLwN27yIXZgOIi.jpg",
-      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: Vuk Ršumović. Uloge: Fereshteh Hosseini, Nikola Ristanovski, Reza Akhlaghirad, Vule Marković, Ivona Kustudić, Branka Katić.",
       "source": "Cineplexx Palas"
     },
@@ -3961,7 +3272,6 @@ window.KUDA_DATA = {
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/the-road/C6E01000023IXUNOEM"
         }
       ],
-      "note": "Ulaznice u pretprodaji",
       "image": "https://image.tmdb.org/t/p/w780/dAUrateIWft1JXaAFGlsu1uec8T.jpg",
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/the-road/6659",
@@ -3987,6 +3297,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/aKmmshfnCfDlFHHx2pA4SMQyC7C.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Franšiza Igre gladi do danas je zaradila više od 3,3 milijarde dolara na svjetskim kinoblagajnama, a „Svitanje nad žetvom” predstavlja novo poglavlje jedne od najuspješnijih filmskih saga modernog doba. Redatelj franšize Francis Lawrence donosi adaptaciju bestselera Suzanne…\n\nRežija: Francis Lawrence. Uloge: Elle Fanning, Mckenna Grace, Glenn Close, Ralph Fiennes, Jesse Plemons, Maya Hawke, Kieran Culkin, Joseph Zada.",
       "source": "Cineplexx Palas"
     },
@@ -4032,9 +3343,7 @@ window.KUDA_DATA = {
           "time": "21:40"
         }
       ],
-      "image": "https://image.tmdb.org/t/p/w780/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/w1Sudg2NKOO8hSiSa2IehObEHGt.jpg",
-      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: James Gray. Uloge: Adam Driver, Scarlett Johansson, Miles Teller.",
       "source": "Cineplexx Palas"
     },
@@ -4085,6 +3394,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/8mBVhEwQOhnT2ee6pQIuDUlMk3.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Walt Disney Animation Studios predstavlja potpuno novu čarobnu pustolovinu o odrastanju, obitelji i otkrivanju vlastite moći. Živahna i nekonvencionalna tinejdžerica Billie iznenada otkriva da posjeduje tajanstvene čarobne moći. Nakon što ih nenamjerno oslobodi, njezin se život…\n\nRežija: Jason Hand, Josie Trinidad.",
       "source": "Cineplexx Palas"
     },
@@ -4175,6 +3485,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/qiJcTzvbjbqDNa4paTkOpRrzH6x.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/sXkqpLj3Ew146Qxuq7SSodKW0xv.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Najhrabriji galski junaci ponovno kreću u nezaboravnu pustolovinu – samo što su ovog puta neustrašivi ratnici pretvoreni u nestašnu djecu! Kada rijedak eliksir mladosti slučajno završi u čarobnom napitku, nepokorivi Gali pretvore se u bezopasne mališane. Kako bi pronašli…\n\nRežija: Alexandre Heboyan.",
       "source": "Cineplexx Palas"
     },
@@ -4203,6 +3514,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/xg3NC48ajkI6in4M6NbvYKg7Z4o.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Ako ste dobri, Djed Mraz će vas nagraditi poklonima. Ako ste nestašni, dijeliće pravdu. Kada Djed Mraz zaboravi pravo značenje Božića i Nove Godine , postaće dio vrlo neobične grupe radnika i posjetilaca tržnog centra, kojoj je očajnički potrebna njegova pomoć. Lišen svoje…\n\nRežija: Tommy Wirkola. Uloge: Kristen Bell, David Harbour, Jared Harris, Daniela Melchior, Andrew Bachelor, Joe Pantoliano.",
       "source": "Cineplexx Palas"
     },
@@ -4254,6 +3566,7 @@ window.KUDA_DATA = {
       ],
       "image": "https://image.tmdb.org/t/p/w780/voN4VH2vpfkQzHTbSAZoj6EEHII.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Biologinja Marta iz Interventnog tima za medvjede (da, to stvarno postoji), dolazi uoči Božića u goranski gradić Veliki Dabar da uz pomoć dobrodušnog, ali smotanog policajca Bolfa riješi lokalni slučaj. Neočekivano se u priču upliću i njen zgodni bivši muž Mauro i njegov…\n\nRežija: Nevio Marasović. Uloge: Lana Barić, Petar Benčina, Goran Navojec, Ugo Korani.",
       "source": "Cineplexx Palas"
     },
@@ -4279,6 +3592,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Pedro Pascal u jednoj od najiščekivanijih uloga godine, a Tony Gilroy donosi emotivno i vizualno očaravajuće filmsko ostvarenje. Velikim tiskanim slovima. U središtu priče nalazi se Alex Serian, vrhunski violončelist kojeg utjelovljuje Pedro Pascal. Nakon dvadeset godina…\n\nRežija: Tony Gilroy. Uloge: Pedro Pascal, Olivia Wilde, Will Arnett, Eva Victor, JoBeth Williams, Alexa Swinton, Kaya Ralls.",
       "source": "Cineplexx Palas"
     },
@@ -4324,9 +3638,7 @@ window.KUDA_DATA = {
           "time": "17:40"
         }
       ],
-      "image": "https://image.tmdb.org/t/p/w780/8rg7qtZlcd4NgvMpIo7Gd74aOie.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/5r3qgclNgAFeJuHYlkQJvVJwNrW.jpg",
-      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: Miroslav Terzić. Uloge: Tihana Lazović, Branislav Trifunović, Klara Hrvanović, Anđela Alavirević, Jovan Ginić.",
       "source": "Cineplexx Palas"
     },
@@ -4355,6 +3667,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Ovog novembra, ikona komedije i dobitnik nagrade Emmy Ben Stiller i dvostruki dobitnik Oscara Robert De Niro, ponovo udružuju snage u filmu DOZVOLA ZA NOVE FOCKERE, novom poglavlju hit-serijala \"Upoznajte roditelje\". Ovom legendarnom dvojcu, koji publiku širom svijeta zasmijava…\n\nRežija: John Hamburg. Uloge: Owen Wilson, Ben Stiller, Robert De Niro, Beanie Feldstein, Ariana Grande, Eduardo Franco, Blythe Danner, Teri Polo, Skyler Gisondo.",
       "source": "Cineplexx Palas"
     },
@@ -4381,6 +3694,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/jIoT0J2fNXXCYZst6OkKStQIPw9.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/5v7vW8fRA70Y02FMB0W8ubCQebc.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Proslavljeni filmski redatelj Esteban Martínez stekao je status legende i zbog svojih filmova i zbog prošlosti obilježene nasiljem i neumjerenošću. Svojoj kćerki Emiliji nudi ulogu u svom novom filmu pod izgovorom da želi potaknuti razvoj njene dosad stagnirajuće glumačke…\n\nRežija: Rodrigo Sorogoyen. Uloge: Javier Bardem Victoria Luengo Melina Matthews Marina Foïs Malena Villa.",
       "source": "Cineplexx Palas"
     },
@@ -4463,6 +3777,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Finale trilogije donosi snažniji, brži i vizualno impresivniji spektakl. Radnja se odvija 17 godina nakon prethodnog poglavlja i baca nas ravno u sudbonosni uspon Paula Atreidesa – čovjeka koji više nije samo nasljednik, već arhitekt vlastite, gotovo božanske sudbine. Drevni…\n\nRežija: Denis Villeneuve. Uloge: Jason Momoa, Florence Pugh, Timothée Chalamet, Zendaya.",
       "source": "Cineplexx Palas"
     },
@@ -4508,9 +3823,7 @@ window.KUDA_DATA = {
           "time": "19:30"
         }
       ],
-      "image": "https://image.tmdb.org/t/p/w780/2KuYvk8uwqsVO9DPzXd1PrCO8Og.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/hQ0KvIYb6QRe7ccZqN4fJCXHNDJ.jpg",
-      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: Goran Stanković. Uloge: Dado Ćosić, Toni Mihajlovski, Boris Isaković, Goran Marković, Vučić Perović, Jasna Žalica.",
       "source": "Cineplexx Palas"
     },
@@ -4531,9 +3844,7 @@ window.KUDA_DATA = {
         }
       ],
       "note": "Novo na repertoaru",
-      "image": "https://image.tmdb.org/t/p/w780/1p1nbKsfaLo4y0T8ODfvWXupQau.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/jSYoK09Sye2vkLLwN27yIXZgOIi.jpg",
-      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: Vuk Ršumović. Uloge: Fereshteh Hosseini, Nikola Ristanovski, Reza Akhlaghirad, Vule Marković, Ivona Kustudić, Branka Katić.",
       "source": "Cineplexx Palas"
     },
@@ -4624,9 +3935,7 @@ window.KUDA_DATA = {
           "time": "21:40"
         }
       ],
-      "image": "https://image.tmdb.org/t/p/w780/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/w1Sudg2NKOO8hSiSa2IehObEHGt.jpg",
-      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: James Gray. Uloge: Adam Driver, Scarlett Johansson, Miles Teller.",
       "source": "Cineplexx Palas"
     },
@@ -4669,15 +3978,15 @@ window.KUDA_DATA = {
       "showtimes": [
         {
           "time": "00:05",
-          "hall": "Sala 6",
-          "format": "4DX - 3D - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/F3701000023IXUNOEM"
-        },
-        {
-          "time": "00:05",
           "hall": "Sala 1",
           "format": "3D - TITL",
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/E3701000023IXUNOEM"
+        },
+        {
+          "time": "00:05",
+          "hall": "Sala 6",
+          "format": "4DX - 3D - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/F3701000023IXUNOEM"
         },
         {
           "time": "19:00",
@@ -4731,6 +4040,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…\n\nRežija: Anthony Russo, Joe Russo. Uloge: Robert Downey Jr., Pedro Pascal, Chris Hemsworth, Vanessa Kirby, Anthony Mackie, Sebastian Stan, Florence Pugh, Ebon Moss-Bachrach, Simu Liu, Rebecca Romijn, Chris Evans.",
       "source": "Cineplexx Palas"
     },
@@ -4755,6 +4065,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/8mBVhEwQOhnT2ee6pQIuDUlMk3.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Walt Disney Animation Studios predstavlja potpuno novu čarobnu pustolovinu o odrastanju, obitelji i otkrivanju vlastite moći. Živahna i nekonvencionalna tinejdžerica Billie iznenada otkriva da posjeduje tajanstvene čarobne moći. Nakon što ih nenamjerno oslobodi, njezin se život…\n\nRežija: Jason Hand, Josie Trinidad.",
       "source": "Cineplexx Palas"
     },
@@ -4807,6 +4118,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/qiJcTzvbjbqDNa4paTkOpRrzH6x.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/sXkqpLj3Ew146Qxuq7SSodKW0xv.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Najhrabriji galski junaci ponovno kreću u nezaboravnu pustolovinu – samo što su ovog puta neustrašivi ratnici pretvoreni u nestašnu djecu! Kada rijedak eliksir mladosti slučajno završi u čarobnom napitku, nepokorivi Gali pretvore se u bezopasne mališane. Kako bi pronašli…\n\nRežija: Alexandre Heboyan.",
       "source": "Cineplexx Palas"
     },
@@ -4861,6 +4173,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/xg3NC48ajkI6in4M6NbvYKg7Z4o.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Ako ste dobri, Djed Mraz će vas nagraditi poklonima. Ako ste nestašni, dijeliće pravdu. Kada Djed Mraz zaboravi pravo značenje Božića i Nove Godine , postaće dio vrlo neobične grupe radnika i posjetilaca tržnog centra, kojoj je očajnički potrebna njegova pomoć. Lišen svoje…\n\nRežija: Tommy Wirkola. Uloge: Kristen Bell, David Harbour, Jared Harris, Daniela Melchior, Andrew Bachelor, Joe Pantoliano.",
       "source": "Cineplexx Palas"
     },
@@ -4912,6 +4225,7 @@ window.KUDA_DATA = {
       ],
       "image": "https://image.tmdb.org/t/p/w780/voN4VH2vpfkQzHTbSAZoj6EEHII.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Biologinja Marta iz Interventnog tima za medvjede (da, to stvarno postoji), dolazi uoči Božića u goranski gradić Veliki Dabar da uz pomoć dobrodušnog, ali smotanog policajca Bolfa riješi lokalni slučaj. Neočekivano se u priču upliću i njen zgodni bivši muž Mauro i njegov…\n\nRežija: Nevio Marasović. Uloge: Lana Barić, Petar Benčina, Goran Navojec, Ugo Korani.",
       "source": "Cineplexx Palas"
     },
@@ -4976,6 +4290,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Pedro Pascal u jednoj od najiščekivanijih uloga godine, a Tony Gilroy donosi emotivno i vizualno očaravajuće filmsko ostvarenje. Velikim tiskanim slovima. U središtu priče nalazi se Alex Serian, vrhunski violončelist kojeg utjelovljuje Pedro Pascal. Nakon dvadeset godina…\n\nRežija: Tony Gilroy. Uloge: Pedro Pascal, Olivia Wilde, Will Arnett, Eva Victor, JoBeth Williams, Alexa Swinton, Kaya Ralls.",
       "source": "Cineplexx Palas"
     },
@@ -4995,9 +4310,7 @@ window.KUDA_DATA = {
           "time": "17:40"
         }
       ],
-      "image": "https://image.tmdb.org/t/p/w780/8rg7qtZlcd4NgvMpIo7Gd74aOie.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/5r3qgclNgAFeJuHYlkQJvVJwNrW.jpg",
-      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: Miroslav Terzić. Uloge: Tihana Lazović, Branislav Trifunović, Klara Hrvanović, Anđela Alavirević, Jovan Ginić.",
       "source": "Cineplexx Palas"
     },
@@ -5026,6 +4339,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Ovog novembra, ikona komedije i dobitnik nagrade Emmy Ben Stiller i dvostruki dobitnik Oscara Robert De Niro, ponovo udružuju snage u filmu DOZVOLA ZA NOVE FOCKERE, novom poglavlju hit-serijala \"Upoznajte roditelje\". Ovom legendarnom dvojcu, koji publiku širom svijeta zasmijava…\n\nRežija: John Hamburg. Uloge: Owen Wilson, Ben Stiller, Robert De Niro, Beanie Feldstein, Ariana Grande, Eduardo Franco, Blythe Danner, Teri Polo, Skyler Gisondo.",
       "source": "Cineplexx Palas"
     },
@@ -5052,6 +4366,7 @@ window.KUDA_DATA = {
       "image": "https://image.tmdb.org/t/p/w780/jIoT0J2fNXXCYZst6OkKStQIPw9.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/5v7vW8fRA70Y02FMB0W8ubCQebc.jpg",
       "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Proslavljeni filmski redatelj Esteban Martínez stekao je status legende i zbog svojih filmova i zbog prošlosti obilježene nasiljem i neumjerenošću. Svojoj kćerki Emiliji nudi ulogu u svom novom filmu pod izgovorom da želi potaknuti razvoj njene dosad stagnirajuće glumačke…\n\nRežija: Rodrigo Sorogoyen. Uloge: Javier Bardem Victoria Luengo Melina Matthews Marina Foïs Malena Villa.",
       "source": "Cineplexx Palas"
     },
@@ -5123,9 +4438,7 @@ window.KUDA_DATA = {
           "time": "19:30"
         }
       ],
-      "image": "https://image.tmdb.org/t/p/w780/2KuYvk8uwqsVO9DPzXd1PrCO8Og.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/hQ0KvIYb6QRe7ccZqN4fJCXHNDJ.jpg",
-      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: Goran Stanković. Uloge: Dado Ćosić, Toni Mihajlovski, Boris Isaković, Goran Marković, Vučić Perović, Jasna Žalica.",
       "source": "Cineplexx Palas"
     },
@@ -5146,9 +4459,7 @@ window.KUDA_DATA = {
         }
       ],
       "note": "Novo na repertoaru",
-      "image": "https://image.tmdb.org/t/p/w780/1p1nbKsfaLo4y0T8ODfvWXupQau.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/jSYoK09Sye2vkLLwN27yIXZgOIi.jpg",
-      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: Vuk Ršumović. Uloge: Fereshteh Hosseini, Nikola Ristanovski, Reza Akhlaghirad, Vule Marković, Ivona Kustudić, Branka Katić.",
       "source": "Cineplexx Palas"
     },
@@ -5229,9 +4540,7 @@ window.KUDA_DATA = {
           "time": "21:40"
         }
       ],
-      "image": "https://image.tmdb.org/t/p/w780/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/w1Sudg2NKOO8hSiSa2IehObEHGt.jpg",
-      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: James Gray. Uloge: Adam Driver, Scarlett Johansson, Miles Teller.",
       "source": "Cineplexx Palas"
     },
