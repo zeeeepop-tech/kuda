@@ -1,5 +1,5 @@
 window.KUDA_DATA = {
-  "generated_at": "2026-12-12T19:10:24+01:00",
+  "generated_at": "2026-12-12T19:35:01+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -9,19 +9,16 @@ window.KUDA_DATA = {
     "Gradsko pozorište Jazavac: repertoire page, 2 shows (2 with a start time)",
     "Dječije pozorište RS: repertoire, 6 shows playing, 6 performances coming up",
     "SC Borik: table on /?page_id=6913, 73 rows with a date",
-    "Gigstix: listing failed (HTTP 522)",
-    "WARNING: Gigstix gave 0 events. The site may have changed.",
-    "Cinestar Delta Planet: programme, 27 films, 74 film-days",
+    "Gigstix: listing, 3 events in Banja Luka",
+    "Cinestar Delta Planet: programme, 27 films, 73 film-days",
     "Sheet Palas: 19 films, 70 film-days, 10.12.–16.12.",
-    "Sheet: 41 events added by hand (2 from the form), 18 picture swaps, 3 rows in Sakrij",
+    "Sheet: 40 events added by hand (2 from the form), 17 picture swaps, 3 rows in Sakrij",
     "SC Borik: 2 culture events wait for approval in Prijave (0 sent there now)",
     "TMDB: sharper pictures for 29 of 31 films (0 looked up now)",
     "Sheet Sakrij: 0 events hidden · rows with nothing on the site now: 2, 3, 4",
     "Sheet Akcije, row 2: „Povedi nekog dragog“ on 5 events"
   ],
-  "problems": [
-    "WARNING: Gigstix gave 0 events. The site may have changed."
-  ],
+  "problems": [],
   "form": "https://docs.google.com/forms/d/e/1FAIpQLSflNv7M4L31t8sBUV0ctrHxFMpU8Gq9oHSv1_KasTwuyW5OhA/viewform",
   "asked": [
     "banja luka dance fest 2026|2026-12-12",
@@ -85,7 +82,7 @@ window.KUDA_DATA = {
       "cover": "Artan Lili"
     }
   ],
-  "count": 205,
+  "count": 203,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -502,64 +499,6 @@ window.KUDA_DATA = {
       "source": "Cineplexx Palas"
     },
     {
-      "id": "cs-6615-20261212",
-      "kind": "kino",
-      "title": "Oni koje volimo",
-      "film": "Oni koje volimo",
-      "category": "Kino",
-      "start": "2026-12-12T19:00:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Drama",
-      "duration": "2h 15min",
-      "showtimes": [
-        {
-          "time": "19:00",
-          "hall": "Sala 3",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/oni-koje-volimo/B7E01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/jIoT0J2fNXXCYZst6OkKStQIPw9.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/5v7vW8fRA70Y02FMB0W8ubCQebc.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/oni-koje-volimo/6615",
-      "description": "Proslavljeni filmski redatelj Esteban Martínez stekao je status legende i zbog svojih filmova i zbog prošlosti obilježene nasiljem i neumjerenošću. Svojoj kćerki Emiliji nudi ulogu u svom novom filmu pod izgovorom da želi potaknuti razvoj njene dosad stagnirajuće glumačke…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cs-6516-20261212",
-      "kind": "kino",
-      "title": "Igre gladi: Svitanje nad žetvom",
-      "film": "Igre gladi: Svitanje nad žetvom",
-      "category": "Kino",
-      "start": "2026-12-12T19:00:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Akcijski",
-      "duration": "2h 38min",
-      "showtimes": [
-        {
-          "time": "19:00",
-          "hall": "Sala 6",
-          "format": "4DX - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/3BE01000023IXUNOEM"
-        },
-        {
-          "time": "21:15",
-          "hall": "Sala 2",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/A6E01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/aKmmshfnCfDlFHHx2pA4SMQyC7C.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/6516",
-      "description": "Franšiza Igre gladi do danas je zaradila više od 3,3 milijarde dolara na svjetskim kinoblagajnama, a „Svitanje nad žetvom” predstavlja novo poglavlje jedne od najuspješnijih filmskih saga modernog doba. Redatelj franšize Francis Lawrence donosi adaptaciju bestselera Suzanne…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
       "id": "cs-6623-20261212",
       "kind": "kino",
       "title": "Boiúna demon Amazone",
@@ -751,6 +690,32 @@ window.KUDA_DATA = {
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Franšiza Igre gladi do danas je zaradila više od 3,3 milijarde dolara na svjetskim kinoblagajnama, a „Svitanje nad žetvom” predstavlja novo poglavlje jedne od najuspješnijih filmskih saga modernog doba. Redatelj franšize Francis Lawrence donosi adaptaciju bestselera Suzanne…\n\nRežija: Francis Lawrence. Uloge: Elle Fanning, Mckenna Grace, Glenn Close, Ralph Fiennes, Jesse Plemons, Maya Hawke, Kieran Culkin, Joseph Zada.",
       "source": "Cineplexx Palas"
+    },
+    {
+      "id": "cs-6516-20261212",
+      "kind": "kino",
+      "title": "Igre gladi: Svitanje nad žetvom",
+      "film": "Igre gladi: Svitanje nad žetvom",
+      "category": "Kino",
+      "start": "2026-12-12T21:15:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Akcijski",
+      "duration": "2h 38min",
+      "showtimes": [
+        {
+          "time": "21:15",
+          "hall": "Sala 2",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/A6E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/aKmmshfnCfDlFHHx2pA4SMQyC7C.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/6516",
+      "description": "Franšiza Igre gladi do danas je zaradila više od 3,3 milijarde dolara na svjetskim kinoblagajnama, a „Svitanje nad žetvom” predstavlja novo poglavlje jedne od najuspješnijih filmskih saga modernog doba. Redatelj franšize Francis Lawrence donosi adaptaciju bestselera Suzanne…",
+      "source": "Cinestar Delta Planet"
     },
     {
       "id": "cs-6577-20261212",
@@ -1574,20 +1539,6 @@ window.KUDA_DATA = {
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Proslavljeni filmski redatelj Esteban Martínez stekao je status legende i zbog svojih filmova i zbog prošlosti obilježene nasiljem i neumjerenošću. Svojoj kćerki Emiliji nudi ulogu u svom novom filmu pod izgovorom da želi potaknuti razvoj njene dosad stagnirajuće glumačke…\n\nRežija: Rodrigo Sorogoyen. Uloge: Javier Bardem Victoria Luengo Melina Matthews Marina Foïs Malena Villa.",
       "source": "Cineplexx Palas"
-    },
-    {
-      "id": "rucno-20261213-premijera-predstave-ucene-zene-dramskog-",
-      "title": "Premijera predstave „Učene žene“ Dramskog studija Atrijum",
-      "category": "Pozorište",
-      "start": "2026-12-13T19:00:00+01:00",
-      "all_day": false,
-      "venue": "Banski dvor Kulturni centar",
-      "hall": "Koncertna dvorana",
-      "image": "https://drive.google.com/thumbnail?id=1Rx_bN_Wz6vaiuE6YeFazoslCrMDJaDAc&sz=w2000",
-      "url": "https://banskidvor.org/program-za-mjesec-decembar-2026-godine/",
-      "description": "Starija grupa Dramskog studija Atrijum igra Molijerove „Učene žene“. Mentorka je Aleksandra Spasojević.",
-      "source": "kuda.",
-      "score": 13
     },
     {
       "id": "cs-6615-20261213",
