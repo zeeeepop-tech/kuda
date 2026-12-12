@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T09:30:57+01:00",
+  "generated_at": "2026-12-12T09:48:03+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -9,13 +9,12 @@
     "Gradsko pozorište Jazavac: repertoire page, 2 shows (2 with a start time)",
     "Dječije pozorište RS: repertoire, 6 shows playing, 6 performances coming up",
     "SC Borik: table on /?page_id=6913, 73 rows with a date",
-    "Gigstix: event page https://gigstix.ba/event/seka-aleksic-banja-luka-25-decembar-2026/ failed (HTTP 522)",
     "Gigstix: listing, 3 events in Banja Luka",
     "Cinestar Delta Planet: programme, 27 films, 82 film-days",
     "Sheet Palas: 19 films, 70 film-days, 10.12.–16.12.",
     "Sheet: 42 events added by hand (2 from the form), 18 picture swaps, 3 rows in Sakrij",
     "SC Borik: 2 culture events wait for approval in Prijave (0 sent there now)",
-    "TMDB: sharper pictures for 29 of 31 films (1 looked up now)",
+    "TMDB: sharper pictures for 29 of 31 films (0 looked up now)",
     "Sheet Sakrij: 0 events hidden · rows with nothing on the site now: 2, 3, 4",
     "Sheet Akcije, row 2: „Povedi nekog dragog“ on 5 events"
   ],
@@ -951,7 +950,8 @@
       "url": "https://www.instagram.com/p/DgcSdpcEbHG/",
       "description": "Arhitektonsko-građevinsko-geodetski fakultet slavi 30 godina koncertom dva benda: beogradskog alter rok sastava Artan Lili i banjalučkog benda Sopot. Ulaz je slobodan.",
       "source": "kuda.",
-      "score": 11
+      "highlight": true,
+      "score": 111
     },
     {
       "id": "rucno-20261212-zene-ne-idu-u-raj",
@@ -1018,8 +1018,7 @@
       "url": "https://www.instagram.com/p/DfKnn3SIF32/",
       "description": "Banjalučki DJ Mladen Tomić svira All Night Long set u rodnom gradu: cijela noć muzike, od housea do techna.",
       "source": "kuda.",
-      "highlight": true,
-      "score": 106
+      "score": 6
     },
     {
       "id": "rucno-20261212-maja-tatic-u-pratnji-sanje-zelic",
