@@ -1294,10 +1294,15 @@ def from_sheet(today: dt.date, horizon: dt.date, log: list) -> tuple:
                                      "link": _cell(row, "link") or None, "row": n})
     except Exception as ex:
         log.append(f"Sheet Akcije: not read ({err(ex)})")
-    try:  # Karusel: this week's title or cover picture for the Instagram carousels (Besplatno, Vikend)
+    try:  # Karusel: this week's title or cover picture for the Instagram carousels (Besplatno, Vikend), and
+        # a day's two stories chosen by hand: "Danas" (the list) and "Preporuka" (the pick), events named in Naslovna
         for n, row in enumerate(_sheet_rows(tab("Karusel")), start=2):
             kind, day = fold(_cell(row, "karusel")).strip(), _sheet_date(_cell(row, "sedmica"), today)
             if not day or not kind or kind.startswith("primjer"):
+                continue
+            if kind.startswith(("danas", "preporuk")):
+                extras["carousel"].append({"day": day.isoformat(), "kind": "danas" if kind.startswith("danas") else "preporuka",
+                                           "cover": one_line(_cell(row, "naslovna")) or None})
                 continue
             extras["carousel"].append({"week": (day + dt.timedelta(days=6 - day.weekday())).isoformat(),
                                        "kind": "vikend" if kind.startswith("vikend") else "besplatno",

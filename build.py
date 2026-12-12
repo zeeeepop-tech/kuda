@@ -749,11 +749,26 @@ def social(events: list, meta: dict | None = None) -> str:
     running = [e for e in culture if _runs(e) and _times(e)[0].date() < day <= _times(e)[1].date()]
     films = len({fold(film_of(e)) for e in events if e.get("kind") == "kino" and _times(e)[0].date() == day})
     on.sort(key=lambda e: (e.get("all_day", False), _times(e)[0]))
-    shown = (on or running)[:4]
+
+    def chosen(kind: str) -> list:
+        """The sheet's Karusel row "Danas" or "Preporuka" for today: the events named in its Naslovna, in that order
+        (words from each title, split by commas: "Bure, Kontrast, Kuća, Mladen Tomić")."""
+        text = next((c.get("cover") for c in (meta or {}).get("carousel") or []
+                     if c.get("kind") == kind and c.get("day") == day.isoformat()), None)
+        found = []
+        for phrase in re.split(r"[,;]", text or ""):
+            words = set(_wordlist(phrase))
+            hit = next((e for e in on + running if words and words <= set(_wordlist(e["title"])) and e not in found), None)
+            if hit:
+                found.append(hit)
+        return found
+
+    shown = chosen("danas")[:4] or (on or running)[:4]
     if shown:
         draw(story_list(day, shown, max(0, len(on) - len(shown)), films, len(running) if on else 0), 1080, 1920, "danas-1")
     evening = lambda e: not e.get("all_day") and 18 <= _times(e)[0].hour <= 21  # same tie-break as the page
-    pick = max(on, key=lambda e: (e.get("score", 0), evening(e), -_times(e)[0].timestamp()), default=None)
+    pick = next(iter(chosen("preporuka")), None) or max(
+        on, key=lambda e: (e.get("score", 0), evening(e), -_times(e)[0].timestamp()), default=None)
     if pick:
         draw(story_pick(pick, day), 1080, 1920, "danas-2")
     today_text = _caption(f"Danas u Banjaluci · {DAYS[day.weekday()]}, {day.day}. {MONTHS[day.month - 1]}",
