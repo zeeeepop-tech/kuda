@@ -1,5 +1,5 @@
 window.KUDA_DATA = {
-  "generated_at": "2026-12-12T17:36:16+01:00",
+  "generated_at": "2026-12-12T19:10:24+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -9,16 +9,19 @@ window.KUDA_DATA = {
     "Gradsko pozorište Jazavac: repertoire page, 2 shows (2 with a start time)",
     "Dječije pozorište RS: repertoire, 6 shows playing, 6 performances coming up",
     "SC Borik: table on /?page_id=6913, 73 rows with a date",
-    "Gigstix: listing, 3 events in Banja Luka",
-    "Cinestar Delta Planet: programme, 27 films, 75 film-days",
+    "Gigstix: listing failed (HTTP 522)",
+    "WARNING: Gigstix gave 0 events. The site may have changed.",
+    "Cinestar Delta Planet: programme, 27 films, 74 film-days",
     "Sheet Palas: 19 films, 70 film-days, 10.12.–16.12.",
-    "Sheet: 40 events added by hand (2 from the form), 18 picture swaps, 3 rows in Sakrij",
+    "Sheet: 41 events added by hand (2 from the form), 18 picture swaps, 3 rows in Sakrij",
     "SC Borik: 2 culture events wait for approval in Prijave (0 sent there now)",
     "TMDB: sharper pictures for 29 of 31 films (0 looked up now)",
     "Sheet Sakrij: 0 events hidden · rows with nothing on the site now: 2, 3, 4",
     "Sheet Akcije, row 2: „Povedi nekog dragog“ on 5 events"
   ],
-  "problems": [],
+  "problems": [
+    "WARNING: Gigstix gave 0 events. The site may have changed."
+  ],
   "form": "https://docs.google.com/forms/d/e/1FAIpQLSflNv7M4L31t8sBUV0ctrHxFMpU8Gq9oHSv1_KasTwuyW5OhA/viewform",
   "asked": [
     "banja luka dance fest 2026|2026-12-12",
@@ -404,32 +407,6 @@ window.KUDA_DATA = {
       "source": "Cineplexx Palas"
     },
     {
-      "id": "cs-6607-20261212",
-      "kind": "kino",
-      "title": "Asterix: Kraljevstvo Nubije",
-      "film": "Asterix: Kraljevstvo Nubije",
-      "category": "Kino",
-      "start": "2026-12-12T17:50:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Animirani",
-      "duration": "1h 26min",
-      "showtimes": [
-        {
-          "time": "17:50",
-          "hall": "Sala 1",
-          "format": "SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/94E01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/qiJcTzvbjbqDNa4paTkOpRrzH6x.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/sXkqpLj3Ew146Qxuq7SSodKW0xv.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/asterix-kraljevstvo-nubije/6607",
-      "description": "Najhrabriji galski junaci ponovno kreću u nezaboravnu pustolovinu – samo što su ovog puta neustrašivi ratnici pretvoreni u nestašnu djecu! Kada rijedak eliksir mladosti slučajno završi u čarobnom napitku, nepokorivi Gali pretvore se u bezopasne mališane. Kako bi pronašli…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
       "id": "dp-35af0f63-202612121800",
       "title": "Bure",
       "title_original": "Буре",
@@ -473,44 +450,6 @@ window.KUDA_DATA = {
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Ovog novembra, ikona komedije i dobitnik nagrade Emmy Ben Stiller i dvostruki dobitnik Oscara Robert De Niro, ponovo udružuju snage u filmu DOZVOLA ZA NOVE FOCKERE, novom poglavlju hit-serijala \"Upoznajte roditelje\". Ovom legendarnom dvojcu, koji publiku širom svijeta zasmijava…\n\nRežija: John Hamburg. Uloge: Owen Wilson, Ben Stiller, Robert De Niro, Beanie Feldstein, Ariana Grande, Eduardo Franco, Blythe Danner, Teri Polo, Skyler Gisondo.",
       "source": "Cineplexx Palas"
-    },
-    {
-      "id": "cs-6516-20261212",
-      "kind": "kino",
-      "title": "Igre gladi: Svitanje nad žetvom",
-      "film": "Igre gladi: Svitanje nad žetvom",
-      "category": "Kino",
-      "start": "2026-12-12T18:15:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Akcijski",
-      "duration": "2h 38min",
-      "showtimes": [
-        {
-          "time": "18:15",
-          "hall": "Sala 2",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/46E01000023IXUNOEM"
-        },
-        {
-          "time": "19:00",
-          "hall": "Sala 6",
-          "format": "4DX - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/3BE01000023IXUNOEM"
-        },
-        {
-          "time": "21:15",
-          "hall": "Sala 2",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/A6E01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/aKmmshfnCfDlFHHx2pA4SMQyC7C.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/6516",
-      "description": "Franšiza Igre gladi do danas je zaradila više od 3,3 milijarde dolara na svjetskim kinoblagajnama, a „Svitanje nad žetvom” predstavlja novo poglavlje jedne od najuspješnijih filmskih saga modernog doba. Redatelj franšize Francis Lawrence donosi adaptaciju bestselera Suzanne…",
-      "source": "Cinestar Delta Planet"
     },
     {
       "id": "cp-ebenezer-bozicna-prica-20261212",
@@ -586,6 +525,38 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/oni-koje-volimo/6615",
       "description": "Proslavljeni filmski redatelj Esteban Martínez stekao je status legende i zbog svojih filmova i zbog prošlosti obilježene nasiljem i neumjerenošću. Svojoj kćerki Emiliji nudi ulogu u svom novom filmu pod izgovorom da želi potaknuti razvoj njene dosad stagnirajuće glumačke…",
+      "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "cs-6516-20261212",
+      "kind": "kino",
+      "title": "Igre gladi: Svitanje nad žetvom",
+      "film": "Igre gladi: Svitanje nad žetvom",
+      "category": "Kino",
+      "start": "2026-12-12T19:00:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Akcijski",
+      "duration": "2h 38min",
+      "showtimes": [
+        {
+          "time": "19:00",
+          "hall": "Sala 6",
+          "format": "4DX - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/3BE01000023IXUNOEM"
+        },
+        {
+          "time": "21:15",
+          "hall": "Sala 2",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/A6E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/aKmmshfnCfDlFHHx2pA4SMQyC7C.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/6516",
+      "description": "Franšiza Igre gladi do danas je zaradila više od 3,3 milijarde dolara na svjetskim kinoblagajnama, a „Svitanje nad žetvom” predstavlja novo poglavlje jedne od najuspješnijih filmskih saga modernog doba. Redatelj franšize Francis Lawrence donosi adaptaciju bestselera Suzanne…",
       "source": "Cinestar Delta Planet"
     },
     {
@@ -3822,6 +3793,20 @@ window.KUDA_DATA = {
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/6612",
       "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
       "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "rucno-20261217-second-hand-film",
+      "title": "Second Hand Film",
+      "category": "Film",
+      "start": "2026-12-17T18:00:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "price": "Besplatno",
+      "image": "https://drive.google.com/thumbnail?id=1IVIhUiHDTJgne9GH5agJ_G0Yaj0klyzx&sz=w2000",
+      "url": "https://lab-film.com/home/",
+      "description": "„Second Hand Film“ je dugometražni dokumentarni film reditelja Branka Lazića iz 2026. godine u trajanju od 75 minuta. Film prati sedmogodišnju odiseju snimanja nezavisnog igranog filma u Banjaluci, koji bez budžeta i profesionalnih uslova pokreće Aco — pjesnik, pjevač, ronilac i bivši vatrogasac — zajedno sa svojim prijateljima iz lokalnog paba. Dok ekipa u ruševinama nekadašnjeg socijalističkog industrijskog kompleksa snima postapokaliptičnu satiričnu komediju, početni entuzijazam vremenom ustupa mjesto iscrpljenosti, nesuglasicama i otporu projektu koji nikako da se završi. Kroz duhovitu i gorko ironičnu hroniku stvaranja u nemogućim okolnostima, ostvarenje donosi portret čovjeka koji odbija da odustane, vođen idejom da ne mora svaki film biti dobar, već da je važno da je naš.",
+      "source": "kuda.",
+      "score": 6
     },
     {
       "id": "rucno-20261217-snjeskovo-radionica-sve-sumbabine-tajne-",
