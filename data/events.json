@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T04:41:01+01:00",
+  "generated_at": "2026-12-12T09:30:57+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -9,12 +9,13 @@
     "Gradsko pozorište Jazavac: repertoire page, 2 shows (2 with a start time)",
     "Dječije pozorište RS: repertoire, 6 shows playing, 6 performances coming up",
     "SC Borik: table on /?page_id=6913, 73 rows with a date",
+    "Gigstix: event page https://gigstix.ba/event/seka-aleksic-banja-luka-25-decembar-2026/ failed (HTTP 522)",
     "Gigstix: listing, 3 events in Banja Luka",
     "Cinestar Delta Planet: programme, 27 films, 82 film-days",
     "Sheet Palas: 19 films, 70 film-days, 10.12.–16.12.",
-    "Sheet: 39 events added by hand (2 from the form), 18 picture swaps, 3 rows in Sakrij",
+    "Sheet: 42 events added by hand (2 from the form), 18 picture swaps, 3 rows in Sakrij",
     "SC Borik: 2 culture events wait for approval in Prijave (0 sent there now)",
-    "TMDB: sharper pictures for 28 of 30 films (0 looked up now)",
+    "TMDB: sharper pictures for 29 of 31 films (1 looked up now)",
     "Sheet Sakrij: 0 events hidden · rows with nothing on the site now: 2, 3, 4",
     "Sheet Akcije, row 2: „Povedi nekog dragog“ on 5 events"
   ],
@@ -70,9 +71,19 @@
       "kind": "besplatno",
       "title": "Free kultura ove sedmice",
       "cover": "Artan Lili"
+    },
+    {
+      "day": "2026-12-12",
+      "kind": "danas",
+      "cover": "Bure, Kontrast, Kuća, Mladen Tomić"
+    },
+    {
+      "day": "2026-12-12",
+      "kind": "preporuka",
+      "cover": "Artan Lili"
     }
   ],
-  "count": 211,
+  "count": 214,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -3073,6 +3084,20 @@
       "source": "Cineplexx Palas"
     },
     {
+      "id": "rucno-20261215-otvaranje-cetvrte-godisnje-izlozbe-likov",
+      "title": "Otvaranje četvrte godišnje izložbe likovne sekcije KUD-a „Čajavec“",
+      "category": "Izložbe",
+      "start": "2026-12-15T19:00:00+01:00",
+      "all_day": false,
+      "venue": "Dom omladine Banja Luka",
+      "price": "Besplatno",
+      "image": "https://drive.google.com/thumbnail?id=1_F_aE6dcNE4vrsbWihxf8Jw_Wh_aER7y&sz=w2000",
+      "url": "https://www.instagram.com/dom.omladine.bl/p/Dgz3JZnIRss/?hl=en",
+      "description": "Likovna sekcija KUD-a „Čajavec“ četvrti put predstavlja radove nastale tokom godine. Mentorka sekcije je akademska umjetnica Bojana Mihajlović.",
+      "source": "kuda.",
+      "score": 11
+    },
+    {
       "id": "cs-6359-20261215",
       "kind": "kino",
       "title": "Dina: Treći dio",
@@ -4274,6 +4299,21 @@
       "score": 6
     },
     {
+      "id": "rucno-20261218-dani-italijanskog-filma-kolibri",
+      "title": "Dani italijanskog filma: Kolibri",
+      "category": "Film",
+      "start": "2026-12-18T18:00:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "price": "Besplatno",
+      "image": "https://image.tmdb.org/t/p/w780/xB4O01bkdqxxaHBAjsISU6jY438.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/qRSn4GVnufzlGbHkbZkTOPgViQX.jpg",
+      "image_credit": "TMDB",
+      "description": "Dani italijanskog filma stižu i u Banjaluku. Prikazuje se drama „Kolibri“ (Il colibrì) rediteljke Francesce Archibugi, prema romanu Sandra Veronesija: sjećanja Marca Carrere otkrivaju nekoliko decenija života jedne porodice i ljubav kojoj se stalno vraća. Igraju Pierfrancesco Favino, Kasia Smutniak i Bérénice Bejo. Trajanje: 126 min. Organizuju Ambasada Italije u Sarajevu i Società Dante Alighieri Sarajevo.",
+      "source": "kuda.",
+      "score": 6
+    },
+    {
       "id": "rucno-20261218-promocija-romana-brat-vojislava-milutina",
       "title": "Promocija romana „Brat“ Vojislava Milutina",
       "category": "Razgovori",
@@ -4629,6 +4669,21 @@
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dina-treci-dio/6359",
       "description": "Finale trilogije donosi snažniji, brži i vizualno impresivniji spektakl. Radnja se odvija 17 godina nakon prethodnog poglavlja i baca nas ravno u sudbonosni uspon Paula Atreidesa – čovjeka koji više nije samo nasljednik, već arhitekt vlastite, gotovo božanske sudbine. Drevni…",
       "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "rucno-20261220-praznicni-mini-koncert-kulhora",
+      "title": "Praznični mini koncert KulHora",
+      "category": "Muzika",
+      "start": "2026-12-20T18:00:00+01:00",
+      "all_day": false,
+      "venue": "Dom omladine Banja Luka",
+      "hall": "Hol 3",
+      "price": "Besplatno",
+      "image": "https://drive.google.com/thumbnail?id=1rTgfu1j5tHobvt2a-1ES9SN74__Zy7Pg&sz=w2000",
+      "url": "https://www.instagram.com/kulhor_bl/p/Dg0W6adT4iW/?hl=en",
+      "description": "U okviru manifestacije „Banjalučka zima“ Dom omladine organizuje praznični mini koncert hora KulHor, kao zajednički poklon Doma omladine, Grada Banjaluke i UG Kultura plus. Druženje uz pjesmu i prazničnu atmosferu.",
+      "source": "kuda.",
+      "score": 6
     },
     {
       "id": "cs-6650-20261220",
