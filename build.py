@@ -1049,7 +1049,7 @@ CSS = """
 a{color:inherit}:focus-visible{outline:2px solid #2B4BFF;outline-offset:2px}button{font:inherit;color:inherit;cursor:pointer}
 .wrap{width:100%;max-width:1128px;margin:0 auto;padding:0 16px}
 .top{border-bottom:1px solid var(--line)}.bar{display:flex;align-items:center;gap:10px;min-height:60px}
-.logo{font:800 28px/1 var(--display);letter-spacing:-.04em;text-decoration:none}.logo span{color:var(--accent)}
+.logo{font:800 28px/1 "Bricolage Grotesque","Inter",system-ui,sans-serif;letter-spacing:-.04em;text-decoration:none}.logo span{color:var(--accent)}
 .city{display:inline-flex;align-items:center;min-height:32px;padding:0 10px;border:1px solid var(--line-strong);border-radius:999px;font-size:13px;font-weight:600}
 .back{margin-left:auto;display:inline-flex;align-items:center;gap:6px;min-height:44px;font-size:14px;font-weight:600;text-decoration:none}
 .event{display:grid;gap:22px;padding-top:16px;padding-bottom:56px}
@@ -1179,6 +1179,52 @@ MANIFEST = {
 }
 
 
+# How the reader sees the site, set before anything is drawn: the same block as in index.html (keep the two alike).
+LOOK_HEAD = """<script>
+  // How the reader sees the site, set before anything is drawn (the same in build.py's head()): the theme follows the
+  // phone's setting unless Svijetla or Tamna was chosen in the footer; with Ćirilica the page stays hidden until look.js
+  // has turned its text Cyrillic (at most 1.5 s, in case look.js doesn't load).
+  window.KUDA_LOOK = (function () {
+    var root = document.documentElement, q = new URLSearchParams(location.search);
+    var mem = function (k, v) { try { if (v === undefined) return localStorage.getItem(k); if (v) localStorage.setItem(k, v); else localStorage.removeItem(k); } catch (e) { return null; } };
+    if (/^(tamna|svijetla)$/.test(q.get("tema") || "")) mem("kuda.tema", q.get("tema"));  // a link can choose too
+    if (/^(cirilica|latinica)$/.test(q.get("pismo") || "")) mem("kuda.pismo", q.get("pismo"));
+    var sys = window.matchMedia ? matchMedia("(prefers-color-scheme: dark)") : null;
+    var tema = function () { return mem("kuda.tema") || "auto"; };
+    var paint = function () {
+      var t = tema(), dark = t === "tamna" || (t === "auto" && !!sys && sys.matches);
+      root.classList.toggle("dark", dark);
+      var m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = dark ? "#121211" : "#FFFFFF";
+    };
+    paint();
+    if (sys && sys.addEventListener) sys.addEventListener("change", paint);
+    var cyr = mem("kuda.pismo") === "cirilica";
+    if (cyr) { root.classList.add("cyr", "cyr-wait"); root.lang = "sr-Cyrl"; setTimeout(function () { root.classList.remove("cyr-wait"); }, 1500); }
+    return { cyr: cyr, mem: mem, tema: tema, paint: paint };
+  })();
+</script>"""
+
+DARK_CSS = """
+html.dark{color-scheme:dark;--ink:#F2F2EC;--muted:#A4A49B;--line:#2A2A26;--line-strong:#3A3A35;--soft:#1B1B19;--soft-2:#232320;--accent:#FF6A26}
+html.dark body,html.dark .btn,html.dark .tab,html.dark .lists .save{background:#121211}
+html.dark .btn.primary{color:#121211}
+html.dark .tab[aria-current]{background:#2A1810;border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent);color:#fff}
+html.dark .lists .tag.free{background:#16351F;color:#BDE5C8}html.dark .lists .tag.promo{background:#46200D;color:#FFC6A8}
+html.dark footer{background:#0A0A09;color:#F2F2EC;border-top:1px solid var(--line)}
+html.dark .hero figcaption{background:rgba(18,18,17,.85);color:#F2F2EC}
+html.dark :focus-visible{outline-color:#7D93FF}
+html.cyr-wait body{visibility:hidden}
+footer .look{margin-top:14px;font-size:13px;color:#8E8E86}
+footer .look button{display:inline-flex;align-items:center;min-height:32px;padding:0 2px;border:0;background:none;color:#B5B5AD;font:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+footer .look button[aria-pressed=true]{color:#fff;font-weight:700;text-decoration:none}
+"""
+
+LOOK_SWITCHES = ('<p class="look"><span>Pismo:</span> <button type="button" data-pismo="latinica" data-latin>Latinica</button> · '
+                 '<button type="button" data-pismo="cirilica" data-latin>Ћирилица</button><br><span>Tema:</span> '
+                 '<button type="button" data-tema="auto">Automatska</button> · <button type="button" data-tema="svijetla">Svijetla</button> · '
+                 '<button type="button" data-tema="tamna">Tamna</button></p>')
+
+
 def head(title: str, description: str, url: str, image: str, prefix: str, extra: str = "") -> str:
     return f"""<!DOCTYPE html>
 <html lang="sr-Latn">
@@ -1199,6 +1245,7 @@ def head(title: str, description: str, url: str, image: str, prefix: str, extra:
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#FFFFFF">
+{LOOK_HEAD}
 <link rel="icon" href="{prefix}favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="{prefix}apple-touch-icon.png">
 {APP_HEAD}
@@ -1218,7 +1265,8 @@ def footer(sources: list) -> str:
     return f"""<footer><div class="wrap"><span class="logo">kuda<span>.</span></span>
 <p>Nezavisni vodič kroz kulturu Banjaluke. Podaci se preuzimaju sa zvaničnih stranica ustanova, a svaki događaj vodi na izvor.</p>
 <p class="links"><a href="/danas/">Danas</a> · <a href="/vikend/">Vikend</a> · <a href="/besplatno/">Besplatno</a> · <a href="/dodaj/">Dodaj događaj</a> · <a href="/#app">Aplikacija</a> · Kontakt: <a href="mailto:{CONTACT}">{CONTACT}</a></p>
-<p>Izvori: {esc(" · ".join(sources))}</p></div></footer>"""
+<p>Izvori: {esc(" · ".join(sources))}</p>{LOOK_SWITCHES}</div></footer>
+<script src="/look.js"></script>"""
 
 
 def event_page(e: dict, others: list, sources: list, twins: list = ()) -> str:
@@ -1665,7 +1713,7 @@ def main() -> int:
         shutil.rmtree(OUT)
     (OUT / "data").mkdir(parents=True)
     (OUT / "assets").mkdir()
-    (OUT / "assets" / "event.css").write_text(CSS.strip() + "\n" + LIST_CSS.strip() + "\n", encoding="utf-8")
+    (OUT / "assets" / "event.css").write_text(CSS.strip() + "\n" + LIST_CSS.strip() + "\n" + DARK_CSS.strip() + "\n", encoding="utf-8")
     apply_image_rules(events)
 
     made = 0
@@ -1699,6 +1747,7 @@ def main() -> int:
     (OUT / "data" / "events.json").write_text(text, encoding="utf-8")
     (OUT / "data" / "events.js").write_text(f"window.KUDA_DATA = {text};\n", encoding="utf-8")
     shutil.copyfile(ROOT / "index.html", OUT / "index.html")
+    shutil.copyfile(ROOT / "look.js", OUT / "look.js")  # the theme and Ćirilica, for every page
     (OUT / "manifest.webmanifest").write_text(json.dumps(MANIFEST, ensure_ascii=False, indent=1), encoding="utf-8")
     if (ROOT / "sw.js").exists():  # keeps the program on the phone for offline use
         shutil.copyfile(ROOT / "sw.js", OUT / "sw.js")

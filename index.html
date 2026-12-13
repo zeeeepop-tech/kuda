@@ -17,6 +17,29 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#FFFFFF">
+<script>
+  // How the reader sees the site, set before anything is drawn (the same in build.py's head()): the theme follows the
+  // phone's setting unless Svijetla or Tamna was chosen in the footer; with Ćirilica the page stays hidden until look.js
+  // has turned its text Cyrillic (at most 1.5 s, in case look.js doesn't load).
+  window.KUDA_LOOK = (function () {
+    var root = document.documentElement, q = new URLSearchParams(location.search);
+    var mem = function (k, v) { try { if (v === undefined) return localStorage.getItem(k); if (v) localStorage.setItem(k, v); else localStorage.removeItem(k); } catch (e) { return null; } };
+    if (/^(tamna|svijetla)$/.test(q.get("tema") || "")) mem("kuda.tema", q.get("tema"));  // a link can choose too
+    if (/^(cirilica|latinica)$/.test(q.get("pismo") || "")) mem("kuda.pismo", q.get("pismo"));
+    var sys = window.matchMedia ? matchMedia("(prefers-color-scheme: dark)") : null;
+    var tema = function () { return mem("kuda.tema") || "auto"; };
+    var paint = function () {
+      var t = tema(), dark = t === "tamna" || (t === "auto" && !!sys && sys.matches);
+      root.classList.toggle("dark", dark);
+      var m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = dark ? "#121211" : "#FFFFFF";
+    };
+    paint();
+    if (sys && sys.addEventListener) sys.addEventListener("change", paint);
+    var cyr = mem("kuda.pismo") === "cirilica";
+    if (cyr) { root.classList.add("cyr", "cyr-wait"); root.lang = "sr-Cyrl"; setTimeout(function () { root.classList.remove("cyr-wait"); }, 1500); }
+    return { cyr: cyr, mem: mem, tema: tema, paint: paint };
+  })();
+</script>
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
@@ -31,6 +54,29 @@
   --display: "Bricolage Grotesque", "Inter", system-ui, sans-serif;
   --text: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
+/* dark theme: the same page in dark colours; what was black on white turns light on dark */
+html.dark {
+  color-scheme: dark;
+  --ink: #F2F2EC; --muted: #A4A49B; --line: #2A2A26; --line-strong: #3A3A35;
+  --soft: #1B1B19; --soft-2: #232320; --paper: #121211; --accent: #FF6A26;
+}
+html.dark .daysbar { background: rgba(18, 18, 17, 0.9); }
+/* the chosen day and category: a quiet dark fill with an orange edge, not a glaring white one */
+html.dark .day[aria-pressed="true"], html.dark .chip[aria-pressed="true"] { background: #2A1810; border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); color: #FFFFFF; }
+html.dark .day[aria-pressed="true"] small, html.dark .day[aria-pressed="true"] i, html.dark .chip[aria-pressed="true"] .n { color: #FFB08A; }
+html.cyr-wait body { visibility: hidden; }
+html.dark .dayhead .eyebrow { color: var(--muted); }
+html.dark .feature { background: #1B1B19; }
+html.dark footer, html.dark .toast, html.dark .appbar { background: #0A0A09; color: #F2F2EC; }
+html.dark footer { border-top: 1px solid var(--line); }
+html.dark .tag.free { background: #16351F; color: #BDE5C8; }
+html.dark .tag.promo { background: #46200D; color: #FFC6A8; }
+html.dark .empty { border-color: var(--line-strong); }
+html.dark .media .sl { background: rgba(35, 35, 32, 0.92); }
+html.dark :focus-visible { outline-color: #7D93FF; }
+/* Lat / Ћир: which script the page is written in */
+.script-btn { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; margin-left: auto; padding: 0; border: 1px solid var(--line-strong); border-radius: 50%; background: var(--paper); color: var(--ink); font: 600 13px/1 var(--text); letter-spacing: -0.01em; } /* a circle like search, beside it */
+.script-btn + #search-toggle, .script-btn ~ .search { margin-left: 0; } /* on a computer: beside the search field */
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; background: var(--ink); }
 html.at-top { background: var(--paper); }
@@ -54,7 +100,7 @@ svg { flex: none; }
 /* header */
 .top { border-bottom: 1px solid var(--line); }
 .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; min-height: 60px; padding-top: 8px; padding-bottom: 8px; }
-.logo { font: 800 28px/1 var(--display); letter-spacing: -0.04em; text-decoration: none; }
+.logo { font: 800 28px/1 "Bricolage Grotesque", "Inter", system-ui, sans-serif; letter-spacing: -0.04em; text-decoration: none; } /* the logo keeps its font in Cyrillic too */
 .logo span { color: var(--accent); }
 .city { display: inline-flex; align-items: center; min-height: 32px; padding: 0 10px; border: 1px solid var(--line-strong); border-radius: 999px; font-size: 13px; font-weight: 600; }
 .icon-btn { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; border: 1px solid var(--line-strong); border-radius: 50%; background: var(--paper); }
@@ -82,6 +128,7 @@ svg { flex: none; }
 .day small { font-size: 13px; font-weight: 600; color: var(--muted); }
 .day b { font: 800 26px/1 var(--display); letter-spacing: -0.02em; }
 .day svg { width: 26px; height: 26px; }
+.day.later svg { width: 24px; height: 24px; }
 .day[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
 .day[aria-pressed="true"] small, .day[aria-pressed="true"] i { color: #C9C9C1; }
 .day.empty-day { opacity: 0.5; }
@@ -267,6 +314,9 @@ footer p { margin: 0; max-width: 560px; font-size: 14px; color: #B5B5AD; }
 footer .status, footer #sources, footer .tmdb { font-size: 12px; color: #8E8E86; } /* tertiary: update time, sources, credits */
 footer .tmdb { margin-top: 6px; }
 footer .logo { display: inline-block; margin-bottom: 10px; color: #fff; }
+footer .look { margin-top: 14px; font-size: 13px; color: #8E8E86; }
+footer .look button { display: inline-flex; align-items: center; min-height: 32px; padding: 0 2px; border: 0; background: none; color: #B5B5AD; font: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+footer .look button[aria-pressed="true"] { color: #fff; font-weight: 700; text-decoration: none; }
 footer a { color: #fff; text-underline-offset: 3px; }
 footer .links { margin-top: 12px; }
 
@@ -360,6 +410,7 @@ footer .links { margin-top: 12px; }
   <div class="wrap bar">
     <a class="logo" href="./" aria-label="kuda. — početna">kuda<span>.</span></a>
     <span class="city">Banjaluka</span>
+    <button class="script-btn" id="script-toggle" type="button" data-latin aria-label="Ćirilica">Ћир</button>
     <button class="icon-btn" id="search-toggle" type="button" aria-label="Pretraga" aria-expanded="false" aria-controls="search">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
     </button>
@@ -393,6 +444,8 @@ footer .links { margin-top: 12px; }
       <span class="logo">kuda<span>.</span></span>
       <p>Nezavisni vodič kroz kulturu Banjaluke. Podaci se preuzimaju sa zvaničnih stranica ustanova, a svaki događaj vodi na izvor.</p>
       <p class="links"><a href="/danas/">Danas</a> · <a href="/vikend/">Vikend</a> · <a href="/besplatno/">Besplatno</a> · <a href="/dodaj/">Dodaj događaj</a> · <a href="#app">Aplikacija</a> · Kontakt: <a href="mailto:info@kudaugrad.com">info@kudaugrad.com</a></p>
+      <p class="look"><span>Pismo:</span> <button type="button" data-pismo="latinica" data-latin>Latinica</button> · <button type="button" data-pismo="cirilica" data-latin>Ћирилица</button><br>
+      <span>Tema:</span> <button type="button" data-tema="auto">Automatska</button> · <button type="button" data-tema="svijetla">Svijetla</button> · <button type="button" data-tema="tamna">Tamna</button></p>
     </div>
     <div>
       <p class="status" id="status"></p>
@@ -407,6 +460,7 @@ footer .links { margin-top: 12px; }
 
 <noscript><p class="wrap">Za prikaz događaja uključi JavaScript.</p></noscript>
 <script src="data/events.js"></script>
+<script src="/look.js"></script>
 <script data-goatcounter="https://kudaugrad.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>  <!-- visitor stats, no cookies -->
 <script>
 (function () {
@@ -451,7 +505,9 @@ footer .links { margin-top: 12px; }
   const keyOf = (d) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
   const addDays = (d, n) => new Date(d.getFullYear(), d.getMonth(), d.getDate() + n);
   const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
-  const fold = (s) => String(s || "").toLowerCase().replace(/đ/g, "dj").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  const LAT = { а: "a", б: "b", в: "v", г: "g", д: "d", ђ: "dj", е: "e", ж: "z", з: "z", и: "i", ј: "j", к: "k", л: "l", љ: "lj", м: "m", н: "n", њ: "nj", о: "o", п: "p", р: "r", с: "s", т: "t", ћ: "c", у: "u", ф: "f", х: "h", ц: "c", ч: "c", џ: "dz", ш: "s" };
+  const fold = (s) => String(s || "").toLowerCase().replace(/[а-шђјљњћџ]/g, (c) => LAT[c] || c)
+    .replace(/đ/g, "dj").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
   const hhmm = (d) => `${pad(d.getHours())}:${pad(d.getMinutes())}`;
   const longDate = (d) => `${cap(DAYS[d.getDay()])}, ${d.getDate()}. ${MONTHS[d.getMonth()]}`;
   const shortDate = (d) => `${DAYS_SHORT[d.getDay()]} ${d.getDate()}. ${MON[d.getMonth()]}`;
@@ -745,7 +801,7 @@ footer .links { margin-top: 12px; }
       html += `<button class="day${has((e) => e.key === key) ? "" : " empty-day"}" type="button" data-day="${key}" aria-pressed="${state.day === key}" aria-label="${esc(longDate(d))}"><small>${i === 0 ? "Danas" : DAYS_SHORT[d.getDay()]}</small><b>${d.getDate()}</b></button>`;
     }
     if (all.some((e) => e.key >= weekEnd)) {
-      html += `<button class="day" type="button" data-day="later" aria-pressed="${state.day === "later"}" aria-label="Kasnije" title="Kasnije"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>`;
+      html += `<button class="day later" type="button" data-day="later" aria-pressed="${state.day === "later"}"><small>Kasnije</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>`;
     }
     $("#days").innerHTML = html;
   }
@@ -756,7 +812,7 @@ footer .links { margin-top: 12px; }
       const items = all.filter((e) => (c === "Sve" || e.category === c) && matches(e, "cat"));
       return c === "Kino" ? new Set(items.map(filmKey)).size : items.filter((e) => !isKino(e)).length;
     };
-    $("#filters").innerHTML = ["Sve"].concat(present).map((c) =>
+    $("#filters").innerHTML = ["Sve"].concat(present).filter((c) => c === "Sve" || c === state.cat || count(c) > 0).map((c) =>
       `<button class="chip" type="button" data-cat="${esc(c)}" aria-pressed="${state.cat === c}">${esc(c)}<span class="n">${count(c)}</span></button>`).join("")
       + `<span class="chip-sep" aria-hidden="true"></span>`
       + `<button class="chip" type="button" data-toggle="free" aria-pressed="${state.free}">Samo besplatno</button>`
