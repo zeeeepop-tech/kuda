@@ -1181,23 +1181,21 @@ MANIFEST = {
 
 # How the reader sees the site, set before anything is drawn: the same block as in index.html (keep the two alike).
 LOOK_HEAD = """<script>
-  // How the reader sees the site, set before anything is drawn (the same in build.py's head()): the theme follows the
-  // phone's setting unless Svijetla or Tamna was chosen in the footer; with Ćirilica the page stays hidden until look.js
-  // has turned its text Cyrillic (at most 1.5 s, in case look.js doesn't load).
+  // How the reader sees the site, set before anything is drawn (the same in build.py's head()): light, or dark when Tamna
+  // was chosen in the footer; with Ćirilica (the header's Ћир) the page stays hidden until look.js has turned its text
+  // Cyrillic (at most 1.5 s, in case look.js doesn't load).
   window.KUDA_LOOK = (function () {
     var root = document.documentElement, q = new URLSearchParams(location.search);
     var mem = function (k, v) { try { if (v === undefined) return localStorage.getItem(k); if (v) localStorage.setItem(k, v); else localStorage.removeItem(k); } catch (e) { return null; } };
     if (/^(tamna|svijetla)$/.test(q.get("tema") || "")) mem("kuda.tema", q.get("tema"));  // a link can choose too
     if (/^(cirilica|latinica)$/.test(q.get("pismo") || "")) mem("kuda.pismo", q.get("pismo"));
-    var sys = window.matchMedia ? matchMedia("(prefers-color-scheme: dark)") : null;
-    var tema = function () { return mem("kuda.tema") || "auto"; };
+    var tema = function () { return mem("kuda.tema") === "tamna" ? "tamna" : "svijetla"; };  // light unless Tamna was chosen
     var paint = function () {
-      var t = tema(), dark = t === "tamna" || (t === "auto" && !!sys && sys.matches);
+      var dark = tema() === "tamna";
       root.classList.toggle("dark", dark);
       var m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = dark ? "#121211" : "#FFFFFF";
     };
     paint();
-    if (sys && sys.addEventListener) sys.addEventListener("change", paint);
     var cyr = mem("kuda.pismo") === "cirilica";
     if (cyr) { root.classList.add("cyr", "cyr-wait"); root.lang = "sr-Cyrl"; setTimeout(function () { root.classList.remove("cyr-wait"); }, 1500); }
     return { cyr: cyr, mem: mem, tema: tema, paint: paint };
@@ -1219,9 +1217,7 @@ footer .look button{display:inline-flex;align-items:center;min-height:32px;paddi
 footer .look button[aria-pressed=true]{color:#fff;font-weight:700;text-decoration:none}
 """
 
-LOOK_SWITCHES = ('<p class="look"><span>Pismo:</span> <button type="button" data-pismo="latinica" data-latin>Latinica</button> · '
-                 '<button type="button" data-pismo="cirilica" data-latin>Ћирилица</button><br><span>Tema:</span> '
-                 '<button type="button" data-tema="auto">Automatska</button> · <button type="button" data-tema="svijetla">Svijetla</button> · '
+LOOK_SWITCHES = ('<p class="look"><span>Tema:</span> <button type="button" data-tema="svijetla">Svijetla</button> · '
                  '<button type="button" data-tema="tamna">Tamna</button></p>')
 
 

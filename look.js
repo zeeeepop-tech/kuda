@@ -2,8 +2,8 @@
 // Ćirilica: the pages are written in Latin; with Ћирилица chosen, their text turns Cyrillic as it appears, also what the
 // page draws later (lists, an event's detail). Words from other languages (The Road, Cinestar), Roman numerals, the logo
 // and links stay in Latin. The headings' font (Bricolage Grotesque) has no Cyrillic letters, so they take Onest.
-// The choices (Pismo: Latinica / Ћирилица, Tema: Automatska / Svijetla / Tamna) stay in this browser; KUDA_LOOK, at the top
-// of each page, has already applied them before anything was drawn.
+// The choices (Ћир/Lat in the home page's header, Tema: Svijetla / Tamna in every footer) stay in this browser; KUDA_LOOK,
+// at the top of each page, has already applied them before anything was drawn. Light is the default.
 (function () {
   var L = window.KUDA_LOOK;
   if (!L) return;
@@ -77,7 +77,7 @@
   }
   root.classList.remove("cyr-wait");  // the page was hidden until its text was Cyrillic
 
-  // The switches: "Ћир"/"Lat" in the home page's header, and Pismo and Tema in every page's footer
+  // The switches: "Ћир"/"Lat" in the home page's header, Tema in every page's footer
   var setScript = function (cyr) { if (cyr !== L.cyr) { L.mem("kuda.pismo", cyr ? "cirilica" : "latinica"); location.reload(); } };
   var head = document.getElementById("script-toggle");
   if (head) {
@@ -86,16 +86,12 @@
     head.setAttribute("aria-label", L.cyr ? "Latinica" : "Ćirilica");
     head.addEventListener("click", function () { setScript(!L.cyr); });
   }
-  [].forEach.call(document.querySelectorAll("[data-pismo]"), function (b) {
-    b.setAttribute("aria-pressed", String((b.getAttribute("data-pismo") === "cirilica") === L.cyr));
-    b.addEventListener("click", function () { setScript(b.getAttribute("data-pismo") === "cirilica"); });
-  });
   var temas = [].slice.call(document.querySelectorAll("[data-tema]"));
   var showTema = function () { temas.forEach(function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-tema") === L.tema())); }); };
   temas.forEach(function (b) {
     b.addEventListener("click", function () {
       var t = b.getAttribute("data-tema");
-      L.mem("kuda.tema", t === "auto" ? "" : t);
+      L.mem("kuda.tema", t === "tamna" ? "tamna" : "");
       L.paint();
       showTema();
     });
