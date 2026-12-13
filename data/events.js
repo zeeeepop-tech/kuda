@@ -1,5 +1,5 @@
 window.KUDA_DATA = {
-  "generated_at": "2026-12-13T04:57:03+01:00",
+  "generated_at": "2026-12-13T07:09:54+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -12,7 +12,7 @@ window.KUDA_DATA = {
     "Gigstix: listing, 3 events in Banja Luka",
     "Cinestar Delta Planet: programme, 27 films, 66 film-days",
     "Sheet Palas: 19 films, 53 film-days, 10.12.–16.12.",
-    "Sheet: 38 events added by hand (1 from the form), 17 picture swaps, 3 rows in Sakrij",
+    "Sheet: 37 events added by hand (1 from the form), 17 picture swaps, 3 rows in Sakrij",
     "SC Borik: 2 culture events wait for approval in Prijave (0 sent there now)",
     "TMDB: sharper pictures for 29 of 31 films (0 looked up now)",
     "Sheet Sakrij: 0 events hidden · rows with nothing on the site now: 2, 3, 4",
@@ -77,7 +77,7 @@ window.KUDA_DATA = {
       "cover": "Artan Lili"
     }
   ],
-  "count": 174,
+  "count": 173,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -695,20 +695,6 @@ window.KUDA_DATA = {
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: Miroslav Terzić. Uloge: Tihana Lazović, Branislav Trifunović, Klara Hrvanović, Anđela Alavirević, Jovan Ginić.",
       "source": "Cineplexx Palas"
-    },
-    {
-      "id": "rucno-20261213-koncert-izvodjackog-ansambla-kud-cajavec",
-      "title": "Koncert izvođačkog ansambla KUD „Čajavec“",
-      "category": "Muzika",
-      "start": "2026-12-13T18:00:00+01:00",
-      "all_day": false,
-      "venue": "Narodno pozorište Republike Srpske",
-      "price": "15 KM",
-      "image": "https://drive.google.com/thumbnail?id=1HFZZEpf-CfbZB8vx0bOr4CI-YauZ-ZMD&sz=w2000",
-      "url": "https://www.instagram.com/p/DgkTtCHRhyr/",
-      "description": "KUD „Čajavec“ iz Banje Luke poziva na koncert svog izvođačkog ansambla na sceni Narodnog pozorišta Republike Srpske. Ulaznice se kupuju u prostorijama KUD-a (Teniski centar, Olimpijskih pobjednika, sprat -2, ulaz sa glavne ulice), od utorka do petka od 18.30 do 21 čas. Rezervacija ulaznica nije moguća.",
-      "source": "kuda.",
-      "score": 45
     },
     {
       "id": "cp-dozvola-za-nove-fockere-20261213",
