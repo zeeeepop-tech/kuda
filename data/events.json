@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T12:40:11+01:00",
+  "generated_at": "2026-12-13T13:01:15+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -1290,6 +1290,7 @@
       "venue": "Gradsko pozorište Jazavac",
       "hall": "Dječija Juhu scena",
       "organizer": "GP Jazavac",
+      "note": "Preostale ulaznice u direktnoj prodaji",
       "image": "https://drive.google.com/thumbnail?id=1svnbARjZuqAQUP60DB80lTuBMeyp2T9f&sz=w2000",
       "url": "https://gpj.ba/repertoar/",
       "description": "Premijera lutkarske predstave za djecu u dramatizaciji Aleksandra Vasiljevića i režiji Belinde Stijak. Igraju Slobodan Perišić, Velimir Blanić i, prvi put u profesionalnom angažmanu, Mila Stanojević. Scenografija i kostimi: Zorana Klječanin.",
@@ -3024,20 +3025,6 @@
       "source": "Cinestar Delta Planet"
     },
     {
-      "id": "rucno-20261218-luton-scepa",
-      "title": "Luton & Šćepa",
-      "category": "Muzika",
-      "start": "2026-12-18T00:00:00+01:00",
-      "all_day": true,
-      "venue": "K.S.E.T.",
-      "price": "20 KM",
-      "image": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/948723706_18582309304077506_6593620017682911612_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=JCfDFYHx4u8Q7kNvwG067GB&_nc_oc=AdoTXc-hrrCIDC9-Wc3Jm8NmyWPUldJfV4MqbdF3w2SZ_v4wCgv5qP55gZQbPFAIlcU&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=74y3FvVvmQ50U51jS2O6yw&_nc_tpa=Q5bMBQIDO5X0ErivM8DPcdKTSlxcDWOb0O47y2fa7KSFMXsuVe_RzCcILONbQAn6M23ZsNktHyjod1mOTw&_nc_ct=FQQ1Ciw8FQoVDAAAAA&oh=00_AQVXlToYE7qrcNa6MW0QwIz-lGAb_fmdQ7v00i9jFFMpwA&oe=6B240ADA",
-      "url": "https://www.instagram.com/reel/DgsTtMptlZE/",
-      "description": "Limited number of tickets available at the door.\nNo pre-sale, no reservations.",
-      "source": "kuda.",
-      "score": 6
-    },
-    {
       "id": "rucno-20261218-izlozba-fotografija-lice-braniteljice",
       "title": "Izložba fotografija „Lice braniteljice“",
       "category": "Izložbe",
@@ -3231,6 +3218,20 @@
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dina-treci-dio-pauza-15-min/6650",
       "description": "Finale trilogije donosi snažniji, brži i vizualno impresivniji spektakl. Radnja se odvija 17 godina nakon prethodnog poglavlja i baca nas ravno u sudbonosni uspon Paula Atreidesa – čovjeka koji više nije samo nasljednik, već arhitekt vlastite, gotovo božanske sudbine. Drevni…",
       "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "rucno-20261218-luton-scepa",
+      "title": "Luton & Šćepa",
+      "category": "Muzika",
+      "start": "2026-12-18T22:00:00+01:00",
+      "all_day": false,
+      "venue": "K.S.E.T.",
+      "price": "20 KM",
+      "image": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/948723706_18582309304077506_6593620017682911612_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=JCfDFYHx4u8Q7kNvwG067GB&_nc_oc=AdoTXc-hrrCIDC9-Wc3Jm8NmyWPUldJfV4MqbdF3w2SZ_v4wCgv5qP55gZQbPFAIlcU&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=74y3FvVvmQ50U51jS2O6yw&_nc_tpa=Q5bMBQIDO5X0ErivM8DPcdKTSlxcDWOb0O47y2fa7KSFMXsuVe_RzCcILONbQAn6M23ZsNktHyjod1mOTw&_nc_ct=FQQ1Ciw8FQoVDAAAAA&oh=00_AQVXlToYE7qrcNa6MW0QwIz-lGAb_fmdQ7v00i9jFFMpwA&oe=6B240ADA",
+      "url": "https://www.instagram.com/reel/DgsTtMptlZE/",
+      "description": "Limited number of tickets available at the door.\nNo pre-sale, no reservations.",
+      "source": "kuda.",
+      "score": 6
     },
     {
       "id": "cs-6612-20261219",
