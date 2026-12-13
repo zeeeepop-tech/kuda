@@ -1,12 +1,18 @@
 window.KUDA_DATA = {
-  "generated_at": "2026-12-13T20:21:45+01:00",
+  "generated_at": "2026-12-13T20:52:50+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
   "log": [
     "Narodno pozorište RS: REST API, 11 events",
-    "Banski dvor: REST API, 1 events",
-    "Gradsko pozorište Jazavac: repertoire page, 2 shows (2 with a start time)",
+    "Banski dvor: REST API not available (HTTP 403), trying iCal",
+    "Banski dvor: iCal /events/?ical=1 failed (ValueError: no events in the feed)",
+    "Banski dvor: iCal /events/list/?ical=1 failed (ValueError: no events in the feed)",
+    "Banski dvor: page /events/ failed (ValueError: no event data on the page)",
+    "WARNING: Banski dvor gave 0 events; kept 1 from the run of 2026-12-13.",
+    "Gradsko pozorište Jazavac: no shows on the page (12012 characters, title: One moment, please...)",
+    "Gradsko pozorište Jazavac: repertoire page, 0 shows (0 with a start time)",
+    "WARNING: Gradsko pozorište Jazavac gave 0 events. The site may have changed.",
     "Dječije pozorište RS: repertoire, 5 shows playing, 5 performances coming up",
     "SC Borik: table on /?page_id=6913, 73 rows with a date",
     "Gigstix: listing, 3 events in Banja Luka",
@@ -17,12 +23,14 @@ window.KUDA_DATA = {
     "Instagram radar: 0 of 10 accounts read · 0 new events, 0 sent to Prijave",
     "WARNING: Instagram radar: not read: dom.omladine.bl (API access blocked.); uniblskc (API access blocked.); msurs (API access blocked.); vagongallery (API access blocked.); eklektikbar (API access blocked.); dkcincel (API access blocked.); muzejrepublikesrpske (API access blocked.); kucamilanovica (API access blocked.); nub_republike_srpske (API access blocked.); ksetbl (API access blocked.). Check the name in the tab Instagram; only Business and Creator accounts can be read.",
     "Narodno pozorište RS: photos for 7 of 10 plays",
-    "TMDB: sharper pictures for 27 of 28 films (1 looked up now)",
+    "TMDB: sharper pictures for 27 of 28 films (0 looked up now)",
     "Premieres: Dina: Treći dio (Pretpremijera, 15.12.), Iznad ponora (Premijera, 14.12.), Jumanji: Otvoreni svijet (Pretpremijera, 23.12.), Osvetnici: Uspon Doktora Dooma (Pretpremijera, 16.12.), The Road (Premijera, 14.12.)",
     "Sheet Sakrij: 1 events hidden · rows with nothing on the site now: 2, 3, 4",
     "Sheet Akcije, row 2: „Povedi nekog dragog“ on 3 events"
   ],
   "problems": [
+    "WARNING: Banski dvor gave 0 events; kept 1 from the run of 2026-12-13.",
+    "WARNING: Gradsko pozorište Jazavac gave 0 events. The site may have changed.",
     "WARNING: Instagram radar: not read: dom.omladine.bl (API access blocked.); uniblskc (API access blocked.); msurs (API access blocked.); vagongallery (API access blocked.); eklektikbar (API access blocked.); dkcincel (API access blocked.); muzejrepublikesrpske (API access blocked.); kucamilanovica (API access blocked.); nub_republike_srpske (API access blocked.); ksetbl (API access blocked.). Check the name in the tab Instagram; only Business and Creator accounts can be read."
   ],
   "form": "https://docs.google.com/forms/d/e/1FAIpQLSflNv7M4L31t8sBUV0ctrHxFMpU8Gq9oHSv1_KasTwuyW5OhA/viewform",
@@ -1309,19 +1317,18 @@ window.KUDA_DATA = {
     {
       "id": "rucno-20261214-cica-mica-i-njihova-prica",
       "title": "Čiča, Miča i njihova priča",
+      "title_original": "ПРЕДСТАВА: ЧИЧА МИЧА И ЊИХОВА ПРИЧА",
       "category": "Za djecu",
       "start": "2026-12-14T18:00:00+01:00",
       "all_day": false,
       "venue": "Gradsko pozorište Jazavac",
       "hall": "Dječija Juhu scena",
       "organizer": "GP Jazavac",
-      "note": "Preostale ulaznice u direktnoj prodaji",
       "image": "https://drive.google.com/thumbnail?id=1svnbARjZuqAQUP60DB80lTuBMeyp2T9f&sz=w2000",
       "url": "https://gpj.ba/repertoar/",
       "description": "Premijera lutkarske predstave za djecu u dramatizaciji Aleksandra Vasiljevića i režiji Belinde Stijak. Igraju Slobodan Perišić, Velimir Blanić i, prvi put u profesionalnom angažmanu, Mila Stanojević. Scenografija i kostimi: Zorana Klječanin.",
       "source": "kuda.",
       "also_listed_at": [
-        "Gradsko pozorište Jazavac",
         "SC Borik"
       ],
       "score": 28
@@ -4830,6 +4837,7 @@ window.KUDA_DATA = {
     {
       "id": "rucno-20261229-cica-mica-i-njihova-prica",
       "title": "Čiča, Miča i njihova priča",
+      "title_original": "ПРЕДСТАВА: ЧИЧА МИЧА И ЊИХОВА ПРИЧА",
       "category": "Za djecu",
       "start": "2026-12-29T19:00:00+01:00",
       "all_day": false,
@@ -4841,7 +4849,6 @@ window.KUDA_DATA = {
       "description": "Lutkarska predstava za djecu u dramatizaciji Aleksandra Vasiljevića i režiji Belinde Stijak, uz dodjelu paketića sa Deda Mrazom. Igraju Slobodan Perišić, Velimir Blanić i Mila Stanojević.",
       "source": "kuda.",
       "also_listed_at": [
-        "Gradsko pozorište Jazavac",
         "SC Borik"
       ],
       "score": 23
