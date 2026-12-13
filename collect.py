@@ -15,6 +15,9 @@ Run:   python3 collect.py               # looks 90 days ahead
 Needs only Python 3.9+, nothing to install. If Python's SSL certificates are
 missing (common on macOS), it falls back to curl.
 
+Instagram radar: with IG_TOKEN set, the venues in the sheet's tab "Instagram" are read every run;
+their posts that name a coming day go to the sheet's Prijave for approval (instagram_radar).
+
 Writes:
   data/events.json    culture events to publish
   data/review.json    unclear items: decide by hand
@@ -1214,7 +1217,7 @@ def from_sheet(today: dt.date, horizon: dt.date, log: list) -> tuple:
         return [], [], None, [], None, {}
     base = f"https://docs.google.com/spreadsheets/d/{sheet.group(1)}"
     events, swaps, rows, form_url, hides, asked = [], [], [], None, [], None
-    extras = {"promos": [], "carousel": []}
+    extras = {"promos": [], "carousel": [], "pending": [], "instagram": None}
     tab = lambda name: f"{base}/gviz/tq?tqx=out:csv&headers=1&sheet={urllib.parse.quote(name)}"
     try:
         rows = [("Sheet", n, row, False) for n, row in enumerate(_sheet_rows(tab("Događaji")), start=2)]
@@ -1224,6 +1227,13 @@ def from_sheet(today: dt.date, horizon: dt.date, log: list) -> tuple:
         answers = list(enumerate(_sheet_rows(tab("Prijave")), start=2))
         asked = {_answer_key(row, today) for _, row in answers}
         rows += [("Sheet Prijave", n, row, True) for n, row in answers if fold(_cell(row, "objavi")).strip() in YES]
+        for _, row in answers:  # not approved yet: the Instagram radar must not send these again under another title
+            day = _sheet_date(_cell(row, "datum"), today, True)
+            if day and fold(_cell(row, "objavi")).strip() not in YES:
+                hm = time_from_text(_cell(row, "vrijeme")) if _cell(row, "vrijeme") else None
+                extras["pending"].append({"title": one_line(_cell(row, "naslov")), "start": _day_start(day, hm),
+                                          "end": None, "all_day": hm is None,
+                                          "venue": one_line(_cell(row, "mjesto")) or None})
     except Exception as ex:
         log.append(f"Sheet Prijave: answers not read ({err(ex)})")
     categories = {fold(c): c for c in SHEET_CATEGORIES} | {"kino": "Film"}
@@ -1318,6 +1328,21 @@ def from_sheet(today: dt.date, horizon: dt.date, log: list) -> tuple:
     except Exception as ex:
         extras["palas"] = None  # unread: main() keeps the last run's films
         log.append(f"Sheet Palas: not read ({err(ex)})")
+    try:  # Instagram: the venues' accounts for the Instagram radar (Nalog, Mjesto, Kategorija)
+        accounts = []
+        for n, row in enumerate(_sheet_rows(tab("Instagram")), start=2):
+            name = re.sub(r"(?i)^\s*(?:https?://)?(?:www\.)?instagram\.com/|^\s*@", "", _cell(row, "nalog"))
+            name = name.strip().strip("/").split("/")[0].split("?")[0].lower()
+            if not name or name.startswith("primjer"):
+                continue
+            if not re.fullmatch(r"[a-z0-9._]{1,30}", name):
+                log.append(f"Sheet Instagram, row {n}: skipped (write the account's name, e.g. dom.omladine.bl)")
+                continue
+            accounts.append({"user": name, "venue": one_line(_cell(row, "mjesto")) or None,
+                             "category": categories.get(fold(_cell(row, "kategorija")).strip())})
+        extras["instagram"] = accounts
+    except Exception as ex:
+        log.append(f"Sheet Instagram: not read ({err(ex)})")
     try:
         text = _download(tab("Upute"), "text/csv").decode("utf-8-sig", "replace")
         found = re.search(r"https://(?:docs\.google\.com/forms/d/(?:e/)?[\w-]+/viewform|forms\.gle/\w+)", text)
@@ -1504,6 +1529,367 @@ def hold_for_approval(kept: list, sheet_events: list, asked, form_url, log: list
         log.append(f"SC Borik: {len(held)} culture events wait for approval in Prijave ({len(sent)} sent there now)"
                    + (f", {len(gone)} left to another source's copy" if gone else ""))
     return keep, held, gone, sent
+
+
+# ------------------------------------------------------------------ Instagram radar
+
+IG = {"user_id": "17841473422106830",  # @kudaugrad: the professional account behind the token IG_TOKEN
+      "api": "https://graph.facebook.com/v27.0", "posts": 12, "days_back": 30}
+IG_FIELDS = ["username,name,media.limit({n}){{id,caption,timestamp,media_type,media_url,thumbnail_url,permalink}}",
+             "username,media.limit({n}){{id,caption,timestamp,media_type,media_url,permalink}}"]  # if Meta refuses a field
+IG_TOKEN_PROBLEM = "Instagram radar: the token stopped working"  # the workflow's last step looks for these words
+
+
+class IGError(Exception):
+    """An error from Meta's Graph API; its code tells whether the token, the account or the pace is the problem."""
+
+    def __init__(self, error: dict):
+        self.code = error.get("code")
+        message = error.get("error_user_msg") or error.get("message") or "unknown error"
+        super().__init__(re.sub(r"\s+", " ", str(message)).strip()[:180])
+
+    @property
+    def token(self) -> bool:  # expired, revoked or without its permissions: only a new token helps
+        return self.code in (102, 190) or (self.code in (10, 200) and "permission" in str(self).lower())
+
+    @property
+    def stop(self) -> bool:  # too many requests, or Meta can't be reached: try again on the next run
+        return self.code is None or self.code in (1, 2, 4, 17, 32, 613, 80002)
+
+
+def _ig_account(user: str, token: str, fields: str) -> dict:
+    """A professional (Business or Creator) account's latest posts, through Meta's Business Discovery."""
+    query = urllib.parse.urlencode({"fields": f"business_discovery.username({user}){{{fields}}}", "access_token": token})
+    request = urllib.request.Request(f"{IG['api']}/{IG['user_id']}?{query}", headers={"User-Agent": UA})
+    time.sleep(DELAY_SECONDS)
+    try:
+        with urllib.request.urlopen(request, timeout=30) as response:
+            data = json.loads(response.read().decode("utf-8"))
+    except urllib.error.HTTPError as ex:  # Meta explains its errors in JSON (HTTP 400/403)
+        try:
+            error = json.loads(ex.read().decode("utf-8", "replace")).get("error") or {}
+        except ValueError:
+            error = {}
+        raise IGError(error or {"message": f"HTTP {ex.code}"}) from None
+    except (urllib.error.URLError, OSError, ValueError) as ex:  # never the URL itself: it holds the token
+        raise IGError({"message": f"no answer ({type(ex).__name__})"}) from None
+    return data.get("business_discovery") or {}
+
+
+_IG_MONTH = (r"(januar(?:a|y)?|februar(?:a|y)?|mart(?:a)?|march|april(?:a)?|maj(?:a)?|may|jun(?:a|i|e)?|jul(?:a|i|y)?|"
+             r"avgust(?:a)?|august(?:a)?|septemb(?:ar|ra|er)|oktob(?:ar|ra)|october|novemb(?:ar|ra|er)|"
+             r"decemb(?:ar|ra|er)|jan|feb|mar|apr|avg|aug|sept?|okt|oct|nov|dec)\b\.?")
+_IG_ABBR = {"jan": 1, "feb": 2, "mar": 3, "march": 3, "apr": 4, "may": 5, "avg": 8, "aug": 8, "sep": 9, "sept": 9,
+            "okt": 10, "oct": 10, "october": 10, "nov": 11, "dec": 12}
+_IG_DAYS = r"((?:\d{1,2}\s*\.?\s*(?:,|\bi\b|-|–|—|\bdo\b)\s*)*)"  # "15, 16. i" or "26–" before the last day
+_IG_NAMED = re.compile(r"(?<![\d.:/])" + _IG_DAYS + r"(\d{1,2})\s*\.?\s*" + _IG_MONTH + r"(?:\s*((?:19|20)\d\d))?")
+_IG_NUMERIC = re.compile(r"(?<![\d.:/])" + _IG_DAYS + r"(\d{1,2})\s*[./]\s*(\d{1,2})(\s*[./])?(?:\s*((?:19|20)\d\d)\s*\.?)?"
+                         r"(?![\d:])(?!\s*(?:h\b|cas|sat|km\b|kn\b|eur|€|%|min))")
+_IG_WEEKDAY = (r"(ponedjelja?k\w*|ponedelja?k\w*|utora?k\w*|srijed[aeu]|sred[aeu]|cetvrta?k\w*|peta?k\w*|subot[aeu]|"
+               r"nedjelj[aeu]|nedelj[aeu])")
+_IG_NOT_EVENT = [r"konkurs", r"javni poziv", r"radno vrijeme", r"radnog vremena", r"nagradn\w* igr", r"giveaway",
+                 r"\boglas\b", r"zaposlen", r"tender", r"cestit", r"in memoriam", r"preminu"]
+_IG_LABELS = {"koncert", "izlozba", "exhibition", "predstava", "film", "projekcija", "radionica", "promocija", "tribina",
+              "predavanje", "najava", "program", "live", "party", "festival", "premijera", "otvaranje", "stand up"}
+_IG_LEAD = re.compile(r"(?:(?:najava|najavljujemo|uskoro|danas|veceras|sutra|save the date|podsjetnik|reminder)\b"
+                      r"|novo\s*[:!|–—-]|" + _IG_WEEKDAY + r"\b|(?:u|od)\s+(?=\d)|\d{1,2}\s*[./]\s*\d{1,2}\s*[./]?(?:\s*\d{4}\s*\.?)?"
+                      r"|\d{1,2}\s*\.?\s*" + _IG_MONTH + r"|@?\d{1,2}(?:\s*[:.]\s*\d{2})?\s*(?:h\b|cas\w*|sati?\b))"
+                      r"[\s,|:/–—.!-]*")
+_IG_CUT = re.compile(r"[\s,–—-]+(?:(?:u|od|from|at)\s+)?(?:" + _IG_WEEKDAY + r"\b|\d{1,2}\s*[./]\s*\d{1,2}\b"
+                     r"|(?:\d{1,2}\s*\.?\s*(?:,|\bi\b|-|–|—|\bdo\b)\s*)+\d{1,2}\s*\.?\s*(?:[./]\s*\d{1,2}|" + _IG_MONTH + r")"
+                     r"|\d{1,2}\.?\s*" + _IG_MONTH + r"|@\d{1,2}|\d{1,2}(?:\s*[:.]\s*\d{2})?\s*(?:h\b|cas))")
+_IG_GENERIC = {"konce", "izloz", "preds", "otvar", "proje", "promo", "knjig", "radio", "nastu", "festi", "vecer", "film",
+               "filma", "filmo", "live", "party", "najav", "progr", "banja", "luka", "banjal", "ulaz", "slobo"}
+_FLAT = str.maketrans("čćšžđČĆŠŽĐ", "ccszdCCSZD")
+
+
+def _flat(text: str) -> str:
+    """Lower case without č ć š ž đ, letter for letter (fold() writes đ as dj, which would shift positions)."""
+    return text.translate(_FLAT).lower()
+
+
+def _letters(text: str) -> int:
+    return len(re.findall(r"[^\W\d_]", text or ""))
+
+
+def _ig_plain(text: str, mark: str = " ") -> str:
+    """Text without emoji, arrows and other decorative signs; each run of them becomes `mark`."""
+    out, gap = [], False
+    for ch in text:
+        if (ch in "️︎‍⃣" or "←" <= ch <= "⇿"
+                or unicodedata.category(ch) in ("So", "Sk", "Cs", "Co", "Cn", "Cf")):
+            if not gap:
+                out.append(mark)
+            gap = True
+            continue
+        out.append(ch)
+        gap = False
+    return "".join(out)
+
+
+def _month_of(word: str) -> int | None:
+    word = word.rstrip(".")
+    return next((n for name, n in _MONTHS if word.startswith(name)), None) or _IG_ABBR.get(word)
+
+
+def _ig_dates(f: str, posted: dt.date) -> list:
+    """The days a folded caption names, each {"first", "last", "until", "span"}: "15. i 16. decembra" gives two days,
+    "26–28.12." one span, and a day after "do" ("traje do 20. januara") is when something ends."""
+    found, taken = [], []
+
+    def add(m, prefix: str, day: int, month: int, year) -> None:
+        if not 1 <= month <= 12 or any(a <= m.start() < b for a, b in taken):
+            return
+        days = [int(x) for x in re.findall(r"\d{1,2}", prefix)] + [day]
+        y = int(year) if year else _guess_year(month, days[0], posted)
+        made = [d for d in (_safe_date(y, month, x) for x in days) if d]
+        if not made:
+            return
+        taken.append(m.span())
+        until = not prefix and bool(re.search(r"(?:\bdo|zakljucno(?:\s+sa?)?|until|till)\s*$", f[max(0, m.start() - 16):m.start()]))
+        if len(made) == 2 and re.search(r"-|–|—|\bdo\b", prefix) and made[0] < made[1]:
+            found.append({"first": made[0], "last": made[1], "until": False, "span": m.span()})
+        else:
+            found.extend({"first": d, "last": d, "until": until, "span": m.span()} for d in made)
+
+    for m in _IG_NAMED.finditer(f):
+        month = _month_of(m.group(3))
+        if month:
+            add(m, m.group(1), int(m.group(2)), month, m.group(4))
+    for m in _IG_NUMERIC.finditer(f):
+        add(m, m.group(1), int(m.group(2)), int(m.group(3)), m.group(5))
+    return found
+
+
+def _ig_time(f: str) -> tuple | None:
+    """The first time of day a folded caption names (dates already blanked): 20:00, 20.30, 20h, u 20 časova."""
+    best = None
+    for m in re.finditer(r"(?<![\d.:/,])([01]?\d|2[0-3])\s*[:.]\s*([0-5]\d)(?![\d.,])(?!\s*(?:km\b|kn\b|eur|€|%))", f):
+        if int(m.group(1)) >= 8:
+            best = (m.start(), int(m.group(1)), int(m.group(2)))
+            break
+    for m in re.finditer(r"(?<![\d.:/,])([01]?\d|2[0-3])\s*(?:h\b|cas\w*|sat\w*)", f):
+        if int(m.group(1)) >= 8:
+            if best is None or m.start() < best[0]:
+                best = (m.start(), int(m.group(1)), 0)
+            break
+    return best[1:] if best else None
+
+
+def _ig_relative(f: str, posted: dt.date) -> dt.date | None:
+    """"Večeras", "sutra" or a weekday, counted from the day of the post."""
+    if re.search(r"\b(veceras|danas|tonight|today)\b", f):
+        return posted
+    if re.search(r"\bprekosutra\b", f):
+        return posted + dt.timedelta(days=2)
+    if re.search(r"\b(sutra|tomorrow)\b", f):
+        return posted + dt.timedelta(days=1)
+    m = re.search(r"\b" + _IG_WEEKDAY + r"\b", f)
+    if m:
+        wd = {"pon": 0, "uto": 1, "sri": 2, "sre": 2, "cet": 3, "pet": 4, "sub": 5, "ned": 6}[m.group(1)[:3]]
+        return posted + dt.timedelta(days=(wd - posted.weekday()) % 7)
+    return None
+
+
+def _ig_title(text: str) -> str | None:
+    """A title from a caption's first words: the first part with a quoted name among the first three, else the
+    first part. A leading "NAJAVA |", weekday, date or time goes, and so does everything from a later date on;
+    a bare "KONCERT" takes the next part with it ("Koncert: Artan Lili")."""
+    text = re.sub(r"https?://\S+", " ", _ig_plain(text, "⁣"))
+    parts = []
+    for line in text.splitlines():
+        for part in re.split(r"⁣+|\s*(?:\||//|•|·)\s*", line):
+            part = re.sub(r"(?:^|\s)[#@][\w.]+", " ", part)
+            part = re.sub(r"\s+", " ", part).strip(" -–—:;,.!*_~")
+            if part:
+                parts.append(part)
+
+    def tidy(part: str) -> str:
+        while True:
+            m = _IG_LEAD.match(_flat(part))
+            if not m or not m.end():
+                break
+            part = part[m.end():].lstrip()
+        m = _IG_CUT.search(_flat(part))
+        if m and _letters(part[:m.start()]) >= 4:
+            part = part[:m.start()]
+        return part.strip(" -–—:;,.!*_~")
+
+    cands = [tidy(p) for p in parts[:6]]
+    pick = next((i for i, c in enumerate(cands[:3]) if re.search(r"[„“”\"«»]", c) and _letters(c) >= 4), None)
+    if pick is None:
+        pick = next((i for i, c in enumerate(cands) if _letters(c) >= 4), None)
+    if pick is None:
+        return None
+    title = cands[pick]
+    if _flat(title).strip(" :") in _IG_LABELS and pick + 1 < len(cands) and _letters(cands[pick + 1]) >= 3:
+        title = f"{title.rstrip(' :')}: {cands[pick + 1]}"
+    title = smart_case(one_line(title, 90), sentence=True, context=text)
+    return (title[:1].upper() + title[1:]) if title else None
+
+
+def _ig_text(text: str) -> str:
+    """The caption for Opis: no emoji, no block of hashtags at the end, at most about 900 characters."""
+    text = re.sub(r"(?:\s*[#@][\w.]+)+\s*$", "", _ig_plain(text).strip())
+    text = re.sub(r"(?<!\w)#(\w)", r"\1", text)
+    text = re.sub(r"[ \t]+", " ", text)
+    text = re.sub(r" ?\n ?", "\n", text)
+    text = re.sub(r"\n{3,}", "\n\n", text).strip()
+    if len(text) > 900:
+        text = text[:900].rsplit(" ", 1)[0].rstrip(",.;:–-") + "…"
+    return text
+
+
+def _ig_events(post: dict, acc: dict, name, today: dt.date, horizon: dt.date) -> list:
+    """The events one post announces: each coming day it names (a span is one event), at most three; a month's
+    programme with more days gives one row with the whole caption. None for an old post, a post without a coming
+    day, or a contest, job ad or opening hours."""
+    caption = post.get("caption") or ""
+    posted = parse_iso(re.sub(r"([+-]\d\d)(\d\d)$", r"\1:\2", post.get("timestamp") or ""))
+    if not caption.strip() or not posted or posted.date() < today - dt.timedelta(days=IG["days_back"]):
+        return []
+    text = to_latin(caption)
+    f = fold(text)
+    if _any(_IG_NOT_EVENT, f):
+        return []
+    dates = _ig_dates(f, posted.date())
+    rest = list(f)
+    for d in dates:
+        a, b = d["span"]
+        rest[a:b] = " " * (b - a)
+    hm = _ig_time("".join(rest))
+    spans = sorted({(d["first"], d["last"]) for d in dates if not d["until"]})
+    untils = [d["first"] for d in dates if d["until"]]
+    if not spans and untils:
+        spans = [(posted.date(), posted.date())]  # "open until 20 January": running since the post
+    if not spans and hm:
+        day = _ig_relative(f, posted.date())
+        spans = [(day, day)] if day else []
+    spans = [(a, b) for a, b in spans if b >= today and a <= horizon]
+    if len(spans) > 3:
+        spans = spans[:1]
+    image = post.get("thumbnail_url") if post.get("media_type") == "VIDEO" else post.get("media_url")
+    base = {"title": _ig_title(text) or f"Objava @{acc['user']}", "kind": None,
+            "venue": acc.get("venue") or name or f"@{acc['user']}", "hall": None, "price": price_from_text(text),
+            "description": _ig_text(text) or None, "image": image or None, "url": post.get("permalink"),
+            "ticket_url": None, "source": "Instagram"}
+    events = []
+    for first, last in spans:
+        if last == first and len(spans) == 1 and untils and max(untils) > first:
+            last = max(untils)
+        e = dict(base, start=_day_start(first, hm), end=_day_start(last, (23, 59)) if last > first else None,
+                 all_day=hm is None)
+        e["category"] = categorize(e, acc.get("category") or ("Izložbe" if e["end"] else "Ostalo"))
+        if classify(e, "culture")[0] != "excluded":
+            events.append(e)
+    return events
+
+
+def _ig_known(e: dict, others: list) -> bool:
+    """Is this event on the site or in Prijave already, maybe under another title? The same day (or within a span),
+    and the same place with a shared word or the same time, or most title words shared."""
+    day = e["start"].date()
+    mine = _stems(e["title"]) - _IG_GENERIC - _stems(e.get("venue") or "")
+    va = fold(e.get("venue") or "")
+    for o in others:
+        first, last = o["start"].date(), (o.get("end") or o["start"]).date()
+        if not first <= day <= last:
+            continue
+        theirs = _stems(o.get("title") or "") - _IG_GENERIC - _stems(o.get("venue") or "")
+        shared = mine & theirs
+        vb = fold(o.get("venue") or "")
+        place = bool(va and vb and (va in vb or vb in va))
+        same_time = not e.get("all_day") and not o.get("all_day") and e["start"].time() == o["start"].time()
+        if (place and (shared or same_time)) or (shared and len(shared) >= 0.6 * min(len(mine), len(theirs))):
+            return True
+    return False
+
+
+def _ig_keep_picture(url: str) -> None:
+    """Saves a post's picture where build.py looks before downloading (.cache/src, kept between runs): Instagram's
+    picture links stop working after some days, maybe before the event is approved."""
+    path = Path(__file__).resolve().parent / ".cache" / "src" / hashlib.sha1(url.encode()).hexdigest()[:24]
+    if path.exists():
+        return
+    data = _download(url, "image/jpeg,image/png,image/*;q=0.8")
+    if data[:3] == b"\xff\xd8\xff" or data[:8] == b"\x89PNG\r\n\x1a\n" or data[8:12] == b"WEBP":
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(data)
+
+
+def instagram_radar(accounts, known: list, pending: list, form_url, asked, today: dt.date, horizon: dt.date,
+                    log: list) -> list:
+    """The sheet's tab "Instagram": the latest posts of the venues listed there, read through Meta's Business
+    Discovery with IG_TOKEN (a Page token of kuda.'s Facebook Page, saved in GitHub's secrets). A post that names a
+    coming day and is not on the site, in Prijave or sent before goes to Prijave, like SC Borik's events, and waits
+    for "Objavi". `asked`: keys in Prijave or sent before (None: Prijave unread, so nothing is sent).
+    Returns the keys sent now."""
+    token = os.environ.get("IG_TOKEN", "").strip()
+    if not token:
+        if accounts:
+            log.append("Instagram radar: off (no IG_TOKEN)")
+        return []
+    if not accounts:
+        log.append("Instagram radar: no accounts in the tab Instagram" if accounts is not None
+                   else "Instagram radar: skipped (the tab Instagram was not read)")
+        return []
+    fields, others = list(IG_FIELDS), known + pending
+    sent, counts, missing, new, sent_events, broken = [], {}, [], 0, 0, None
+    for acc in accounts:
+        try:
+            try:
+                data = _ig_account(acc["user"], token, fields[0].format(n=IG["posts"]))
+            except IGError as ex:
+                if not (ex.code == 100 and len(fields) > 1 and "field" in str(ex).lower()):
+                    raise
+                fields.pop(0)  # Meta refused one of the extra fields: only the basic ones from now on
+                data = _ig_account(acc["user"], token, fields[0].format(n=IG["posts"]))
+        except IGError as ex:
+            if ex.token:
+                log.append(f"WARNING: {IG_TOKEN_PROBLEM} ({ex}). Make a new Page token in Graph API Explorer and "
+                           "save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions.")
+                return sent
+            if ex.stop:
+                log.append(f"WARNING: Instagram radar stopped for this run ({ex})")
+                break
+            missing.append(f"{acc['user']} ({ex})")
+            continue
+        counts[acc["user"]] = 0
+        for post in (data.get("media") or {}).get("data") or []:
+            for e in _ig_events(post, acc, data.get("name"), today, horizon):
+                day = e["start"].date()
+                keys = {_event_key(e["title"], day), f"ig:{post.get('id')}|{day.isoformat()}"}
+                if (asked is not None and keys & asked) or _ig_known(e, others):
+                    continue  # sent before, in Prijave, or on the site under another title
+                others.append(e)  # the same event from two accounts goes once
+                counts[acc["user"]] += 1
+                new += 1
+                if not form_url or asked is None or broken is not None:
+                    continue
+                if e.get("image"):
+                    try:
+                        _ig_keep_picture(e["image"])
+                    except Exception:
+                        pass  # no picture saved: build.py tries the link itself
+                try:
+                    send_to_form(form_url, e)
+                except Exception as ex:
+                    broken = ex  # the form is down or has changed: next run
+                    continue
+                asked |= keys
+                sent += sorted(keys)
+                sent_events += 1
+    log.append(f"Instagram radar: {len(counts)} of {len(accounts)} accounts read"
+               + (f" ({', '.join(f'{u} {n}' for u, n in counts.items())} new)" if counts else "")
+               + f" · {new} new events, {sent_events} sent to Prijave")
+    if missing:
+        log.append("WARNING: Instagram radar: not read: " + "; ".join(missing)
+                   + ". Check the name in the tab Instagram; only Business and Creator accounts can be read.")
+    if broken is not None:
+        log.append(f"WARNING: Instagram radar: events not sent to Prijave ({err(broken)}); next try on the next run")
+    elif new and (not form_url or asked is None):
+        log.append("Instagram radar: nothing sent (no form link in Upute, or Prijave not read)")
+    return sent
 
 
 def swap_pictures(events: list, swaps: list) -> None:
@@ -2221,6 +2607,9 @@ def main() -> int:
     review += held
     excluded += gone
     asked |= set(sent) | (prijave or set())
+    if not (args.only or args.offline):  # the venues' Instagram posts that name a coming day go to Prijave too
+        asked |= set(instagram_radar(extras.get("instagram"), kept + review, extras.get("pending") or [], form_url,
+                                     None if prijave is None else asked, today, horizon, log))
     # Cineplexx Palas from the sheet's tab "Palas"; if the tab can't be read, the last run's films stay
     palas = extras.get("palas")
     if palas is None and not (args.only or args.offline):
