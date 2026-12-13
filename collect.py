@@ -723,6 +723,92 @@ def _meta(page: str, prop: str):
     return None
 
 
+GALLERIES_CACHE = Path(__file__).resolve().parent / ".cache" / "galleries.json"  # kept between runs
+
+
+def _play_key(title: str) -> str:
+    return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]", " ", fold(to_latin(title)))).strip()
+
+
+def _np_plays(base: str, log: list) -> dict:
+    """Narodno pozorište's plays (/predstave/, eight a page, newest first): the play's title → its own page."""
+    plays: dict = {}
+    for n in range(1, 6):
+        url = f"{base}/predstave/" + (f"page/{n}/" if n > 1 else "")
+        try:
+            page = get(url, "text/html").decode("utf-8", "replace")
+        except Exception as ex:
+            if n == 1:
+                raise
+            break  # no more pages
+        found = 0
+        for href, inner in re.findall(r'(?is)<a\b[^>]*\bhref=["\']([^"\']*/predstave/\d+/[^"\']*)["\'][^>]*>(.*?)</a>', page):
+            name = one_line(strip_html(inner))
+            if name and len(name) < 120:
+                plays.setdefault(_play_key(name), urllib.parse.urljoin(url, html.unescape(href)))
+                found += 1
+        if not found:
+            break
+    return plays
+
+
+def _np_page_photos(page: str, link: str) -> list:
+    """A play's photos on its own page: the gallery links to the full pictures around small thumbnails
+    (…-150x150.jpg). The page's main photo is left out (the event has it already); the poster goes last."""
+    found = [urllib.parse.urljoin(link, html.unescape(h)) for h, inner in
+             re.findall(r'(?is)<a\b[^>]*\bhref=["\']([^"\']+\.(?:jpe?g|png|webp))["\'][^>]*>(.*?)</a>', page)
+             if "<img" in inner.lower()]
+    main = _meta(page, "og:image")
+    main = urllib.parse.urljoin(link, html.unescape(main)) if main else None
+    photos = [u for u in dict.fromkeys(found) if "/wp-content/uploads/" in u and u != main
+              and not re.search(r"logo|icon|favicon|bilet|banner|sponzor|partner", u, re.I)]
+    return [u for u in photos if "plakat" not in u.lower()] + [u for u in photos if "plakat" in u.lower()]
+
+
+def np_galleries(src: dict, events: list, log: list, today: dt.date) -> None:
+    """Narodno pozorište: each play's own page (/predstave/123/naziv/) has a gallery of photos from the play, for the
+    carousel on the event's page. The list of plays and each play's photos are read once a week at most."""
+    mine = [e for e in events if e.get("source") == src["name"] and not e.get("gallery")]
+    if not mine:
+        return
+    try:
+        cache = json.loads(GALLERIES_CACHE.read_text(encoding="utf-8"))
+    except (FileNotFoundError, ValueError):
+        cache = {}
+    week_ago = (today - dt.timedelta(days=7)).isoformat()
+    wanted = {_play_key(e["title"]) for e in mine}
+    index = cache.get("np-index") or {}
+    if index.get("checked", "") < week_ago or (not wanted <= set(index.get("plays", {}))
+                                               and index.get("checked", "") < today.isoformat()):
+        try:  # a new play may have come: the list is read again, once a day at most
+            index = cache["np-index"] = {"plays": _np_plays(src["base"], log), "checked": today.isoformat()}
+        except Exception as ex:
+            log.append(f"{src['name']}: the list of plays not read ({err(ex)})")
+    pages, got = cache.setdefault("pages", {}), 0
+    for key in sorted(wanted):
+        url = (index.get("plays") or {}).get(key)
+        if not url:
+            continue  # a guest performance, or a title written differently
+        known = pages.get(url)
+        if not known or known.get("checked", "") < week_ago:
+            try:
+                known = pages[url] = {"photos": _np_page_photos(get(url, "text/html").decode("utf-8", "replace"), url)[:8],
+                                      "checked": today.isoformat()}
+            except Exception as ex:
+                log.append(f"{src['name']}: photos from {url} not read ({err(ex)})")
+                continue
+        known["seen"] = today.isoformat()
+        for e in mine:
+            if _play_key(e["title"]) == key:
+                e["gallery"] = [u for u in known["photos"] if u != e.get("image")][:7]
+        got += bool(known["photos"])
+    old = (today - dt.timedelta(days=60)).isoformat()
+    cache["pages"] = {u: v for u, v in pages.items() if v.get("seen", "") >= old}
+    GALLERIES_CACHE.parent.mkdir(parents=True, exist_ok=True)
+    GALLERIES_CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=1), encoding="utf-8")
+    log.append(f"{src['name']}: photos for {got} of {len(wanted)} plays")
+
+
 def _landscape(page: str, link: str) -> str | None:
     """The first wide photo in a show's gallery: each lightbox link holds the full picture, its thumbnail tells the shape."""
     for attrs, inner in re.findall(r'(?is)<a\b([^>]*qode-aig-lightbox[^>]*)>(.*?)</a>', page):
@@ -731,6 +817,14 @@ def _landscape(page: str, link: str) -> str | None:
         if href and w and h and int(w.group(1)) > int(h.group(1)):
             return urllib.parse.urljoin(link, html.unescape(href.group(1)))
     return None
+
+
+def _qode_gallery(page: str, link: str) -> list:
+    """Every photo in a show's gallery (the lightbox links hold the full pictures), in the page's order."""
+    found = [urllib.parse.urljoin(link, html.unescape(h)) for h in
+             re.findall(r'(?is)<a\b[^>]*qode-aig-lightbox[^>]*\bhref=["\']([^"\']+)', page)
+             + re.findall(r'(?is)<a\b[^>]*\bhref=["\']([^"\']+)["\'][^>]*qode-aig-lightbox', page)]
+    return list(dict.fromkeys(u for u in found if re.search(r"\.(?:jpe?g|png|webp)$", u.split("?")[0], re.I)))
 
 
 def _djecije_blurb(page: str) -> str | None:
@@ -799,6 +893,8 @@ def collect_djecije(src: dict, today: dt.date, horizon: dt.date, log: list) -> l
         length = re.search(r"(?i)Trajanje\s*:?\s*(\d{1,3})\s*min", text)
         image, description = _meta(show, "og:image"), _meta(show, "og:description") or _meta(show, "description")
         photo, blurb = _landscape(show, link), _djecije_blurb(show)  # a wide stage photo rather than the poster
+        poster = urllib.parse.urljoin(link, image) if image else None
+        gallery = [p for p in _qode_gallery(show, link) if p not in (photo, poster)][:6] + ([poster] if photo and poster else [])
         found = set()
         for m in re.finditer(r"(\d{1,2})\.\s*([a-z]+)\s+u\s+(\d{1,2})[.:](\d{2})(?=([^0-9]{0,45}))", fold(" ".join(terms))):
             month = next((n for name, n in _MONTHS if m.group(2).startswith(name)), None)
@@ -814,7 +910,7 @@ def collect_djecije(src: dict, today: dt.date, horizon: dt.date, log: list) -> l
                 "age": re.sub(r"\s+", "", age.group(1)) if age else None,
                 "duration": f"{length.group(1)} min" if length else None,
                 "note": " · ".join(notes) or None,
-                "image": photo or (urllib.parse.urljoin(link, image) if image else None), "url": link,
+                "image": photo or poster, "gallery": gallery, "url": link,
                 "description": blurb or (to_latin(description) if description else None),
                 "source_id": hashlib.sha1(link.encode()).hexdigest()[:8] + f"-{day:%Y%m%d}{hour:02d}{minute:02d}",
             })
@@ -887,7 +983,7 @@ def _tmdb_by_director(names: str | None, near: dt.date) -> dict | None:
 
 
 def _tmdb_pictures(movie_id: int) -> tuple:
-    """A poster (the local one when TMDB has it) and a wide still without text."""
+    """A poster (the local one when TMDB has it), a wide still without text, and up to four more stills."""
     m = _tmdb(f"/movie/{movie_id}", append_to_response="images", include_image_language="hr,sr,bs,en,null")
     imgs = m.get("images") or {}
     best = lambda items: sorted(items, key=lambda i: (i.get("vote_average") or 0, i.get("width") or 0), reverse=True)
@@ -896,8 +992,9 @@ def _tmdb_pictures(movie_id: int) -> tuple:
     stills = best([b for b in imgs.get("backdrops", []) if not b.get("iso_639_1")])
     poster = posters[0]["file_path"] if posters else m.get("poster_path")
     still = stills[0]["file_path"] if stills else m.get("backdrop_path")
+    more = [f"https://image.tmdb.org/t/p/w1280{s['file_path']}" for s in stills[1:5] if s.get("file_path")]
     return (f"https://image.tmdb.org/t/p/w780{poster}" if poster else None,
-            f"https://image.tmdb.org/t/p/w1280{still}" if still else None)
+            f"https://image.tmdb.org/t/p/w1280{still}" if still else None, more)
 
 
 def film_pictures(events: list, log: list, offline: bool = False) -> None:
@@ -923,6 +1020,12 @@ def film_pictures(events: list, log: list, offline: bool = False) -> None:
     for url, items in films.items():
         known = cache.get(url)
         stale = known and not known.get("poster") and known.get("checked", "") < (today - dt.timedelta(days=7)).isoformat()
+        if can_ask and known and known.get("tmdb") and "stills" not in known:  # looked up before stills were kept
+            try:
+                known["poster"], known["backdrop"], known["stills"] = _tmdb_pictures(known["tmdb"])
+                asked += 1
+            except Exception as ex:
+                log.append(f"TMDB: stills for {items[0]['title']} not read ({err(ex)})")
         if can_ask and (not known or stale):
             asked += 1
             try:
@@ -934,9 +1037,9 @@ def film_pictures(events: list, log: list, offline: bool = False) -> None:
                 else:
                     original, year = _film_page_facts(url)
                     hit = _tmdb_match([original, items[0]["title"]], year)
-                poster, still = _tmdb_pictures(hit["id"]) if hit else (None, None)
+                poster, still, stills = _tmdb_pictures(hit["id"]) if hit else (None, None, [])
                 known = cache[url] = {"tmdb": hit["id"] if hit else None, "poster": poster, "backdrop": still,
-                                      "checked": today.isoformat()}
+                                      "stills": stills, "checked": today.isoformat()}
             except Exception as ex:
                 log.append(f"TMDB: {items[0]['title']} not looked up ({err(ex)})")
                 if "401" in str(ex):  # wrong key: don't try every film
@@ -952,6 +1055,7 @@ def film_pictures(events: list, log: list, offline: bool = False) -> None:
                 found += 1
                 for e in items:
                     e["image"], e["backdrop"], e["image_credit"] = known["poster"], known.get("backdrop"), "TMDB"
+                    e["gallery"] = known.get("stills") or []
     keep_from = (today - dt.timedelta(days=60)).isoformat()
     cache = {u: v for u, v in cache.items() if v.get("seen", "") >= keep_from}
     FILMS_CACHE.parent.mkdir(parents=True, exist_ok=True)
@@ -1131,6 +1235,27 @@ def palas_events(films: list, kept: list, title_fixes: dict) -> list:
     return films
 
 
+def mark_premieres(events: list, seen, today: dt.date) -> dict:
+    """A film's first day in Banja Luka gets "premiere", so the site also lists it once with that day's events:
+    "Pretpremijera" when that day's screenings are pre-premiere ones, else "Premijera". Cinestar labels a film's whole
+    early run "Pretpremijera", so only the first day counts. `seen` remembers each film's first day across runs; a film
+    already playing when it was first seen gets nothing (on the very first run: any film playing today). Returns `seen`."""
+    first_run, seen, days, now = seen is None, dict(seen or {}), {}, today.isoformat()
+    for e in events:
+        if e.get("kind") == "kino":
+            k, d = fold(e.get("film") or e["title"]), e["start"].date().isoformat()
+            days[k] = min(days.get(k, d), d)
+    for k, d in days.items():
+        r = seen.setdefault(k, {"first": d, "added": None if first_run and d <= now else now})
+        r["first"], r["seen"] = min(r["first"], d), now
+    for e in events:
+        r = seen.get(fold(e.get("film") or e["title"])) if e.get("kind") == "kino" else None
+        if r and r.get("added") and r["first"] >= r["added"] and e["start"].date().isoformat() == r["first"]:
+            e["premiere"] = "Pretpremijera" if "pretpremijer" in fold(e.get("note") or "") else "Premijera"
+    old = (today - dt.timedelta(days=120)).isoformat()
+    return {k: v for k, v in seen.items() if v.get("seen", "") >= old}
+
+
 def share_film_pictures(events: list) -> None:
     """A film both cinemas show: the copy without a poster (Palas's) gets the other's poster, still and synopsis."""
     pics, texts = {}, {}
@@ -1147,6 +1272,7 @@ def share_film_pictures(events: list) -> None:
         k = fold(e.get("film") or e["title"])
         if not e.get("image") and k in pics:
             e["image"], e["backdrop"], e["image_credit"] = pics[k]["image"], pics[k].get("backdrop"), pics[k].get("image_credit")
+            e["gallery"] = pics[k].get("gallery") or []
         if e.get("source") == PALAS["name"] and k in texts and texts[k] not in (e.get("description") or ""):
             e["description"] = texts[k] + (f"\n\n{e['description']}" if e.get("description") else "")
 
@@ -1192,6 +1318,16 @@ def _sheet_picture(value: str):
     if drive:
         return f"https://drive.google.com/thumbnail?id={drive.group(1)}&sz=w2000"
     return (value if re.match(r"https?://", value) else value.lstrip("/")) or None
+
+
+def _sheet_pictures(value: str) -> list:
+    """Slika with several links (spaces, new lines or commas between them): the first is the event's picture, the
+    others go to the carousel on its page."""
+    value = value.strip()
+    if not value or _sheet_tmdb(value):
+        return []
+    parts = re.split(r"[\s;]+|,\s*(?=https?://|drive\.google)", value)
+    return list(dict.fromkeys(p for p in (_sheet_picture(x) for x in parts if x.strip()) if p))
 
 
 def _sheet_date(text: str, today: dt.date, form: bool = False):
@@ -1257,7 +1393,8 @@ def from_sheet(today: dt.date, horizon: dt.date, log: list) -> tuple:
         e = {"title": title, "start": _day_start(day, hm), "end": end, "all_day": hm is None, "kind": None,
              "venue": one_line(_cell(row, "mjesto")) or None, "hall": one_line(_cell(row, "sala")) or None,
              "price": one_line(_cell(row, "cijena")) or None, "description": _cell(row, "opis") or None,
-             "image": _sheet_picture(_cell(row, "slika")), "tmdb": _sheet_tmdb(_cell(row, "slika")), "url": _cell(row, "link") or None,
+             "image": (_sheet_pictures(_cell(row, "slika")) or [None])[0], "gallery": _sheet_pictures(_cell(row, "slika"))[1:],
+             "tmdb": _sheet_tmdb(_cell(row, "slika")), "url": _cell(row, "link") or None,
              "ticket_url": _cell(row, "karte") or None, "source": "kuda.",
              "source_id": f"{day:%Y%m%d}-" + re.sub(r"[^a-z0-9]+", "-", fold(title)).strip("-")[:40]}
         e["category"] = categories.get(fold(_cell(row, "kategorija"))) or categorize(e, "Izložbe" if end else "Ostalo")
@@ -1535,8 +1672,11 @@ def hold_for_approval(kept: list, sheet_events: list, asked, form_url, log: list
 
 IG = {"user_id": "17841473422106830",  # @kudaugrad: the professional account behind the token IG_TOKEN
       "api": "https://graph.facebook.com/v27.0", "posts": 12, "days_back": 30}
-IG_FIELDS = ["username,name,media.limit({n}){{id,caption,timestamp,media_type,media_url,thumbnail_url,permalink}}",
+IG_FIELDS = ["username,name,media.limit({n}){{id,caption,timestamp,media_type,media_url,thumbnail_url,permalink,"
+             "children{{media_type,media_url,thumbnail_url}}}}",
+             "username,name,media.limit({n}){{id,caption,timestamp,media_type,media_url,thumbnail_url,permalink}}",
              "username,media.limit({n}){{id,caption,timestamp,media_type,media_url,permalink}}"]  # if Meta refuses a field
+IG_POSTS = Path(__file__).resolve().parent / ".cache" / "ig" / "posts.json"  # a sent post's other slides, by its link
 IG_TOKEN_PROBLEM = "Instagram radar: the token stopped working"  # the workflow's last step looks for these words
 
 
@@ -1769,7 +1909,10 @@ def _ig_events(post: dict, acc: dict, name, today: dt.date, horizon: dt.date) ->
     if len(spans) > 3:
         spans = spans[:1]
     image = post.get("thumbnail_url") if post.get("media_type") == "VIDEO" else post.get("media_url")
+    slides = [c.get("thumbnail_url") if c.get("media_type") == "VIDEO" else c.get("media_url")
+              for c in (post.get("children") or {}).get("data") or []]
     base = {"title": _ig_title(text) or f"Objava @{acc['user']}", "kind": None,
+            "gallery": [s for s in dict.fromkeys(slides) if s and s != image][:5],
             "venue": acc.get("venue") or name or f"@{acc['user']}", "hall": None, "price": price_from_text(text),
             "description": _ig_text(text) or None, "image": image or None, "url": post.get("permalink"),
             "ticket_url": None, "source": "Instagram"}
@@ -1823,6 +1966,39 @@ def _ig_keep_picture(url: str) -> None:
         path.write_bytes(data)
 
 
+def _ig_remember(e: dict) -> None:
+    """A sent post's other slides, kept (with their pictures) until the event is approved: Prijave has room for one
+    picture, and Instagram's links expire. ig_galleries gives them to the approved event."""
+    if not e.get("gallery") or not e.get("url"):
+        return
+    for url in e["gallery"]:
+        try:
+            _ig_keep_picture(url)
+        except Exception:
+            pass
+    try:
+        posts = json.loads(IG_POSTS.read_text(encoding="utf-8"))
+    except (FileNotFoundError, ValueError):
+        posts = {}
+    posts[e["url"]] = {"gallery": e["gallery"], "sent": dt.date.today().isoformat()}
+    IG_POSTS.parent.mkdir(parents=True, exist_ok=True)
+    IG_POSTS.write_text(json.dumps(posts), encoding="utf-8")
+
+
+def ig_galleries(events: list, today: dt.date) -> None:
+    """Events approved from the Instagram radar get the other slides of their post (kept by _ig_remember)."""
+    try:
+        posts = json.loads(IG_POSTS.read_text(encoding="utf-8"))
+    except (FileNotFoundError, ValueError):
+        return
+    for e in events:
+        if not e.get("gallery") and e.get("url") in posts:
+            e["gallery"] = posts[e["url"]]["gallery"]
+    old = (today - dt.timedelta(days=60)).isoformat()
+    if any(v.get("sent", "") < old for v in posts.values()):
+        IG_POSTS.write_text(json.dumps({u: v for u, v in posts.items() if v.get("sent", "") >= old}), encoding="utf-8")
+
+
 def instagram_radar(accounts, known: list, pending: list, form_url, asked, today: dt.date, horizon: dt.date,
                     log: list) -> list:
     """The sheet's tab "Instagram": the latest posts of the venues listed there, read through Meta's Business
@@ -1843,13 +2019,14 @@ def instagram_radar(accounts, known: list, pending: list, form_url, asked, today
     sent, counts, missing, new, sent_events, broken = [], {}, [], 0, 0, None
     for acc in accounts:
         try:
-            try:
-                data = _ig_account(acc["user"], token, fields[0].format(n=IG["posts"]))
-            except IGError as ex:
-                if not (ex.code == 100 and len(fields) > 1 and "field" in str(ex).lower()):
-                    raise
-                fields.pop(0)  # Meta refused one of the extra fields: only the basic ones from now on
-                data = _ig_account(acc["user"], token, fields[0].format(n=IG["posts"]))
+            while True:
+                try:
+                    data = _ig_account(acc["user"], token, fields[0].format(n=IG["posts"]))
+                    break
+                except IGError as ex:
+                    if not (ex.code == 100 and len(fields) > 1 and "field" in str(ex).lower()):
+                        raise
+                    fields.pop(0)  # Meta refused one of the extra fields: fewer from now on
         except IGError as ex:
             if ex.token:
                 log.append(f"WARNING: {IG_TOKEN_PROBLEM} ({ex}). Make a new Page token in Graph API Explorer and "
@@ -1882,6 +2059,7 @@ def instagram_radar(accounts, known: list, pending: list, form_url, asked, today
                 except Exception as ex:
                     broken = ex  # the form is down or has changed: next run
                     continue
+                _ig_remember(e)
                 asked |= keys
                 sent += sorted(keys)
                 sent_events += 1
@@ -2386,7 +2564,7 @@ def categorize(e: dict, default: str) -> str:
 
 FIELDS = ["id", "kind", "title", "film", "title_original", "category", "start", "end", "all_day", "venue", "hall", "price", "age",
           "organizer", "genre", "duration", "showtimes", "note", "promo", "image", "backdrop", "image_credit", "url", "ticket_url",
-          "description", "source", "also_listed_at", "highlight", "score", "reason"]
+          "description", "source", "also_listed_at", "highlight", "score", "reason", "gallery", "premiere"]
 
 
 def make_id(key: str, e: dict) -> str:
@@ -2631,8 +2809,16 @@ def main() -> int:
     for src in SOURCES:
         if src.get("enrich_images") and not (args.only and src["key"] != args.only):
             enrich_images(src, kept + review, log)
+    if not args.offline and not (args.only and args.only != "np"):
+        np_galleries(next(s for s in SOURCES if s["key"] == "np"), kept, log, today)
     film_pictures(kept, log, args.offline)
     share_film_pictures(kept)
+    ig_galleries(kept, today)
+    films_seen = _previous_meta(out / "events.json").get("films")
+    if not (args.only or args.offline):
+        films_seen = mark_premieres(kept, films_seen, today)
+        named = sorted({f"{e.get('film') or e['title']} ({e['premiere']}, {e['start']:%d.%m.})" for e in kept if e.get("premiere")})
+        log.append("Premieres: " + (", ".join(named) if named else "none coming"))
     swap_pictures(kept, swaps)
     if args.probe and not args.offline:
         probe(log)
@@ -2659,7 +2845,8 @@ def main() -> int:
             "days_ahead": args.days, "offline_rerun": args.offline, "log": log, "problems": problems,
             "form": form_url or _last_run(out / "events.json", today).get("form"),  # kudaugrad.com/dodaj
             "asked": sorted(k for k in asked if k.rsplit("|", 1)[-1] >= (today - dt.timedelta(days=180)).isoformat()),
-            "promos": promos, "carousel": extras.get("carousel") or []}  # for the Instagram carousels (build.py)
+            "promos": promos, "carousel": extras.get("carousel") or [],  # for the Instagram carousels (build.py)
+            "films": films_seen}  # each film's first day, for premieres (mark_premieres)
     for name, items in (("events", kept), ("review", review), ("excluded", excluded)):
         payload = dict(meta, count=len(items), events=[serialize(e) for e in items])
         text = json.dumps(payload, ensure_ascii=False, indent=2)

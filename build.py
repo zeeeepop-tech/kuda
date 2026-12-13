@@ -252,6 +252,8 @@ def pictures(e: dict) -> dict:
              "og": f"img/{key}-og.jpg"}
     if not kino:
         names["small"] = f"img/{key}-s.webp"
+    elif wide:
+        names["wide"] = f"img/{key}-w.webp"  # the film's still, for its card on its first day (a premiere)
     store = CACHE / "out"
     about = store / "img" / f"{key}.json"  # where the subject sits, found once
     if not about.exists() or not all((store / n).exists() for n in names.values()):
@@ -279,10 +281,12 @@ def pictures(e: dict) -> dict:
         else:
             made = {"small": framed(im, 360, 270) if portrait else shrunk(im, 520, 270),
                     "thumb": framed(im, 720, 540) if portrait else shrunk(im, 720, 540)}
+        if "wide" in names:
+            made["wide"] = framed(big, 720, 480) if tall else shrunk(big, 720, 480)
         made["medium"] = framed(big, 1000, 571) if tall else shrunk(big, 1000, 750)
         made["large"] = framed(big, 1400, 800) if tall else shrunk(big, 1600, 1000)
         for name, pic in made.items():
-            pic.save(store / names[name], "WEBP", quality=72 if name == "small" else 78, method=6)
+            pic.save(store / names[name], "WEBP", quality=72 if name in ("small", "wide") else 78, method=6)
         spot = None if tall else focus_of(big)
         og = framed(big, 1200, 630) if tall else ImageOps.fit(big, (1200, 630), Image.LANCZOS, centering=spot)
         og.save(store / names["og"], "JPEG", quality=84, optimize=True, progressive=True)
@@ -295,6 +299,58 @@ def pictures(e: dict) -> dict:
         (OUT / n).parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(store / n, OUT / n)
     return names | {k: v for k, v in info.items() if v}
+
+
+GALLERY_KEPT: set = set()  # the gallery's source and resized files this run uses, so the cache cleanup keeps them
+
+
+def gallery_pictures(e: dict) -> list:
+    """The event's other pictures (the sheet's extra links, a play's photos, a film's stills, an Instagram post's
+    other slides) in the two sizes of the event's own picture, for the carousel on its page: [{m, l, f}], m and l the
+    medium and large copies, f where the subject sits. At most six; a copy of the main picture, a picture seen twice
+    or one too small to look good is left out. A poster comes whole on a blurred copy of itself."""
+    if Image is None or not e.get("gallery") or not e.get("large"):
+        return []
+    main = fetch(e["image"]) if e.get("image") else None
+    seen, out = {hashlib.sha1(main).hexdigest()} if main else set(), []
+    for src in e["gallery"]:
+        if len(out) >= 6:
+            break
+        if not isinstance(src, str) or src in (e.get("image"), e.get("backdrop")):
+            continue
+        key = hashlib.sha1(f"{src}|g1".encode()).hexdigest()[:16]
+        names, store = {"m": f"img/{key}-gm.webp", "l": f"img/{key}-gl.webp"}, CACHE / "out"
+        about = store / "img" / f"{key}.json"
+        if about.exists() and all((store / n).exists() for n in names.values()):
+            info = json.loads(about.read_text(encoding="utf-8"))
+        else:
+            data = fetch(src)
+            if not data:
+                continue
+            try:
+                im = ImageOps.exif_transpose(Image.open(io.BytesIO(data))).convert("RGB")
+            except Exception:
+                continue
+            info = {"digest": hashlib.sha1(data).hexdigest(), "ok": im.width >= 480 and im.height >= 320}
+            (store / "img").mkdir(parents=True, exist_ok=True)
+            if info["ok"]:
+                tall = im.height > im.width * 1.05
+                (framed(im, 1000, 571) if tall else shrunk(im, 1000, 750)).save(store / names["m"], "WEBP", quality=78, method=6)
+                (framed(im, 1400, 800) if tall else shrunk(im, 1600, 1000)).save(store / names["l"], "WEBP", quality=78, method=6)
+                info["f"] = None if tall else _position(focus_of(im))
+            else:  # too small: remembered, so it isn't opened again
+                for n in names.values():
+                    (store / n).touch()
+            about.write_text(json.dumps(info), encoding="utf-8")
+        GALLERY_KEPT.update({hashlib.sha1(src.encode()).hexdigest()[:24], f"{key}.json"} | {Path(n).name for n in names.values()})
+        if not info.get("ok") or info["digest"] in seen:
+            continue
+        seen.add(info["digest"])
+        for n in names.values():
+            (OUT / n).parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(store / n, OUT / n)
+        out.append(names | ({"f": info["f"]} if info.get("f") else {}))
+    return out
 
 
 def apply_image_rules(events: list) -> None:
@@ -637,6 +693,10 @@ def _rgba(color: str, alpha: float) -> str:
 def _photo(e: dict) -> str:
     f = OUT / e["large"] if e.get("large") else None
     spot = f' style="object-position:{e["focus_l"]}"' if e.get("focus_l") else ""
+    if f and not e.get("focus_l"):  # the picture is a poster: a wide photo from the gallery looks better under the tint
+        photo = next((g for g in e.get("gallery") or [] if isinstance(g, dict) and g.get("f")), None)
+        if photo and (OUT / photo["l"]).exists():
+            f, spot = OUT / photo["l"], f' style="object-position:{photo["f"]}"'
     return f'<img src="{f.as_uri()}" alt=""{spot}>' if f and f.exists() else ""
 
 
@@ -996,6 +1056,12 @@ a{color:inherit}:focus-visible{outline:2px solid #2B4BFF;outline-offset:2px}butt
 .hero{position:relative;margin:0;border-radius:20px;overflow:hidden;background:var(--soft-2);aspect-ratio:4/3}
 .hero .bg{filter:blur(22px) brightness(.6);transform:scale(1.15)}.hero .fg{object-fit:contain}
 .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.slides{position:absolute;inset:0;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.slides::-webkit-scrollbar{display:none}
+.slide{position:relative;flex:0 0 100%;overflow:hidden;scroll-snap-align:start}
+.dots{position:absolute;left:0;right:0;bottom:12px;display:flex;justify-content:center;gap:4px;pointer-events:none}
+.dots button{pointer-events:auto;width:18px;height:18px;padding:0;border:0;background:none;cursor:pointer}
+.dots button::before{content:"";display:block;width:7px;height:7px;margin:auto;border-radius:50%;background:rgba(255,255,255,.55);box-shadow:0 0 0 1px rgba(15,15,15,.25)}
+.dots button[aria-current=true]::before{background:#fff}
 .hero .tile:has(~ img){opacity:0}
 .hero figcaption{position:absolute;right:10px;bottom:10px;padding:3px 9px;border-radius:999px;background:rgba(255,255,255,.92);font-size:11px;font-weight:600}
 .tile{position:absolute;inset:0;padding:22px;font:800 clamp(30px,6vw,56px)/.95 var(--display);letter-spacing:-.03em;text-transform:uppercase;overflow:hidden}
@@ -1174,6 +1240,7 @@ def event_page(e: dict, others: list, sources: list, twins: list = ()) -> str:
     url, ticket = safe(e.get("url")), safe(e.get("ticket_url"))
     bg, fg = TILE.get(e.get("category"), ("#0F0F0F", "#FFFFFF"))
     spot = f' style="object-position:{e["focus_l"]}"' if e.get("focus_l") else ""
+    shots = [g for g in e.get("gallery") or [] if isinstance(g, dict)] if e.get("large") else []
     picture = (f'<img src="../../{esc(e["large"])}" srcset="{esc(srcset(e, True, "../../"))}" '
                f'sizes="(min-width: 960px) 600px, 100vw" alt="" width="1400" height="800" fetchpriority="high"{spot}>'
                if e.get("large") else
@@ -1230,7 +1297,7 @@ def event_page(e: dict, others: list, sources: list, twins: list = ()) -> str:
 <header class="top"><div class="wrap bar"><a class="logo" href="../../" aria-label="kuda. — svi događaji">kuda<span>.</span></a>
 <span class="city">Banjaluka</span><a class="back" href="../../">{icon("back", 18)}Svi događaji</a></div></header>
 <main class="wrap event">
-<figure class="hero"><div class="tile" style="background:{bg};color:{fg}" aria-hidden="true">{esc(e['title'])}</div>{picture}
+<figure class="hero"><div class="tile" style="background:{bg};color:{fg}" aria-hidden="true">{esc(e['title'])}</div>{carousel(picture, shots) if shots else picture}
 {f'<figcaption>Foto: {esc(e.get("image_credit") or e.get("source"))}</figcaption>' if picture else ''}</figure>
 <div class="body">
 <div><p class="eyebrow">{esc(e.get('category'))}</p><h1>{esc(e['title'])}</h1></div>
@@ -1260,6 +1327,14 @@ if (desc && more) {{
   }});
 }}
 document.addEventListener("error", (ev) => {{ if (ev.target.tagName === "IMG") ev.target.remove(); }}, true);
+document.querySelectorAll(".slides").forEach((box) => {{  // the dots follow the swipe, and take you to a picture
+  const dots = [...box.parentNode.querySelectorAll(".dots button")];
+  box.addEventListener("scroll", () => {{
+    const at = Math.round(box.scrollLeft / box.clientWidth);
+    dots.forEach((d, i) => d.setAttribute("aria-current", String(i === at)));
+  }}, {{ passive: true }});
+  dots.forEach((d, i) => d.addEventListener("click", () => box.scrollTo({{ left: i * box.clientWidth, behavior: "smooth" }})));
+}});
 </script>
 </body>
 </html>
@@ -1413,6 +1488,17 @@ def _day_name(d: dt.date) -> str:
 
 def _kino(e: dict) -> bool:
     return e.get("kind") == "kino" or e.get("category") == "Kino"
+
+
+def carousel(first: str, shots: list) -> str:
+    """The event's picture, then its other pictures, swiped through in the same box; the dots say where you are."""
+    slides = "".join(
+        f'<div class="slide"><img src="../../{esc(g["m"])}" srcset="../../{esc(g["m"])} 1000w, ../../{esc(g["l"])} 1600w" '
+        f'sizes="(min-width: 960px) 600px, 100vw" alt="" loading="lazy" decoding="async"'
+        + (f' style="object-position:{g["f"]}"' if g.get("f") else "") + "></div>" for g in shots)
+    dots = "".join(f'<button type="button" aria-label="Fotografija {i + 1}" aria-current="{"true" if not i else "false"}"></button>'
+                   for i in range(len(shots) + 1))
+    return f'<div class="slides"><div class="slide">{first}</div>{slides}</div><div class="dots">{dots}</div>'
 
 
 def _media(e: dict) -> str:
@@ -1587,6 +1673,9 @@ def main() -> int:
         e["page"] = f"e/{slugify(e['title'], 50)}-{slugify(e['id'], 30)}/"
         e.update(pictures(e))
         made += bool(e.get("thumb"))
+        e["gallery"] = gallery_pictures(e)
+        if not e["gallery"]:
+            del e["gallery"]
     print(f"pictures: {made} of {sum(1 for e in events if e.get('image'))} resized" + ("" if Image else " (Pillow not installed)"))
 
     sources = sorted({e["source"] for e in events if e.get("source")})
@@ -1637,7 +1726,9 @@ def main() -> int:
 
     # keep the picture cache to what the current events use, so it doesn't grow forever
     used_src = {hashlib.sha1(e[k].encode()).hexdigest()[:24] for e in events for k in ("image", "backdrop") if e.get(k)}
-    used_out = {Path(e[k]).name for e in events for k in ("small", "thumb", "medium", "large", "og") if e.get(k)}
+    used_src |= GALLERY_KEPT
+    used_out = {Path(e[k]).name for e in events for k in ("small", "thumb", "wide", "medium", "large", "og") if e.get(k)}
+    used_out |= GALLERY_KEPT
     used_out |= {Path(e["thumb"]).name[:-len("-t.webp")] + ".json" for e in events if e.get("thumb")}
     for f in (CACHE / "src").glob("*") if (CACHE / "src").exists() else []:
         if f.name not in used_src:
