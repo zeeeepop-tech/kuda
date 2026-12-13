@@ -1,5 +1,5 @@
 window.KUDA_DATA = {
-  "generated_at": "2026-12-13T07:09:54+01:00",
+  "generated_at": "2026-12-13T07:35:48+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -14,6 +14,7 @@ window.KUDA_DATA = {
     "Sheet Palas: 19 films, 53 film-days, 10.12.–16.12.",
     "Sheet: 37 events added by hand (1 from the form), 17 picture swaps, 3 rows in Sakrij",
     "SC Borik: 2 culture events wait for approval in Prijave (0 sent there now)",
+    "Instagram radar: off (no IG_TOKEN)",
     "TMDB: sharper pictures for 29 of 31 films (0 looked up now)",
     "Sheet Sakrij: 0 events hidden · rows with nothing on the site now: 2, 3, 4",
     "Sheet Akcije, row 2: „Povedi nekog dragog“ on 4 events"
