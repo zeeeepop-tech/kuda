@@ -523,13 +523,24 @@ footer .links { margin-top: 12px; }
   // On the published site the daily build adds resized copies (thumb, large); opened from disk, the originals are used.
   const pic = (e, big) => (big ? e.large || safeUrl(e.backdrop) : e.thumb) || safeUrl(e.image);  // backdrop: a film's wide still
 
-  // fit: the event detail, where a tall poster is shown whole over a blurred copy of itself instead of being cropped
-  function media(e, big, fit) {
+  // The build makes each picture in four widths; the browser takes the smallest that is sharp enough for the box
+  // (sizes: how wide the box is). focus/focus_l: where the picture's subject is, so a cropping box keeps it in view.
+  const WIDTHS = { small: 480, thumb: 720, medium: 1000, large: 1600 };
+  const SIZES = { list: "(min-width: 960px) 344px, (min-width: 720px) 45vw, 84px", row: "260px",
+    big: "(min-width: 1128px) 1080px, 100vw", detail: "(min-width: 720px) 980px, 100vw" };
+  const srcset = (e, big) => (big ? e.large : e.thumb && e.small)
+    ? (big ? ["medium", "large"] : ["small", "thumb"]).filter((k) => e[k]).map((k) => `${e[k]} ${WIDTHS[k]}w`).join(", ") : "";
+
+  // fit: the event detail, where a tall poster is shown whole over a blurred copy of itself instead of being cropped.
+  // big: the featured event and the detail, the first pictures anyone sees, so they load first rather than lazily.
+  function media(e, big, fit, sizes) {
     const s = STYLE[e.category] || STYLE.Ostalo;
-    const img = pic(e, big);
+    const img = pic(e, big), set = img && srcset(e, big), spot = big ? e.focus_l : e.focus;
+    const more = set ? ` srcset="${esc(set)}" sizes="${sizes || (big ? SIZES.big : SIZES.list)}"` : "";
     return `<div class="tile m-${s.m}${big ? " big" : ""}" style="background:${s.bg};color:${s.fg}" aria-hidden="true"><span>${esc(e.title)}</span></div>`
-      + (img && fit ? `<img class="bg" src="${esc(img)}" alt="" aria-hidden="true" decoding="async" referrerpolicy="no-referrer">` : "")
-      + (img ? `<img${fit ? ' class="fg"' : ""} src="${esc(img)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : "");
+      + (img && fit ? `<img class="bg" src="${esc(img)}"${more} alt="" aria-hidden="true" decoding="async" referrerpolicy="no-referrer">` : "")
+      + (img ? `<img${fit ? ' class="fg"' : ""} src="${esc(img)}"${more}${spot ? ` style="object-position:${esc(spot)}"` : ""} alt=""`
+        + `${big ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async" referrerpolicy="no-referrer">` : "");
   }
   const markTall = (im) => {
     if (!im.complete || !im.naturalWidth) return;
@@ -754,7 +765,7 @@ footer .links { margin-top: 12px; }
 
   function runCard(e) {
     return `<article class="ncard">
-      <div class="nthumb">${media(e)}</div>
+      <div class="nthumb">${media(e, false, false, SIZES.row)}</div>
       <p class="when">do ${e.end.getDate()}. ${MON[e.end.getMonth()]}</p>
       <h3><a href="#e=${encodeURIComponent(e.id)}">${esc(e.title)}</a></h3>
       <p class="where">${esc(e.place)}</p>
@@ -814,7 +825,7 @@ footer .links { margin-top: 12px; }
   function nextCard(e) {
     const date = `${DAYS_SHORT[e.start.getDay()]} ${e.start.getDate()}. ${MON[e.start.getMonth()]}${e.all_day ? "" : " · " + hhmm(e.start)}`;
     return `<article class="ncard">
-      <div class="nthumb">${media(e)}</div>
+      <div class="nthumb">${media(e, false, false, SIZES.row)}</div>
       <p class="when">${esc(date)}</p>
       <h3><a href="#e=${encodeURIComponent(e.id)}">${esc(e.title)}</a></h3>
       <p class="where">${esc(e.place)}</p>
@@ -920,7 +931,7 @@ footer .links { margin-top: 12px; }
       : e.all_day ? "Početak na sajtu izvora" : hhmm(e.start) + (e.end && keyOf(e.end) === keyOf(e.start) ? "–" + hhmm(e.end) : "");
     return `<div class="dlg-bar"><button class="close" type="button" data-close aria-label="Zatvori">${ICON.close}</button></div>
     <div class="detail-grid">
-      <div class="media">${media(e, true, true)}</div>
+      <div class="media">${media(e, true, true, SIZES.detail)}</div>
       <div class="body">
         <div class="body-main">
         <p class="eyebrow">${esc(e.category)}</p>

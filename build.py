@@ -46,7 +46,7 @@ FONTS = ("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght
          "&family=Inter:wght@400;500;600;700&display=swap")
 
 try:
-    from PIL import Image, ImageFilter, ImageOps
+    from PIL import Image, ImageChops, ImageFilter, ImageOps
 except ImportError:
     Image = None
 
@@ -144,6 +144,11 @@ def fetch(src: str) -> bytes | None:
     path = CACHE / "src" / hashlib.sha1(src.encode()).hexdigest()[:24]
     if path.exists():
         return path.read_bytes()
+    kept = CACHE / "ig" / path.name  # saved by the Instagram radar when it sent the event to Prijave
+    if kept.exists():
+        path.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(kept, path)
+        return path.read_bytes()
     tries = [src]
     plain = src.split("?")[0]
     if "/wp-content/uploads/" in plain and WP_SIZED.search(plain):
@@ -181,17 +186,75 @@ def shrunk(im, w: int, h: int):
     return out
 
 
+def focus_of(im) -> tuple:
+    """Where a picture's subject sits, as object-position fractions (x, y): x places a square crop, y a 21:9 crop,
+    on the part with the most contrast and detail (people on a stage, a face, a poster's text). A crop moves off
+    the middle only when that part is clearly busier, so pictures with no single subject stay centred."""
+    small = im.convert("RGB")
+    small.thumbnail((128, 128))
+    w, h = small.size
+    if w < 16 or h < 16:
+        return 0.5, 0.4
+    flat = lambda pic: list(getattr(pic, "get_flattened_data", pic.getdata)())
+    contrast = flat(ImageChops.difference(small, small.filter(ImageFilter.GaussianBlur(max(w, h) / 6))).convert("L"))
+    edges = flat(small.convert("L").filter(ImageFilter.FIND_EDGES))
+    weight = [(c + 0.5 * d) ** 2 if 1 < i % w < w - 2 and 1 < i // w < h - 2 else 0.0
+              for i, (c, d) in enumerate(zip(contrast, edges))]
+
+    def best(sums: list, size: int, rest: float) -> float:
+        if size >= len(sums) - 1:
+            return rest  # the box shows it all this way
+        run = sum(sums[:size])
+        scores = [run]
+        for i in range(1, len(sums) - size + 1):
+            run += sums[i + size - 1] - sums[i - 1]
+            scores.append(run)
+        top = max(scores)
+        if top <= scores[round(rest * (len(scores) - 1))] * 1.08:
+            return rest
+        return scores.index(top) / (len(scores) - 1)
+
+    cols = [sum(weight[r * w + x] for r in range(h)) for x in range(w)]
+    rows = [sum(weight[r * w:(r + 1) * w]) for r in range(h)]
+    return best(cols, h, 0.5), best(rows, round(w * 9 / 21), 0.4)
+
+
+def _position(xy: tuple) -> str:
+    return f"{xy[0] * 100:.0f}% {xy[1] * 100:.0f}%"
+
+
+# The sizes each picture is made in, for where the site shows it. A browser picks the smallest that is sharp enough
+# (srcset): small for the square thumbnails in a phone's list, thumb for cards on a computer, medium for the event's
+# picture on a phone, large on a computer. The widths are nominal: what a picture is made in at most.
+WIDTHS = {"small": 480, "thumb": 720, "medium": 1000, "large": 1600}
+
+
+def srcset(e: dict, big: bool, prefix: str = "") -> str:
+    """The srcset for an event's resized picture ("" for a film poster or no resized picture)."""
+    if not e.get("thumb") or (not big and not e.get("small")):
+        return ""
+    names = ("medium", "large") if big else ("small", "thumb")
+    return ", ".join(f"{prefix}{e[n]} {WIDTHS[n]}w" for n in names if e.get(n))
+
+
 def pictures(e: dict) -> dict:
-    """Resized copies of an event's picture (card, large, share image). {} keeps the original."""
+    """Resized copies of an event's picture (small and thumb for the lists, medium and large for its own page,
+    og for sharing), and where its subject sits (focus for the lists' boxes, focus_l for the wide ones), so a box
+    that crops the picture keeps the subject in view. Posters come whole on a blurred copy of themselves; film
+    posters stay upright. {} keeps the original."""
     src = e.get("image")
     if not src or Image is None:
         return {}
     kino = e.get("kind") == "kino"
     wide = e.get("backdrop")  # a film's wide still from TMDB
-    key = hashlib.sha1((f"{src}|{wide}|2" if wide else f"{src}|2").encode()).hexdigest()[:16] + ("k" if kino else "")
-    names = {"thumb": f"img/{key}-t.webp", "large": f"img/{key}-l.webp", "og": f"img/{key}-og.jpg"}
+    key = hashlib.sha1((f"{src}|{wide}|3" if wide else f"{src}|3").encode()).hexdigest()[:16] + ("k" if kino else "")
+    names = {"thumb": f"img/{key}-t.webp", "medium": f"img/{key}-m.webp", "large": f"img/{key}-l.webp",
+             "og": f"img/{key}-og.jpg"}
+    if not kino:
+        names["small"] = f"img/{key}-s.webp"
     store = CACHE / "out"
-    if not all((store / n).exists() for n in names.values()):
+    about = store / "img" / f"{key}.json"  # where the subject sits, found once
+    if not about.exists() or not all((store / n).exists() for n in names.values()):
         data = fetch(src)
         if not data:
             return {}
@@ -212,17 +275,26 @@ def pictures(e: dict) -> dict:
         tall = big.height > big.width * 1.05
         (store / "img").mkdir(parents=True, exist_ok=True)
         if kino:  # film posters stay posters: the page shows them upright
-            thumb = shrunk(im, 360, 540)
+            made = {"thumb": shrunk(im, 360, 540)}
         else:
-            thumb = framed(im, 720, 540) if portrait else shrunk(im, 720, 540)
-        thumb.save(store / names["thumb"], "WEBP", quality=78, method=6)
-        (framed(big, 1400, 800) if tall else shrunk(big, 1600, 1000)).save(store / names["large"], "WEBP", quality=80, method=6)
-        og = framed(big, 1200, 630) if tall else ImageOps.fit(big, (1200, 630), Image.LANCZOS, centering=(0.5, 0.4))
+            made = {"small": framed(im, 360, 270) if portrait else shrunk(im, 520, 270),
+                    "thumb": framed(im, 720, 540) if portrait else shrunk(im, 720, 540)}
+        made["medium"] = framed(big, 1000, 571) if tall else shrunk(big, 1000, 750)
+        made["large"] = framed(big, 1400, 800) if tall else shrunk(big, 1600, 1000)
+        for name, pic in made.items():
+            pic.save(store / names[name], "WEBP", quality=72 if name == "small" else 78, method=6)
+        spot = None if tall else focus_of(big)
+        og = framed(big, 1200, 630) if tall else ImageOps.fit(big, (1200, 630), Image.LANCZOS, centering=spot)
         og.save(store / names["og"], "JPEG", quality=84, optimize=True, progressive=True)
+        info = {"focus": None if kino or portrait else _position(focus_of(im) if big is not im else spot),
+                "focus_l": None if tall else _position(spot)}
+        about.write_text(json.dumps(info), encoding="utf-8")
+    else:
+        info = json.loads(about.read_text(encoding="utf-8"))
     for n in names.values():
         (OUT / n).parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(store / n, OUT / n)
-    return names
+    return names | {k: v for k, v in info.items() if v}
 
 
 def apply_image_rules(events: list) -> None:
@@ -345,7 +417,8 @@ def _pic(e: dict, kind: str, size: int) -> str:
     """The event's resized picture, or its category colour with the title, like the site's tiles."""
     f = OUT / e[kind] if e.get(kind) else None
     if f and f.exists():
-        return f'<img src="{f.as_uri()}" alt="">'
+        spot = e.get("focus") if kind in ("thumb", "small") else e.get("focus_l")
+        return f'<img src="{f.as_uri()}" alt=""' + (f' style="object-position:{spot}">' if spot else ">")
     bg, fg = TILE.get(e.get("category"), TILE["Ostalo"])
     return f'<div class="tile" style="background:{bg};color:{fg};font-size:{size}px">{esc(e["title"])}</div>'
 
@@ -563,7 +636,8 @@ def _rgba(color: str, alpha: float) -> str:
 
 def _photo(e: dict) -> str:
     f = OUT / e["large"] if e.get("large") else None
-    return f'<img src="{f.as_uri()}" alt="">' if f and f.exists() else ""
+    spot = f' style="object-position:{e["focus_l"]}"' if e.get("focus_l") else ""
+    return f'<img src="{f.as_uri()}" alt=""{spot}>' if f and f.exists() else ""
 
 
 def _where(e: dict) -> str:
@@ -1099,7 +1173,10 @@ def event_page(e: dict, others: list, sources: list, twins: list = ()) -> str:
     description = clip(e.get("description") or f"{e.get('category', '')} · {where} · {long_date(start)}", 155)
     url, ticket = safe(e.get("url")), safe(e.get("ticket_url"))
     bg, fg = TILE.get(e.get("category"), ("#0F0F0F", "#FFFFFF"))
-    picture = (f'<img src="../../{esc(e["large"])}" alt="" width="1400" height="800">' if e.get("large") else
+    spot = f' style="object-position:{e["focus_l"]}"' if e.get("focus_l") else ""
+    picture = (f'<img src="../../{esc(e["large"])}" srcset="{esc(srcset(e, True, "../../"))}" '
+               f'sizes="(min-width: 960px) 600px, 100vw" alt="" width="1400" height="800" fetchpriority="high"{spot}>'
+               if e.get("large") else
                f'<img class="bg" src="{esc(e["image"])}" alt="" aria-hidden="true" referrerpolicy="no-referrer">'
                f'<img class="fg" src="{esc(e["image"])}" alt="" referrerpolicy="no-referrer">' if safe(e.get("image")) else "")
     hall = f"<span>{esc(e.get('hall'))}</span>" if e.get("hall") else ""
@@ -1342,9 +1419,12 @@ def _media(e: dict) -> str:
     """The picture with the colour tile behind it, as on the home page (the tile shows when there is no picture)."""
     bg, fg = TILE.get(e.get("category"), TILE["Ostalo"])
     img = f'/{e["thumb"]}' if e.get("thumb") else e.get("image") if str(e.get("image") or "").startswith(("https://", "http://")) else ""
+    sizes = srcset(e, False, "/")
+    more = (f' srcset="{esc(sizes)}" sizes="(min-width: 960px) 344px, (min-width: 720px) 45vw, 84px"' if sizes else "") + (
+        f' style="object-position:{e["focus"]}"' if e.get("focus") else "")
     return (f'<div class="tile m-{MOTIF.get(e.get("category"), "circle")}" style="background:{bg};color:{fg}" aria-hidden="true">'
             f'<span>{esc(e["title"])}</span></div>'
-            + (f'<img src="{esc(img)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">' if img else ""))
+            + (f'<img src="{esc(img)}"{more} alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">' if img else ""))
 
 
 def _card(e: dict) -> str:
@@ -1557,7 +1637,8 @@ def main() -> int:
 
     # keep the picture cache to what the current events use, so it doesn't grow forever
     used_src = {hashlib.sha1(e[k].encode()).hexdigest()[:24] for e in events for k in ("image", "backdrop") if e.get(k)}
-    used_out = {Path(e[k]).name for e in events for k in ("thumb", "large", "og") if e.get(k)}
+    used_out = {Path(e[k]).name for e in events for k in ("small", "thumb", "medium", "large", "og") if e.get(k)}
+    used_out |= {Path(e["thumb"]).name[:-len("-t.webp")] + ".json" for e in events if e.get("thumb")}
     for f in (CACHE / "src").glob("*") if (CACHE / "src").exists() else []:
         if f.name not in used_src:
             f.unlink()

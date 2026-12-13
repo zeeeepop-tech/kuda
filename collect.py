@@ -1806,9 +1806,15 @@ def _ig_known(e: dict, others: list) -> bool:
 
 
 def _ig_keep_picture(url: str) -> None:
-    """Saves a post's picture where build.py looks before downloading (.cache/src, kept between runs): Instagram's
-    picture links stop working after some days, maybe before the event is approved."""
-    path = Path(__file__).resolve().parent / ".cache" / "src" / hashlib.sha1(url.encode()).hexdigest()[:24]
+    """Saves a post's picture where build.py looks before downloading (.cache/ig, kept between runs): Instagram's
+    picture links stop working after some days, maybe before the event is approved. Pictures older than two
+    months go (their events are approved or forgotten by then)."""
+    folder = Path(__file__).resolve().parent / ".cache" / "ig"
+    old = time.time() - 60 * 86400
+    for f in folder.glob("*") if folder.exists() else []:
+        if f.stat().st_mtime < old:
+            f.unlink()
+    path = folder / hashlib.sha1(url.encode()).hexdigest()[:24]
     if path.exists():
         return
     data = _download(url, "image/jpeg,image/png,image/*;q=0.8")
