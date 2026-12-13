@@ -1,5 +1,5 @@
 window.KUDA_DATA = {
-  "generated_at": "2026-12-13T07:37:35+01:00",
+  "generated_at": "2026-12-13T09:23:03+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -9,20 +9,17 @@ window.KUDA_DATA = {
     "Gradsko pozorište Jazavac: repertoire page, 2 shows (2 with a start time)",
     "Dječije pozorište RS: repertoire, 5 shows playing, 5 performances coming up",
     "SC Borik: table on /?page_id=6913, 73 rows with a date",
-    "Gigstix: listing failed (HTTP 522)",
-    "WARNING: Gigstix gave 0 events. The site may have changed.",
+    "Gigstix: listing, 3 events in Banja Luka",
     "Cinestar Delta Planet: programme, 27 films, 66 film-days",
     "Sheet Palas: 19 films, 53 film-days, 10.12.–16.12.",
-    "Sheet: 37 events added by hand (1 from the form), 17 picture swaps, 3 rows in Sakrij",
+    "Sheet: 38 events added by hand (2 from the form), 17 picture swaps, 4 rows in Sakrij",
     "SC Borik: 2 culture events wait for approval in Prijave (0 sent there now)",
-    "Instagram radar: 10 of 10 accounts read (dom.omladine.bl 0, uniblskc 0, msurs 0, vagongallery 0, eklektikbar 0, dkcincel 0, muzejrepublikesrpske 0, kucamilanovica 0, nub_republike_srpske 1, ksetbl 1 new) · 2 new events, 2 sent to Prijave",
+    "Instagram radar: 10 of 10 accounts read (dom.omladine.bl 0, uniblskc 0, msurs 0, vagongallery 0, eklektikbar 0, dkcincel 0, muzejrepublikesrpske 0, kucamilanovica 0, nub_republike_srpske 0, ksetbl 0 new) · 0 new events, 0 sent to Prijave",
     "TMDB: sharper pictures for 29 of 31 films (0 looked up now)",
-    "Sheet Sakrij: 0 events hidden · rows with nothing on the site now: 2, 3, 4",
-    "Sheet Akcije, row 2: „Povedi nekog dragog“ on 4 events"
+    "Sheet Sakrij: 1 events hidden · rows with nothing on the site now: 2, 3, 4",
+    "Sheet Akcije, row 2: „Povedi nekog dragog“ on 3 events"
   ],
-  "problems": [
-    "WARNING: Gigstix gave 0 events. The site may have changed."
-  ],
+  "problems": [],
   "form": "https://docs.google.com/forms/d/e/1FAIpQLSflNv7M4L31t8sBUV0ctrHxFMpU8Gq9oHSv1_KasTwuyW5OhA/viewform",
   "asked": [
     "banja luka dance fest 2026|2026-12-12",
@@ -44,11 +41,6 @@ window.KUDA_DATA = {
       "where": "Biletarnica Narodnog pozorišta i aplikacija Biletar(T)nica.",
       "link": "https://www.np.rs.ba/vijesti/25923/povedi-nekog-dragog/",
       "events": [
-        {
-          "title": "Dan za goste: Neki važan čovek (Narodno pozorište Timočke krajine „Zoran Radmilović“, Zaječar)",
-          "start": "2026-12-14T20:00:00+01:00",
-          "place": "Narodno pozorište Republike Srpske"
-        },
         {
           "title": "Arapska noć",
           "start": "2026-12-15T20:30:00+01:00",
@@ -1527,24 +1519,6 @@ window.KUDA_DATA = {
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: Vuk Ršumović. Uloge: Fereshteh Hosseini, Nikola Ristanovski, Reza Akhlaghirad, Vule Marković, Ivona Kustudić, Branka Katić.",
       "source": "Cineplexx Palas"
-    },
-    {
-      "id": "np-25808",
-      "title": "Dan za goste: Neki važan čovek (Narodno pozorište Timočke krajine „Zoran Radmilović“, Zaječar)",
-      "title_original": "Дан за госте: Неки важан човек (Народно позориште Тимочке крајине „Зоран Радмиловић“, Зајечар)",
-      "category": "Pozorište",
-      "start": "2026-12-14T20:00:00+01:00",
-      "end": "2026-12-14T21:25:00+01:00",
-      "all_day": false,
-      "venue": "Narodno pozorište Republike Srpske",
-      "hall": "Velika scena",
-      "note": "Povedi nekog dragog: kupiš jednu ulaznicu, drugu dobiješ gratis. Biletarnica Narodnog pozorišta i aplikacija Biletar(T)nica.",
-      "promo": "2 za 1",
-      "image": "https://www.np.rs.ba/wp-content/uploads/2026/11/neki-vazan-covek-repertoar.jpg",
-      "url": "https://www.np.rs.ba/predstava/dan-za-goste-neki-vazan-covek-narodno-pozoriste-timocke-kra%d1%98ine-zoran-radmilovic-za%d1%98ecar/",
-      "description": "Režija: Željko Hubač. Igraju: Miloš Tanasković, Marija Nikitović, Branislav Mijatović, Jovan Veljković i drugi. Pripremajući se za pisanje drame o Nikoli Pašiću predamnom se otvorila voluminozna istorijska građa, koja je obilovala kontradiktornim tumačenjima Pašićevog lika i dela kroz bezbroj konkretnih situacija u kojima je on pokazivao svoje političko lice i naličje.",
-      "source": "Narodno pozorište RS",
-      "score": 45
     },
     {
       "id": "cs-6659-20261214",
@@ -3113,6 +3087,20 @@ window.KUDA_DATA = {
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dina-treci-dio-pauza-15-min/6650",
       "description": "Finale trilogije donosi snažniji, brži i vizualno impresivniji spektakl. Radnja se odvija 17 godina nakon prethodnog poglavlja i baca nas ravno u sudbonosni uspon Paula Atreidesa – čovjeka koji više nije samo nasljednik, već arhitekt vlastite, gotovo božanske sudbine. Drevni…",
       "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "rucno-20261218-luton-scepa",
+      "title": "Luton & Šćepa",
+      "category": "Muzika",
+      "start": "2026-12-18T00:00:00+01:00",
+      "all_day": true,
+      "venue": "K.S.E.T.",
+      "price": "20 KM",
+      "image": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/948723706_18582309304077506_6593620017682911612_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=JCfDFYHx4u8Q7kNvwG067GB&_nc_oc=AdoTXc-hrrCIDC9-Wc3Jm8NmyWPUldJfV4MqbdF3w2SZ_v4wCgv5qP55gZQbPFAIlcU&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=74y3FvVvmQ50U51jS2O6yw&_nc_tpa=Q5bMBQIDO5X0ErivM8DPcdKTSlxcDWOb0O47y2fa7KSFMXsuVe_RzCcILONbQAn6M23ZsNktHyjod1mOTw&_nc_ct=FQQ1Ciw8FQoVDAAAAA&oh=00_AQVXlToYE7qrcNa6MW0QwIz-lGAb_fmdQ7v00i9jFFMpwA&oe=6B240ADA",
+      "url": "https://www.instagram.com/reel/DgsTtMptlZE/",
+      "description": "Limited number of tickets available at the door.\nNo pre-sale, no reservations.",
+      "source": "kuda.",
+      "score": 6
     },
     {
       "id": "rucno-20261218-izlozba-fotografija-lice-braniteljice",
