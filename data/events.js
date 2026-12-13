@@ -1,5 +1,5 @@
 window.KUDA_DATA = {
-  "generated_at": "2026-12-13T13:01:15+01:00",
+  "generated_at": "2026-12-13T13:45:11+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -10,12 +10,14 @@ window.KUDA_DATA = {
     "Dječije pozorište RS: repertoire, 5 shows playing, 5 performances coming up",
     "SC Borik: table on /?page_id=6913, 73 rows with a date",
     "Gigstix: listing, 3 events in Banja Luka",
-    "Cinestar Delta Planet: programme, 27 films, 65 film-days",
+    "Cinestar Delta Planet: programme, 27 films, 63 film-days",
     "Sheet Palas: 19 films, 53 film-days, 10.12.–16.12.",
     "Sheet: 37 events added by hand (2 from the form), 17 picture swaps, 4 rows in Sakrij",
     "SC Borik: 2 culture events wait for approval in Prijave (0 sent there now)",
     "Instagram radar: 10 of 10 accounts read (dom.omladine.bl 0, uniblskc 0, msurs 0, vagongallery 0, eklektikbar 0, dkcincel 0, muzejrepublikesrpske 0, kucamilanovica 0, nub_republike_srpske 0, ksetbl 0 new) · 0 new events, 0 sent to Prijave",
-    "TMDB: sharper pictures for 28 of 30 films (0 looked up now)",
+    "Narodno pozorište RS: photos for 7 of 10 plays",
+    "TMDB: sharper pictures for 28 of 29 films (28 looked up now)",
+    "Premieres: Dina: Treći dio (Pretpremijera, 15.12.), Iznad ponora (Premijera, 14.12.), Jumanji: Otvoreni svijet (Pretpremijera, 23.12.), Osvetnici: Uspon Doktora Dooma (Pretpremijera, 16.12.), The Road (Premijera, 14.12.)",
     "Sheet Sakrij: 1 events hidden · rows with nothing on the site now: 2, 3, 4",
     "Sheet Akcije, row 2: „Povedi nekog dragog“ on 3 events"
   ],
@@ -77,7 +79,134 @@ window.KUDA_DATA = {
       "cover": "Artan Lili"
     }
   ],
-  "count": 171,
+  "films": {
+    "dina: treci dio": {
+      "first": "2026-12-15",
+      "added": "2026-12-13",
+      "seen": "2026-12-13"
+    },
+    "osvetnici: uspon doktora dooma": {
+      "first": "2026-12-16",
+      "added": "2026-12-13",
+      "seen": "2026-12-13"
+    },
+    "godina nulta: kristovo rodjenje": {
+      "first": "2026-12-13",
+      "added": null,
+      "seen": "2026-12-13"
+    },
+    "asterix: kraljevstvo nubije": {
+      "first": "2026-12-13",
+      "added": null,
+      "seen": "2026-12-13"
+    },
+    "jumanji: otvoreni svijet": {
+      "first": "2026-12-23",
+      "added": "2026-12-13",
+      "seen": "2026-12-13"
+    },
+    "boiuna demon amazone": {
+      "first": "2026-12-13",
+      "added": null,
+      "seen": "2026-12-13"
+    },
+    "oni koje volimo": {
+      "first": "2026-12-13",
+      "added": null,
+      "seen": "2026-12-13"
+    },
+    "the road": {
+      "first": "2026-12-14",
+      "added": "2026-12-13",
+      "seen": "2026-12-13"
+    },
+    "behemoth!": {
+      "first": "2026-12-13",
+      "added": null,
+      "seen": "2026-12-13"
+    },
+    "iznad ponora": {
+      "first": "2026-12-14",
+      "added": "2026-12-13",
+      "seen": "2026-12-13"
+    },
+    "hajka": {
+      "first": "2026-12-13",
+      "added": null,
+      "seen": "2026-12-13"
+    },
+    "divlja noc 2": {
+      "first": "2026-12-13",
+      "added": null,
+      "seen": "2026-12-13"
+    },
+    "hexe: kraljevstvo carolije": {
+      "first": "2026-12-13",
+      "added": null,
+      "seen": "2026-12-13"
+    },
+    "dozvola za nove fockere": {
+      "first": "2026-12-13",
+      "added": null,
+      "seen": "2026-12-13"
+    },
+    "igre gladi: svitanje nad zetvom": {
+      "first": "2026-12-13",
+      "added": null,
+      "seen": "2026-12-13"
+    },
+    "macak u sesiru": {
+      "first": "2026-12-13",
+      "added": null,
+      "seen": "2026-12-13"
+    },
+    "zivotinjska farma": {
+      "first": "2026-12-13",
+      "added": null,
+      "seen": "2026-12-13"
+    },
+    "medju bogovima": {
+      "first": "2026-12-13",
+      "added": null,
+      "seen": "2026-12-13"
+    },
+    "oce nas": {
+      "first": "2026-12-13",
+      "added": null,
+      "seen": "2026-12-13"
+    },
+    "tri nedelje poslije": {
+      "first": "2026-12-13",
+      "added": null,
+      "seen": "2026-12-13"
+    },
+    "spajdermen: „novi“ novi dan": {
+      "first": "2026-12-13",
+      "added": null,
+      "seen": "2026-12-13"
+    },
+    "tigar od papira": {
+      "first": "2026-12-13",
+      "added": null,
+      "seen": "2026-12-13"
+    },
+    "ebenezer: bozicna prica": {
+      "first": "2026-12-13",
+      "added": null,
+      "seen": "2026-12-13"
+    },
+    "patrolne sape: dino avantura": {
+      "first": "2026-12-13",
+      "added": null,
+      "seen": "2026-12-13"
+    },
+    "malci i monstrumi": {
+      "first": "2026-12-13",
+      "added": null,
+      "seen": "2026-12-13"
+    }
+  },
+  "count": 169,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -139,7 +268,16 @@ window.KUDA_DATA = {
       "url": "https://djecijepozoristers.ba/predstava/dozivljaji-macka-tose/",
       "description": "Tekst: Branko Ćopić. Režija: Nikola Zavišić. Igraju: Nikola Milaković, Branislav Aleksić, Aleksandar Runjić, Svjetlana Andrić i drugi.",
       "source": "Dječije pozorište RS",
-      "score": 7
+      "score": 7,
+      "gallery": [
+        "https://djecijepozoristers.ba/wp-content/uploads/2026/11/IMG_7114.jpeg",
+        "https://djecijepozoristers.ba/wp-content/uploads/2026/11/IMG_7115.jpeg",
+        "https://djecijepozoristers.ba/wp-content/uploads/2026/11/IMG_7116.jpeg",
+        "https://djecijepozoristers.ba/wp-content/uploads/2026/11/IMG_7117.jpeg",
+        "https://djecijepozoristers.ba/wp-content/uploads/2026/11/IMG_7118.jpeg",
+        "https://djecijepozoristers.ba/wp-content/uploads/2026/11/IMG_7119.jpeg",
+        "https://djecijepozoristers.ba/wp-content/uploads/2026/11/Macak-Toso-plakat-scaled.jpeg"
+      ]
     },
     {
       "id": "cp-spajdermen-novi-novi-dan-20261213",
@@ -161,11 +299,17 @@ window.KUDA_DATA = {
         }
       ],
       "image": "https://image.tmdb.org/t/p/w780/yV3PP0kYPf9rLxvRKNRO2I3rkK3.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: Destin Daniel Cretton. Uloge: Tom Holland, Zendaya, Sadie Sink.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+        "https://image.tmdb.org/t/p/w1280/qeQJx07rK2xm8SD2sJxFKhE7gs0.jpg",
+        "https://image.tmdb.org/t/p/w1280/4tjxYg2AbOzzG9G1YuiT2NzYhlH.jpg",
+        "https://image.tmdb.org/t/p/w1280/dzeCorl61ZdxbzfnciUkrc8JSZj.jpg"
+      ]
     },
     {
       "id": "cp-patrolne-sape-dino-avantura-20261213",
@@ -189,7 +333,13 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: Cal Brunker.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/dY4LyVSvjk9dN20YsxuouaMIMox.jpg",
+        "https://image.tmdb.org/t/p/w1280/upNeU9FNGAvdhnoThvv64Z0MWKn.jpg",
+        "https://image.tmdb.org/t/p/w1280/A8cbD8HTMUHAzLaGTJgQqb3X95S.jpg",
+        "https://image.tmdb.org/t/p/w1280/rlREba6gEHwcIyxvZLrUebJjxsI.jpg"
+      ]
     },
     {
       "id": "cp-hexe-kraljevstvo-carolije-20261213",
@@ -230,7 +380,13 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Walt Disney Animation Studios predstavlja potpuno novu čarobnu pustolovinu o odrastanju, obitelji i otkrivanju vlastite moći. Živahna i nekonvencionalna tinejdžerica Billie iznenada otkriva da posjeduje tajanstvene čarobne moći. Nakon što ih nenamjerno oslobodi, njezin se život…\n\nRežija: Jason Hand, Josie Trinidad.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/eMcrgrIyeAgMHS5R9LltDnuxB5R.jpg",
+        "https://image.tmdb.org/t/p/w1280/wZ9Me7OndzgBOEAa8nSBNPu3Sl4.jpg",
+        "https://image.tmdb.org/t/p/w1280/puDfHwpfqqfl8GRvEzUeSLwGTYm.jpg",
+        "https://image.tmdb.org/t/p/w1280/nRUAjtySZPGurYv5se3R9pqDwWr.jpg"
+      ]
     },
     {
       "id": "cp-asterix-kraljevstvo-nubije-20261213",
@@ -263,7 +419,13 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Najhrabriji galski junaci ponovno kreću u nezaboravnu pustolovinu – samo što su ovog puta neustrašivi ratnici pretvoreni u nestašnu djecu! Kada rijedak eliksir mladosti slučajno završi u čarobnom napitku, nepokorivi Gali pretvore se u bezopasne mališane. Kako bi pronašli…\n\nRežija: Alexandre Heboyan.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/31GB26r31KkcU0IdhYRj8F8KmGc.jpg",
+        "https://image.tmdb.org/t/p/w1280/r8FljaXNSvCLvIRa7GNVcNQ0UQg.jpg",
+        "https://image.tmdb.org/t/p/w1280/kSO0Cex3UlD6lqsugSNmkGLSp1K.jpg",
+        "https://image.tmdb.org/t/p/w1280/8vkIVXQDQTIAigGgYiylrKDvOP1.jpg"
+      ]
     },
     {
       "id": "cp-macak-u-sesiru-20261213",
@@ -286,87 +448,17 @@ window.KUDA_DATA = {
       ],
       "note": "Sinhronizovano",
       "image": "https://image.tmdb.org/t/p/w780/yq7YRlxVU59bcg1GbzrTTJj5P1P.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/56Bepb58k71UUTVwKN1SxHmfzPK.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Animirana suvremena interpretacija klasika dr. Seussa donosi posve novu epsku pustolovinu u kojoj vladaju nestašluk, čarolija i razigranost. Kada u dom dvoje djece neočekivano uđe ekscentrični i šarmantno nepredvidivi Mačak u šeširu, njihov se miran dan pretvara u živahnu…\n\nRežija: Alessandro Carloni, Erica Rivinoja.",
-      "source": "Cineplexx Palas"
-    },
-    {
-      "id": "cs-6607-20261213",
-      "kind": "kino",
-      "title": "Asterix: Kraljevstvo Nubije",
-      "film": "Asterix: Kraljevstvo Nubije",
-      "category": "Kino",
-      "start": "2026-12-13T12:55:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Animirani",
-      "duration": "1h 26min",
-      "showtimes": [
-        {
-          "time": "12:55",
-          "hall": "Sala 6",
-          "format": "4DX - SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/3CE01000023IXUNOEM"
-        },
-        {
-          "time": "14:00",
-          "hall": "Sala 1",
-          "format": "SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/69C01000023IXUNOEM"
-        },
-        {
-          "time": "16:00",
-          "hall": "Sala 1",
-          "format": "SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/BBC01000023IXUNOEM"
-        },
-        {
-          "time": "17:05",
-          "hall": "Sala 6",
-          "format": "4DX - SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/EAE01000023IXUNOEM"
-        },
-        {
-          "time": "17:50",
-          "hall": "Sala 1",
-          "format": "SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/A4E01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/qiJcTzvbjbqDNa4paTkOpRrzH6x.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/sXkqpLj3Ew146Qxuq7SSodKW0xv.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/asterix-kraljevstvo-nubije/6607",
-      "description": "Najhrabriji galski junaci ponovno kreću u nezaboravnu pustolovinu – samo što su ovog puta neustrašivi ratnici pretvoreni u nestašnu djecu! Kada rijedak eliksir mladosti slučajno završi u čarobnom napitku, nepokorivi Gali pretvore se u bezopasne mališane. Kako bi pronašli…",
-      "source": "Cinestar Delta Planet"
-    },
-    {
-      "id": "cs-6539-20261213",
-      "kind": "kino",
-      "title": "Janko Strižić film: Bundevasti kaos",
-      "film": "Janko Strižić film: Bundevasti kaos",
-      "category": "Kino",
-      "start": "2026-12-13T13:00:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Animirani",
-      "duration": "1h 21min",
-      "showtimes": [
-        {
-          "time": "13:00",
-          "hall": "Sala 3",
-          "format": "SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/janko-strizic-film-bundevasti-kaos/A8E01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/luhCgKwlISVg583ZB68QeIceOEH.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/mG8tVv1RPAKnARWxKTND5dRgMpw.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/janko-strizic-film-bundevasti-kaos/6539",
-      "description": "Od studija Aardman Animations, višestrukih dobitnika Oscara i autora nezaboravnih hitova Wallace i Gromit te Bijeg iz kokošinjca, stiže treći nastavak urnebesne animirane avanture za cijelu obitelj! Stanovnici farme Mossy Bottom s veseljem iščekuju Noć vještica, no njihove…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/tqaEZxmZyzvN0bPXHRKmJHxXVVe.jpg",
+        "https://image.tmdb.org/t/p/w1280/56Bepb58k71UUTVwKN1SxHmfzPK.jpg",
+        "https://image.tmdb.org/t/p/w1280/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
+        "https://image.tmdb.org/t/p/w1280/xuesjsDedl4jrdKcFeDmtjP6ZXo.jpg"
+      ]
     },
     {
       "id": "cp-malci-i-monstrumi-20261213",
@@ -385,34 +477,18 @@ window.KUDA_DATA = {
         }
       ],
       "note": "Sinhronizovano",
-      "image": "https://cinestarcinemas.ba/remote/185.155.226.145/movies/Minions%20and%20Monsters/minions_300x400_bih.jpg?preset=film",
+      "image": "https://image.tmdb.org/t/p/w780/uJcbZZ2fV4kOhBiog6f3VJxAgRz.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/kkcwhgSFd81QDlXo8ytrpHPQjhy.jpg",
+      "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
-      "description": "Ubrzo nakon ogromnog svjetskog uspeha blockbustera GROZAN JA 4, najduhovitije letnje komedije u 2024. godini, Ilummination proširuje svoj veseli animirani univerzum novim urnebesnim poglavljem, uz potpuno nove likove, u najvećoj globalnoj animiranoj franšizi u istoriji: MALCI I…\n\nRežija: Pierre Coffin.",
-      "source": "Cineplexx Palas"
-    },
-    {
-      "id": "cs-6518-20261213",
-      "kind": "kino",
-      "title": "Malci i monstrumi",
-      "film": "Malci i monstrumi",
-      "category": "Kino",
-      "start": "2026-12-13T13:25:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Animirani",
-      "duration": "1h 30min",
-      "showtimes": [
-        {
-          "time": "13:25",
-          "hall": "Sala 4",
-          "format": "SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/malci-i-monstrumi/7AE01000023IXUNOEM"
-        }
-      ],
-      "image": "https://cinestarcinemas.ba/remote/185.155.226.145/movies/Minions%20and%20Monsters/minions_300x400_bih.jpg?preset=film",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/malci-i-monstrumi/6518",
-      "description": "Ubrzo nakon ogromnog svjetskog uspeha blockbustera GROZAN JA 4, najduhovitije letnje komedije u 2024. godini, Ilummination proširuje svoj veseli animirani univerzum novim urnebesnim poglavljem, uz potpuno nove likove, u najvećoj globalnoj animiranoj franšizi u istoriji: MALCI I…",
-      "source": "Cinestar Delta Planet"
+      "description": "Režija: Pierre Coffin.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/xMoXsOgF0hBP7iVj7ZPIrFtTeL3.jpg",
+        "https://image.tmdb.org/t/p/w1280/2lHxj082xknb8kt4gOcmn1yPjkk.jpg",
+        "https://image.tmdb.org/t/p/w1280/aFVOjNEJ6xBsFKf9HZOEPgATO3O.jpg",
+        "https://image.tmdb.org/t/p/w1280/nf18hcvmLaduzo9y45dgzAvOkfH.jpg"
+      ]
     },
     {
       "id": "cs-6558-20261213",
@@ -450,7 +526,63 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/hexe-kraljevstvo-carolije/6558",
       "description": "Walt Disney Animation Studios predstavlja potpuno novu čarobnu pustolovinu o odrastanju, obitelji i otkrivanju vlastite moći. Živahna i nekonvencionalna tinejdžerica Billie iznenada otkriva da posjeduje tajanstvene čarobne moći. Nakon što ih nenamjerno oslobodi, njezin se život…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/eMcrgrIyeAgMHS5R9LltDnuxB5R.jpg",
+        "https://image.tmdb.org/t/p/w1280/wZ9Me7OndzgBOEAa8nSBNPu3Sl4.jpg",
+        "https://image.tmdb.org/t/p/w1280/puDfHwpfqqfl8GRvEzUeSLwGTYm.jpg",
+        "https://image.tmdb.org/t/p/w1280/nRUAjtySZPGurYv5se3R9pqDwWr.jpg"
+      ]
+    },
+    {
+      "id": "cs-6607-20261213",
+      "kind": "kino",
+      "title": "Asterix: Kraljevstvo Nubije",
+      "film": "Asterix: Kraljevstvo Nubije",
+      "category": "Kino",
+      "start": "2026-12-13T14:00:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Animirani",
+      "duration": "1h 26min",
+      "showtimes": [
+        {
+          "time": "14:00",
+          "hall": "Sala 1",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/69C01000023IXUNOEM"
+        },
+        {
+          "time": "16:00",
+          "hall": "Sala 1",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/BBC01000023IXUNOEM"
+        },
+        {
+          "time": "17:05",
+          "hall": "Sala 6",
+          "format": "4DX - SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/EAE01000023IXUNOEM"
+        },
+        {
+          "time": "17:50",
+          "hall": "Sala 1",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/A4E01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/qiJcTzvbjbqDNa4paTkOpRrzH6x.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/sXkqpLj3Ew146Qxuq7SSodKW0xv.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/asterix-kraljevstvo-nubije/6607",
+      "description": "Najhrabriji galski junaci ponovno kreću u nezaboravnu pustolovinu – samo što su ovog puta neustrašivi ratnici pretvoreni u nestašnu djecu! Kada rijedak eliksir mladosti slučajno završi u čarobnom napitku, nepokorivi Gali pretvore se u bezopasne mališane. Kako bi pronašli…",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/31GB26r31KkcU0IdhYRj8F8KmGc.jpg",
+        "https://image.tmdb.org/t/p/w1280/r8FljaXNSvCLvIRa7GNVcNQ0UQg.jpg",
+        "https://image.tmdb.org/t/p/w1280/kSO0Cex3UlD6lqsugSNmkGLSp1K.jpg",
+        "https://image.tmdb.org/t/p/w1280/8vkIVXQDQTIAigGgYiylrKDvOP1.jpg"
+      ]
     },
     {
       "id": "cs-6512-20261213",
@@ -478,11 +610,17 @@ window.KUDA_DATA = {
         }
       ],
       "image": "https://image.tmdb.org/t/p/w780/yq7YRlxVU59bcg1GbzrTTJj5P1P.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/56Bepb58k71UUTVwKN1SxHmfzPK.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/macak-u-sesiru/6512",
       "description": "Animirana suvremena interpretacija klasika dr. Seussa donosi posve novu epsku pustolovinu u kojoj vladaju nestašluk, čarolija i razigranost. Kada u dom dvoje djece neočekivano uđe ekscentrični i šarmantno nepredvidivi Mačak u šeširu, njihov se miran dan pretvara u živahnu…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/tqaEZxmZyzvN0bPXHRKmJHxXVVe.jpg",
+        "https://image.tmdb.org/t/p/w1280/56Bepb58k71UUTVwKN1SxHmfzPK.jpg",
+        "https://image.tmdb.org/t/p/w1280/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
+        "https://image.tmdb.org/t/p/w1280/xuesjsDedl4jrdKcFeDmtjP6ZXo.jpg"
+      ]
     },
     {
       "id": "cs-6599-20261213",
@@ -508,7 +646,13 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/zivotinjska-farma/6599",
       "description": "Iz maštovitog svijeta Andyja Serkisa stiže nova, zabavna i pustolovna ekranizacija Orwellova bezvremenskoga klasika. Kada životinje preuzmu upravljanje farmom, vjeruju da ih očekuje pravedniji i bolji život. No njihove se velike zamisli ubrzo počinju mijenjati, a zajedništvo…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/msl0OTRGavjjzzPZmNuXbC0gv9M.jpg",
+        "https://image.tmdb.org/t/p/w1280/rg1E0Ya6YYiGPcg5p1ZIkDd8u3F.jpg",
+        "https://image.tmdb.org/t/p/w1280/plDfFp8LWIh8c8WK5Xlgvwytgqs.jpg",
+        "https://image.tmdb.org/t/p/w1280/1yl7xmTN2iEyiD3gF8M68lBhR39.jpg"
+      ]
     },
     {
       "id": "cp-divlja-noc-2-20261213",
@@ -533,11 +677,17 @@ window.KUDA_DATA = {
         }
       ],
       "image": "https://image.tmdb.org/t/p/w780/xg3NC48ajkI6in4M6NbvYKg7Z4o.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Ako ste dobri, Djed Mraz će vas nagraditi poklonima. Ako ste nestašni, dijeliće pravdu. Kada Djed Mraz zaboravi pravo značenje Božića i Nove Godine , postaće dio vrlo neobične grupe radnika i posjetilaca tržnog centra, kojoj je očajnički potrebna njegova pomoć. Lišen svoje…\n\nRežija: Tommy Wirkola. Uloge: Kristen Bell, David Harbour, Jared Harris, Daniela Melchior, Andrew Bachelor, Joe Pantoliano.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/78dChJs7doULSEhIiOvGUcXQRGU.jpg",
+        "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
+        "https://image.tmdb.org/t/p/w1280/uvYnQE4I40J5vtj2acWYWSlv672.jpg",
+        "https://image.tmdb.org/t/p/w1280/lfPNThHydiFJ9CBkO0T0EUPAhn3.jpg"
+      ]
     },
     {
       "id": "cs-6560-20261213",
@@ -617,11 +767,17 @@ window.KUDA_DATA = {
         }
       ],
       "image": "https://image.tmdb.org/t/p/w780/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hDfYd0kbhiHGE6wPPjBtIB3WyQ3.jpg",
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Pedro Pascal u jednoj od najiščekivanijih uloga godine, a Tony Gilroy donosi emotivno i vizualno očaravajuće filmsko ostvarenje. Velikim tiskanim slovima. U središtu priče nalazi se Alex Serian, vrhunski violončelist kojeg utjelovljuje Pedro Pascal. Nakon dvadeset godina…\n\nRežija: Tony Gilroy. Uloge: Pedro Pascal, Olivia Wilde, Will Arnett, Eva Victor, JoBeth Williams, Alexa Swinton, Kaya Ralls.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/sY02mTjfk2Q1ZHOV5ArKbTOIdFc.jpg",
+        "https://image.tmdb.org/t/p/w1280/7AvxKpSl3ubuDBHMbHiNmExGh1J.jpg",
+        "https://image.tmdb.org/t/p/w1280/1ZEuaTo0pwpg3Gnzs52vwq3CeSX.jpg",
+        "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg"
+      ]
     },
     {
       "id": "cp-tri-nedelje-poslije-20261213",
@@ -644,7 +800,10 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: Miroslav Terzić. Uloge: Tihana Lazović, Branislav Trifunović, Klara Hrvanović, Anđela Alavirević, Jovan Ginić.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/ok5iHmINLMEPdomFB6nqjQARj21.jpg"
+      ]
     },
     {
       "id": "cp-dozvola-za-nove-fockere-20261213",
@@ -669,11 +828,17 @@ window.KUDA_DATA = {
         }
       ],
       "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Ovog novembra, ikona komedije i dobitnik nagrade Emmy Ben Stiller i dvostruki dobitnik Oscara Robert De Niro, ponovo udružuju snage u filmu DOZVOLA ZA NOVE FOCKERE, novom poglavlju hit-serijala \"Upoznajte roditelje\". Ovom legendarnom dvojcu, koji publiku širom svijeta zasmijava…\n\nRežija: John Hamburg. Uloge: Owen Wilson, Ben Stiller, Robert De Niro, Beanie Feldstein, Ariana Grande, Eduardo Franco, Blythe Danner, Teri Polo, Skyler Gisondo.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+        "https://image.tmdb.org/t/p/w1280/1zcCFBcqEQtAtXDh6EoBPy16RLR.jpg",
+        "https://image.tmdb.org/t/p/w1280/gxzFbGgGugDNXdLNPjB5RaTbAXN.jpg",
+        "https://image.tmdb.org/t/p/w1280/AttXyiHvoOlqYXmAgO8EmgSt5ZC.jpg"
+      ]
     },
     {
       "id": "cs-6516-20261213",
@@ -711,7 +876,13 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/6516",
       "description": "Franšiza Igre gladi do danas je zaradila više od 3,3 milijarde dolara na svjetskim kinoblagajnama, a „Svitanje nad žetvom” predstavlja novo poglavlje jedne od najuspješnijih filmskih saga modernog doba. Redatelj franšize Francis Lawrence donosi adaptaciju bestselera Suzanne…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/vezToHmUsQApQKHChwz8E9LBfEA.jpg",
+        "https://image.tmdb.org/t/p/w1280/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
+        "https://image.tmdb.org/t/p/w1280/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
+        "https://image.tmdb.org/t/p/w1280/Ac56cVxw43dUY7rUIjadk0ro0xt.jpg"
+      ]
     },
     {
       "id": "cp-ebenezer-bozicna-prica-20261213",
@@ -734,7 +905,13 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: Ti West. Uloge: Johnny Depp, Sam Claflin, Daisy Ridley, Andrea Riseborough, Ian McKellen, Rupert Grint, Arthur Conti, Tramell Tillman, Ellie Bamber, Henry Lloyd-Hughes, Charlie Murphy.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/fdOVxyNNL95SuI8BGaN6vudEuYX.jpg",
+        "https://image.tmdb.org/t/p/w1280/bF6nvHAt2jU7PnkOI4cnaUF2DZn.jpg",
+        "https://image.tmdb.org/t/p/w1280/oveb9ughaDh4GkjmVHvSgFnEzlM.jpg",
+        "https://image.tmdb.org/t/p/w1280/bG8uwYAq5Y9bPDaoxq2eHjopA9T.jpg"
+      ]
     },
     {
       "id": "cp-oni-koje-volimo-20261213",
@@ -761,7 +938,13 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Proslavljeni filmski redatelj Esteban Martínez stekao je status legende i zbog svojih filmova i zbog prošlosti obilježene nasiljem i neumjerenošću. Svojoj kćerki Emiliji nudi ulogu u svom novom filmu pod izgovorom da želi potaknuti razvoj njene dosad stagnirajuće glumačke…\n\nRežija: Rodrigo Sorogoyen. Uloge: Javier Bardem Victoria Luengo Melina Matthews Marina Foïs Malena Villa.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/bOPYKi1DRwLsDzcIgxwEPM9fd8X.jpg",
+        "https://image.tmdb.org/t/p/w1280/tPP7GWiEwQRdDEdaiszbIIJHcQ8.jpg",
+        "https://image.tmdb.org/t/p/w1280/rXVcTEiLLvkI3dGiPqOiOuPq3dP.jpg",
+        "https://image.tmdb.org/t/p/w1280/qOVJRjf6WlZ933ME6OKzyZpfHCs.jpg"
+      ]
     },
     {
       "id": "cs-6615-20261213",
@@ -787,7 +970,13 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/oni-koje-volimo/6615",
       "description": "Proslavljeni filmski redatelj Esteban Martínez stekao je status legende i zbog svojih filmova i zbog prošlosti obilježene nasiljem i neumjerenošću. Svojoj kćerki Emiliji nudi ulogu u svom novom filmu pod izgovorom da želi potaknuti razvoj njene dosad stagnirajuće glumačke…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/bOPYKi1DRwLsDzcIgxwEPM9fd8X.jpg",
+        "https://image.tmdb.org/t/p/w1280/tPP7GWiEwQRdDEdaiszbIIJHcQ8.jpg",
+        "https://image.tmdb.org/t/p/w1280/rXVcTEiLLvkI3dGiPqOiOuPq3dP.jpg",
+        "https://image.tmdb.org/t/p/w1280/qOVJRjf6WlZ933ME6OKzyZpfHCs.jpg"
+      ]
     },
     {
       "id": "cs-6623-20261213",
@@ -813,7 +1002,13 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/boiuna-demon-amazone/6623",
       "description": "Ogromna zmija. Još veći teror. Ovo se gleda na velikom platnu. Duboko u Amazoni, medicinska misija pretvara se u borbu za opstanak kada se probudi Boiúna, golema drevna grabežljivica, kako bi ponovno zavladala svojim teritorijem. U džungli u kojoj priroda ima apsolutnu moć, ona…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/khwKaOfPN3dYuDYjtzuUUJCLsTk.jpg",
+        "https://image.tmdb.org/t/p/w1280/t1E3oZcpzMBJ6Gkgu1UMN6Ml15p.jpg",
+        "https://image.tmdb.org/t/p/w1280/4UUUB9c4GT7pWlBE3DyK0T7FqLC.jpg",
+        "https://image.tmdb.org/t/p/w1280/nyDJvkbNGMa31huBvyAgryg0PeM.jpg"
+      ]
     },
     {
       "id": "cp-oce-nas-20261213",
@@ -836,7 +1031,11 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: Goran Stanković. Uloge: Dado Ćosić, Toni Mihajlovski, Boris Isaković, Goran Marković, Vučić Perović, Jasna Žalica.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/bsME2yn6DxVpyscVV9LaNEC0aWf.jpg",
+        "https://image.tmdb.org/t/p/w1280/qhtXANJ2tXaLqFLkY5cKbDxk1s.jpg"
+      ]
     },
     {
       "id": "cp-medju-bogovima-20261213",
@@ -860,7 +1059,13 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: Vuk Ršumović. Uloge: Fereshteh Hosseini, Nikola Ristanovski, Reza Akhlaghirad, Vule Marković, Ivona Kustudić, Branka Katić.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/9K8vKbaJrhBKoPCgl0vYQpniEVq.jpg",
+        "https://image.tmdb.org/t/p/w1280/n2YyZdIRwsQQ1WHdeKa8UCKWtPn.jpg",
+        "https://image.tmdb.org/t/p/w1280/g5SoirZtysOCnMz2NeFFkW3sR0S.jpg",
+        "https://image.tmdb.org/t/p/w1280/ncpOZi27cFOQgK5o2EuY8Bez13v.jpg"
+      ]
     },
     {
       "id": "cp-igre-gladi-svitanje-nad-zetvom-20261213",
@@ -883,7 +1088,13 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Franšiza Igre gladi do danas je zaradila više od 3,3 milijarde dolara na svjetskim kinoblagajnama, a „Svitanje nad žetvom” predstavlja novo poglavlje jedne od najuspješnijih filmskih saga modernog doba. Redatelj franšize Francis Lawrence donosi adaptaciju bestselera Suzanne…\n\nRežija: Francis Lawrence. Uloge: Elle Fanning, Mckenna Grace, Glenn Close, Ralph Fiennes, Jesse Plemons, Maya Hawke, Kieran Culkin, Joseph Zada.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/vezToHmUsQApQKHChwz8E9LBfEA.jpg",
+        "https://image.tmdb.org/t/p/w1280/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
+        "https://image.tmdb.org/t/p/w1280/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
+        "https://image.tmdb.org/t/p/w1280/Ac56cVxw43dUY7rUIjadk0ro0xt.jpg"
+      ]
     },
     {
       "id": "cs-6577-20261213",
@@ -905,11 +1116,17 @@ window.KUDA_DATA = {
         }
       ],
       "image": "https://image.tmdb.org/t/p/w780/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hDfYd0kbhiHGE6wPPjBtIB3WyQ3.jpg",
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/behemoth/6577",
       "description": "Pedro Pascal u jednoj od najiščekivanijih uloga godine, a Tony Gilroy donosi emotivno i vizualno očaravajuće filmsko ostvarenje. Velikim tiskanim slovima. U središtu priče nalazi se Alex Serian, vrhunski violončelist kojeg utjelovljuje Pedro Pascal. Nakon dvadeset godina…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/sY02mTjfk2Q1ZHOV5ArKbTOIdFc.jpg",
+        "https://image.tmdb.org/t/p/w1280/7AvxKpSl3ubuDBHMbHiNmExGh1J.jpg",
+        "https://image.tmdb.org/t/p/w1280/1ZEuaTo0pwpg3Gnzs52vwq3CeSX.jpg",
+        "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg"
+      ]
     },
     {
       "id": "cp-tigar-od-papira-20261213",
@@ -928,11 +1145,17 @@ window.KUDA_DATA = {
         }
       ],
       "image": "https://image.tmdb.org/t/p/w780/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/w1Sudg2NKOO8hSiSa2IehObEHGt.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: James Gray. Uloge: Adam Driver, Scarlett Johansson, Miles Teller.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/w1Sudg2NKOO8hSiSa2IehObEHGt.jpg",
+        "https://image.tmdb.org/t/p/w1280/1VhgzeA0tBbd7GtAw1d2nL3UUBk.jpg",
+        "https://image.tmdb.org/t/p/w1280/wg4Qr8ppCXDgCEgupW9lNsUijF7.jpg",
+        "https://image.tmdb.org/t/p/w1280/6S41dEoKH2cxw20QgLxhnsQoLQF.jpg"
+      ]
     },
     {
       "id": "cs-6626-20261213",
@@ -979,11 +1202,17 @@ window.KUDA_DATA = {
         }
       ],
       "image": "https://image.tmdb.org/t/p/w780/xg3NC48ajkI6in4M6NbvYKg7Z4o.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/divlja-noc-2/6610",
       "description": "Ako ste dobri, Djed Mraz će vas nagraditi poklonima. Ako ste nestašni, dijeliće pravdu. Kada Djed Mraz zaboravi pravo značenje Božića i Nove Godine , postaće dio vrlo neobične grupe radnika i posjetilaca tržnog centra, kojoj je očajnički potrebna njegova pomoć. Lišen svoje…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/78dChJs7doULSEhIiOvGUcXQRGU.jpg",
+        "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
+        "https://image.tmdb.org/t/p/w1280/uvYnQE4I40J5vtj2acWYWSlv672.jpg",
+        "https://image.tmdb.org/t/p/w1280/lfPNThHydiFJ9CBkO0T0EUPAhn3.jpg"
+      ]
     },
     {
       "id": "cp-hexe-kraljevstvo-carolije-20261214",
@@ -1008,7 +1237,13 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Walt Disney Animation Studios predstavlja potpuno novu čarobnu pustolovinu o odrastanju, obitelji i otkrivanju vlastite moći. Živahna i nekonvencionalna tinejdžerica Billie iznenada otkriva da posjeduje tajanstvene čarobne moći. Nakon što ih nenamjerno oslobodi, njezin se život…\n\nRežija: Jason Hand, Josie Trinidad.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/eMcrgrIyeAgMHS5R9LltDnuxB5R.jpg",
+        "https://image.tmdb.org/t/p/w1280/wZ9Me7OndzgBOEAa8nSBNPu3Sl4.jpg",
+        "https://image.tmdb.org/t/p/w1280/puDfHwpfqqfl8GRvEzUeSLwGTYm.jpg",
+        "https://image.tmdb.org/t/p/w1280/nRUAjtySZPGurYv5se3R9pqDwWr.jpg"
+      ]
     },
     {
       "id": "cs-6607-20261214",
@@ -1046,7 +1281,13 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/asterix-kraljevstvo-nubije/6607",
       "description": "Najhrabriji galski junaci ponovno kreću u nezaboravnu pustolovinu – samo što su ovog puta neustrašivi ratnici pretvoreni u nestašnu djecu! Kada rijedak eliksir mladosti slučajno završi u čarobnom napitku, nepokorivi Gali pretvore se u bezopasne mališane. Kako bi pronašli…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/31GB26r31KkcU0IdhYRj8F8KmGc.jpg",
+        "https://image.tmdb.org/t/p/w1280/r8FljaXNSvCLvIRa7GNVcNQ0UQg.jpg",
+        "https://image.tmdb.org/t/p/w1280/kSO0Cex3UlD6lqsugSNmkGLSp1K.jpg",
+        "https://image.tmdb.org/t/p/w1280/8vkIVXQDQTIAigGgYiylrKDvOP1.jpg"
+      ]
     },
     {
       "id": "cp-asterix-kraljevstvo-nubije-20261214",
@@ -1073,7 +1314,13 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Najhrabriji galski junaci ponovno kreću u nezaboravnu pustolovinu – samo što su ovog puta neustrašivi ratnici pretvoreni u nestašnu djecu! Kada rijedak eliksir mladosti slučajno završi u čarobnom napitku, nepokorivi Gali pretvore se u bezopasne mališane. Kako bi pronašli…\n\nRežija: Alexandre Heboyan.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/31GB26r31KkcU0IdhYRj8F8KmGc.jpg",
+        "https://image.tmdb.org/t/p/w1280/r8FljaXNSvCLvIRa7GNVcNQ0UQg.jpg",
+        "https://image.tmdb.org/t/p/w1280/kSO0Cex3UlD6lqsugSNmkGLSp1K.jpg",
+        "https://image.tmdb.org/t/p/w1280/8vkIVXQDQTIAigGgYiylrKDvOP1.jpg"
+      ]
     },
     {
       "id": "cp-divlja-noc-2-20261214",
@@ -1098,11 +1345,17 @@ window.KUDA_DATA = {
         }
       ],
       "image": "https://image.tmdb.org/t/p/w780/xg3NC48ajkI6in4M6NbvYKg7Z4o.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Ako ste dobri, Djed Mraz će vas nagraditi poklonima. Ako ste nestašni, dijeliće pravdu. Kada Djed Mraz zaboravi pravo značenje Božića i Nove Godine , postaće dio vrlo neobične grupe radnika i posjetilaca tržnog centra, kojoj je očajnički potrebna njegova pomoć. Lišen svoje…\n\nRežija: Tommy Wirkola. Uloge: Kristen Bell, David Harbour, Jared Harris, Daniela Melchior, Andrew Bachelor, Joe Pantoliano.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/78dChJs7doULSEhIiOvGUcXQRGU.jpg",
+        "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
+        "https://image.tmdb.org/t/p/w1280/uvYnQE4I40J5vtj2acWYWSlv672.jpg",
+        "https://image.tmdb.org/t/p/w1280/lfPNThHydiFJ9CBkO0T0EUPAhn3.jpg"
+      ]
     },
     {
       "id": "cs-6560-20261214",
@@ -1198,7 +1451,13 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/6516",
       "description": "Franšiza Igre gladi do danas je zaradila više od 3,3 milijarde dolara na svjetskim kinoblagajnama, a „Svitanje nad žetvom” predstavlja novo poglavlje jedne od najuspješnijih filmskih saga modernog doba. Redatelj franšize Francis Lawrence donosi adaptaciju bestselera Suzanne…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/vezToHmUsQApQKHChwz8E9LBfEA.jpg",
+        "https://image.tmdb.org/t/p/w1280/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
+        "https://image.tmdb.org/t/p/w1280/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
+        "https://image.tmdb.org/t/p/w1280/Ac56cVxw43dUY7rUIjadk0ro0xt.jpg"
+      ]
     },
     {
       "id": "cp-behemoth-20261214",
@@ -1220,11 +1479,17 @@ window.KUDA_DATA = {
         }
       ],
       "image": "https://image.tmdb.org/t/p/w780/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hDfYd0kbhiHGE6wPPjBtIB3WyQ3.jpg",
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Pedro Pascal u jednoj od najiščekivanijih uloga godine, a Tony Gilroy donosi emotivno i vizualno očaravajuće filmsko ostvarenje. Velikim tiskanim slovima. U središtu priče nalazi se Alex Serian, vrhunski violončelist kojeg utjelovljuje Pedro Pascal. Nakon dvadeset godina…\n\nRežija: Tony Gilroy. Uloge: Pedro Pascal, Olivia Wilde, Will Arnett, Eva Victor, JoBeth Williams, Alexa Swinton, Kaya Ralls.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/sY02mTjfk2Q1ZHOV5ArKbTOIdFc.jpg",
+        "https://image.tmdb.org/t/p/w1280/7AvxKpSl3ubuDBHMbHiNmExGh1J.jpg",
+        "https://image.tmdb.org/t/p/w1280/1ZEuaTo0pwpg3Gnzs52vwq3CeSX.jpg",
+        "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg"
+      ]
     },
     {
       "id": "cs-6610-20261214",
@@ -1252,11 +1517,17 @@ window.KUDA_DATA = {
         }
       ],
       "image": "https://image.tmdb.org/t/p/w780/xg3NC48ajkI6in4M6NbvYKg7Z4o.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/divlja-noc-2/6610",
       "description": "Ako ste dobri, Djed Mraz će vas nagraditi poklonima. Ako ste nestašni, dijeliće pravdu. Kada Djed Mraz zaboravi pravo značenje Božića i Nove Godine , postaće dio vrlo neobične grupe radnika i posjetilaca tržnog centra, kojoj je očajnički potrebna njegova pomoć. Lišen svoje…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/78dChJs7doULSEhIiOvGUcXQRGU.jpg",
+        "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
+        "https://image.tmdb.org/t/p/w1280/uvYnQE4I40J5vtj2acWYWSlv672.jpg",
+        "https://image.tmdb.org/t/p/w1280/lfPNThHydiFJ9CBkO0T0EUPAhn3.jpg"
+      ]
     },
     {
       "id": "cp-tri-nedelje-poslije-20261214",
@@ -1279,7 +1550,10 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: Miroslav Terzić. Uloge: Tihana Lazović, Branislav Trifunović, Klara Hrvanović, Anđela Alavirević, Jovan Ginić.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/ok5iHmINLMEPdomFB6nqjQARj21.jpg"
+      ]
     },
     {
       "id": "rucno-20261214-cica-mica-i-njihova-prica",
@@ -1324,11 +1598,17 @@ window.KUDA_DATA = {
         }
       ],
       "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Ovog novembra, ikona komedije i dobitnik nagrade Emmy Ben Stiller i dvostruki dobitnik Oscara Robert De Niro, ponovo udružuju snage u filmu DOZVOLA ZA NOVE FOCKERE, novom poglavlju hit-serijala \"Upoznajte roditelje\". Ovom legendarnom dvojcu, koji publiku širom svijeta zasmijava…\n\nRežija: John Hamburg. Uloge: Owen Wilson, Ben Stiller, Robert De Niro, Beanie Feldstein, Ariana Grande, Eduardo Franco, Blythe Danner, Teri Polo, Skyler Gisondo.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+        "https://image.tmdb.org/t/p/w1280/1zcCFBcqEQtAtXDh6EoBPy16RLR.jpg",
+        "https://image.tmdb.org/t/p/w1280/gxzFbGgGugDNXdLNPjB5RaTbAXN.jpg",
+        "https://image.tmdb.org/t/p/w1280/AttXyiHvoOlqYXmAgO8EmgSt5ZC.jpg"
+      ]
     },
     {
       "id": "cp-oni-koje-volimo-20261214",
@@ -1355,7 +1635,13 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Proslavljeni filmski redatelj Esteban Martínez stekao je status legende i zbog svojih filmova i zbog prošlosti obilježene nasiljem i neumjerenošću. Svojoj kćerki Emiliji nudi ulogu u svom novom filmu pod izgovorom da želi potaknuti razvoj njene dosad stagnirajuće glumačke…\n\nRežija: Rodrigo Sorogoyen. Uloge: Javier Bardem Victoria Luengo Melina Matthews Marina Foïs Malena Villa.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/bOPYKi1DRwLsDzcIgxwEPM9fd8X.jpg",
+        "https://image.tmdb.org/t/p/w1280/tPP7GWiEwQRdDEdaiszbIIJHcQ8.jpg",
+        "https://image.tmdb.org/t/p/w1280/rXVcTEiLLvkI3dGiPqOiOuPq3dP.jpg",
+        "https://image.tmdb.org/t/p/w1280/qOVJRjf6WlZ933ME6OKzyZpfHCs.jpg"
+      ]
     },
     {
       "id": "cs-6615-20261214",
@@ -1381,7 +1667,13 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/oni-koje-volimo/6615",
       "description": "Proslavljeni filmski redatelj Esteban Martínez stekao je status legende i zbog svojih filmova i zbog prošlosti obilježene nasiljem i neumjerenošću. Svojoj kćerki Emiliji nudi ulogu u svom novom filmu pod izgovorom da želi potaknuti razvoj njene dosad stagnirajuće glumačke…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/bOPYKi1DRwLsDzcIgxwEPM9fd8X.jpg",
+        "https://image.tmdb.org/t/p/w1280/tPP7GWiEwQRdDEdaiszbIIJHcQ8.jpg",
+        "https://image.tmdb.org/t/p/w1280/rXVcTEiLLvkI3dGiPqOiOuPq3dP.jpg",
+        "https://image.tmdb.org/t/p/w1280/qOVJRjf6WlZ933ME6OKzyZpfHCs.jpg"
+      ]
     },
     {
       "id": "cs-6623-20261214",
@@ -1407,7 +1699,13 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/boiuna-demon-amazone/6623",
       "description": "Ogromna zmija. Još veći teror. Ovo se gleda na velikom platnu. Duboko u Amazoni, medicinska misija pretvara se u borbu za opstanak kada se probudi Boiúna, golema drevna grabežljivica, kako bi ponovno zavladala svojim teritorijem. U džungli u kojoj priroda ima apsolutnu moć, ona…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/khwKaOfPN3dYuDYjtzuUUJCLsTk.jpg",
+        "https://image.tmdb.org/t/p/w1280/t1E3oZcpzMBJ6Gkgu1UMN6Ml15p.jpg",
+        "https://image.tmdb.org/t/p/w1280/4UUUB9c4GT7pWlBE3DyK0T7FqLC.jpg",
+        "https://image.tmdb.org/t/p/w1280/nyDJvkbNGMa31huBvyAgryg0PeM.jpg"
+      ]
     },
     {
       "id": "cp-oce-nas-20261214",
@@ -1430,7 +1728,11 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: Goran Stanković. Uloge: Dado Ćosić, Toni Mihajlovski, Boris Isaković, Goran Marković, Vučić Perović, Jasna Žalica.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/bsME2yn6DxVpyscVV9LaNEC0aWf.jpg",
+        "https://image.tmdb.org/t/p/w1280/qhtXANJ2tXaLqFLkY5cKbDxk1s.jpg"
+      ]
     },
     {
       "id": "cp-medju-bogovima-20261214",
@@ -1454,7 +1756,13 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: Vuk Ršumović. Uloge: Fereshteh Hosseini, Nikola Ristanovski, Reza Akhlaghirad, Vule Marković, Ivona Kustudić, Branka Katić.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/9K8vKbaJrhBKoPCgl0vYQpniEVq.jpg",
+        "https://image.tmdb.org/t/p/w1280/n2YyZdIRwsQQ1WHdeKa8UCKWtPn.jpg",
+        "https://image.tmdb.org/t/p/w1280/g5SoirZtysOCnMz2NeFFkW3sR0S.jpg",
+        "https://image.tmdb.org/t/p/w1280/ncpOZi27cFOQgK5o2EuY8Bez13v.jpg"
+      ]
     },
     {
       "id": "cs-6659-20261214",
@@ -1479,7 +1787,8 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/the-road/6659",
       "description": "Iza svake borbe postoji priča koju publika nikada ne vidi. Iza svakog ulaska u kavez nalaze se godine odricanja, discipline, boli i nepokolebljive vjere u vlastiti put. THE ROAD dokumentarni je film koji prati borce American Top Teama Zagreb tijekom priprema za FNC 33 u Areni…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "premiere": "Premijera"
     },
     {
       "id": "cp-igre-gladi-svitanje-nad-zetvom-20261214",
@@ -1502,7 +1811,13 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Franšiza Igre gladi do danas je zaradila više od 3,3 milijarde dolara na svjetskim kinoblagajnama, a „Svitanje nad žetvom” predstavlja novo poglavlje jedne od najuspješnijih filmskih saga modernog doba. Redatelj franšize Francis Lawrence donosi adaptaciju bestselera Suzanne…\n\nRežija: Francis Lawrence. Uloge: Elle Fanning, Mckenna Grace, Glenn Close, Ralph Fiennes, Jesse Plemons, Maya Hawke, Kieran Culkin, Joseph Zada.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/vezToHmUsQApQKHChwz8E9LBfEA.jpg",
+        "https://image.tmdb.org/t/p/w1280/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
+        "https://image.tmdb.org/t/p/w1280/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
+        "https://image.tmdb.org/t/p/w1280/Ac56cVxw43dUY7rUIjadk0ro0xt.jpg"
+      ]
     },
     {
       "id": "cs-6577-20261214",
@@ -1524,11 +1839,17 @@ window.KUDA_DATA = {
         }
       ],
       "image": "https://image.tmdb.org/t/p/w780/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hDfYd0kbhiHGE6wPPjBtIB3WyQ3.jpg",
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/behemoth/6577",
       "description": "Pedro Pascal u jednoj od najiščekivanijih uloga godine, a Tony Gilroy donosi emotivno i vizualno očaravajuće filmsko ostvarenje. Velikim tiskanim slovima. U središtu priče nalazi se Alex Serian, vrhunski violončelist kojeg utjelovljuje Pedro Pascal. Nakon dvadeset godina…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/sY02mTjfk2Q1ZHOV5ArKbTOIdFc.jpg",
+        "https://image.tmdb.org/t/p/w1280/7AvxKpSl3ubuDBHMbHiNmExGh1J.jpg",
+        "https://image.tmdb.org/t/p/w1280/1ZEuaTo0pwpg3Gnzs52vwq3CeSX.jpg",
+        "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg"
+      ]
     },
     {
       "id": "cp-tigar-od-papira-20261214",
@@ -1547,11 +1868,17 @@ window.KUDA_DATA = {
         }
       ],
       "image": "https://image.tmdb.org/t/p/w780/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/w1Sudg2NKOO8hSiSa2IehObEHGt.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: James Gray. Uloge: Adam Driver, Scarlett Johansson, Miles Teller.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/w1Sudg2NKOO8hSiSa2IehObEHGt.jpg",
+        "https://image.tmdb.org/t/p/w1280/1VhgzeA0tBbd7GtAw1d2nL3UUBk.jpg",
+        "https://image.tmdb.org/t/p/w1280/wg4Qr8ppCXDgCEgupW9lNsUijF7.jpg",
+        "https://image.tmdb.org/t/p/w1280/6S41dEoKH2cxw20QgLxhnsQoLQF.jpg"
+      ]
     },
     {
       "id": "cs-6606-20261214",
@@ -1573,11 +1900,18 @@ window.KUDA_DATA = {
         }
       ],
       "image": "https://image.tmdb.org/t/p/w780/1qrZh5Y24l8wKUCD1EFr7Nf71cN.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/ncNMAhxUTpiX42NWbudCwGnIuip.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/4kzCt2ZRyDCn24hKHajFVbv1ACI.jpg",
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/iznad-ponora/6606",
       "description": "Idris Elba predvodi i surežira napeti triler o troje astronauta koji su preživjeli povratak iz svemira – da bi ostali zarobljeni na dnu oceana. Nakon što njihova oštećena svemirska letjelica nekontrolirano proleti kroz atmosferu i potone u morske dubine, troje astronauta ostaje…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/ncNMAhxUTpiX42NWbudCwGnIuip.jpg",
+        "https://image.tmdb.org/t/p/w1280/9bLoachgbYK2ZntUTB4gpCqcOAi.jpg",
+        "https://image.tmdb.org/t/p/w1280/ssS57MFvfKrloxS0bA0M9m3ktcI.jpg",
+        "https://image.tmdb.org/t/p/w1280/mE6voUDEgjxtYwiCFXqKL8dxj6I.jpg"
+      ],
+      "premiere": "Premijera"
     },
     {
       "id": "rucno-20261215-otvaranje-snjeskova-aladin-i-carobna-lam",
@@ -1615,7 +1949,13 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Walt Disney Animation Studios predstavlja potpuno novu čarobnu pustolovinu o odrastanju, obitelji i otkrivanju vlastite moći. Živahna i nekonvencionalna tinejdžerica Billie iznenada otkriva da posjeduje tajanstvene čarobne moći. Nakon što ih nenamjerno oslobodi, njezin se život…\n\nRežija: Jason Hand, Josie Trinidad.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/eMcrgrIyeAgMHS5R9LltDnuxB5R.jpg",
+        "https://image.tmdb.org/t/p/w1280/wZ9Me7OndzgBOEAa8nSBNPu3Sl4.jpg",
+        "https://image.tmdb.org/t/p/w1280/puDfHwpfqqfl8GRvEzUeSLwGTYm.jpg",
+        "https://image.tmdb.org/t/p/w1280/nRUAjtySZPGurYv5se3R9pqDwWr.jpg"
+      ]
     },
     {
       "id": "cs-6607-20261215",
@@ -1653,7 +1993,13 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/asterix-kraljevstvo-nubije/6607",
       "description": "Najhrabriji galski junaci ponovno kreću u nezaboravnu pustolovinu – samo što su ovog puta neustrašivi ratnici pretvoreni u nestašnu djecu! Kada rijedak eliksir mladosti slučajno završi u čarobnom napitku, nepokorivi Gali pretvore se u bezopasne mališane. Kako bi pronašli…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/31GB26r31KkcU0IdhYRj8F8KmGc.jpg",
+        "https://image.tmdb.org/t/p/w1280/r8FljaXNSvCLvIRa7GNVcNQ0UQg.jpg",
+        "https://image.tmdb.org/t/p/w1280/kSO0Cex3UlD6lqsugSNmkGLSp1K.jpg",
+        "https://image.tmdb.org/t/p/w1280/8vkIVXQDQTIAigGgYiylrKDvOP1.jpg"
+      ]
     },
     {
       "id": "cs-6558-20261215",
@@ -1679,7 +2025,13 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/hexe-kraljevstvo-carolije/6558",
       "description": "Walt Disney Animation Studios predstavlja potpuno novu čarobnu pustolovinu o odrastanju, obitelji i otkrivanju vlastite moći. Živahna i nekonvencionalna tinejdžerica Billie iznenada otkriva da posjeduje tajanstvene čarobne moći. Nakon što ih nenamjerno oslobodi, njezin se život…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/eMcrgrIyeAgMHS5R9LltDnuxB5R.jpg",
+        "https://image.tmdb.org/t/p/w1280/wZ9Me7OndzgBOEAa8nSBNPu3Sl4.jpg",
+        "https://image.tmdb.org/t/p/w1280/puDfHwpfqqfl8GRvEzUeSLwGTYm.jpg",
+        "https://image.tmdb.org/t/p/w1280/nRUAjtySZPGurYv5se3R9pqDwWr.jpg"
+      ]
     },
     {
       "id": "cp-asterix-kraljevstvo-nubije-20261215",
@@ -1706,7 +2058,13 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Najhrabriji galski junaci ponovno kreću u nezaboravnu pustolovinu – samo što su ovog puta neustrašivi ratnici pretvoreni u nestašnu djecu! Kada rijedak eliksir mladosti slučajno završi u čarobnom napitku, nepokorivi Gali pretvore se u bezopasne mališane. Kako bi pronašli…\n\nRežija: Alexandre Heboyan.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/31GB26r31KkcU0IdhYRj8F8KmGc.jpg",
+        "https://image.tmdb.org/t/p/w1280/r8FljaXNSvCLvIRa7GNVcNQ0UQg.jpg",
+        "https://image.tmdb.org/t/p/w1280/kSO0Cex3UlD6lqsugSNmkGLSp1K.jpg",
+        "https://image.tmdb.org/t/p/w1280/8vkIVXQDQTIAigGgYiylrKDvOP1.jpg"
+      ]
     },
     {
       "id": "cp-divlja-noc-2-20261215",
@@ -1731,11 +2089,17 @@ window.KUDA_DATA = {
         }
       ],
       "image": "https://image.tmdb.org/t/p/w780/xg3NC48ajkI6in4M6NbvYKg7Z4o.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Ako ste dobri, Djed Mraz će vas nagraditi poklonima. Ako ste nestašni, dijeliće pravdu. Kada Djed Mraz zaboravi pravo značenje Božića i Nove Godine , postaće dio vrlo neobične grupe radnika i posjetilaca tržnog centra, kojoj je očajnički potrebna njegova pomoć. Lišen svoje…\n\nRežija: Tommy Wirkola. Uloge: Kristen Bell, David Harbour, Jared Harris, Daniela Melchior, Andrew Bachelor, Joe Pantoliano.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/78dChJs7doULSEhIiOvGUcXQRGU.jpg",
+        "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
+        "https://image.tmdb.org/t/p/w1280/uvYnQE4I40J5vtj2acWYWSlv672.jpg",
+        "https://image.tmdb.org/t/p/w1280/lfPNThHydiFJ9CBkO0T0EUPAhn3.jpg"
+      ]
     },
     {
       "id": "cs-6560-20261215",
@@ -1809,11 +2173,17 @@ window.KUDA_DATA = {
         }
       ],
       "image": "https://image.tmdb.org/t/p/w780/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hDfYd0kbhiHGE6wPPjBtIB3WyQ3.jpg",
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Pedro Pascal u jednoj od najiščekivanijih uloga godine, a Tony Gilroy donosi emotivno i vizualno očaravajuće filmsko ostvarenje. Velikim tiskanim slovima. U središtu priče nalazi se Alex Serian, vrhunski violončelist kojeg utjelovljuje Pedro Pascal. Nakon dvadeset godina…\n\nRežija: Tony Gilroy. Uloge: Pedro Pascal, Olivia Wilde, Will Arnett, Eva Victor, JoBeth Williams, Alexa Swinton, Kaya Ralls.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/sY02mTjfk2Q1ZHOV5ArKbTOIdFc.jpg",
+        "https://image.tmdb.org/t/p/w1280/7AvxKpSl3ubuDBHMbHiNmExGh1J.jpg",
+        "https://image.tmdb.org/t/p/w1280/1ZEuaTo0pwpg3Gnzs52vwq3CeSX.jpg",
+        "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg"
+      ]
     },
     {
       "id": "cs-6559-20261215",
@@ -1835,11 +2205,17 @@ window.KUDA_DATA = {
         }
       ],
       "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dozvola-za-nove-fockere/6559",
       "description": "Ovog novembra, ikona komedije i dobitnik nagrade Emmy Ben Stiller i dvostruki dobitnik Oscara Robert De Niro, ponovo udružuju snage u filmu DOZVOLA ZA NOVE FOCKERE, novom poglavlju hit-serijala \"Upoznajte roditelje\". Ovom legendarnom dvojcu, koji publiku širom svijeta zasmijava…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+        "https://image.tmdb.org/t/p/w1280/1zcCFBcqEQtAtXDh6EoBPy16RLR.jpg",
+        "https://image.tmdb.org/t/p/w1280/gxzFbGgGugDNXdLNPjB5RaTbAXN.jpg",
+        "https://image.tmdb.org/t/p/w1280/AttXyiHvoOlqYXmAgO8EmgSt5ZC.jpg"
+      ]
     },
     {
       "id": "cp-tri-nedelje-poslije-20261215",
@@ -1862,7 +2238,10 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: Miroslav Terzić. Uloge: Tihana Lazović, Branislav Trifunović, Klara Hrvanović, Anđela Alavirević, Jovan Ginić.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/ok5iHmINLMEPdomFB6nqjQARj21.jpg"
+      ]
     },
     {
       "id": "cp-dozvola-za-nove-fockere-20261215",
@@ -1887,11 +2266,17 @@ window.KUDA_DATA = {
         }
       ],
       "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Ovog novembra, ikona komedije i dobitnik nagrade Emmy Ben Stiller i dvostruki dobitnik Oscara Robert De Niro, ponovo udružuju snage u filmu DOZVOLA ZA NOVE FOCKERE, novom poglavlju hit-serijala \"Upoznajte roditelje\". Ovom legendarnom dvojcu, koji publiku širom svijeta zasmijava…\n\nRežija: John Hamburg. Uloge: Owen Wilson, Ben Stiller, Robert De Niro, Beanie Feldstein, Ariana Grande, Eduardo Franco, Blythe Danner, Teri Polo, Skyler Gisondo.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+        "https://image.tmdb.org/t/p/w1280/1zcCFBcqEQtAtXDh6EoBPy16RLR.jpg",
+        "https://image.tmdb.org/t/p/w1280/gxzFbGgGugDNXdLNPjB5RaTbAXN.jpg",
+        "https://image.tmdb.org/t/p/w1280/AttXyiHvoOlqYXmAgO8EmgSt5ZC.jpg"
+      ]
     },
     {
       "id": "cp-oni-koje-volimo-20261215",
@@ -1918,7 +2303,13 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Proslavljeni filmski redatelj Esteban Martínez stekao je status legende i zbog svojih filmova i zbog prošlosti obilježene nasiljem i neumjerenošću. Svojoj kćerki Emiliji nudi ulogu u svom novom filmu pod izgovorom da želi potaknuti razvoj njene dosad stagnirajuće glumačke…\n\nRežija: Rodrigo Sorogoyen. Uloge: Javier Bardem Victoria Luengo Melina Matthews Marina Foïs Malena Villa.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/bOPYKi1DRwLsDzcIgxwEPM9fd8X.jpg",
+        "https://image.tmdb.org/t/p/w1280/tPP7GWiEwQRdDEdaiszbIIJHcQ8.jpg",
+        "https://image.tmdb.org/t/p/w1280/rXVcTEiLLvkI3dGiPqOiOuPq3dP.jpg",
+        "https://image.tmdb.org/t/p/w1280/qOVJRjf6WlZ933ME6OKzyZpfHCs.jpg"
+      ]
     },
     {
       "id": "rucno-20261215-otvaranje-cetvrte-godisnje-izlozbe-likov",
@@ -1961,11 +2352,18 @@ window.KUDA_DATA = {
       ],
       "note": "Pretpremijera",
       "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dina-treci-dio/6359",
       "description": "Finale trilogije donosi snažniji, brži i vizualno impresivniji spektakl. Radnja se odvija 17 godina nakon prethodnog poglavlja i baca nas ravno u sudbonosni uspon Paula Atreidesa – čovjeka koji više nije samo nasljednik, već arhitekt vlastite, gotovo božanske sudbine. Drevni…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+        "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+        "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
+        "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
+      ],
+      "premiere": "Pretpremijera"
     },
     {
       "id": "cs-6615-20261215",
@@ -1991,7 +2389,13 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/oni-koje-volimo/6615",
       "description": "Proslavljeni filmski redatelj Esteban Martínez stekao je status legende i zbog svojih filmova i zbog prošlosti obilježene nasiljem i neumjerenošću. Svojoj kćerki Emiliji nudi ulogu u svom novom filmu pod izgovorom da želi potaknuti razvoj njene dosad stagnirajuće glumačke…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/bOPYKi1DRwLsDzcIgxwEPM9fd8X.jpg",
+        "https://image.tmdb.org/t/p/w1280/tPP7GWiEwQRdDEdaiszbIIJHcQ8.jpg",
+        "https://image.tmdb.org/t/p/w1280/rXVcTEiLLvkI3dGiPqOiOuPq3dP.jpg",
+        "https://image.tmdb.org/t/p/w1280/qOVJRjf6WlZ933ME6OKzyZpfHCs.jpg"
+      ]
     },
     {
       "id": "cp-dina-treci-dio-20261215",
@@ -2011,11 +2415,18 @@ window.KUDA_DATA = {
       ],
       "note": "Pretpremijera",
       "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Finale trilogije donosi snažniji, brži i vizualno impresivniji spektakl. Radnja se odvija 17 godina nakon prethodnog poglavlja i baca nas ravno u sudbonosni uspon Paula Atreidesa – čovjeka koji više nije samo nasljednik, već arhitekt vlastite, gotovo božanske sudbine. Drevni…\n\nRežija: Denis Villeneuve. Uloge: Jason Momoa, Florence Pugh, Timothée Chalamet, Zendaya.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+        "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+        "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
+        "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
+      ],
+      "premiere": "Pretpremijera"
     },
     {
       "id": "cs-6623-20261215",
@@ -2041,7 +2452,13 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/boiuna-demon-amazone/6623",
       "description": "Ogromna zmija. Još veći teror. Ovo se gleda na velikom platnu. Duboko u Amazoni, medicinska misija pretvara se u borbu za opstanak kada se probudi Boiúna, golema drevna grabežljivica, kako bi ponovno zavladala svojim teritorijem. U džungli u kojoj priroda ima apsolutnu moć, ona…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/khwKaOfPN3dYuDYjtzuUUJCLsTk.jpg",
+        "https://image.tmdb.org/t/p/w1280/t1E3oZcpzMBJ6Gkgu1UMN6Ml15p.jpg",
+        "https://image.tmdb.org/t/p/w1280/4UUUB9c4GT7pWlBE3DyK0T7FqLC.jpg",
+        "https://image.tmdb.org/t/p/w1280/nyDJvkbNGMa31huBvyAgryg0PeM.jpg"
+      ]
     },
     {
       "id": "cp-oce-nas-20261215",
@@ -2064,7 +2481,11 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: Goran Stanković. Uloge: Dado Ćosić, Toni Mihajlovski, Boris Isaković, Goran Marković, Vučić Perović, Jasna Žalica.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/bsME2yn6DxVpyscVV9LaNEC0aWf.jpg",
+        "https://image.tmdb.org/t/p/w1280/qhtXANJ2tXaLqFLkY5cKbDxk1s.jpg"
+      ]
     },
     {
       "id": "cp-medju-bogovima-20261215",
@@ -2088,7 +2509,13 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: Vuk Ršumović. Uloge: Fereshteh Hosseini, Nikola Ristanovski, Reza Akhlaghirad, Vule Marković, Ivona Kustudić, Branka Katić.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/9K8vKbaJrhBKoPCgl0vYQpniEVq.jpg",
+        "https://image.tmdb.org/t/p/w1280/n2YyZdIRwsQQ1WHdeKa8UCKWtPn.jpg",
+        "https://image.tmdb.org/t/p/w1280/g5SoirZtysOCnMz2NeFFkW3sR0S.jpg",
+        "https://image.tmdb.org/t/p/w1280/ncpOZi27cFOQgK5o2EuY8Bez13v.jpg"
+      ]
     },
     {
       "id": "np-25802",
@@ -2107,7 +2534,16 @@ window.KUDA_DATA = {
       "url": "https://www.np.rs.ba/predstava/arapska-noc-14/",
       "description": "Autor: Roland Šimelpfenig. Režija: Milan Bogdanović. Igraju: Željko Erkić, Nataša Perić, Isidora Davidović, Senad Milanović i drugi. Kroz pet isprepletanih priča smještenih u jednu vrelu ljetnu noć, komad otvara prostor u kojem se stvarnost i iluzija stapaju, a stanari zgrade, povezani slučajnošću, gube orijentaciju u vremenu i prostoru.",
       "source": "Narodno pozorište RS",
-      "score": 45
+      "score": 45,
+      "gallery": [
+        "https://www.np.rs.ba/wp-content/uploads/2025/03/arapska-noc-predstava-19.jpg.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2025/03/arapska-noc-predstava-18.jpg.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2025/03/arapska-noc-predstava-17.jpg.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2025/03/arapska-noc-predstava-16.jpg.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2025/03/arapska-noc-predstava-15.jpg.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2025/03/arapska-noc-predstava-14.jpg.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2025/03/arapska-noc-predstava-13.jpg.jpg"
+      ]
     },
     {
       "id": "cs-6516-20261215",
@@ -2133,7 +2569,13 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/6516",
       "description": "Franšiza Igre gladi do danas je zaradila više od 3,3 milijarde dolara na svjetskim kinoblagajnama, a „Svitanje nad žetvom” predstavlja novo poglavlje jedne od najuspješnijih filmskih saga modernog doba. Redatelj franšize Francis Lawrence donosi adaptaciju bestselera Suzanne…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/vezToHmUsQApQKHChwz8E9LBfEA.jpg",
+        "https://image.tmdb.org/t/p/w1280/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
+        "https://image.tmdb.org/t/p/w1280/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
+        "https://image.tmdb.org/t/p/w1280/Ac56cVxw43dUY7rUIjadk0ro0xt.jpg"
+      ]
     },
     {
       "id": "cs-6577-20261215",
@@ -2155,11 +2597,17 @@ window.KUDA_DATA = {
         }
       ],
       "image": "https://image.tmdb.org/t/p/w780/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hDfYd0kbhiHGE6wPPjBtIB3WyQ3.jpg",
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/behemoth/6577",
       "description": "Pedro Pascal u jednoj od najiščekivanijih uloga godine, a Tony Gilroy donosi emotivno i vizualno očaravajuće filmsko ostvarenje. Velikim tiskanim slovima. U središtu priče nalazi se Alex Serian, vrhunski violončelist kojeg utjelovljuje Pedro Pascal. Nakon dvadeset godina…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/sY02mTjfk2Q1ZHOV5ArKbTOIdFc.jpg",
+        "https://image.tmdb.org/t/p/w1280/7AvxKpSl3ubuDBHMbHiNmExGh1J.jpg",
+        "https://image.tmdb.org/t/p/w1280/1ZEuaTo0pwpg3Gnzs52vwq3CeSX.jpg",
+        "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg"
+      ]
     },
     {
       "id": "cp-tigar-od-papira-20261215",
@@ -2178,11 +2626,17 @@ window.KUDA_DATA = {
         }
       ],
       "image": "https://image.tmdb.org/t/p/w780/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/w1Sudg2NKOO8hSiSa2IehObEHGt.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: James Gray. Uloge: Adam Driver, Scarlett Johansson, Miles Teller.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/w1Sudg2NKOO8hSiSa2IehObEHGt.jpg",
+        "https://image.tmdb.org/t/p/w1280/1VhgzeA0tBbd7GtAw1d2nL3UUBk.jpg",
+        "https://image.tmdb.org/t/p/w1280/wg4Qr8ppCXDgCEgupW9lNsUijF7.jpg",
+        "https://image.tmdb.org/t/p/w1280/6S41dEoKH2cxw20QgLxhnsQoLQF.jpg"
+      ]
     },
     {
       "id": "cs-6626-20261215",
@@ -2254,11 +2708,18 @@ window.KUDA_DATA = {
       ],
       "note": "Pretpremijera",
       "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/6612",
       "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
+        "https://image.tmdb.org/t/p/w1280/vEfc6KRianTgAw66NXxNtHX0zap.jpg"
+      ],
+      "premiere": "Pretpremijera"
     },
     {
       "id": "cp-osvetnici-uspon-doktora-dooma-20261216",
@@ -2283,11 +2744,18 @@ window.KUDA_DATA = {
       ],
       "note": "Pretpremijera",
       "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…\n\nRežija: Anthony Russo, Joe Russo. Uloge: Robert Downey Jr., Pedro Pascal, Chris Hemsworth, Vanessa Kirby, Anthony Mackie, Sebastian Stan, Florence Pugh, Ebon Moss-Bachrach, Simu Liu, Rebecca Romijn, Chris Evans.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
+        "https://image.tmdb.org/t/p/w1280/vEfc6KRianTgAw66NXxNtHX0zap.jpg"
+      ],
+      "premiere": "Pretpremijera"
     },
     {
       "id": "cp-hexe-kraljevstvo-carolije-20261216",
@@ -2312,7 +2780,13 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Walt Disney Animation Studios predstavlja potpuno novu čarobnu pustolovinu o odrastanju, obitelji i otkrivanju vlastite moći. Živahna i nekonvencionalna tinejdžerica Billie iznenada otkriva da posjeduje tajanstvene čarobne moći. Nakon što ih nenamjerno oslobodi, njezin se život…\n\nRežija: Jason Hand, Josie Trinidad.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/eMcrgrIyeAgMHS5R9LltDnuxB5R.jpg",
+        "https://image.tmdb.org/t/p/w1280/wZ9Me7OndzgBOEAa8nSBNPu3Sl4.jpg",
+        "https://image.tmdb.org/t/p/w1280/puDfHwpfqqfl8GRvEzUeSLwGTYm.jpg",
+        "https://image.tmdb.org/t/p/w1280/nRUAjtySZPGurYv5se3R9pqDwWr.jpg"
+      ]
     },
     {
       "id": "cs-6607-20261216",
@@ -2338,7 +2812,13 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/asterix-kraljevstvo-nubije/6607",
       "description": "Najhrabriji galski junaci ponovno kreću u nezaboravnu pustolovinu – samo što su ovog puta neustrašivi ratnici pretvoreni u nestašnu djecu! Kada rijedak eliksir mladosti slučajno završi u čarobnom napitku, nepokorivi Gali pretvore se u bezopasne mališane. Kako bi pronašli…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/31GB26r31KkcU0IdhYRj8F8KmGc.jpg",
+        "https://image.tmdb.org/t/p/w1280/r8FljaXNSvCLvIRa7GNVcNQ0UQg.jpg",
+        "https://image.tmdb.org/t/p/w1280/kSO0Cex3UlD6lqsugSNmkGLSp1K.jpg",
+        "https://image.tmdb.org/t/p/w1280/8vkIVXQDQTIAigGgYiylrKDvOP1.jpg"
+      ]
     },
     {
       "id": "cp-asterix-kraljevstvo-nubije-20261216",
@@ -2365,7 +2845,13 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Najhrabriji galski junaci ponovno kreću u nezaboravnu pustolovinu – samo što su ovog puta neustrašivi ratnici pretvoreni u nestašnu djecu! Kada rijedak eliksir mladosti slučajno završi u čarobnom napitku, nepokorivi Gali pretvore se u bezopasne mališane. Kako bi pronašli…\n\nRežija: Alexandre Heboyan.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/31GB26r31KkcU0IdhYRj8F8KmGc.jpg",
+        "https://image.tmdb.org/t/p/w1280/r8FljaXNSvCLvIRa7GNVcNQ0UQg.jpg",
+        "https://image.tmdb.org/t/p/w1280/kSO0Cex3UlD6lqsugSNmkGLSp1K.jpg",
+        "https://image.tmdb.org/t/p/w1280/8vkIVXQDQTIAigGgYiylrKDvOP1.jpg"
+      ]
     },
     {
       "id": "cs-6516-20261216",
@@ -2391,7 +2877,13 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/igre-gladi-svitanje-nad-zetvom/6516",
       "description": "Franšiza Igre gladi do danas je zaradila više od 3,3 milijarde dolara na svjetskim kinoblagajnama, a „Svitanje nad žetvom” predstavlja novo poglavlje jedne od najuspješnijih filmskih saga modernog doba. Redatelj franšize Francis Lawrence donosi adaptaciju bestselera Suzanne…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/vezToHmUsQApQKHChwz8E9LBfEA.jpg",
+        "https://image.tmdb.org/t/p/w1280/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
+        "https://image.tmdb.org/t/p/w1280/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
+        "https://image.tmdb.org/t/p/w1280/Ac56cVxw43dUY7rUIjadk0ro0xt.jpg"
+      ]
     },
     {
       "id": "cp-divlja-noc-2-20261216",
@@ -2416,11 +2908,17 @@ window.KUDA_DATA = {
         }
       ],
       "image": "https://image.tmdb.org/t/p/w780/xg3NC48ajkI6in4M6NbvYKg7Z4o.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Ako ste dobri, Djed Mraz će vas nagraditi poklonima. Ako ste nestašni, dijeliće pravdu. Kada Djed Mraz zaboravi pravo značenje Božića i Nove Godine , postaće dio vrlo neobične grupe radnika i posjetilaca tržnog centra, kojoj je očajnički potrebna njegova pomoć. Lišen svoje…\n\nRežija: Tommy Wirkola. Uloge: Kristen Bell, David Harbour, Jared Harris, Daniela Melchior, Andrew Bachelor, Joe Pantoliano.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/78dChJs7doULSEhIiOvGUcXQRGU.jpg",
+        "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
+        "https://image.tmdb.org/t/p/w1280/uvYnQE4I40J5vtj2acWYWSlv672.jpg",
+        "https://image.tmdb.org/t/p/w1280/lfPNThHydiFJ9CBkO0T0EUPAhn3.jpg"
+      ]
     },
     {
       "id": "cs-6560-20261216",
@@ -2507,11 +3005,17 @@ window.KUDA_DATA = {
       ],
       "note": "Pretpremijera",
       "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dina-treci-dio/6359",
       "description": "Finale trilogije donosi snažniji, brži i vizualno impresivniji spektakl. Radnja se odvija 17 godina nakon prethodnog poglavlja i baca nas ravno u sudbonosni uspon Paula Atreidesa – čovjeka koji više nije samo nasljednik, već arhitekt vlastite, gotovo božanske sudbine. Drevni…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+        "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+        "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
+        "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
+      ]
     },
     {
       "id": "cp-behemoth-20261216",
@@ -2533,11 +3037,17 @@ window.KUDA_DATA = {
         }
       ],
       "image": "https://image.tmdb.org/t/p/w780/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hDfYd0kbhiHGE6wPPjBtIB3WyQ3.jpg",
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Pedro Pascal u jednoj od najiščekivanijih uloga godine, a Tony Gilroy donosi emotivno i vizualno očaravajuće filmsko ostvarenje. Velikim tiskanim slovima. U središtu priče nalazi se Alex Serian, vrhunski violončelist kojeg utjelovljuje Pedro Pascal. Nakon dvadeset godina…\n\nRežija: Tony Gilroy. Uloge: Pedro Pascal, Olivia Wilde, Will Arnett, Eva Victor, JoBeth Williams, Alexa Swinton, Kaya Ralls.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/sY02mTjfk2Q1ZHOV5ArKbTOIdFc.jpg",
+        "https://image.tmdb.org/t/p/w1280/7AvxKpSl3ubuDBHMbHiNmExGh1J.jpg",
+        "https://image.tmdb.org/t/p/w1280/1ZEuaTo0pwpg3Gnzs52vwq3CeSX.jpg",
+        "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg"
+      ]
     },
     {
       "id": "cp-tri-nedelje-poslije-20261216",
@@ -2560,7 +3070,10 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: Miroslav Terzić. Uloge: Tihana Lazović, Branislav Trifunović, Klara Hrvanović, Anđela Alavirević, Jovan Ginić.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/ok5iHmINLMEPdomFB6nqjQARj21.jpg"
+      ]
     },
     {
       "id": "cp-dozvola-za-nove-fockere-20261216",
@@ -2585,11 +3098,17 @@ window.KUDA_DATA = {
         }
       ],
       "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Ovog novembra, ikona komedije i dobitnik nagrade Emmy Ben Stiller i dvostruki dobitnik Oscara Robert De Niro, ponovo udružuju snage u filmu DOZVOLA ZA NOVE FOCKERE, novom poglavlju hit-serijala \"Upoznajte roditelje\". Ovom legendarnom dvojcu, koji publiku širom svijeta zasmijava…\n\nRežija: John Hamburg. Uloge: Owen Wilson, Ben Stiller, Robert De Niro, Beanie Feldstein, Ariana Grande, Eduardo Franco, Blythe Danner, Teri Polo, Skyler Gisondo.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+        "https://image.tmdb.org/t/p/w1280/1zcCFBcqEQtAtXDh6EoBPy16RLR.jpg",
+        "https://image.tmdb.org/t/p/w1280/gxzFbGgGugDNXdLNPjB5RaTbAXN.jpg",
+        "https://image.tmdb.org/t/p/w1280/AttXyiHvoOlqYXmAgO8EmgSt5ZC.jpg"
+      ]
     },
     {
       "id": "cp-oni-koje-volimo-20261216",
@@ -2616,7 +3135,13 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Proslavljeni filmski redatelj Esteban Martínez stekao je status legende i zbog svojih filmova i zbog prošlosti obilježene nasiljem i neumjerenošću. Svojoj kćerki Emiliji nudi ulogu u svom novom filmu pod izgovorom da želi potaknuti razvoj njene dosad stagnirajuće glumačke…\n\nRežija: Rodrigo Sorogoyen. Uloge: Javier Bardem Victoria Luengo Melina Matthews Marina Foïs Malena Villa.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/bOPYKi1DRwLsDzcIgxwEPM9fd8X.jpg",
+        "https://image.tmdb.org/t/p/w1280/tPP7GWiEwQRdDEdaiszbIIJHcQ8.jpg",
+        "https://image.tmdb.org/t/p/w1280/rXVcTEiLLvkI3dGiPqOiOuPq3dP.jpg",
+        "https://image.tmdb.org/t/p/w1280/qOVJRjf6WlZ933ME6OKzyZpfHCs.jpg"
+      ]
     },
     {
       "id": "rucno-20261216-snjeskovo-kraljica-srca-oslikava-djecija",
@@ -2655,7 +3180,13 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/oni-koje-volimo/6615",
       "description": "Proslavljeni filmski redatelj Esteban Martínez stekao je status legende i zbog svojih filmova i zbog prošlosti obilježene nasiljem i neumjerenošću. Svojoj kćerki Emiliji nudi ulogu u svom novom filmu pod izgovorom da želi potaknuti razvoj njene dosad stagnirajuće glumačke…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/bOPYKi1DRwLsDzcIgxwEPM9fd8X.jpg",
+        "https://image.tmdb.org/t/p/w1280/tPP7GWiEwQRdDEdaiszbIIJHcQ8.jpg",
+        "https://image.tmdb.org/t/p/w1280/rXVcTEiLLvkI3dGiPqOiOuPq3dP.jpg",
+        "https://image.tmdb.org/t/p/w1280/qOVJRjf6WlZ933ME6OKzyZpfHCs.jpg"
+      ]
     },
     {
       "id": "cs-6623-20261216",
@@ -2681,7 +3212,13 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/boiuna-demon-amazone/6623",
       "description": "Ogromna zmija. Još veći teror. Ovo se gleda na velikom platnu. Duboko u Amazoni, medicinska misija pretvara se u borbu za opstanak kada se probudi Boiúna, golema drevna grabežljivica, kako bi ponovno zavladala svojim teritorijem. U džungli u kojoj priroda ima apsolutnu moć, ona…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/khwKaOfPN3dYuDYjtzuUUJCLsTk.jpg",
+        "https://image.tmdb.org/t/p/w1280/t1E3oZcpzMBJ6Gkgu1UMN6Ml15p.jpg",
+        "https://image.tmdb.org/t/p/w1280/4UUUB9c4GT7pWlBE3DyK0T7FqLC.jpg",
+        "https://image.tmdb.org/t/p/w1280/nyDJvkbNGMa31huBvyAgryg0PeM.jpg"
+      ]
     },
     {
       "id": "cp-oce-nas-20261216",
@@ -2704,7 +3241,11 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: Goran Stanković. Uloge: Dado Ćosić, Toni Mihajlovski, Boris Isaković, Goran Marković, Vučić Perović, Jasna Žalica.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/bsME2yn6DxVpyscVV9LaNEC0aWf.jpg",
+        "https://image.tmdb.org/t/p/w1280/qhtXANJ2tXaLqFLkY5cKbDxk1s.jpg"
+      ]
     },
     {
       "id": "cp-medju-bogovima-20261216",
@@ -2728,7 +3269,13 @@ window.KUDA_DATA = {
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: Vuk Ršumović. Uloge: Fereshteh Hosseini, Nikola Ristanovski, Reza Akhlaghirad, Vule Marković, Ivona Kustudić, Branka Katić.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/9K8vKbaJrhBKoPCgl0vYQpniEVq.jpg",
+        "https://image.tmdb.org/t/p/w1280/n2YyZdIRwsQQ1WHdeKa8UCKWtPn.jpg",
+        "https://image.tmdb.org/t/p/w1280/g5SoirZtysOCnMz2NeFFkW3sR0S.jpg",
+        "https://image.tmdb.org/t/p/w1280/ncpOZi27cFOQgK5o2EuY8Bez13v.jpg"
+      ]
     },
     {
       "id": "np-25804",
@@ -2747,7 +3294,16 @@ window.KUDA_DATA = {
       "url": "https://www.np.rs.ba/predstava/sine-13/",
       "description": "Autorka: Milena Marković. Režija: Milan Nešković. Igraju: Danilo Kerkez, Ilija Ivanović, Vojin Topalović, Senad Milanović i drugi. Drama „Šine“ Milene Marković, napisana 2002. godine, jeste jedna od onih drama koje vrijeme teško gazi i koje svoju aktuelnost održavaju duži niz godina.",
       "source": "Narodno pozorište RS",
-      "score": 45
+      "score": 45,
+      "gallery": [
+        "https://www.np.rs.ba/wp-content/uploads/2025/10/sine-2.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2025/10/sine-3.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2025/10/sine-4.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2025/10/sine-5.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2025/10/sine-6.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2025/10/sine-7.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2025/10/sine-8.jpg"
+      ]
     },
     {
       "id": "bd-40372",
@@ -2785,11 +3341,17 @@ window.KUDA_DATA = {
         }
       ],
       "image": "https://image.tmdb.org/t/p/w780/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hDfYd0kbhiHGE6wPPjBtIB3WyQ3.jpg",
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/behemoth/6577",
       "description": "Pedro Pascal u jednoj od najiščekivanijih uloga godine, a Tony Gilroy donosi emotivno i vizualno očaravajuće filmsko ostvarenje. Velikim tiskanim slovima. U središtu priče nalazi se Alex Serian, vrhunski violončelist kojeg utjelovljuje Pedro Pascal. Nakon dvadeset godina…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/sY02mTjfk2Q1ZHOV5ArKbTOIdFc.jpg",
+        "https://image.tmdb.org/t/p/w1280/7AvxKpSl3ubuDBHMbHiNmExGh1J.jpg",
+        "https://image.tmdb.org/t/p/w1280/1ZEuaTo0pwpg3Gnzs52vwq3CeSX.jpg",
+        "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg"
+      ]
     },
     {
       "id": "cp-tigar-od-papira-20261216",
@@ -2808,11 +3370,17 @@ window.KUDA_DATA = {
         }
       ],
       "image": "https://image.tmdb.org/t/p/w780/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/w1Sudg2NKOO8hSiSa2IehObEHGt.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Režija: James Gray. Uloge: Adam Driver, Scarlett Johansson, Miles Teller.",
-      "source": "Cineplexx Palas"
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/w1Sudg2NKOO8hSiSa2IehObEHGt.jpg",
+        "https://image.tmdb.org/t/p/w1280/1VhgzeA0tBbd7GtAw1d2nL3UUBk.jpg",
+        "https://image.tmdb.org/t/p/w1280/wg4Qr8ppCXDgCEgupW9lNsUijF7.jpg",
+        "https://image.tmdb.org/t/p/w1280/6S41dEoKH2cxw20QgLxhnsQoLQF.jpg"
+      ]
     },
     {
       "id": "cs-6606-20261216",
@@ -2834,11 +3402,17 @@ window.KUDA_DATA = {
         }
       ],
       "image": "https://image.tmdb.org/t/p/w780/1qrZh5Y24l8wKUCD1EFr7Nf71cN.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/ncNMAhxUTpiX42NWbudCwGnIuip.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/4kzCt2ZRyDCn24hKHajFVbv1ACI.jpg",
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/iznad-ponora/6606",
       "description": "Idris Elba predvodi i surežira napeti triler o troje astronauta koji su preživjeli povratak iz svemira – da bi ostali zarobljeni na dnu oceana. Nakon što njihova oštećena svemirska letjelica nekontrolirano proleti kroz atmosferu i potone u morske dubine, troje astronauta ostaje…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/ncNMAhxUTpiX42NWbudCwGnIuip.jpg",
+        "https://image.tmdb.org/t/p/w1280/9bLoachgbYK2ZntUTB4gpCqcOAi.jpg",
+        "https://image.tmdb.org/t/p/w1280/ssS57MFvfKrloxS0bA0M9m3ktcI.jpg",
+        "https://image.tmdb.org/t/p/w1280/mE6voUDEgjxtYwiCFXqKL8dxj6I.jpg"
+      ]
     },
     {
       "id": "cs-6359-20261217",
@@ -2885,11 +3459,17 @@ window.KUDA_DATA = {
       ],
       "note": "Pretpremijera",
       "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dina-treci-dio/6359",
       "description": "Finale trilogije donosi snažniji, brži i vizualno impresivniji spektakl. Radnja se odvija 17 godina nakon prethodnog poglavlja i baca nas ravno u sudbonosni uspon Paula Atreidesa – čovjeka koji više nije samo nasljednik, već arhitekt vlastite, gotovo božanske sudbine. Drevni…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+        "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+        "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
+        "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
+      ]
     },
     {
       "id": "cs-6612-20261217",
@@ -2930,11 +3510,17 @@ window.KUDA_DATA = {
       ],
       "note": "Pretpremijera",
       "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/6612",
       "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
+        "https://image.tmdb.org/t/p/w1280/vEfc6KRianTgAw66NXxNtHX0zap.jpg"
+      ]
     },
     {
       "id": "rucno-20261217-second-hand-film",
@@ -2995,7 +3581,16 @@ window.KUDA_DATA = {
       "url": "https://www.np.rs.ba/predstava/gospodja-olga-7/",
       "description": "Autor: Milutin Bojić. Režija: Jug Đorđević. Igraju: Nela Mihailović, Ljubiša Savanović, Slađana Zrnić, Aleksandar Vučković i drugi. Još kao dete voleo sam bajku o kozjim ušima Cara Trojana; o berberinu koji, skrivajući carevu tajnu zakopanu u rupu, zapravo čuvajući sebe – obznanjuje svetu ono što ne sme biti izgovoreno. I u Bojićevom komadu, napisanom pre više od jednog veka, upravo je reč ta koja pokreće lavinu.",
       "source": "Narodno pozorište RS",
-      "score": 45
+      "score": 45,
+      "gallery": [
+        "https://www.np.rs.ba/wp-content/uploads/2025/12/gospodja-olga-20.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2025/12/gospodja-olga-19.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2025/12/gospodja-olga-17.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2025/12/gospodja-olga-16.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2025/12/gospodja-olga-15.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2025/12/gospodja-olga-14.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2025/12/gospodja-olga-13.jpg"
+      ]
     },
     {
       "id": "cs-6650-20261217",
@@ -3018,11 +3613,17 @@ window.KUDA_DATA = {
       ],
       "note": "Ulaznice u pretprodaji",
       "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dina-treci-dio-pauza-15-min/6650",
       "description": "Finale trilogije donosi snažniji, brži i vizualno impresivniji spektakl. Radnja se odvija 17 godina nakon prethodnog poglavlja i baca nas ravno u sudbonosni uspon Paula Atreidesa – čovjeka koji više nije samo nasljednik, već arhitekt vlastite, gotovo božanske sudbine. Drevni…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+        "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+        "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
+        "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
+      ]
     },
     {
       "id": "rucno-20261218-izlozba-fotografija-lice-braniteljice",
@@ -3084,11 +3685,17 @@ window.KUDA_DATA = {
       ],
       "note": "Pretpremijera",
       "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dina-treci-dio/6359",
       "description": "Finale trilogije donosi snažniji, brži i vizualno impresivniji spektakl. Radnja se odvija 17 godina nakon prethodnog poglavlja i baca nas ravno u sudbonosni uspon Paula Atreidesa – čovjeka koji više nije samo nasljednik, već arhitekt vlastite, gotovo božanske sudbine. Drevni…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+        "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+        "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
+        "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
+      ]
     },
     {
       "id": "cs-6612-20261218",
@@ -3129,11 +3736,17 @@ window.KUDA_DATA = {
       ],
       "note": "Pretpremijera",
       "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/6612",
       "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
+        "https://image.tmdb.org/t/p/w1280/vEfc6KRianTgAw66NXxNtHX0zap.jpg"
+      ]
     },
     {
       "id": "rucno-20261218-hor-na-1-dan",
@@ -3163,7 +3776,13 @@ window.KUDA_DATA = {
       "url": "https://www.instagram.com/p/Dgz5glXldP0/?gwpx=MTFjNjRkbHBmdGxrcQ==",
       "description": "Dani italijanskog filma stižu i u Banjaluku. Prikazuje se drama „Kolibri“ (Il colibrì) rediteljke Francesce Archibugi, prema romanu Sandra Veronesija: sjećanja Marca Carrere otkrivaju nekoliko decenija života jedne porodice i ljubav kojoj se stalno vraća. Igraju Pierfrancesco Favino, Kasia Smutniak i Bérénice Bejo. Trajanje: 126 min. Organizuju Ambasada Italije u Sarajevu i Società Dante Alighieri Sarajevo.",
       "source": "kuda.",
-      "score": 6
+      "score": 6,
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/ueC6BbkiWXx3sAHiyZUcTrEJnNA.jpg",
+        "https://image.tmdb.org/t/p/w1280/rJOrsUssTsm6CU4Tq0VMsfP7xyA.jpg",
+        "https://image.tmdb.org/t/p/w1280/xVIpVPeWyzXpVFrNhxVGSBeDIAr.jpg",
+        "https://image.tmdb.org/t/p/w1280/rbKvqutOuSeXWrWUdgp3WuL6t8x.jpg"
+      ]
     },
     {
       "id": "rucno-20261218-promocija-romana-brat-vojislava-milutina",
@@ -3213,11 +3832,17 @@ window.KUDA_DATA = {
       ],
       "note": "Ulaznice u pretprodaji",
       "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dina-treci-dio-pauza-15-min/6650",
       "description": "Finale trilogije donosi snažniji, brži i vizualno impresivniji spektakl. Radnja se odvija 17 godina nakon prethodnog poglavlja i baca nas ravno u sudbonosni uspon Paula Atreidesa – čovjeka koji više nije samo nasljednik, već arhitekt vlastite, gotovo božanske sudbine. Drevni…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+        "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+        "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
+        "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
+      ]
     },
     {
       "id": "rucno-20261218-luton-scepa",
@@ -3284,11 +3909,17 @@ window.KUDA_DATA = {
       ],
       "note": "Pretpremijera",
       "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/6612",
       "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
+        "https://image.tmdb.org/t/p/w1280/vEfc6KRianTgAw66NXxNtHX0zap.jpg"
+      ]
     },
     {
       "id": "cs-6359-20261219",
@@ -3335,11 +3966,17 @@ window.KUDA_DATA = {
       ],
       "note": "Pretpremijera",
       "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dina-treci-dio/6359",
       "description": "Finale trilogije donosi snažniji, brži i vizualno impresivniji spektakl. Radnja se odvija 17 godina nakon prethodnog poglavlja i baca nas ravno u sudbonosni uspon Paula Atreidesa – čovjeka koji više nije samo nasljednik, već arhitekt vlastite, gotovo božanske sudbine. Drevni…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+        "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+        "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
+        "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
+      ]
     },
     {
       "id": "dp-38819588-202612191800",
@@ -3355,7 +3992,16 @@ window.KUDA_DATA = {
       "url": "https://djecijepozoristers.ba/predstava/%d1%81%d1%9a%d0%b5%d0%b6%d0%bd%d0%b0-%d0%ba%d1%80%d0%b0%d1%99%d0%b8%d1%86%d0%b0/",
       "description": "prema motivima bajke Hansa Kristijana Andersena. Režija: Aleksandra Spasojević. Igraju: Aleksandar Blanić, Nikola Milaković i Branislav Aleksić. Andersenova „Snježna kraljica“ jedna je od onih bajki koju sam, kao i mnogi, prvi put upoznala kao dijete. A onda joj se, mnogo godina kasnije, vraćam i otkrivam da u njoj ima mnogo više od priče o dječaku i djevojčici, o ledu i ljubavi, o putovanju i povratku.",
       "source": "Dječije pozorište RS",
-      "score": 6
+      "score": 6,
+      "gallery": [
+        "https://djecijepozoristers.ba/wp-content/uploads/2026/10/MV1A0542-scaled.jpg",
+        "https://djecijepozoristers.ba/wp-content/uploads/2026/10/unnamed-1-scaled.jpg",
+        "https://djecijepozoristers.ba/wp-content/uploads/2026/10/unnamed-scaled.jpg",
+        "https://djecijepozoristers.ba/wp-content/uploads/2026/10/MV1A0104_resized.jpeg",
+        "https://djecijepozoristers.ba/wp-content/uploads/2026/10/MV1A0003_resized.jpeg",
+        "https://djecijepozoristers.ba/wp-content/uploads/2026/10/MV1A0573_resized-1.jpeg",
+        "https://djecijepozoristers.ba/wp-content/uploads/2026/10/Snjezna-kraljica-plakat-scaled.jpg"
+      ]
     },
     {
       "id": "cs-6650-20261219",
@@ -3378,11 +4024,17 @@ window.KUDA_DATA = {
       ],
       "note": "Ulaznice u pretprodaji",
       "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dina-treci-dio-pauza-15-min/6650",
       "description": "Finale trilogije donosi snažniji, brži i vizualno impresivniji spektakl. Radnja se odvija 17 godina nakon prethodnog poglavlja i baca nas ravno u sudbonosni uspon Paula Atreidesa – čovjeka koji više nije samo nasljednik, već arhitekt vlastite, gotovo božanske sudbine. Drevni…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+        "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+        "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
+        "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
+      ]
     },
     {
       "id": "rucno-20261219-the-fandangos",
@@ -3426,7 +4078,16 @@ window.KUDA_DATA = {
       "url": "https://djecijepozoristers.ba/predstava/%d0%b0%d0%bb%d0%b0%d0%b4%d0%b8%d0%bd-%d0%b8-%d1%87%d0%b0%d1%80%d0%be%d0%b1%d0%bd%d0%b0-%d0%bb%d0%b0%d0%bc%d0%bf%d0%b0/",
       "description": "Režija: Biserka Kolevska. Igraju: Slobodan Perišić, Duško Mazalica, Aleksandar Blanić, Aleksandar Runjić i drugi.",
       "source": "Dječije pozorište RS",
-      "score": 7
+      "score": 7,
+      "gallery": [
+        "https://djecijepozoristers.ba/wp-content/uploads/2026/06/E-¦-¦-125-scaled.jpg",
+        "https://djecijepozoristers.ba/wp-content/uploads/2026/06/E-¦-¦-6-scaled.jpg",
+        "https://djecijepozoristers.ba/wp-content/uploads/2026/06/E-¦-¦-71-scaled.jpg",
+        "https://djecijepozoristers.ba/wp-content/uploads/2026/06/E-¦-¦-56-scaled.jpg",
+        "https://djecijepozoristers.ba/wp-content/uploads/2026/06/E-¦-¦-53-scaled.jpg",
+        "https://djecijepozoristers.ba/wp-content/uploads/2026/06/E-¦-¦-13-scaled.jpg",
+        "https://djecijepozoristers.ba/wp-content/uploads/2026/06/plakat-ALADIN-scaled.jpg"
+      ]
     },
     {
       "id": "cs-6612-20261220",
@@ -3479,11 +4140,17 @@ window.KUDA_DATA = {
       ],
       "note": "Pretpremijera",
       "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/6612",
       "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
+        "https://image.tmdb.org/t/p/w1280/vEfc6KRianTgAw66NXxNtHX0zap.jpg"
+      ]
     },
     {
       "id": "cs-6359-20261220",
@@ -3530,11 +4197,17 @@ window.KUDA_DATA = {
       ],
       "note": "Pretpremijera",
       "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dina-treci-dio/6359",
       "description": "Finale trilogije donosi snažniji, brži i vizualno impresivniji spektakl. Radnja se odvija 17 godina nakon prethodnog poglavlja i baca nas ravno u sudbonosni uspon Paula Atreidesa – čovjeka koji više nije samo nasljednik, već arhitekt vlastite, gotovo božanske sudbine. Drevni…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+        "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+        "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
+        "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
+      ]
     },
     {
       "id": "rucno-20261220-praznicni-mini-koncert-kulhora",
@@ -3572,11 +4245,17 @@ window.KUDA_DATA = {
       ],
       "note": "Ulaznice u pretprodaji",
       "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dina-treci-dio-pauza-15-min/6650",
       "description": "Finale trilogije donosi snažniji, brži i vizualno impresivniji spektakl. Radnja se odvija 17 godina nakon prethodnog poglavlja i baca nas ravno u sudbonosni uspon Paula Atreidesa – čovjeka koji više nije samo nasljednik, već arhitekt vlastite, gotovo božanske sudbine. Drevni…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+        "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+        "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
+        "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
+      ]
     },
     {
       "id": "cs-6359-20261221",
@@ -3623,11 +4302,17 @@ window.KUDA_DATA = {
       ],
       "note": "Pretpremijera",
       "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dina-treci-dio/6359",
       "description": "Finale trilogije donosi snažniji, brži i vizualno impresivniji spektakl. Radnja se odvija 17 godina nakon prethodnog poglavlja i baca nas ravno u sudbonosni uspon Paula Atreidesa – čovjeka koji više nije samo nasljednik, već arhitekt vlastite, gotovo božanske sudbine. Drevni…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+        "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+        "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
+        "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
+      ]
     },
     {
       "id": "cs-6612-20261221",
@@ -3668,11 +4353,17 @@ window.KUDA_DATA = {
       ],
       "note": "Pretpremijera",
       "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/6612",
       "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
+        "https://image.tmdb.org/t/p/w1280/vEfc6KRianTgAw66NXxNtHX0zap.jpg"
+      ]
     },
     {
       "id": "rucno-20261221-snjeskovo-projekcije-ruskih-animiranih-f",
@@ -3687,7 +4378,13 @@ window.KUDA_DATA = {
       "url": "https://www.instagram.com/p/DgzZGjhorum/",
       "description": "Projekcije ruskih crtanih filmova od 17 do 20 časova: „Lepinja“, „Odvažna mama“, „Leteći dječak“, „Leteći tata“, „Jelka“, „Oganj“, „Topola“, „Najstrašniji prijatelj“ i „Čaj“. Svi filmovi su sinhronizovani na srpski jezik. Dio Snješkova, prazničnog programa Dječijeg pozorišta Republike Srpske.",
       "source": "kuda.",
-      "score": 3
+      "score": 3,
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/ltXQw8vvGPuL32MWZQe5PtoRGSe.jpg",
+        "https://image.tmdb.org/t/p/w1280/mRse7pHplvJY7eEb9tSmGCLRY26.jpg",
+        "https://image.tmdb.org/t/p/w1280/24PFkbPtN5WmxnCank1T04XFT7Y.jpg",
+        "https://image.tmdb.org/t/p/w1280/uTg0FW1MawfJFgoynYFglfUpO9O.jpg"
+      ]
     },
     {
       "id": "rucno-20261221-otvaranje-izlozbe-djed-mraz-kuca-na-vasa",
@@ -3741,11 +4438,17 @@ window.KUDA_DATA = {
       ],
       "note": "Ulaznice u pretprodaji",
       "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dina-treci-dio-pauza-15-min/6650",
       "description": "Finale trilogije donosi snažniji, brži i vizualno impresivniji spektakl. Radnja se odvija 17 godina nakon prethodnog poglavlja i baca nas ravno u sudbonosni uspon Paula Atreidesa – čovjeka koji više nije samo nasljednik, već arhitekt vlastite, gotovo božanske sudbine. Drevni…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+        "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+        "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
+        "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
+      ]
     },
     {
       "id": "cs-6359-20261222",
@@ -3792,11 +4495,17 @@ window.KUDA_DATA = {
       ],
       "note": "Pretpremijera",
       "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dina-treci-dio/6359",
       "description": "Finale trilogije donosi snažniji, brži i vizualno impresivniji spektakl. Radnja se odvija 17 godina nakon prethodnog poglavlja i baca nas ravno u sudbonosni uspon Paula Atreidesa – čovjeka koji više nije samo nasljednik, već arhitekt vlastite, gotovo božanske sudbine. Drevni…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+        "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+        "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
+        "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
+      ]
     },
     {
       "id": "cs-6612-20261222",
@@ -3837,11 +4546,17 @@ window.KUDA_DATA = {
       ],
       "note": "Pretpremijera",
       "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/6612",
       "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
+        "https://image.tmdb.org/t/p/w1280/vEfc6KRianTgAw66NXxNtHX0zap.jpg"
+      ]
     },
     {
       "id": "rucno-20261222-snjeskovo-vrijeme-za-bajku-lutkajuceg-po",
@@ -3905,11 +4620,17 @@ window.KUDA_DATA = {
       ],
       "note": "Ulaznice u pretprodaji",
       "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dina-treci-dio-pauza-15-min/6650",
       "description": "Finale trilogije donosi snažniji, brži i vizualno impresivniji spektakl. Radnja se odvija 17 godina nakon prethodnog poglavlja i baca nas ravno u sudbonosni uspon Paula Atreidesa – čovjeka koji više nije samo nasljednik, već arhitekt vlastite, gotovo božanske sudbine. Drevni…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+        "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+        "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
+        "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
+      ]
     },
     {
       "id": "cs-6359-20261223",
@@ -3950,11 +4671,17 @@ window.KUDA_DATA = {
       ],
       "note": "Pretpremijera",
       "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dina-treci-dio/6359",
       "description": "Finale trilogije donosi snažniji, brži i vizualno impresivniji spektakl. Radnja se odvija 17 godina nakon prethodnog poglavlja i baca nas ravno u sudbonosni uspon Paula Atreidesa – čovjeka koji više nije samo nasljednik, već arhitekt vlastite, gotovo božanske sudbine. Drevni…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+        "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+        "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
+        "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
+      ]
     },
     {
       "id": "cs-6612-20261223",
@@ -3995,11 +4722,17 @@ window.KUDA_DATA = {
       ],
       "note": "Pretpremijera",
       "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/6612",
       "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
+        "https://image.tmdb.org/t/p/w1280/vEfc6KRianTgAw66NXxNtHX0zap.jpg"
+      ]
     },
     {
       "id": "rucno-20261223-otvaranje-izlozbe-izmedju-kontrakcije-i-",
@@ -4048,11 +4781,18 @@ window.KUDA_DATA = {
       ],
       "note": "Pretpremijera",
       "image": "https://image.tmdb.org/t/p/w780/3N1f9Ht3WFvjYgFur6lkryDXt68.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/jumanji-otvoreni-svijet/6631",
       "description": "Ovog Božića, Dwayne Johnson, Kevin Hart, Jack Black i Karen Gillan ponovno se okupljaju u filmu Jumanji: Otvoreni svijet, urnebesnom finalnom nastavku globalno omiljene akcijsko-avanturističke trilogije. Naši su heroji i prije uspijevali pobjeći iz opasnih džungli Jumanjija, no…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/y959Geigvoqahys9jBEs05aPLC0.jpg",
+        "https://image.tmdb.org/t/p/w1280/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
+        "https://image.tmdb.org/t/p/w1280/3u8KLfkVDBwim7XAqMan5zXtber.jpg",
+        "https://image.tmdb.org/t/p/w1280/pYN5Zjc3l1hj2hMeBbzRYDYTC1E.jpg"
+      ],
+      "premiere": "Pretpremijera"
     },
     {
       "id": "np-25815",
@@ -4069,7 +4809,16 @@ window.KUDA_DATA = {
       "url": "https://www.np.rs.ba/predstava/sedam-dana-8/",
       "description": "Autor: Tena Štivičić. Režija: Anđela Krunić. Igraju: Sandra Pravuljac, Belinda Stijak, Dragana Marić, Željko Erkić i drugi. Drama nastaje u trenutku kada društvene mreže postaju ne samo sredstva za povezivanje i razmenu poruka, već i mesto gde se svako oseća pozvanim da bude komentator, analitičar društvenih pitanja.",
       "source": "Narodno pozorište RS",
-      "score": 45
+      "score": 45,
+      "gallery": [
+        "https://www.np.rs.ba/wp-content/uploads/2026/03/sedam-dana-predstava-1.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2026/03/sedam-dana-predstava-2.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2026/03/sedam-dana-predstava-3.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2026/03/sedam-dana-predstava-4.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2026/03/sedam-dana-predstava-5.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2026/03/sedam-dana-predstava-6.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2026/03/sedam-dana-predstava-7.jpg"
+      ]
     },
     {
       "id": "cs-6650-20261223",
@@ -4092,11 +4841,17 @@ window.KUDA_DATA = {
       ],
       "note": "Ulaznice u pretprodaji",
       "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dina-treci-dio-pauza-15-min/6650",
       "description": "Finale trilogije donosi snažniji, brži i vizualno impresivniji spektakl. Radnja se odvija 17 godina nakon prethodnog poglavlja i baca nas ravno u sudbonosni uspon Paula Atreidesa – čovjeka koji više nije samo nasljednik, već arhitekt vlastite, gotovo božanske sudbine. Drevni…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+        "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+        "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
+        "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
+      ]
     },
     {
       "id": "rucno-20261224-snjeskovo-radionica-sve-sumbabine-tajne-",
@@ -4126,7 +4881,16 @@ window.KUDA_DATA = {
       "url": "https://www.np.rs.ba/predstava/celicne-magnoli%d1%98e-15/",
       "description": "Pisac: Robert Harling. Režija: Ana Grigorović. Igraju: Snježana Mišić, Nataša Ostojić, Dragana Marić, Dana Poletan i drugi. Niko od nas nije sam. Niko ne sme očekivati od sebe da sam može sve. Ideja ženske solidarnosti je, posebno danas, vrlo važna.",
       "source": "Narodno pozorište RS",
-      "score": 45
+      "score": 45,
+      "gallery": [
+        "https://www.np.rs.ba/wp-content/uploads/2023/12/celicne-magnolije-predstava-22.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2023/12/celicne-magnolije-predstava-21.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2023/12/celicne-magnolije-predstava-19.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2023/12/celicne-magnolije-predstava-18.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2023/12/celicne-magnolije-predstava-17.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2023/12/celicne-magnolije-predstava-16.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2023/12/celicne-magnolije-predstava-15.jpg"
+      ]
     },
     {
       "id": "rucno-20261225-snjeskovo-radionica-glume-predmet-koji-p",
@@ -4156,7 +4920,16 @@ window.KUDA_DATA = {
       "url": "https://www.np.rs.ba/predstava/ma%d1%98stori-ma%d1%98stori-11/",
       "description": "Autor: Goran Marković. Režija: Marko Misirača. Igraju: Vedrana Mačković i Zoran Stanišić. Markovićevi (anti)junaci se naslanjaju na bogatu komediografsko-satiričnu tradiciju i baštine karaktere i situacije naših najpopularnijih i najčuvenijih dramatičara.",
       "source": "Narodno pozorište RS",
-      "score": 45
+      "score": 45,
+      "gallery": [
+        "https://www.np.rs.ba/wp-content/uploads/2025/05/majstori-foto-2.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2025/05/majstori-foto-3.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2025/05/majstori-foto-4.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2025/05/majstori-foto-5.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2025/05/majstori-foto-6.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2025/05/majstori-foto-7.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2025/05/majstori-foto-8.jpg"
+      ]
     },
     {
       "id": "rucno-20261225-prekidac",
@@ -4185,7 +4958,15 @@ window.KUDA_DATA = {
       "image": "https://djecijepozoristers.ba/wp-content/uploads/2025/10/564602202_10231897327998668_3092623040446696214_n.jpg",
       "url": "https://djecijepozoristers.ba/predstava/%d1%87%d0%b0%d1%80%d0%be%d0%b1%d1%9a%d0%b0%d0%ba-%d0%b8%d0%b7-%d0%be%d0%b7-%d0%b0/",
       "source": "Dječije pozorište RS",
-      "score": 6
+      "score": 6,
+      "gallery": [
+        "https://djecijepozoristers.ba/wp-content/uploads/2025/10/565707421_10231897326198623_5979017675849815955_n.jpg",
+        "https://djecijepozoristers.ba/wp-content/uploads/2025/10/562432340_10231897325358602_5777368512218924114_n.jpg",
+        "https://djecijepozoristers.ba/wp-content/uploads/2025/10/565176819_10231897324838589_4998287171412813876_n.jpg",
+        "https://djecijepozoristers.ba/wp-content/uploads/2025/10/562363822_10231897324118571_1923885982373649522_n.jpg",
+        "https://djecijepozoristers.ba/wp-content/uploads/2025/10/561638549_10231897321718511_4629404303096718112_n.jpg",
+        "https://djecijepozoristers.ba/wp-content/uploads/2025/10/plakat-Carobnjak-iz-Oza-scaled.jpg"
+      ]
     },
     {
       "id": "rucno-20261226-yu-grupa",
@@ -4217,7 +4998,16 @@ window.KUDA_DATA = {
       "url": "https://www.np.rs.ba/predstava/martin-udio-9/",
       "description": "Autorka: Sanja Savić Milosavljević. Režija: Nikola Bundalo. Igraju: Nataša Perić, Smiljana Marinković, Aleksandar Stojković, Jovo Maksić i drugi. Narodno pozorište Republike Srpske dugo je tragalo za komadom koji na ovako autentičan način tretira sudbine ljudi s ove strane Drine. Pred nama je epsko djelo i kompleksna struktura u kojoj kroz tri paralelna toka pratimo likove koje prepoznajemo u sopstvenim porodicama.",
       "source": "Narodno pozorište RS",
-      "score": 45
+      "score": 45,
+      "gallery": [
+        "https://www.np.rs.ba/wp-content/uploads/2026/04/martin-udio-predstava-1.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2026/04/martin-udio-predstava-3.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2026/04/martin-udio-predstava-4.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2026/04/martin-udio-predstava-5.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2026/04/martin-udio-predstava-6.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2026/04/martin-udio-predstava-7.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2026/04/martin-udio-predstava-8.jpg"
+      ]
     },
     {
       "id": "dp-bf4248e6-202612271100",
@@ -4233,7 +5023,13 @@ window.KUDA_DATA = {
       "url": "https://djecijepozoristers.ba/predstava/%d0%bf%d0%b5%d0%bf%d0%b5%d1%99%d1%83%d0%b3%d0%b0/",
       "description": "Režija: Sara Lustig. Igraju: Svjetlana Andrić, Đorđe Janković, Zorana Šuman, Dragan Vučić i drugi.",
       "source": "Dječije pozorište RS",
-      "score": 7
+      "score": 7,
+      "gallery": [
+        "https://djecijepozoristers.ba/wp-content/uploads/2025/12/Pepeljuga-i-Princ-scaled.jpg",
+        "https://djecijepozoristers.ba/wp-content/uploads/2025/12/Pepeljuga_Dobra-vila-scaled.jpg",
+        "https://djecijepozoristers.ba/wp-content/uploads/2025/12/Pepeljuga_Dobra-vila-i-prah.jpg",
+        "https://djecijepozoristers.ba/wp-content/uploads/2025/12/IMG_7415.jpg"
+      ]
     },
     {
       "id": "rucno-20261228-snjeskovo-projekcije-ruskih-animiranih-f",
@@ -4248,7 +5044,10 @@ window.KUDA_DATA = {
       "url": "https://www.instagram.com/p/DgzZGjhorum/",
       "description": "Projekcije ruskih crtanih filmova od 17 do 20 časova: „Kani i Simba“, „Tiha večera bez soli“, „Starica izlazi iz kuće“, „Iz almanaha Zelena jabuka“ i „Zvijezde padalice“. Svi filmovi su sinhronizovani na srpski jezik. Dio Snješkova, prazničnog programa Dječijeg pozorišta Republike Srpske.",
       "source": "kuda.",
-      "score": 3
+      "score": 3,
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/bMXA1wlrtbMGMJoI2Za1aTGIZuZ.jpg"
+      ]
     },
     {
       "id": "rucno-20261228-jubilej-mocart-list-koncert-arsena-carki",
@@ -4309,7 +5108,13 @@ window.KUDA_DATA = {
       "url": "https://www.instagram.com/p/DgzZGjhorum/",
       "description": "Projekcije ruskih crtanih filmova od 17 do 20 časova: „Lepinja“, „Odvažna mama“, „Leteći dječak“ i „Leteći tata“. Svi filmovi su sinhronizovani na srpski jezik. Dio Snješkova, prazničnog programa Dječijeg pozorišta Republike Srpske.",
       "source": "kuda.",
-      "score": 3
+      "score": 3,
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/ltXQw8vvGPuL32MWZQe5PtoRGSe.jpg",
+        "https://image.tmdb.org/t/p/w1280/mRse7pHplvJY7eEb9tSmGCLRY26.jpg",
+        "https://image.tmdb.org/t/p/w1280/24PFkbPtN5WmxnCank1T04XFT7Y.jpg",
+        "https://image.tmdb.org/t/p/w1280/uTg0FW1MawfJFgoynYFglfUpO9O.jpg"
+      ]
     },
     {
       "id": "rucno-20261230-koncert-ansambla-banjalucki-vez",
