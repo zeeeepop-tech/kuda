@@ -1,5 +1,5 @@
 window.KUDA_DATA = {
-  "generated_at": "2026-12-13T07:35:48+01:00",
+  "generated_at": "2026-12-13T07:37:35+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -9,23 +9,30 @@ window.KUDA_DATA = {
     "Gradsko pozorište Jazavac: repertoire page, 2 shows (2 with a start time)",
     "Dječije pozorište RS: repertoire, 5 shows playing, 5 performances coming up",
     "SC Borik: table on /?page_id=6913, 73 rows with a date",
-    "Gigstix: listing, 3 events in Banja Luka",
+    "Gigstix: listing failed (HTTP 522)",
+    "WARNING: Gigstix gave 0 events. The site may have changed.",
     "Cinestar Delta Planet: programme, 27 films, 66 film-days",
     "Sheet Palas: 19 films, 53 film-days, 10.12.–16.12.",
     "Sheet: 37 events added by hand (1 from the form), 17 picture swaps, 3 rows in Sakrij",
     "SC Borik: 2 culture events wait for approval in Prijave (0 sent there now)",
-    "Instagram radar: off (no IG_TOKEN)",
+    "Instagram radar: 10 of 10 accounts read (dom.omladine.bl 0, uniblskc 0, msurs 0, vagongallery 0, eklektikbar 0, dkcincel 0, muzejrepublikesrpske 0, kucamilanovica 0, nub_republike_srpske 1, ksetbl 1 new) · 2 new events, 2 sent to Prijave",
     "TMDB: sharper pictures for 29 of 31 films (0 looked up now)",
     "Sheet Sakrij: 0 events hidden · rows with nothing on the site now: 2, 3, 4",
     "Sheet Akcije, row 2: „Povedi nekog dragog“ on 4 events"
   ],
-  "problems": [],
+  "problems": [
+    "WARNING: Gigstix gave 0 events. The site may have changed."
+  ],
   "form": "https://docs.google.com/forms/d/e/1FAIpQLSflNv7M4L31t8sBUV0ctrHxFMpU8Gq9oHSv1_KasTwuyW5OhA/viewform",
   "asked": [
     "banja luka dance fest 2026|2026-12-12",
+    "ig:18111795626198675|2026-12-16",
+    "ig:18133103224880622|2026-12-18",
     "karadjordje poslednja ispoved|2026-12-13",
+    "luton scepa|2026-12-18",
     "novogodisnja predstava|2026-12-10",
     "patrolne sape saobracajni junaci|2026-12-13",
+    "promocija monografije medjunarodnopravni subjektivitet i digitalno doba|2026-12-16",
     "sve mi diraj ocevinu ne 30 godina kasnije|2026-12-11",
     "zene ne idu u raj|2026-12-12"
   ],
