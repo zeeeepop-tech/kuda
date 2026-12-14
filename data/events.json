@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T04:51:47+01:00",
+  "generated_at": "2026-12-14T11:05:53+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -12,7 +12,7 @@
     "Gigstix: listing, 3 events in Banja Luka",
     "Cinestar Delta Planet: programme, 22 films, 52 film-days",
     "Sheet Palas: 14 films, 36 film-days, 10.12.–16.12.",
-    "Sheet: 36 events added by hand (1 from the form), 17 picture swaps, 4 rows in Sakrij",
+    "Sheet: 37 events added by hand (1 from the form), 17 picture swaps, 4 rows in Sakrij",
     "Instagram radar: 0 of 10 accounts read · 0 new events, 0 sent to Prijave",
     "WARNING: Instagram radar: not read: dom.omladine.bl (API access blocked.); uniblskc (API access blocked.); msurs (API access blocked.); vagongallery (API access blocked.); eklektikbar (API access blocked.); dkcincel (API access blocked.); muzejrepublikesrpske (API access blocked.); kucamilanovica (API access blocked.); nub_republike_srpske (API access blocked.); ksetbl (API access blocked.). Check the name in the tab Instagram; only Business and Creator accounts can be read.",
     "Narodno pozorište RS: photos for 7 of 10 plays",
@@ -208,7 +208,7 @@
       "seen": "2026-12-13"
     }
   },
-  "count": 139,
+  "count": 140,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -238,6 +238,21 @@
       "image": "https://drive.google.com/thumbnail?id=1ICRtJNtzHcCeE9o8xiPRTLPy7HxMyfcw&sz=w2000",
       "url": "https://nub.rs/?p=337",
       "description": "Izložba povodom 20 godina od smrti vajara Slobodana Dragaša: izbor njegovih crteža i skulptura, od prve godine srednje škole u Splitu do prvih studija anatomije na Akademiji u Sarajevu, i elektronska izložba fotografija o nastanku skulptura. Izložbu potpisuje Vanja Šmulja.",
+      "source": "kuda.",
+      "score": 11
+    },
+    {
+      "id": "rucno-20261211-izlozba-morfologije-likovnih-prostora",
+      "title": "Izložba „Morfologije likovnih prostora“",
+      "category": "Izložbe",
+      "start": "2026-12-11T19:00:00+01:00",
+      "end": "2026-12-18T23:59:00+01:00",
+      "all_day": false,
+      "venue": "Studentski kulturni centar UNIBL",
+      "price": "Besplatno",
+      "image": "https://drive.google.com/thumbnail?id=1oReWa-AWBWsN3ypLDDiZmVaLA8NBwml5&sz=w2000",
+      "url": "https://www.instagram.com/p/DgQGIrRRbPg/",
+      "description": "Retrospektiva radova studenata arhitekture Univerziteta u Banjoj Luci. Ulaz slobodan.",
       "source": "kuda.",
       "score": 11
     },
@@ -2442,6 +2457,21 @@
       ]
     },
     {
+      "id": "rucno-20261217-izlozba-fotografija-lice-braniteljice",
+      "title": "Izložba fotografija „Lice braniteljice“",
+      "category": "Izložbe",
+      "start": "2026-12-17T12:00:00+01:00",
+      "end": "2026-12-22T23:59:00+01:00",
+      "all_day": false,
+      "venue": "Vagon Galerija",
+      "price": "Besplatno",
+      "image": "https://drive.google.com/thumbnail?id=12VvKQHblZHaK8gjj-KXN2vp5eZ6F1t8Q&sz=w2000",
+      "url": "https://www.instagram.com/p/DgrpK6-MHRI/?hl=en",
+      "description": "Posjetite izložbu, pogledajte portrete i upoznajte 13 braniteljica ljudskih prava koje svojim djelovanjem, hrabrošću i posvećenošću doprinose zaštiti i promociji ljudskih prava u različitim oblastima.\nNjihove priče i motivacija podsjećaju nas na važnost solidarnosti, hrabrosti i istrajnosti u borbi za ljudska prava.",
+      "source": "kuda.",
+      "score": 11
+    },
+    {
       "id": "cs-6359-20261217",
       "kind": "kino",
       "title": "Dina: Treći dio",
@@ -2650,21 +2680,6 @@
         "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
         "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
       ]
-    },
-    {
-      "id": "rucno-20261218-izlozba-fotografija-lice-braniteljice",
-      "title": "Izložba fotografija „Lice braniteljice“",
-      "category": "Izložbe",
-      "start": "2026-12-18T12:00:00+01:00",
-      "end": "2026-12-22T23:59:00+01:00",
-      "all_day": false,
-      "venue": "Vagon Galerija",
-      "price": "Besplatno",
-      "image": "https://drive.google.com/thumbnail?id=12VvKQHblZHaK8gjj-KXN2vp5eZ6F1t8Q&sz=w2000",
-      "url": "https://www.instagram.com/p/DgrpK6-MHRI/?hl=en",
-      "description": "Posjetite izložbu, pogledajte portrete i upoznajte 13 braniteljica ljudskih prava koje svojim djelovanjem, hrabrošću i posvećenošću doprinose zaštiti i promociji ljudskih prava u različitim oblastima.\nNjihove priče i motivacija podsjećaju nas na važnost solidarnosti, hrabrosti i istrajnosti u borbi za ljudska prava.",
-      "source": "kuda.",
-      "score": 11
     },
     {
       "id": "cs-6359-20261218",
