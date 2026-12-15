@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-15T04:51:33+01:00",
+  "generated_at": "2026-12-15T09:49:40+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
   "log": [
     "Narodno pozorište RS: REST API, 10 events",
-    "Banski dvor: REST API, 1 events",
+    "Banski dvor: REST API, 2 events",
     "Gradsko pozorište Jazavac: repertoire page, 2 shows (2 with a start time)",
     "Dječije pozorište RS: repertoire, 4 shows playing, 4 performances coming up",
     "SC Borik: table on /?page_id=6913, 78 rows with a date",
     "Gigstix: listing, 3 events in Banja Luka",
     "Cinestar Delta Planet: programme, 20 films, 43 film-days",
     "Sheet Palas: 13 films, 24 film-days, 10.12.–16.12.",
-    "Sheet: 39 events added by hand (5 from the form), 17 picture swaps, 4 rows in Sakrij",
+    "Sheet: 40 events added by hand (5 from the form), 17 picture swaps, 4 rows in Sakrij",
     "Instagram radar: 0 of 10 accounts read · 0 new events, 0 sent to Prijave",
     "WARNING: Instagram radar: not read: dom.omladine.bl (API access blocked.); uniblskc (API access blocked.); msurs (API access blocked.); vagongallery (API access blocked.); eklektikbar (API access blocked.); dkcincel (API access blocked.); muzejrepublikesrpske (API access blocked.); kucamilanovica (API access blocked.); nub_republike_srpske (API access blocked.); ksetbl (API access blocked.). Check the name in the tab Instagram; only Business and Creator accounts can be read.",
     "Narodno pozorište RS: photos for 7 of 9 plays",
-    "TMDB: sharper pictures for 21 of 22 films (1 looked up now)",
+    "TMDB: sharper pictures for 21 of 22 films (0 looked up now)",
     "Premieres: Dina: Treći dio (Pretpremijera, 15.12.), Jumanji: Otvoreni svijet (Pretpremijera, 23.12.), Osvetnici: Uspon Doktora Dooma (Pretpremijera, 16.12.)",
     "Events: 1 had an end before the start; the end was dropped (Gradsko pozorište Jazavac)",
     "Sheet Sakrij: 0 events hidden · rows with nothing on the site now: 2, 3, 4, 5",
@@ -213,7 +213,7 @@
       "seen": "2026-12-13"
     }
   },
-  "count": 122,
+  "count": 124,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -244,6 +244,21 @@
       "description": "Retrospektiva radova studenata arhitekture Univerziteta u Banjoj Luci. Ulaz slobodan.",
       "source": "kuda.",
       "score": 11
+    },
+    {
+      "id": "bd-40377",
+      "title": "Konkurs ZA Izlaganje U Galerijskom Prostoru JU „Banski Dvor – Kulturni Centar“ Banja Luka u 2027. godini",
+      "title_original": "КОНКУРС ЗА ИЗЛАГАЊЕ У ГАЛЕРИЈСКОМ ПРОСТОРУ ЈУ „БАНСКИ ДВОР – КУЛТУРНИ ЦЕНТАР“ Бања Лука у 2027. години",
+      "category": "Izložbe",
+      "start": "2026-12-15T08:00:00+01:00",
+      "end": "2027-01-15T00:00:00+01:00",
+      "all_day": false,
+      "venue": "Banski dvor Kulturni centar",
+      "image": "https://banskidvor.org/wp-content/uploads/2026/02/nnn-1-2.jpg",
+      "url": "https://banskidvor.org/event/konkurs-za-izlaganje-u-galerijskom-prostoru-ju-banski-dvor-kulturni-centar-banja-luka-u-2027-godini/",
+      "description": "Konkurs je otvoren za: samostalne i autorske izložbe, kao i za kustoske izložbe / projekte, za umjetničke prezentacije, projekcije, promocije i diskusije. Svi učesnici Konkursa dužni su dostaviti: sažet opis projekta (do dvije stranice) podatke o izlagaču/izlagačima (ime i…",
+      "source": "Banski dvor",
+      "score": 13
     },
     {
       "id": "rucno-20261215-otvaranje-snjeskova-aladin-i-carobna-lam",
@@ -1951,6 +1966,20 @@
       "score": 4
     },
     {
+      "id": "rucno-20261217-godisnji-koncert-vokalnog-ataljea-mama-v",
+      "title": "Godišnji koncert vokalnog ataljea MaMa VOX",
+      "category": "Muzika",
+      "start": "2026-12-17T19:30:00+01:00",
+      "all_day": false,
+      "venue": "Dom omladine",
+      "price": "Besplatno",
+      "image": "https://drive.google.com/thumbnail?id=1emlMxREq2lVaze3BBfNFu_oCd9bTZpfq&sz=w2000",
+      "url": "https://www.instagram.com/p/Dg8AI09ITXh/",
+      "description": "Čeka nas veče ispunjeno muzikom, emocijama i sjajnim glasovima naših polaznika.\nDođite da zajedno podržimo naše pjevače i uživamo u nastupu!",
+      "source": "kuda.",
+      "score": 6
+    },
+    {
       "id": "rucno-20261217-koncert-pod-istim-nebom-ansambla-aleksan",
       "title": "Koncert „Pod istim nebom“ ansambla „Aleksandar Nevski“",
       "category": "Muzika",
@@ -3530,7 +3559,7 @@
       "all_day": false,
       "venue": "Narodno pozorište Republike Srpske",
       "hall": "Velika scena",
-      "image": "https://www.np.rs.ba/wp-content/uploads/2023/12/opera-karmen-11.jpg",
+      "image": "https://www.np.rs.ba/wp-content/uploads/2023/12/opera-karmen-17.jpg",
       "url": "https://www.np.rs.ba/predstava/karmen-%d1%98edna-tragedi%d1%98a-opera-u-%d1%98ednom-cinu/",
       "description": "Autor: Žorž Bize. Režija: Milan Nešković. Igraju: Sofija Petrović, Marko Živković, Milica Damjanac, Vuk Zekić i drugi. Karmen, prva operska romska heroina, ne priča samo priču o velikoj ljubavi i tragediji, već, pre svega, govori o slobodi, o slobodi bivstvovanja, delovanja i naposletku, o slobodi prava na izbor i slobodnu ljubav.",
       "source": "Narodno pozorište RS",
