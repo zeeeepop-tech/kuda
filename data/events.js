@@ -1,5 +1,5 @@
 window.KUDA_DATA = {
-  "generated_at": "2026-12-15T09:49:40+01:00",
+  "generated_at": "2026-12-15T10:47:39+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -12,14 +12,14 @@ window.KUDA_DATA = {
     "Gigstix: listing, 3 events in Banja Luka",
     "Cinestar Delta Planet: programme, 20 films, 43 film-days",
     "Sheet Palas: 13 films, 24 film-days, 10.12.–16.12.",
-    "Sheet: 40 events added by hand (5 from the form), 17 picture swaps, 4 rows in Sakrij",
+    "Sheet: 40 events added by hand (5 from the form), 17 picture swaps, 5 rows in Sakrij",
     "Instagram radar: 0 of 10 accounts read · 0 new events, 0 sent to Prijave",
     "WARNING: Instagram radar: not read: dom.omladine.bl (API access blocked.); uniblskc (API access blocked.); msurs (API access blocked.); vagongallery (API access blocked.); eklektikbar (API access blocked.); dkcincel (API access blocked.); muzejrepublikesrpske (API access blocked.); kucamilanovica (API access blocked.); nub_republike_srpske (API access blocked.); ksetbl (API access blocked.). Check the name in the tab Instagram; only Business and Creator accounts can be read.",
     "Narodno pozorište RS: photos for 7 of 9 plays",
     "TMDB: sharper pictures for 21 of 22 films (0 looked up now)",
     "Premieres: Dina: Treći dio (Pretpremijera, 15.12.), Jumanji: Otvoreni svijet (Pretpremijera, 23.12.), Osvetnici: Uspon Doktora Dooma (Pretpremijera, 16.12.)",
     "Events: 1 had an end before the start; the end was dropped (Gradsko pozorište Jazavac)",
-    "Sheet Sakrij: 0 events hidden · rows with nothing on the site now: 2, 3, 4, 5",
+    "Sheet Sakrij: 1 events hidden · rows with nothing on the site now: 2, 3, 4, 5",
     "Sheet Akcije, row 2: „Povedi nekog dragog“ on 3 events"
   ],
   "problems": [
@@ -213,7 +213,7 @@ window.KUDA_DATA = {
       "seen": "2026-12-13"
     }
   },
-  "count": 124,
+  "count": 123,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -244,21 +244,6 @@ window.KUDA_DATA = {
       "description": "Retrospektiva radova studenata arhitekture Univerziteta u Banjoj Luci. Ulaz slobodan.",
       "source": "kuda.",
       "score": 11
-    },
-    {
-      "id": "bd-40377",
-      "title": "Konkurs ZA Izlaganje U Galerijskom Prostoru JU „Banski Dvor – Kulturni Centar“ Banja Luka u 2027. godini",
-      "title_original": "КОНКУРС ЗА ИЗЛАГАЊЕ У ГАЛЕРИЈСКОМ ПРОСТОРУ ЈУ „БАНСКИ ДВОР – КУЛТУРНИ ЦЕНТАР“ Бања Лука у 2027. години",
-      "category": "Izložbe",
-      "start": "2026-12-15T08:00:00+01:00",
-      "end": "2027-01-15T00:00:00+01:00",
-      "all_day": false,
-      "venue": "Banski dvor Kulturni centar",
-      "image": "https://banskidvor.org/wp-content/uploads/2026/02/nnn-1-2.jpg",
-      "url": "https://banskidvor.org/event/konkurs-za-izlaganje-u-galerijskom-prostoru-ju-banski-dvor-kulturni-centar-banja-luka-u-2027-godini/",
-      "description": "Konkurs je otvoren za: samostalne i autorske izložbe, kao i za kustoske izložbe / projekte, za umjetničke prezentacije, projekcije, promocije i diskusije. Svi učesnici Konkursa dužni su dostaviti: sažet opis projekta (do dvije stranice) podatke o izlagaču/izlagačima (ime i…",
-      "source": "Banski dvor",
-      "score": 13
     },
     {
       "id": "rucno-20261215-otvaranje-snjeskova-aladin-i-carobna-lam",
@@ -3506,6 +3491,7 @@ window.KUDA_DATA = {
       "venue": "Gradsko pozorište Jazavac",
       "hall": "Dječija Juhu scena",
       "organizer": "GP Jazavac",
+      "note": "Preostale ulaznice u direktnoj prodaji",
       "image": "https://drive.google.com/thumbnail?id=1svnbARjZuqAQUP60DB80lTuBMeyp2T9f&sz=w2000",
       "url": "https://gpj.ba/repertoar/",
       "description": "Lutkarska predstava za djecu u dramatizaciji Aleksandra Vasiljevića i režiji Belinde Stijak, uz dodjelu paketića sa Deda Mrazom. Igraju Slobodan Perišić, Velimir Blanić i Mila Stanojević.",
