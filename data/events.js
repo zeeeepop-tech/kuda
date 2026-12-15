@@ -1,5 +1,5 @@
 window.KUDA_DATA = {
-  "generated_at": "2026-12-15T10:47:39+01:00",
+  "generated_at": "2026-12-15T15:00:56+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -12,7 +12,7 @@ window.KUDA_DATA = {
     "Gigstix: listing, 3 events in Banja Luka",
     "Cinestar Delta Planet: programme, 20 films, 43 film-days",
     "Sheet Palas: 13 films, 24 film-days, 10.12.–16.12.",
-    "Sheet: 40 events added by hand (5 from the form), 17 picture swaps, 5 rows in Sakrij",
+    "Sheet: 43 events added by hand (8 from the form), 17 picture swaps, 5 rows in Sakrij",
     "Instagram radar: 0 of 10 accounts read · 0 new events, 0 sent to Prijave",
     "WARNING: Instagram radar: not read: dom.omladine.bl (API access blocked.); uniblskc (API access blocked.); msurs (API access blocked.); vagongallery (API access blocked.); eklektikbar (API access blocked.); dkcincel (API access blocked.); muzejrepublikesrpske (API access blocked.); kucamilanovica (API access blocked.); nub_republike_srpske (API access blocked.); ksetbl (API access blocked.). Check the name in the tab Instagram; only Business and Creator accounts can be read.",
     "Narodno pozorište RS: photos for 7 of 9 plays",
@@ -28,18 +28,30 @@ window.KUDA_DATA = {
   "form": "https://docs.google.com/forms/d/e/1FAIpQLSflNv7M4L31t8sBUV0ctrHxFMpU8Gq9oHSv1_KasTwuyW5OhA/viewform",
   "asked": [
     "banja luka dance fest 2026|2026-12-12",
+    "dani dis teatra komedija o odrastanju|2026-12-20",
+    "dani dis teatra magnovenje|2026-12-26",
+    "dani dis teatra mali ljudi|2026-12-22",
+    "dani dis teatra mangupi sa vrbasa|2026-12-25",
+    "dani dis teatra novogodisnja vrbaska carolija|2026-12-28",
+    "dani dis teatra ovo je zaista dobar tekst|2026-12-27",
+    "dani dis teatra total lajk|2026-12-24",
+    "dani dis teatra transsibirska zeljeznica|2026-12-21",
+    "dani dis teatra vecera budala|2026-12-23",
     "ig:18111795626198675|2026-12-16",
     "ig:18133103224880622|2026-12-18",
     "izlozba slika sove i promocija knjige u svetu sova|2026-12-15",
     "karadjordje poslednja ispoved|2026-12-13",
+    "ko prirodu prlja nadrlja|2026-12-18",
     "koncert studenata harmonike akademije umjetnosti unibl|2026-12-15",
     "koncert studenata violine akademije umjetnosti unibl|2026-12-16",
     "luton scepa|2026-12-18",
     "novogodisnja predstava|2026-12-10",
     "patrolne sape saobracajni junaci|2026-12-13",
+    "promocija knjige pamcenje u stihu marije sarafijanovic|2026-12-22",
     "promocija monografije medjunarodnopravni subjektivitet i digitalno doba|2026-12-16",
     "sve mi diraj ocevinu ne 30 godina kasnije|2026-12-11",
     "u drustvu sa psihologom ispod novogodisnjih lampica kako se zaista osjecamo|2026-12-16",
+    "vece kamerne muzike studenata akademije umjetnosti unibl|2026-12-17",
     "zene ne idu u raj|2026-12-12"
   ],
   "promos": [
@@ -213,7 +225,7 @@ window.KUDA_DATA = {
       "seen": "2026-12-13"
     }
   },
-  "count": 123,
+  "count": 126,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -1951,6 +1963,20 @@ window.KUDA_DATA = {
       "score": 4
     },
     {
+      "id": "rucno-20261217-vece-kamerne-muzike-studenata-akademije-",
+      "title": "Veče kamerne muzike studenata Akademije umjetnosti UNIBL",
+      "category": "Muzika",
+      "start": "2026-12-17T19:00:00+01:00",
+      "all_day": false,
+      "venue": "Kuća Milanovića",
+      "price": "Ulaz slobodan",
+      "image": "https://drive.google.com/thumbnail?id=1mRqCJDiooA5rzdTxlERQhjbLPAflkkiB&sz=w2000",
+      "url": "https://www.instagram.com/p/DguymoasgHI/",
+      "description": "Koncert kamerne muzike studenata Akademije umjetnosti Univerziteta u Banjoj Luci. Klase: Timea Hotić, red. prof., i Marija Pilipović, docent.",
+      "source": "kuda.",
+      "score": 6
+    },
+    {
       "id": "rucno-20261217-godisnji-koncert-vokalnog-ataljea-mama-v",
       "title": "Godišnji koncert vokalnog ataljea MaMa VOX",
       "category": "Muzika",
@@ -2182,6 +2208,20 @@ window.KUDA_DATA = {
         "https://image.tmdb.org/t/p/w1280/xVIpVPeWyzXpVFrNhxVGSBeDIAr.jpg",
         "https://image.tmdb.org/t/p/w1280/rbKvqutOuSeXWrWUdgp3WuL6t8x.jpg"
       ]
+    },
+    {
+      "id": "rucno-20261218-ko-prirodu-prlja-nadrlja",
+      "title": "Ko prirodu prlja – nadrlja",
+      "category": "Za djecu",
+      "start": "2026-12-18T18:00:00+01:00",
+      "all_day": false,
+      "venue": "Dom omladine Banja Luka",
+      "price": "Ulaz slobodan",
+      "image": "https://drive.google.com/thumbnail?id=1kaz7-7w70qdJ0q1pVJUDJk0OzpBukN22&sz=w2000",
+      "url": "https://www.instagram.com/p/Dg925CLII9P/",
+      "description": "Ekološka predstava za djecu Cvrčak teatra, u sklopu Banjalučke zime. Kroz igru i humor govori o čuvanju prirode, odgovornosti i prijateljstvu. Tekst: Mateja Popović, režija: Ivan Mihailović.",
+      "source": "kuda.",
+      "score": 6
     },
     {
       "id": "rucno-20261218-promocija-romana-brat-vojislava-milutina",
@@ -2857,6 +2897,21 @@ window.KUDA_DATA = {
         "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
         "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
       ]
+    },
+    {
+      "id": "rucno-20261222-promocija-knjige-pamcenje-u-stihu-marije",
+      "title": "Promocija knjige „Pamćenje u stihu“ Marije Sarafijanović",
+      "category": "Razgovori",
+      "start": "2026-12-22T12:00:00+01:00",
+      "all_day": false,
+      "venue": "Filozofski fakultet Univerziteta u Banjoj Luci",
+      "hall": "Plava sala",
+      "price": "Ulaz slobodan",
+      "image": "https://drive.google.com/thumbnail?id=1aBXGJLBsYjLu8WEwOD7PHcB1hXthexXm&sz=w2000",
+      "url": "https://www.instagram.com/p/Dg9veN6hm7m/",
+      "description": "Promocija knjige stihova Marije Sarafijanović, studentkinje Filozofskog fakulteta. S autorkom o stihovima razgovara prof. dr Sanja Macura, koja vodi program.",
+      "source": "kuda.",
+      "score": 6
     },
     {
       "id": "cs-6359-20261222",
