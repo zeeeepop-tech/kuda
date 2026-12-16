@@ -1,5 +1,5 @@
 window.KUDA_DATA = {
-  "generated_at": "2026-12-16T18:57:18+01:00",
+  "generated_at": "2026-12-16T19:03:03+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -12,11 +12,11 @@ window.KUDA_DATA = {
     "Gigstix: listing, 3 events in Banja Luka",
     "Cinestar Delta Planet: programme, 21 films, 60 film-days",
     "Sheet Palas: 12 films, 12 film-days, 10.12.–16.12.",
-    "Sheet: 41 events added by hand (8 from the form), 17 picture swaps, 5 rows in Sakrij",
+    "Sheet: 50 events added by hand (17 from the form), 17 picture swaps, 5 rows in Sakrij",
     "Instagram radar: 0 of 11 accounts read · 0 new events, 0 sent to Prijave",
     "WARNING: Instagram radar: not read: dom.omladine.bl (API access blocked.); uniblskc (API access blocked.); msurs (API access blocked.); vagongallery (API access blocked.); eklektikbar (API access blocked.); dkcincel (API access blocked.); muzejrepublikesrpske (API access blocked.); kucamilanovica (API access blocked.); nub_republike_srpske (API access blocked.); ksetbl (API access blocked.); cineplexxpalas (API access blocked.). Check the name in the tab Instagram; only Business and Creator accounts can be read.",
     "Narodno pozorište RS: photos for 6 of 8 plays",
-    "TMDB: sharper pictures for 26 of 27 films (2 looked up now)",
+    "TMDB: sharper pictures for 26 of 27 films (0 looked up now)",
     "Premieres: Janko Strižić film: Bundevasti kaos (Premijera, 19.12.), Jumanji: Otvoreni svijet (Pretpremijera, 23.12.), Osvetnici: Uspon Doktora Dooma (Pretpremijera, 16.12.)",
     "Events: 1 had an end before the start; the end was dropped (Gradsko pozorište Jazavac)",
     "Sheet Sakrij: 0 events hidden · rows with nothing on the site now: 2, 3, 4, 5, 6",
@@ -227,7 +227,7 @@ window.KUDA_DATA = {
       "seen": "2026-12-16"
     }
   },
-  "count": 128,
+  "count": 137,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -2557,6 +2557,19 @@ window.KUDA_DATA = {
       "source": "Cinestar Delta Planet"
     },
     {
+      "id": "rucno-20261220-dani-dis-teatra-komedija-o-odrastanju",
+      "title": "Dani Dis-teatra: Komedija o odrastanju",
+      "category": "Pozorište",
+      "start": "2026-12-20T20:00:00+01:00",
+      "all_day": false,
+      "venue": "Dom omladine Banja Luka",
+      "image": "https://drive.google.com/thumbnail?id=1iF9fF13yYYdD1jz2QztoI-IamjmAe0zX&sz=w2000",
+      "url": "https://www.instagram.com/dis_teatar/",
+      "description": "Režija: Novica Bogdanović. Igraju Anja Banjac i Jelena Marković. Dis teatar, pozorište mladih iz Banje Luke, slavi 35. rođendan: od 20. do 28. decembra svako veče igra drugu predstavu sa svog repertoara. Rezervacija ulaznica je obavezna, putem Vibera, SMS-a ili WhatsAppa.",
+      "source": "kuda.",
+      "score": 6
+    },
+    {
       "id": "cs-6650-20261220",
       "kind": "kino",
       "title": "Dina: Treći dio - pauza 15 min",
@@ -2831,6 +2844,19 @@ window.KUDA_DATA = {
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/godina-nulta-kristovo-roenje/6560",
       "description": "Od redatelja Alejandra Monteverdea, autora velikog filmskog hita Zvuk slobode, stiže epski povijesni spektakl koji iz nove perspektive oživljava jednu od najvažnijih priča u povijesti čovječanstva. Dok se carstvo nalazi na rubu propasti, a okrutni kralj, obuzet strahom od…",
       "source": "Cinestar Delta Planet"
+    },
+    {
+      "id": "rucno-20261221-dani-dis-teatra-transsibirska-zeljeznica",
+      "title": "Dani Dis-teatra: Transsibirska željeznica",
+      "category": "Pozorište",
+      "start": "2026-12-21T20:00:00+01:00",
+      "all_day": false,
+      "venue": "Dom omladine Banja Luka",
+      "image": "https://drive.google.com/thumbnail?id=1xwEYMkTiGqYQRpS9WSaFYTNPKrAD7QWa&sz=w2000",
+      "url": "https://www.instagram.com/dis_teatar/",
+      "description": "Dis teatar, pozorište mladih iz Banje Luke, slavi 35. rođendan: od 20. do 28. decembra svako veče igra drugu predstavu sa svog repertoara. Rezervacija ulaznica je obavezna, putem Vibera, SMS-a ili WhatsAppa.",
+      "source": "kuda.",
+      "score": 6
     },
     {
       "id": "np-25636",
@@ -3127,6 +3153,19 @@ window.KUDA_DATA = {
       "url": "https://banskidvor.org/program-za-mjesec-decembar-2026-godine/",
       "source": "kuda.",
       "score": 5
+    },
+    {
+      "id": "rucno-20261222-dani-dis-teatra-mali-ljudi",
+      "title": "Dani Dis-teatra: Mali ljudi",
+      "category": "Pozorište",
+      "start": "2026-12-22T20:00:00+01:00",
+      "all_day": false,
+      "venue": "Dom omladine Banja Luka",
+      "image": "https://drive.google.com/thumbnail?id=1UxcLZxNuQzGpxPOYDQsspQ_Sc_mTy-MM&sz=w2000",
+      "url": "https://www.instagram.com/dis_teatar/",
+      "description": "Dis teatar, pozorište mladih iz Banje Luke, slavi 35. rođendan: od 20. do 28. decembra svako veče igra drugu predstavu sa svog repertoara. Rezervacija ulaznica je obavezna, putem Vibera, SMS-a ili WhatsAppa.",
+      "source": "kuda.",
+      "score": 6
     },
     {
       "id": "np-25813",
@@ -3439,6 +3478,19 @@ window.KUDA_DATA = {
       "source": "Cinestar Delta Planet"
     },
     {
+      "id": "rucno-20261223-dani-dis-teatra-vecera-budala",
+      "title": "Dani Dis-teatra: Večera budala",
+      "category": "Pozorište",
+      "start": "2026-12-23T20:00:00+01:00",
+      "all_day": false,
+      "venue": "Dom omladine Banja Luka",
+      "image": "https://drive.google.com/thumbnail?id=1rIkkWNe-pIiafrG77Ky6vWU02-OL1gFx&sz=w2000",
+      "url": "https://www.instagram.com/dis_teatar/",
+      "description": "Autor: Francis Veber, režija: Bojan Stević, dramaturg: Nikola Ratković. Igraju Senad Milanović, Branislav Aleksić, Anđela Tasić, Anja Došen, Aleksa Stojiljković i Petar Čančar. Dis teatar, pozorište mladih iz Banje Luke, slavi 35. rođendan: od 20. do 28. decembra svako veče igra drugu predstavu sa svog repertoara. Rezervacija ulaznica je obavezna, putem Vibera, SMS-a ili WhatsAppa.",
+      "source": "kuda.",
+      "score": 6
+    },
+    {
       "id": "np-25815",
       "title": "Sedam dana",
       "title_original": "Седам дана",
@@ -3542,6 +3594,18 @@ window.KUDA_DATA = {
       "score": 4
     },
     {
+      "id": "rucno-20261224-dani-dis-teatra-total-lajk",
+      "title": "Dani Dis-teatra: Total lajk",
+      "category": "Pozorište",
+      "start": "2026-12-24T20:00:00+01:00",
+      "all_day": false,
+      "venue": "Dom omladine Banja Luka",
+      "url": "https://www.instagram.com/dis_teatar/",
+      "description": "Dis teatar, pozorište mladih iz Banje Luke, slavi 35. rođendan: od 20. do 28. decembra svako veče igra drugu predstavu sa svog repertoara. Rezervacija ulaznica je obavezna, putem Vibera, SMS-a ili WhatsAppa.",
+      "source": "kuda.",
+      "score": 3
+    },
+    {
       "id": "np-25817",
       "title": "Čelične magnolije",
       "title_original": "Челичне магнолије",
@@ -3579,6 +3643,18 @@ window.KUDA_DATA = {
       "description": "Radionica glume Dječijeg pozorišta Republike Srpske koju vodi glumica i rediteljka Aleksandra Spasojević. Dio Snješkova, prazničnog programa pozorišta, otvorenog do 30. decembra svakog radnog dana od 17 do 20 časova.",
       "source": "kuda.",
       "score": 6
+    },
+    {
+      "id": "rucno-20261225-dani-dis-teatra-mangupi-sa-vrbasa",
+      "title": "Dani Dis-teatra: Mangupi sa Vrbasa",
+      "category": "Pozorište",
+      "start": "2026-12-25T19:00:00+01:00",
+      "all_day": false,
+      "venue": "Dom omladine Banja Luka",
+      "url": "https://www.instagram.com/dis_teatar/",
+      "description": "Dis teatar, pozorište mladih iz Banje Luke, slavi 35. rođendan: od 20. do 28. decembra svako veče igra drugu predstavu sa svog repertoara. Rezervacija ulaznica je obavezna, putem Vibera, SMS-a ili WhatsAppa.",
+      "source": "kuda.",
+      "score": 3
     },
     {
       "id": "np-25819",
@@ -3659,6 +3735,19 @@ window.KUDA_DATA = {
       "score": 6
     },
     {
+      "id": "rucno-20261226-dani-dis-teatra-magnovenje",
+      "title": "Dani Dis-teatra: Magnovenje",
+      "category": "Pozorište",
+      "start": "2026-12-26T20:00:00+01:00",
+      "all_day": false,
+      "venue": "Dom omladine Banja Luka",
+      "image": "https://drive.google.com/thumbnail?id=160dKxrek-QnX8qwHi7r5VJjTeZg-95QB&sz=w2000",
+      "url": "https://www.instagram.com/dis_teatar/",
+      "description": "Dis teatar, pozorište mladih iz Banje Luke, slavi 35. rođendan: od 20. do 28. decembra svako veče igra drugu predstavu sa svog repertoara. Rezervacija ulaznica je obavezna, putem Vibera, SMS-a ili WhatsAppa.",
+      "source": "kuda.",
+      "score": 6
+    },
+    {
       "id": "np-25821",
       "title": "Martin udio",
       "title_original": "Мартин удио",
@@ -3707,6 +3796,19 @@ window.KUDA_DATA = {
       ]
     },
     {
+      "id": "rucno-20261227-dani-dis-teatra-ovo-je-zaista-dobar-teks",
+      "title": "Dani Dis-teatra: Ovo je zaista dobar tekst",
+      "category": "Pozorište",
+      "start": "2026-12-27T20:30:00+01:00",
+      "all_day": false,
+      "venue": "Dom omladine Banja Luka",
+      "image": "https://drive.google.com/thumbnail?id=1tiVXjDwg5CDNCfnzoszASgWsH6QmDZDk&sz=w2000",
+      "url": "https://www.instagram.com/dis_teatar/",
+      "description": "Režija: Ognjen Bogdanović. Dis teatar, pozorište mladih iz Banje Luke, slavi 35. rođendan: od 20. do 28. decembra svako veče igra drugu predstavu sa svog repertoara. Rezervacija ulaznica je obavezna, putem Vibera, SMS-a ili WhatsAppa.",
+      "source": "kuda.",
+      "score": 6
+    },
+    {
       "id": "rucno-20261228-snjeskovo-projekcije-ruskih-animiranih-f",
       "title": "Snješkovo: Projekcije ruskih animiranih filmova",
       "category": "Za djecu",
@@ -3723,6 +3825,19 @@ window.KUDA_DATA = {
       "gallery": [
         "https://image.tmdb.org/t/p/w1280/bMXA1wlrtbMGMJoI2Za1aTGIZuZ.jpg"
       ]
+    },
+    {
+      "id": "rucno-20261228-dani-dis-teatra-novogodisnja-vrbaska-car",
+      "title": "Dani Dis-teatra: Novogodišnja vrbaska čarolija",
+      "category": "Pozorište",
+      "start": "2026-12-28T19:00:00+01:00",
+      "all_day": false,
+      "venue": "Dom omladine Banja Luka",
+      "image": "https://drive.google.com/thumbnail?id=1udm4BJWHH1PKIDwjXb6GZTkjGVKk4Lta&sz=w2000",
+      "url": "https://www.instagram.com/dis_teatar/",
+      "description": "Dis teatar, pozorište mladih iz Banje Luke, slavi 35. rođendan: od 20. do 28. decembra svako veče igra drugu predstavu sa svog repertoara. Rezervacija ulaznica je obavezna, putem Vibera, SMS-a ili WhatsAppa.",
+      "source": "kuda.",
+      "score": 6
     },
     {
       "id": "rucno-20261228-jubilej-mocart-list-koncert-arsena-carki",
