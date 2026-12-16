@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T14:54:46+01:00",
+  "generated_at": "2026-12-16T15:40:01+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -12,11 +12,11 @@
     "Gigstix: listing, 3 events in Banja Luka",
     "Cinestar Delta Planet: programme, 21 films, 64 film-days",
     "Sheet Palas: 12 films, 12 film-days, 10.12.–16.12.",
-    "Sheet: 39 events added by hand (6 from the form), 17 picture swaps, 5 rows in Sakrij",
+    "Sheet: 41 events added by hand (8 from the form), 17 picture swaps, 5 rows in Sakrij",
     "Instagram radar: 0 of 10 accounts read · 0 new events, 0 sent to Prijave",
     "WARNING: Instagram radar: not read: dom.omladine.bl (API access blocked.); uniblskc (API access blocked.); msurs (API access blocked.); vagongallery (API access blocked.); eklektikbar (API access blocked.); dkcincel (API access blocked.); muzejrepublikesrpske (API access blocked.); kucamilanovica (API access blocked.); nub_republike_srpske (API access blocked.); ksetbl (API access blocked.). Check the name in the tab Instagram; only Business and Creator accounts can be read.",
     "Narodno pozorište RS: photos for 6 of 8 plays",
-    "TMDB: sharper pictures for 24 of 25 films (0 looked up now)",
+    "TMDB: sharper pictures for 25 of 26 films (1 looked up now)",
     "Premieres: Janko Strižić film: Bundevasti kaos (Premijera, 19.12.), Jumanji: Otvoreni svijet (Pretpremijera, 23.12.), Osvetnici: Uspon Doktora Dooma (Pretpremijera, 16.12.)",
     "Events: 1 had an end before the start; the end was dropped (Gradsko pozorište Jazavac)",
     "Sheet Sakrij: 0 events hidden · rows with nothing on the site now: 2, 3, 4, 5, 6",
@@ -227,7 +227,7 @@
       "seen": "2026-12-16"
     }
   },
-  "count": 130,
+  "count": 132,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -1652,6 +1652,28 @@
       "source": "Cinestar Delta Planet"
     },
     {
+      "id": "rucno-20261218-revija-animiranog-filma-tokyo-godfathers",
+      "title": "Revija animiranog filma: Tokyo Godfathers",
+      "category": "Film",
+      "start": "2026-12-18T20:00:00+01:00",
+      "all_day": false,
+      "venue": "Kafe Bunker",
+      "price": "2 KM ili više",
+      "image": "https://image.tmdb.org/t/p/w780/ukhvxpVcBsb1MpRRwiqEIwyKdUX.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/mnppPdfdtKPNoRemzIZDwOKpgfv.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.instagram.com/p/Dg7Uv0SoJUd/",
+      "description": "Humanitarno filmsko veče Društva animacije u Republici Srpskoj. Prikazuje se „Tokyo Godfathers“ (2003) Satošija Kona: troje beskućnika na Badnje veče nađe napuštenu bebu i kreće u potragu za njenom porodicom. Film je sa titlovima na srpskom. Ulaz je 2 KM ili više, po mogućnostima, a prikupljeni novac ide na namjenski račun Crvenog krsta za pomoć stanovništvu Bariča.",
+      "source": "kuda.",
+      "score": 6,
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/e4S1jhTMXJRjhG1S8doUW81DH2i.jpg",
+        "https://image.tmdb.org/t/p/w1280/mW0wZMXRdLHOzBwP0DGRjfibOZ2.jpg",
+        "https://image.tmdb.org/t/p/w1280/ifZfjtt7pOXX6cjOLbRANE5YD4m.jpg",
+        "https://image.tmdb.org/t/p/w1280/78F8cn6EXum1zpukF3HTNI8W0EA.jpg"
+      ]
+    },
+    {
       "id": "cs-6650-20261218",
       "kind": "kino",
       "title": "Dina: Treći dio - pauza 15 min",
@@ -1682,6 +1704,20 @@
         "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
         "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
       ]
+    },
+    {
+      "id": "rucno-20261218-zezelj",
+      "title": "Žeželj",
+      "category": "Muzika",
+      "start": "2026-12-18T21:30:00+01:00",
+      "all_day": false,
+      "venue": "Café Mambo",
+      "price": "Ulaz slobodan",
+      "image": "https://drive.google.com/thumbnail?id=1Bd32M2xYLH_7rpmtg-NvqdA1Lnq7q2SY&sz=w2000",
+      "url": "https://www.instagram.com/p/Dg-ntEKAsh2/",
+      "description": "Nastup Žeželja u Café Mambo (Gospodska ulica, prvi sprat) garantuje sjajnu atmosferu! Dođite na vrijeme, zauzmite svoje mjesto i prepustite se dobrom zvuku.",
+      "source": "kuda.",
+      "score": 6
     },
     {
       "id": "cs-6623-20261218",
