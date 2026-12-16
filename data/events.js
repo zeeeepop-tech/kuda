@@ -1,18 +1,12 @@
 window.KUDA_DATA = {
-  "generated_at": "2026-12-16T03:52:46+01:00",
+  "generated_at": "2026-12-16T14:54:46+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
   "log": [
     "Narodno pozorište RS: REST API, 9 events",
-    "Banski dvor: REST API not available (HTTP 403), trying iCal",
-    "Banski dvor: iCal /events/?ical=1 failed (ValueError: no events in the feed)",
-    "Banski dvor: iCal /events/list/?ical=1 failed (ValueError: no events in the feed)",
-    "Banski dvor: page /events/ failed (ValueError: no event data on the page)",
-    "WARNING: Banski dvor gave 0 events; kept 1 from the run of 2026-12-15.",
-    "Gradsko pozorište Jazavac: no shows on the page (11956 characters, title: One moment, please...)",
-    "Gradsko pozorište Jazavac: repertoire page, 0 shows (0 with a start time)",
-    "WARNING: Gradsko pozorište Jazavac gave 0 events; kept 1 from the run of 2026-12-15.",
+    "Banski dvor: REST API, 1 events",
+    "Gradsko pozorište Jazavac: repertoire page, 2 shows (2 with a start time)",
     "Dječije pozorište RS: repertoire, 4 shows playing, 4 performances coming up",
     "SC Borik: table on /?page_id=6913, 78 rows with a date",
     "Gigstix: listing, 3 events in Banja Luka",
@@ -22,14 +16,13 @@ window.KUDA_DATA = {
     "Instagram radar: 0 of 10 accounts read · 0 new events, 0 sent to Prijave",
     "WARNING: Instagram radar: not read: dom.omladine.bl (API access blocked.); uniblskc (API access blocked.); msurs (API access blocked.); vagongallery (API access blocked.); eklektikbar (API access blocked.); dkcincel (API access blocked.); muzejrepublikesrpske (API access blocked.); kucamilanovica (API access blocked.); nub_republike_srpske (API access blocked.); ksetbl (API access blocked.). Check the name in the tab Instagram; only Business and Creator accounts can be read.",
     "Narodno pozorište RS: photos for 6 of 8 plays",
-    "TMDB: sharper pictures for 24 of 25 films (4 looked up now)",
+    "TMDB: sharper pictures for 24 of 25 films (0 looked up now)",
     "Premieres: Janko Strižić film: Bundevasti kaos (Premijera, 19.12.), Jumanji: Otvoreni svijet (Pretpremijera, 23.12.), Osvetnici: Uspon Doktora Dooma (Pretpremijera, 16.12.)",
+    "Events: 1 had an end before the start; the end was dropped (Gradsko pozorište Jazavac)",
     "Sheet Sakrij: 0 events hidden · rows with nothing on the site now: 2, 3, 4, 5, 6",
     "Sheet Akcije, row 2: „Povedi nekog dragog“ on 2 events"
   ],
   "problems": [
-    "WARNING: Banski dvor gave 0 events; kept 1 from the run of 2026-12-15.",
-    "WARNING: Gradsko pozorište Jazavac gave 0 events; kept 1 from the run of 2026-12-15.",
     "WARNING: Instagram radar: not read: dom.omladine.bl (API access blocked.); uniblskc (API access blocked.); msurs (API access blocked.); vagongallery (API access blocked.); eklektikbar (API access blocked.); dkcincel (API access blocked.); muzejrepublikesrpske (API access blocked.); kucamilanovica (API access blocked.); nub_republike_srpske (API access blocked.); ksetbl (API access blocked.). Check the name in the tab Instagram; only Business and Creator accounts can be read."
   ],
   "form": "https://docs.google.com/forms/d/e/1FAIpQLSflNv7M4L31t8sBUV0ctrHxFMpU8Gq9oHSv1_KasTwuyW5OhA/viewform",
@@ -56,10 +49,12 @@ window.KUDA_DATA = {
     "patrolne sape saobracajni junaci|2026-12-13",
     "promocija knjige pamcenje u stihu marije sarafijanovic|2026-12-22",
     "promocija monografije medjunarodnopravni subjektivitet i digitalno doba|2026-12-16",
+    "revija animiranog filma tokyo godfathers|2026-12-18",
     "sve mi diraj ocevinu ne 30 godina kasnije|2026-12-11",
     "u drustvu sa psihologom ispod novogodisnjih lampica kako se zaista osjecamo|2026-12-16",
     "vece kamerne muzike studenata akademije umjetnosti unibl|2026-12-17",
-    "zene ne idu u raj|2026-12-12"
+    "zene ne idu u raj|2026-12-12",
+    "zezelj|2026-12-18"
   ],
   "promos": [
     {
@@ -2209,6 +2204,7 @@ window.KUDA_DATA = {
       "start": "2026-12-19T22:00:00+01:00",
       "all_day": false,
       "venue": "Eklektik bar",
+      "price": "Besplatno",
       "image": "https://drive.google.com/thumbnail?id=1IgCKpUMMCWUUJjLwjFpSuy6aSkR_xP6c&sz=w2000",
       "url": "https://www.instagram.com/p/DgpE-Uiovcq/",
       "description": "Banjalučki bend The Fandangos (ranije poznat pod imenom The MotherSurfers) je jedinstveni instrumentalni surf rock trio prepoznatljiv po zvuku šezdesetih godina, „muzici vječnog ljeta“ i prepoznatljivom „Pulp Fiction“ vajbu.",
@@ -2242,7 +2238,7 @@ window.KUDA_DATA = {
       "duration": "70 min",
       "image": "https://djecijepozoristers.ba/wp-content/uploads/2026/06/E-¦-¦-113-scaled.jpg",
       "url": "https://djecijepozoristers.ba/predstava/%d0%b0%d0%bb%d0%b0%d0%b4%d0%b8%d0%bd-%d0%b8-%d1%87%d0%b0%d1%80%d0%be%d0%b1%d0%bd%d0%b0-%d0%bb%d0%b0%d0%bc%d0%bf%d0%b0/",
-      "description": "Režija: Biserka Kolevska. Igraju: Slobodan Perišić, Duško Mazalica, Aleksandar Blanić, Aleksandar Runjić i drugi.",
+      "description": "Režija: Biserka Kolevska. Igraju: Slobodan Perišić, Duško Mazalica, Aleksandar Blanić, Aleksandar Runjić i drugi. „Aladin i čarobna lampa“ je priča o ljubavi, nemogućoj ljubavi između prosjaka i princeze, koja uspijeva da procvjeta uprkos svim preprekama…., jer nema nemogućih stvari, sve dok ih želimo. Kao što kažu u „Alisi“ – čovjek mora da vježba da vjeruje u nemoguće stvari nekoliko sati svakog dana.",
       "source": "Dječije pozorište RS",
       "score": 7,
       "gallery": [
@@ -3846,18 +3842,19 @@ window.KUDA_DATA = {
     {
       "id": "rucno-20261229-cica-mica-i-njihova-prica",
       "title": "Čiča, Miča i njihova priča",
-      "title_original": "ПРЕДСТАВА: ЧИЧА МИЧА И ЊИХОВА ПРИЧА",
       "category": "Za djecu",
       "start": "2026-12-29T19:00:00+01:00",
       "all_day": false,
       "venue": "Gradsko pozorište Jazavac",
       "hall": "Dječija Juhu scena",
       "organizer": "GP Jazavac",
+      "note": "Preostale ulaznice u direktnoj prodaji",
       "image": "https://drive.google.com/thumbnail?id=1svnbARjZuqAQUP60DB80lTuBMeyp2T9f&sz=w2000",
       "url": "https://gpj.ba/repertoar/",
       "description": "Lutkarska predstava za djecu u dramatizaciji Aleksandra Vasiljevića i režiji Belinde Stijak, uz dodjelu paketića sa Deda Mrazom. Igraju Slobodan Perišić, Velimir Blanić i Mila Stanojević.",
       "source": "kuda.",
       "also_listed_at": [
+        "Gradsko pozorište Jazavac",
         "SC Borik"
       ],
       "score": 23
