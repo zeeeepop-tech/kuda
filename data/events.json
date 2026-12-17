@@ -1,28 +1,36 @@
 {
-  "generated_at": "2026-12-16T19:03:03+01:00",
+  "generated_at": "2026-12-17T03:55:06+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
   "log": [
-    "Narodno pozorište RS: REST API, 9 events",
-    "Banski dvor: REST API, 1 events",
-    "Gradsko pozorište Jazavac: repertoire page, 2 shows (2 with a start time)",
+    "Narodno pozorište RS: REST API, 8 events",
+    "Banski dvor: REST API not available (HTTP 403), trying iCal",
+    "Banski dvor: iCal /events/?ical=1 failed (ValueError: no events in the feed)",
+    "Banski dvor: iCal /events/list/?ical=1 failed (ValueError: no events in the feed)",
+    "Banski dvor: page /events/ failed (ValueError: no event data on the page)",
+    "WARNING: Banski dvor gave 0 events. The site may have changed.",
+    "Gradsko pozorište Jazavac: no shows on the page (11923 characters, title: One moment, please...)",
+    "Gradsko pozorište Jazavac: repertoire page, 0 shows (0 with a start time)",
+    "WARNING: Gradsko pozorište Jazavac gave 0 events; kept 1 from the run of 2026-12-16.",
     "Dječije pozorište RS: repertoire, 4 shows playing, 4 performances coming up",
     "SC Borik: table on /?page_id=6913, 78 rows with a date",
     "Gigstix: listing, 3 events in Banja Luka",
-    "Cinestar Delta Planet: programme, 21 films, 60 film-days",
-    "Sheet Palas: 12 films, 12 film-days, 10.12.–16.12.",
-    "Sheet: 50 events added by hand (17 from the form), 17 picture swaps, 5 rows in Sakrij",
+    "Cinestar Delta Planet: programme, 18 films, 55 film-days",
+    "Sheet Palas: skipped, the programme ended on 16.12.2026 (paste the new one)",
+    "Sheet: 47 events added by hand (15 from the form), 17 picture swaps, 5 rows in Sakrij",
     "Instagram radar: 0 of 11 accounts read · 0 new events, 0 sent to Prijave",
     "WARNING: Instagram radar: not read: dom.omladine.bl (API access blocked.); uniblskc (API access blocked.); msurs (API access blocked.); vagongallery (API access blocked.); eklektikbar (API access blocked.); dkcincel (API access blocked.); muzejrepublikesrpske (API access blocked.); kucamilanovica (API access blocked.); nub_republike_srpske (API access blocked.); ksetbl (API access blocked.); cineplexxpalas (API access blocked.). Check the name in the tab Instagram; only Business and Creator accounts can be read.",
-    "Narodno pozorište RS: photos for 6 of 8 plays",
-    "TMDB: sharper pictures for 26 of 27 films (0 looked up now)",
-    "Premieres: Janko Strižić film: Bundevasti kaos (Premijera, 19.12.), Jumanji: Otvoreni svijet (Pretpremijera, 23.12.), Osvetnici: Uspon Doktora Dooma (Pretpremijera, 16.12.)",
-    "Events: 1 had an end before the start; the end was dropped (Gradsko pozorište Jazavac)",
+    "Narodno pozorište RS: photos for 5 of 7 plays",
+    "TMDB: sharper pictures for 15 of 16 films (0 looked up now)",
+    "Premieres: Janko Strižić film: Bundevasti kaos (Premijera, 19.12.), Jumanji: Otvoreni svijet (Pretpremijera, 23.12.)",
     "Sheet Sakrij: 0 events hidden · rows with nothing on the site now: 2, 3, 4, 5, 6",
-    "Sheet Akcije, row 2: „Povedi nekog dragog“ on 2 events"
+    "Sheet Akcije, row 2: „Povedi nekog dragog“ on 1 events"
   ],
   "problems": [
+    "WARNING: Banski dvor gave 0 events. The site may have changed.",
+    "WARNING: Gradsko pozorište Jazavac gave 0 events; kept 1 from the run of 2026-12-16.",
+    "Sheet Palas: skipped, the programme ended on 16.12.2026 (paste the new one)",
     "WARNING: Instagram radar: not read: dom.omladine.bl (API access blocked.); uniblskc (API access blocked.); msurs (API access blocked.); vagongallery (API access blocked.); eklektikbar (API access blocked.); dkcincel (API access blocked.); muzejrepublikesrpske (API access blocked.); kucamilanovica (API access blocked.); nub_republike_srpske (API access blocked.); ksetbl (API access blocked.); cineplexxpalas (API access blocked.). Check the name in the tab Instagram; only Business and Creator accounts can be read."
   ],
   "form": "https://docs.google.com/forms/d/e/1FAIpQLSflNv7M4L31t8sBUV0ctrHxFMpU8Gq9oHSv1_KasTwuyW5OhA/viewform",
@@ -65,11 +73,6 @@
       "link": "https://www.np.rs.ba/vijesti/25923/povedi-nekog-dragog/",
       "events": [
         {
-          "title": "Šine",
-          "start": "2026-12-16T20:00:00+01:00",
-          "place": "Narodno pozorište Republike Srpske"
-        },
-        {
           "title": "Gospođa Olga",
           "start": "2026-12-17T20:00:00+01:00",
           "place": "Narodno pozorište Republike Srpske"
@@ -99,32 +102,32 @@
     "dina: treci dio": {
       "first": "2026-12-15",
       "added": "2026-12-13",
-      "seen": "2026-12-16"
+      "seen": "2026-12-17"
     },
     "osvetnici: uspon doktora dooma": {
       "first": "2026-12-16",
       "added": "2026-12-13",
-      "seen": "2026-12-16"
+      "seen": "2026-12-17"
     },
     "godina nulta: kristovo rodjenje": {
       "first": "2026-12-13",
       "added": null,
-      "seen": "2026-12-16"
+      "seen": "2026-12-17"
     },
     "asterix: kraljevstvo nubije": {
       "first": "2026-12-13",
       "added": null,
-      "seen": "2026-12-16"
+      "seen": "2026-12-17"
     },
     "jumanji: otvoreni svijet": {
       "first": "2026-12-23",
       "added": "2026-12-13",
-      "seen": "2026-12-16"
+      "seen": "2026-12-17"
     },
     "boiuna demon amazone": {
       "first": "2026-12-13",
       "added": null,
-      "seen": "2026-12-16"
+      "seen": "2026-12-17"
     },
     "oni koje volimo": {
       "first": "2026-12-13",
@@ -159,7 +162,7 @@
     "hexe: kraljevstvo carolije": {
       "first": "2026-12-13",
       "added": null,
-      "seen": "2026-12-16"
+      "seen": "2026-12-17"
     },
     "dozvola za nove fockere": {
       "first": "2026-12-13",
@@ -169,17 +172,17 @@
     "igre gladi: svitanje nad zetvom": {
       "first": "2026-12-13",
       "added": null,
-      "seen": "2026-12-16"
+      "seen": "2026-12-17"
     },
     "macak u sesiru": {
       "first": "2026-12-13",
       "added": null,
-      "seen": "2026-12-16"
+      "seen": "2026-12-17"
     },
     "zivotinjska farma": {
       "first": "2026-12-13",
       "added": null,
-      "seen": "2026-12-16"
+      "seen": "2026-12-17"
     },
     "medju bogovima": {
       "first": "2026-12-13",
@@ -224,10 +227,10 @@
     "janko strizic film: bundevasti kaos": {
       "first": "2026-12-19",
       "added": "2026-12-16",
-      "seen": "2026-12-16"
+      "seen": "2026-12-17"
     }
   },
-  "count": 137,
+  "count": 115,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -258,649 +261,6 @@
       "description": "Retrospektiva radova studenata arhitekture Univerziteta u Banjoj Luci. Ulaz slobodan.",
       "source": "kuda.",
       "score": 11
-    },
-    {
-      "id": "cp-osvetnici-uspon-doktora-dooma-20261216",
-      "kind": "kino",
-      "title": "Osvetnici: Uspon Doktora Dooma",
-      "film": "Osvetnici: Uspon Doktora Dooma",
-      "category": "Kino",
-      "start": "2026-12-16T00:05:00+01:00",
-      "all_day": false,
-      "venue": "Cineplexx Palas",
-      "genre": "Akcija, SF",
-      "duration": "2h 30min",
-      "showtimes": [
-        {
-          "time": "00:05",
-          "format": "2D"
-        },
-        {
-          "time": "19:00",
-          "format": "3D"
-        }
-      ],
-      "note": "Pretpremijera",
-      "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-      "image_credit": "TMDB",
-      "url": "https://www.cineplexxpalas.ba/",
-      "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…\n\nRežija: Anthony Russo, Joe Russo. Uloge: Robert Downey Jr., Pedro Pascal, Chris Hemsworth, Vanessa Kirby, Anthony Mackie, Sebastian Stan, Florence Pugh, Ebon Moss-Bachrach, Simu Liu, Rebecca Romijn, Chris Evans.",
-      "source": "Cineplexx Palas",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
-        "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
-        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
-        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg"
-      ],
-      "premiere": "Pretpremijera"
-    },
-    {
-      "id": "cp-hexe-kraljevstvo-carolije-20261216",
-      "kind": "kino",
-      "title": "Hexe: Kraljevstvo čarolije",
-      "film": "Hexe: Kraljevstvo čarolije",
-      "category": "Kino",
-      "start": "2026-12-16T15:50:00+01:00",
-      "all_day": false,
-      "venue": "Cineplexx Palas",
-      "genre": "Animirana avantura",
-      "duration": "1h 45min",
-      "showtimes": [
-        {
-          "time": "15:50",
-          "format": "2D"
-        }
-      ],
-      "note": "Sinhronizovano",
-      "image": "https://image.tmdb.org/t/p/w780/8mBVhEwQOhnT2ee6pQIuDUlMk3.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
-      "image_credit": "TMDB",
-      "url": "https://www.cineplexxpalas.ba/",
-      "description": "Walt Disney Animation Studios predstavlja potpuno novu čarobnu pustolovinu o odrastanju, obitelji i otkrivanju vlastite moći. Živahna i nekonvencionalna tinejdžerica Billie iznenada otkriva da posjeduje tajanstvene čarobne moći. Nakon što ih nenamjerno oslobodi, njezin se život…\n\nRežija: Jason Hand, Josie Trinidad.",
-      "source": "Cineplexx Palas",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/eMcrgrIyeAgMHS5R9LltDnuxB5R.jpg",
-        "https://image.tmdb.org/t/p/w1280/wZ9Me7OndzgBOEAa8nSBNPu3Sl4.jpg",
-        "https://image.tmdb.org/t/p/w1280/puDfHwpfqqfl8GRvEzUeSLwGTYm.jpg",
-        "https://image.tmdb.org/t/p/w1280/nRUAjtySZPGurYv5se3R9pqDwWr.jpg"
-      ]
-    },
-    {
-      "id": "cp-asterix-kraljevstvo-nubije-20261216",
-      "kind": "kino",
-      "title": "Asterix: Kraljevstvo Nubije",
-      "film": "Asterix: Kraljevstvo Nubije",
-      "category": "Kino",
-      "start": "2026-12-16T16:00:00+01:00",
-      "all_day": false,
-      "venue": "Cineplexx Palas",
-      "genre": "Animirana avantura",
-      "duration": "1h 26min",
-      "showtimes": [
-        {
-          "time": "16:00"
-        },
-        {
-          "time": "17:50"
-        }
-      ],
-      "note": "Sinhronizovano · Novo na repertoaru",
-      "image": "https://image.tmdb.org/t/p/w780/qiJcTzvbjbqDNa4paTkOpRrzH6x.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/sXkqpLj3Ew146Qxuq7SSodKW0xv.jpg",
-      "image_credit": "TMDB",
-      "url": "https://www.cineplexxpalas.ba/",
-      "description": "Najhrabriji galski junaci ponovno kreću u nezaboravnu pustolovinu – samo što su ovog puta neustrašivi ratnici pretvoreni u nestašnu djecu! Kada rijedak eliksir mladosti slučajno završi u čarobnom napitku, nepokorivi Gali pretvore se u bezopasne mališane. Kako bi pronašli…\n\nRežija: Alexandre Heboyan.",
-      "source": "Cineplexx Palas",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/31GB26r31KkcU0IdhYRj8F8KmGc.jpg",
-        "https://image.tmdb.org/t/p/w1280/r8FljaXNSvCLvIRa7GNVcNQ0UQg.jpg",
-        "https://image.tmdb.org/t/p/w1280/kSO0Cex3UlD6lqsugSNmkGLSp1K.jpg",
-        "https://image.tmdb.org/t/p/w1280/8vkIVXQDQTIAigGgYiylrKDvOP1.jpg"
-      ]
-    },
-    {
-      "id": "cp-divlja-noc-2-20261216",
-      "kind": "kino",
-      "title": "Divlja noć 2",
-      "film": "Divlja noć 2",
-      "category": "Kino",
-      "start": "2026-12-16T16:30:00+01:00",
-      "all_day": false,
-      "venue": "Cineplexx Palas",
-      "genre": "Komedija, akcija",
-      "duration": "1h 50min",
-      "showtimes": [
-        {
-          "time": "16:30"
-        },
-        {
-          "time": "19:45"
-        },
-        {
-          "time": "22:00"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/xg3NC48ajkI6in4M6NbvYKg7Z4o.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
-      "image_credit": "TMDB",
-      "url": "https://www.cineplexxpalas.ba/",
-      "description": "Režija: Tommy Wirkola. Uloge: Kristen Bell, David Harbour, Jared Harris, Daniela Melchior, Andrew Bachelor, Joe Pantoliano.",
-      "source": "Cineplexx Palas",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/78dChJs7doULSEhIiOvGUcXQRGU.jpg",
-        "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
-        "https://image.tmdb.org/t/p/w1280/uvYnQE4I40J5vtj2acWYWSlv672.jpg",
-        "https://image.tmdb.org/t/p/w1280/lfPNThHydiFJ9CBkO0T0EUPAhn3.jpg"
-      ]
-    },
-    {
-      "id": "cp-hajka-20261216",
-      "kind": "kino",
-      "title": "Hajka",
-      "film": "Hajka",
-      "category": "Kino",
-      "start": "2026-12-16T16:45:00+01:00",
-      "all_day": false,
-      "venue": "Cineplexx Palas",
-      "genre": "Komedija, porodični",
-      "duration": "1h 38min",
-      "showtimes": [
-        {
-          "time": "16:45"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/voN4VH2vpfkQzHTbSAZoj6EEHII.jpg",
-      "image_credit": "TMDB",
-      "url": "https://www.cineplexxpalas.ba/",
-      "description": "Režija: Nevio Marasović. Uloge: Lana Barić, Petar Benčina, Goran Navojec, Ugo Korani.",
-      "source": "Cineplexx Palas"
-    },
-    {
-      "id": "cp-behemoth-20261216",
-      "kind": "kino",
-      "title": "Behemoth!",
-      "film": "Behemoth!",
-      "category": "Kino",
-      "start": "2026-12-16T17:00:00+01:00",
-      "all_day": false,
-      "venue": "Cineplexx Palas",
-      "genre": "Drama",
-      "duration": "2h 7min",
-      "showtimes": [
-        {
-          "time": "17:00"
-        },
-        {
-          "time": "21:20"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
-      "image_credit": "TMDB",
-      "url": "https://www.cineplexxpalas.ba/",
-      "description": "Režija: Tony Gilroy. Uloge: Pedro Pascal, Olivia Wilde, Will Arnett, Eva Victor, JoBeth Williams, Alexa Swinton, Kaya Ralls.",
-      "source": "Cineplexx Palas",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/nywscXKqGMKvOkeLtzhNYJwaJH3.jpg",
-        "https://image.tmdb.org/t/p/w1280/6Slr93mtWhQ55Ps6yLVqXrYQB2.jpg",
-        "https://image.tmdb.org/t/p/w1280/hDfYd0kbhiHGE6wPPjBtIB3WyQ3.jpg",
-        "https://image.tmdb.org/t/p/w1280/sY02mTjfk2Q1ZHOV5ArKbTOIdFc.jpg"
-      ]
-    },
-    {
-      "id": "cp-tri-nedelje-poslije-20261216",
-      "kind": "kino",
-      "title": "Tri nedelje poslije",
-      "film": "Tri nedelje poslije",
-      "category": "Kino",
-      "start": "2026-12-16T17:40:00+01:00",
-      "all_day": false,
-      "venue": "Cineplexx Palas",
-      "genre": "Drama",
-      "duration": "1h 35min",
-      "showtimes": [
-        {
-          "time": "17:40"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/8rg7qtZlcd4NgvMpIo7Gd74aOie.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/5r3qgclNgAFeJuHYlkQJvVJwNrW.jpg",
-      "image_credit": "TMDB",
-      "url": "https://www.cineplexxpalas.ba/",
-      "description": "Režija: Miroslav Terzić. Uloge: Tihana Lazović, Branislav Trifunović, Klara Hrvanović, Anđela Alavirević, Jovan Ginić.",
-      "source": "Cineplexx Palas",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/ok5iHmINLMEPdomFB6nqjQARj21.jpg"
-      ]
-    },
-    {
-      "id": "rucno-20261216-u-drustvu-sa-psihologom-ispod-novogodisn",
-      "title": "U društvu sa psihologom: Ispod novogodišnjih lampica: kako se zaista osjećamo?",
-      "category": "Razgovori",
-      "start": "2026-12-16T18:00:00+01:00",
-      "all_day": false,
-      "venue": "Eklektik bar",
-      "price": "Ulaz slobodan",
-      "image": "https://drive.google.com/thumbnail?id=1lmc39C7prCOVH0KhqQJo_UafNgvaTFD8&sz=w2000",
-      "url": "https://www.instagram.com/p/Dgx1mUnN_Lp/",
-      "description": "Serijal „U društvu sa psihologom“ u organizaciji Društva psihologa Republike Srpske. Tema: kako se zaista osjećamo ispod novogodišnjih lampica.",
-      "source": "kuda.",
-      "score": 6
-    },
-    {
-      "id": "cp-dozvola-za-nove-fockere-20261216",
-      "kind": "kino",
-      "title": "Dozvola za nove fockere",
-      "film": "Dozvola za nove fockere",
-      "category": "Kino",
-      "start": "2026-12-16T18:00:00+01:00",
-      "all_day": false,
-      "venue": "Cineplexx Palas",
-      "genre": "Komedija",
-      "duration": "1h 45min",
-      "showtimes": [
-        {
-          "time": "18:00"
-        },
-        {
-          "time": "20:00"
-        },
-        {
-          "time": "22:10"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
-      "image_credit": "TMDB",
-      "url": "https://www.cineplexxpalas.ba/",
-      "description": "Režija: John Hamburg. Uloge: Owen Wilson, Ben Stiller, Robert De Niro, Beanie Feldstein, Ariana Grande, Eduardo Franco, Blythe Danner, Teri Polo, Skyler Gisondo.",
-      "source": "Cineplexx Palas",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
-        "https://image.tmdb.org/t/p/w1280/1zcCFBcqEQtAtXDh6EoBPy16RLR.jpg",
-        "https://image.tmdb.org/t/p/w1280/gxzFbGgGugDNXdLNPjB5RaTbAXN.jpg",
-        "https://image.tmdb.org/t/p/w1280/AttXyiHvoOlqYXmAgO8EmgSt5ZC.jpg"
-      ]
-    },
-    {
-      "id": "cp-oni-koje-volimo-20261216",
-      "kind": "kino",
-      "title": "Oni koje volimo",
-      "film": "Oni koje volimo",
-      "category": "Kino",
-      "start": "2026-12-16T18:45:00+01:00",
-      "all_day": false,
-      "venue": "Cineplexx Palas",
-      "genre": "Drama",
-      "duration": "2h 15min",
-      "showtimes": [
-        {
-          "time": "18:45"
-        },
-        {
-          "time": "21:15"
-        }
-      ],
-      "note": "Novo na repertoaru",
-      "image": "https://image.tmdb.org/t/p/w780/jIoT0J2fNXXCYZst6OkKStQIPw9.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/5v7vW8fRA70Y02FMB0W8ubCQebc.jpg",
-      "image_credit": "TMDB",
-      "url": "https://www.cineplexxpalas.ba/",
-      "description": "Proslavljeni filmski redatelj Esteban Martínez stekao je status legende i zbog svojih filmova i zbog prošlosti obilježene nasiljem i neumjerenošću. Svojoj kćerki Emiliji nudi ulogu u svom novom filmu pod izgovorom da želi potaknuti razvoj njene dosad stagnirajuće glumačke…\n\nRežija: Rodrigo Sorogoyen. Uloge: Javier Bardem Victoria Luengo Melina Matthews Marina Foïs Malena Villa.",
-      "source": "Cineplexx Palas",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/bOPYKi1DRwLsDzcIgxwEPM9fd8X.jpg",
-        "https://image.tmdb.org/t/p/w1280/tPP7GWiEwQRdDEdaiszbIIJHcQ8.jpg",
-        "https://image.tmdb.org/t/p/w1280/rXVcTEiLLvkI3dGiPqOiOuPq3dP.jpg",
-        "https://image.tmdb.org/t/p/w1280/qOVJRjf6WlZ933ME6OKzyZpfHCs.jpg"
-      ]
-    },
-    {
-      "id": "rucno-20261216-snjeskovo-kraljica-srca-oslikava-djecija",
-      "title": "Snješkovo: Kraljica Srca oslikava dječija lica",
-      "category": "Za djecu",
-      "start": "2026-12-16T19:00:00+01:00",
-      "all_day": false,
-      "venue": "Dječije pozorište Republike Srpske",
-      "image": "https://drive.google.com/thumbnail?id=1v693kqpKRt8lXF7I_dYGccrLn2AmhrdE&sz=w2000",
-      "url": "https://www.instagram.com/p/DgzZGjhorum/",
-      "description": "Mila Prosan, kao Kraljica Srca, oslikava dječija lica na Snješkovu, prazničnom programu Dječijeg pozorišta Republike Srpske. Snješkovo je do 30. decembra otvoreno svakog radnog dana od 17 do 20 časova.",
-      "source": "kuda.",
-      "score": 4
-    },
-    {
-      "id": "rucno-20261216-koncert-studenata-violine-akademije-umje",
-      "title": "Koncert studenata violine Akademije umjetnosti UNIBL",
-      "category": "Muzika",
-      "start": "2026-12-16T19:00:00+01:00",
-      "all_day": false,
-      "venue": "Kuća Milanovića",
-      "price": "Ulaz slobodan",
-      "image": "https://drive.google.com/thumbnail?id=1CG740q21770uqwHVSH9kVtABMfdhCO-G&sz=w2000",
-      "url": "https://www.instagram.com/p/Dg7I67_o8A3/",
-      "description": "Koncert studenata violine Akademije umjetnosti Univerziteta u Banjoj Luci. Klase: mr Ivan Otašević, dr um. Marko Josifoski, Milana Kopuz, Lidija Vojinović.",
-      "source": "kuda.",
-      "score": 6
-    },
-    {
-      "id": "cs-6612-20261216",
-      "kind": "kino",
-      "title": "Osvetnici: Uspon Doktora Dooma - Infinity Vision",
-      "film": "Osvetnici: Uspon Doktora Dooma",
-      "category": "Kino",
-      "start": "2026-12-16T19:00:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "SF",
-      "duration": "2h 31min",
-      "showtimes": [
-        {
-          "time": "19:00",
-          "hall": "Sala 1",
-          "format": "3D - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/52901000023IXUNOEM"
-        },
-        {
-          "time": "20:00",
-          "hall": "Sala 6",
-          "format": "4DX - 3D - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/42901000023IXUNOEM"
-        },
-        {
-          "time": "22:00",
-          "hall": "Sala 1",
-          "format": "3D - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/B5E01000023IXUNOEM"
-        }
-      ],
-      "note": "Pretpremijera",
-      "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/6612",
-      "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
-      "source": "Cinestar Delta Planet",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
-        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
-        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
-        "https://image.tmdb.org/t/p/w1280/vEfc6KRianTgAw66NXxNtHX0zap.jpg"
-      ],
-      "premiere": "Pretpremijera"
-    },
-    {
-      "id": "cs-6615-20261216",
-      "kind": "kino",
-      "title": "Oni koje volimo",
-      "film": "Oni koje volimo",
-      "category": "Kino",
-      "start": "2026-12-16T19:00:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Drama",
-      "duration": "2h 15min",
-      "showtimes": [
-        {
-          "time": "19:00",
-          "hall": "Sala 3",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/oni-koje-volimo/F7E01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/jIoT0J2fNXXCYZst6OkKStQIPw9.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/5v7vW8fRA70Y02FMB0W8ubCQebc.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/oni-koje-volimo/6615",
-      "description": "Proslavljeni filmski redatelj Esteban Martínez stekao je status legende i zbog svojih filmova i zbog prošlosti obilježene nasiljem i neumjerenošću. Svojoj kćerki Emiliji nudi ulogu u svom novom filmu pod izgovorom da želi potaknuti razvoj njene dosad stagnirajuće glumačke…",
-      "source": "Cinestar Delta Planet",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/bOPYKi1DRwLsDzcIgxwEPM9fd8X.jpg",
-        "https://image.tmdb.org/t/p/w1280/tPP7GWiEwQRdDEdaiszbIIJHcQ8.jpg",
-        "https://image.tmdb.org/t/p/w1280/rXVcTEiLLvkI3dGiPqOiOuPq3dP.jpg",
-        "https://image.tmdb.org/t/p/w1280/qOVJRjf6WlZ933ME6OKzyZpfHCs.jpg"
-      ]
-    },
-    {
-      "id": "cs-6359-20261216",
-      "kind": "kino",
-      "title": "Dina: Treći dio",
-      "film": "Dina: Treći dio",
-      "category": "Kino",
-      "start": "2026-12-16T19:30:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "SF",
-      "duration": "2h 30min",
-      "showtimes": [
-        {
-          "time": "19:30",
-          "hall": "Sala 2",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dina-treci-dio/22901000023IXUNOEM"
-        },
-        {
-          "time": "22:30",
-          "hall": "Sala 2",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dina-treci-dio/E6E01000023IXUNOEM"
-        }
-      ],
-      "note": "Pretpremijera",
-      "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dina-treci-dio/6359",
-      "description": "Finale trilogije donosi snažniji, brži i vizualno impresivniji spektakl. Radnja se odvija 17 godina nakon prethodnog poglavlja i baca nas ravno u sudbonosni uspon Paula Atreidesa – čovjeka koji više nije samo nasljednik, već arhitekt vlastite, gotovo božanske sudbine. Drevni…",
-      "source": "Cinestar Delta Planet",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
-        "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
-        "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
-        "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
-      ]
-    },
-    {
-      "id": "cs-6517-20261216",
-      "kind": "kino",
-      "title": "Osvetnici: Uspon Doktora Dooma",
-      "film": "Osvetnici: Uspon Doktora Dooma",
-      "category": "Kino",
-      "start": "2026-12-16T19:30:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "SF",
-      "duration": "2h 30min",
-      "showtimes": [
-        {
-          "time": "19:30",
-          "hall": "Sala 4",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma/C9E01000023IXUNOEM"
-        },
-        {
-          "time": "22:30",
-          "hall": "Sala 4",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma/C1F01000023IXUNOEM"
-        }
-      ],
-      "note": "Pretpremijera",
-      "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma/6517",
-      "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
-      "source": "Cinestar Delta Planet",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
-        "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
-        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
-        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg"
-      ],
-      "premiere": "Pretpremijera"
-    },
-    {
-      "id": "cp-oce-nas-20261216",
-      "kind": "kino",
-      "title": "Oče naš",
-      "film": "Oče naš",
-      "category": "Kino",
-      "start": "2026-12-16T19:30:00+01:00",
-      "all_day": false,
-      "venue": "Cineplexx Palas",
-      "genre": "Drama",
-      "duration": "1h 30min",
-      "showtimes": [
-        {
-          "time": "19:30"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/2KuYvk8uwqsVO9DPzXd1PrCO8Og.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/hQ0KvIYb6QRe7ccZqN4fJCXHNDJ.jpg",
-      "image_credit": "TMDB",
-      "url": "https://www.cineplexxpalas.ba/",
-      "description": "Režija: Goran Stanković. Uloge: Dado Ćosić, Toni Mihajlovski, Boris Isaković, Goran Marković, Vučić Perović, Jasna Žalica.",
-      "source": "Cineplexx Palas",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/bsME2yn6DxVpyscVV9LaNEC0aWf.jpg",
-        "https://image.tmdb.org/t/p/w1280/qhtXANJ2tXaLqFLkY5cKbDxk1s.jpg"
-      ]
-    },
-    {
-      "id": "cp-medju-bogovima-20261216",
-      "kind": "kino",
-      "title": "Među bogovima",
-      "film": "Među bogovima",
-      "category": "Kino",
-      "start": "2026-12-16T19:40:00+01:00",
-      "all_day": false,
-      "venue": "Cineplexx Palas",
-      "genre": "Drama",
-      "duration": "1h 41min",
-      "showtimes": [
-        {
-          "time": "19:40"
-        }
-      ],
-      "note": "Novo na repertoaru",
-      "image": "https://image.tmdb.org/t/p/w780/1p1nbKsfaLo4y0T8ODfvWXupQau.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/jSYoK09Sye2vkLLwN27yIXZgOIi.jpg",
-      "image_credit": "TMDB",
-      "url": "https://www.cineplexxpalas.ba/",
-      "description": "Režija: Vuk Ršumović. Uloge: Fereshteh Hosseini, Nikola Ristanovski, Reza Akhlaghirad, Vule Marković, Ivona Kustudić, Branka Katić.",
-      "source": "Cineplexx Palas",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/9K8vKbaJrhBKoPCgl0vYQpniEVq.jpg",
-        "https://image.tmdb.org/t/p/w1280/n2YyZdIRwsQQ1WHdeKa8UCKWtPn.jpg",
-        "https://image.tmdb.org/t/p/w1280/g5SoirZtysOCnMz2NeFFkW3sR0S.jpg",
-        "https://image.tmdb.org/t/p/w1280/ncpOZi27cFOQgK5o2EuY8Bez13v.jpg"
-      ]
-    },
-    {
-      "id": "np-25804",
-      "title": "Šine",
-      "title_original": "Шине",
-      "category": "Pozorište",
-      "start": "2026-12-16T20:00:00+01:00",
-      "end": "2026-12-16T21:20:00+01:00",
-      "all_day": false,
-      "venue": "Narodno pozorište Republike Srpske",
-      "hall": "Velika scena",
-      "age": "16+",
-      "note": "Povedi nekog dragog: kupiš jednu ulaznicu, drugu dobiješ gratis. Biletarnica Narodnog pozorišta i aplikacija Biletar(T)nica.",
-      "promo": "2 za 1",
-      "image": "https://www.np.rs.ba/wp-content/uploads/2025/10/sine-1.jpg",
-      "url": "https://www.np.rs.ba/predstava/sine-13/",
-      "description": "Autorka: Milena Marković. Režija: Milan Nešković. Igraju: Danilo Kerkez, Ilija Ivanović, Vojin Topalović, Senad Milanović i drugi. Drama „Šine“ Milene Marković, napisana 2002. godine, jeste jedna od onih drama koje vrijeme teško gazi i koje svoju aktuelnost održavaju duži niz godina.",
-      "source": "Narodno pozorište RS",
-      "score": 45,
-      "gallery": [
-        "https://www.np.rs.ba/wp-content/uploads/2025/10/sine-2.jpg",
-        "https://www.np.rs.ba/wp-content/uploads/2025/10/sine-3.jpg",
-        "https://www.np.rs.ba/wp-content/uploads/2025/10/sine-4.jpg",
-        "https://www.np.rs.ba/wp-content/uploads/2025/10/sine-5.jpg",
-        "https://www.np.rs.ba/wp-content/uploads/2025/10/sine-6.jpg",
-        "https://www.np.rs.ba/wp-content/uploads/2025/10/sine-7.jpg",
-        "https://www.np.rs.ba/wp-content/uploads/2025/10/sine-8.jpg"
-      ]
-    },
-    {
-      "id": "bd-40372",
-      "title": "Veče Sonata – Filip Orlović (saksofon) Sonja Bobrek Savić (klavir)",
-      "title_original": "ВЕЧЕ СОНАТА – ФИЛИП ОРЛОВИЋ (саксофон) СОЊА БОБРЕК САВИЋ (клавир)",
-      "category": "Muzika",
-      "start": "2026-12-16T20:00:00+01:00",
-      "end": "2026-12-16T21:30:00+01:00",
-      "all_day": false,
-      "venue": "Banski dvor Kulturni centar",
-      "hall": "Koncertna dvorana",
-      "image": "https://banskidvor.org/wp-content/uploads/2026/12/vece-sonata-post-scaled.jpg",
-      "url": "https://banskidvor.org/event/vece-sonata-filip-orlovic-saksofon-sonja-bobrek-savic-klavir/",
-      "description": "U Koncertnoj dvorani Banskog dvora 16. decembra (srijeda) 2026. godine, u 20.00 časova, biće održan koncert „VEČE SONATA“, na kojem će nastupiti Filip Orlović (saksofon) i Sonja Bobrek Savić (klavir). Besplatne pozivnice za koncert mogu se preuzeti na biletarnici Banskog dvora…",
-      "source": "Banski dvor",
-      "score": 8
-    },
-    {
-      "id": "cp-tigar-od-papira-20261216",
-      "kind": "kino",
-      "title": "Tigar od papira",
-      "film": "Tigar od papira",
-      "category": "Kino",
-      "start": "2026-12-16T21:40:00+01:00",
-      "all_day": false,
-      "venue": "Cineplexx Palas",
-      "genre": "Kriminalistički triler",
-      "duration": "1h 55min",
-      "showtimes": [
-        {
-          "time": "21:40"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
-      "image_credit": "TMDB",
-      "url": "https://www.cineplexxpalas.ba/",
-      "description": "Režija: James Gray. Uloge: Adam Driver, Scarlett Johansson, Miles Teller.",
-      "source": "Cineplexx Palas",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/w1Sudg2NKOO8hSiSa2IehObEHGt.jpg",
-        "https://image.tmdb.org/t/p/w1280/1VhgzeA0tBbd7GtAw1d2nL3UUBk.jpg",
-        "https://image.tmdb.org/t/p/w1280/wg4Qr8ppCXDgCEgupW9lNsUijF7.jpg",
-        "https://image.tmdb.org/t/p/w1280/6S41dEoKH2cxw20QgLxhnsQoLQF.jpg"
-      ]
-    },
-    {
-      "id": "cs-6606-20261216",
-      "kind": "kino",
-      "title": "Iznad ponora",
-      "film": "Iznad ponora",
-      "category": "Kino",
-      "start": "2026-12-16T21:45:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Akcijski",
-      "duration": "1h 27min",
-      "showtimes": [
-        {
-          "time": "21:45",
-          "hall": "Sala 3",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/iznad-ponora/58E01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/1qrZh5Y24l8wKUCD1EFr7Nf71cN.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/4kzCt2ZRyDCn24hKHajFVbv1ACI.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/iznad-ponora/6606",
-      "description": "Idris Elba predvodi i surežira napeti triler o troje astronauta koji su preživjeli povratak iz svemira – da bi ostali zarobljeni na dnu oceana. Nakon što njihova oštećena svemirska letjelica nekontrolirano proleti kroz atmosferu i potone u morske dubine, troje astronauta ostaje…",
-      "source": "Cinestar Delta Planet",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/ncNMAhxUTpiX42NWbudCwGnIuip.jpg",
-        "https://image.tmdb.org/t/p/w1280/9bLoachgbYK2ZntUTB4gpCqcOAi.jpg",
-        "https://image.tmdb.org/t/p/w1280/ssS57MFvfKrloxS0bA0M9m3ktcI.jpg",
-        "https://image.tmdb.org/t/p/w1280/mE6voUDEgjxtYwiCFXqKL8dxj6I.jpg"
-      ]
     },
     {
       "id": "rucno-20261217-izlozba-fotografija-lice-braniteljice",
@@ -966,7 +326,6 @@
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dina-treci-dio/49D01000023IXUNOEM"
         }
       ],
-      "note": "Pretpremijera",
       "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "image_credit": "TMDB",
@@ -1055,7 +414,6 @@
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/A6D01000023IXUNOEM"
         }
       ],
-      "note": "Pretpremijera",
       "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "image_credit": "TMDB",
@@ -1310,7 +668,6 @@
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dina-treci-dio/9DE01000023IXUNOEM"
         }
       ],
-      "note": "Pretpremijera",
       "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "image_credit": "TMDB",
@@ -1399,7 +756,6 @@
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/B6D01000023IXUNOEM"
         }
       ],
-      "note": "Pretpremijera",
       "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "image_credit": "TMDB",
@@ -1887,7 +1243,6 @@
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dina-treci-dio/ADE01000023IXUNOEM"
         }
       ],
-      "note": "Pretpremijera",
       "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "image_credit": "TMDB",
@@ -1950,7 +1305,6 @@
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/C6D01000023IXUNOEM"
         }
       ],
-      "note": "Pretpremijera",
       "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "image_credit": "TMDB",
@@ -2408,7 +1762,6 @@
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dina-treci-dio/BDE01000023IXUNOEM"
         }
       ],
-      "note": "Pretpremijera",
       "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "image_credit": "TMDB",
@@ -2471,7 +1824,6 @@
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/D6D01000023IXUNOEM"
         }
       ],
-      "note": "Pretpremijera",
       "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "image_credit": "TMDB",
@@ -2682,7 +2034,6 @@
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dina-treci-dio/B9D01000023IXUNOEM"
         }
       ],
-      "note": "Pretpremijera",
       "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "image_credit": "TMDB",
@@ -2771,7 +2122,6 @@
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/E6D01000023IXUNOEM"
         }
       ],
-      "note": "Pretpremijera",
       "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "image_credit": "TMDB",
@@ -3002,7 +2352,6 @@
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dina-treci-dio/C9D01000023IXUNOEM"
         }
       ],
-      "note": "Pretpremijera",
       "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "image_credit": "TMDB",
@@ -3091,7 +2440,6 @@
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/F6D01000023IXUNOEM"
         }
       ],
-      "note": "Pretpremijera",
       "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "image_credit": "TMDB",
@@ -3290,7 +2638,6 @@
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dina-treci-dio/C8D01000023IXUNOEM"
         }
       ],
-      "note": "Pretpremijera",
       "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "image_credit": "TMDB",
@@ -3341,7 +2688,6 @@
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/07D01000023IXUNOEM"
         }
       ],
-      "note": "Pretpremijera",
       "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "image_credit": "TMDB",
@@ -3417,7 +2763,7 @@
       "url": "https://www.instagram.com/p/DgzZGjhorum/",
       "description": "Mila Prosan, kao Kraljica Srca, oslikava dječija lica na Snješkovu, prazničnom programu Dječijeg pozorišta Republike Srpske. Snješkovo je do 30. decembra otvoreno svakog radnog dana od 17 do 20 časova.",
       "source": "kuda.",
-      "score": 4
+      "score": 6
     },
     {
       "id": "cs-6631-20261223",
@@ -3869,19 +3215,18 @@
     {
       "id": "rucno-20261229-cica-mica-i-njihova-prica",
       "title": "Čiča, Miča i njihova priča",
+      "title_original": "ПРЕДСТАВА: ЧИЧА МИЧА И ЊИХОВА ПРИЧА",
       "category": "Za djecu",
       "start": "2026-12-29T19:00:00+01:00",
       "all_day": false,
       "venue": "Gradsko pozorište Jazavac",
       "hall": "Dječija Juhu scena",
       "organizer": "GP Jazavac",
-      "note": "Preostale ulaznice u direktnoj prodaji",
       "image": "https://drive.google.com/thumbnail?id=1svnbARjZuqAQUP60DB80lTuBMeyp2T9f&sz=w2000",
       "url": "https://gpj.ba/repertoar/",
       "description": "Lutkarska predstava za djecu u dramatizaciji Aleksandra Vasiljevića i režiji Belinde Stijak, uz dodjelu paketića sa Deda Mrazom. Igraju Slobodan Perišić, Velimir Blanić i Mila Stanojević.",
       "source": "kuda.",
       "also_listed_at": [
-        "Gradsko pozorište Jazavac",
         "SC Borik"
       ],
       "score": 23
