@@ -3,7 +3,7 @@ name: Daily update
 
 on:
   schedule:
-    - cron: "17 2 * * *"   # every day at 04:17 UTC = 05:17 in Banja Luka (06:17 in summer)
+    - cron: "17 2 * * *"   # every day at 02:17 UTC = 03:17 in Banja Luka (04:17 in summer); GitHub often starts it up to an hour late
   workflow_dispatch:        # adds a "Run workflow" button in the Actions tab
   push:
     branches: [main]        # also publish right after you change a file
@@ -83,11 +83,20 @@ jobs:
         if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
 
-      # Last, after the site is published: if Meta stopped accepting the Instagram token, this run is marked as
-      # failed, so GitHub emails you. The site itself is already up to date.
-      - name: Check the Instagram radar
+      # Last, after the site is published: this run's problems are listed on its page in the Actions tab, and if
+      # Meta stopped accepting the Instagram token or blocked the access, the run is marked as failed, so GitHub
+      # emails you. The site itself is already up to date.
+      - name: Check this run's problems
         run: |
+          python - <<'EOF'
+          import json, os
+          problems = json.load(open("data/events.json", encoding="utf-8")).get("problems") or []
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as summary:
+              summary.write("### Problems in this run\n\n" + ("".join(f"- {p}\n" for p in problems) or "None.\n"))
+          for p in problems:
+              print("::warning::" + p.replace("%", "%25").replace("\r", "%0D").replace("\n", "%0A"))
+          EOF
           if grep -q "Instagram radar: the token stopped working" data/events.json; then
-            echo "::error::The Instagram token stopped working. Make a new Page token in Graph API Explorer and save it as IG_TOKEN (Settings → Secrets and variables → Actions)."
+            echo "::error::The Instagram radar stopped working: Meta refused the token or blocked the access. The warning above says what to do; then make a new Page token in Graph API Explorer and save it as IG_TOKEN (Settings → Secrets and variables → Actions)."
             exit 1
           fi
