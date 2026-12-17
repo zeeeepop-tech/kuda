@@ -55,7 +55,7 @@ try:
 except Exception:  # very old Python or no time-zone database
     TZ = None
 
-UA = "kuda-collector/0.5 (Banja Luka culture listings; one visit per day)"
+UA = "kuda-collector/0.5 (Banja Luka culture listings; a few visits a day)"
 DELAY_SECONDS = 1.0  # pause between requests to the same run
 
 SOURCES = [
@@ -563,7 +563,7 @@ def parse_ics(text: str) -> list:
 def _ics_time(item) -> tuple:
     if not item:
         return None, False
-    params, value = item
+    _, value = item
     if re.fullmatch(r"\d{8}", value):
         return local(dt.datetime.strptime(value, "%Y%m%d")), True
     d = dt.datetime.strptime(value.rstrip("Z")[:15], "%Y%m%dT%H%M%S")
@@ -737,7 +737,7 @@ def _np_plays(base: str, log: list) -> dict:
         url = f"{base}/predstave/" + (f"page/{n}/" if n > 1 else "")
         try:
             page = get(url, "text/html").decode("utf-8", "replace")
-        except Exception as ex:
+        except Exception:
             if n == 1:
                 raise
             break  # no more pages
@@ -1443,7 +1443,7 @@ def from_sheet(today: dt.date, horizon: dt.date, log: list) -> tuple:
         log.append(f"Sheet Akcije: not read ({err(ex)})")
     try:  # Karusel: this week's title or cover picture for the Instagram carousels (Besplatno, Vikend), and
         # a day's two stories chosen by hand: "Danas" (the list) and "Preporuka" (the pick), events named in Naslovna
-        for n, row in enumerate(_sheet_rows(tab("Karusel")), start=2):
+        for row in _sheet_rows(tab("Karusel")):
             kind, day = fold(_cell(row, "karusel")).strip(), _sheet_date(_cell(row, "sedmica"), today)
             if not day or not kind or kind.startswith("primjer"):
                 continue
@@ -1691,6 +1691,10 @@ class IGError(Exception):
     @property
     def token(self) -> bool:  # expired, revoked or without its permissions: only a new token helps
         return self.code in (102, 190) or (self.code in (10, 200) and "permission" in str(self).lower())
+
+    @property
+    def blocked(self) -> bool:  # Meta blocked the app or kuda.'s Facebook account: every account fails the same way
+        return "api access blocked" in str(self).lower()
 
     @property
     def stop(self) -> bool:  # too many requests, or Meta can't be reached: try again on the next run
@@ -2017,6 +2021,7 @@ def instagram_radar(accounts, known: list, pending: list, form_url, asked, today
         return []
     fields, others = list(IG_FIELDS), known + pending
     sent, counts, missing, new, sent_events, broken = [], {}, [], 0, 0, None
+    why: set = set()  # the errors of the accounts not read
     for acc in accounts:
         try:
             while True:
@@ -2028,14 +2033,19 @@ def instagram_radar(accounts, known: list, pending: list, form_url, asked, today
                         raise
                     fields.pop(0)  # Meta refused one of the extra fields: fewer from now on
         except IGError as ex:
-            if ex.token:
-                log.append(f"WARNING: {IG_TOKEN_PROBLEM} ({ex}). Make a new Page token in Graph API Explorer and "
-                           "save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions.")
+            if ex.token or ex.blocked:
+                log.append(f"WARNING: {IG_TOKEN_PROBLEM} ({ex}). "
+                           + ("Meta blocked the access: look for an alert on the app's Dashboard at "
+                              "developers.facebook.com and for a security check on facebook.com, then make"
+                              if ex.blocked else "Make")
+                           + " a new Page token in Graph API Explorer and save it as IG_TOKEN in GitHub: "
+                           "Settings → Secrets and variables → Actions.")
                 return sent
             if ex.stop:
                 log.append(f"WARNING: Instagram radar stopped for this run ({ex})")
                 break
             missing.append(f"{acc['user']} ({ex})")
+            why.add(str(ex))
             continue
         counts[acc["user"]] = 0
         for post in (data.get("media") or {}).get("data") or []:
@@ -2066,9 +2076,15 @@ def instagram_radar(accounts, known: list, pending: list, form_url, asked, today
     log.append(f"Instagram radar: {len(counts)} of {len(accounts)} accounts read"
                + (f" ({', '.join(f'{u} {n}' for u, n in counts.items())} new)" if counts else "")
                + f" · {new} new events, {sent_events} sent to Prijave")
+    same_error = bool(missing) and not counts and len(missing) > 1 and len(why) == 1
+    if same_error:  # every account failed the same way: the problem is on Meta's side, not in the account names
+        log.append(f"WARNING: {IG_TOKEN_PROBLEM}: every account gave the same error ({next(iter(why))}). Look for "
+                   "an alert on the app's Dashboard at developers.facebook.com, then make a new Page token in Graph "
+                   "API Explorer and save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions.")
     if missing:
         log.append("WARNING: Instagram radar: not read: " + "; ".join(missing)
-                   + ". Check the name in the tab Instagram; only Business and Creator accounts can be read.")
+                   + ("." if same_error else
+                      ". Check the name in the tab Instagram; only Business and Creator accounts can be read."))
     if broken is not None:
         log.append(f"WARNING: Instagram radar: events not sent to Prijave ({err(broken)}); next try on the next run")
     elif new and (not form_url or asked is None):

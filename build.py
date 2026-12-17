@@ -57,9 +57,6 @@ SHORT_VENUE = {"Narodno pozorište Republike Srpske": "Narodno pozorište RS", "
 CINEMA = {"Cinestar Delta Planet": "Cinestar", "Cineplexx Palas": "Palas"}  # short names on the film cards
 SCHEMA_TYPE = {"Pozorište": "TheaterEvent", "Muzika": "MusicEvent", "Film": "ScreeningEvent", "Kino": "ScreeningEvent",
                "Izložbe": "ExhibitionEvent", "Za djecu": "ChildrensEvent", "Razgovori": "EducationEvent"}
-TILE = {"Pozorište": ("#FF4D00", "#0F0F0F"), "Muzika": ("#2B4BFF", "#FFFFFF"), "Izložbe": ("#F5D90A", "#0F0F0F"),
-        "Film": ("#0F5132", "#E9F3EC"), "Kino": ("#0F5132", "#E9F3EC"), "Za djecu": ("#FF9EC4", "#0F0F0F"),
-        "Razgovori": ("#B9B3FF", "#0F0F0F")}
 
 # ------------------------------------------------------------------ small helpers
 
@@ -1760,7 +1757,7 @@ def main() -> int:
         (OUT / kind).mkdir()
         (OUT / kind / "index.html").write_text(list_page(kind, events, local_today, updated, sources), encoding="utf-8")
 
-    today = dt.date.today().isoformat()
+    today = local_today.isoformat()  # Banja Luka's date, like the pages (just before midnight UTC it's the next day)
     urls = ([f"{SITE_URL}/"] + [f"{SITE_URL}/{kind}/" for kind, _ in LISTS] + [f"{SITE_URL}/dodaj/"]
             + [f"{SITE_URL}/{e['page']}" for e in events])
     (OUT / "sitemap.xml").write_text(
@@ -1784,7 +1781,7 @@ def main() -> int:
 
     brand_images()  # no daily numbers on it: Facebook and Viber keep old copies of share images for weeks
     print(social(events, data))
-    for folder, dirs, files in os.walk(OUT):  # GitHub Pages refuses files that aren't readable by everyone
+    for folder, _, files in os.walk(OUT):  # GitHub Pages refuses files that aren't readable by everyone
         os.chmod(folder, 0o755)
         for name in files:
             os.chmod(os.path.join(folder, name), 0o644)
