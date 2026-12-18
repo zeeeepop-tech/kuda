@@ -1,26 +1,35 @@
 window.KUDA_DATA = {
-  "generated_at": "2026-12-18T11:52:33+01:00",
+  "generated_at": "2026-12-18T15:24:33+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
   "log": [
     "Narodno pozorište RS: REST API, 7 events",
-    "Banski dvor: REST API, 1 events",
-    "Gradsko pozorište Jazavac: repertoire page, 3 shows (3 with a start time)",
+    "Banski dvor: REST API not available (HTTP 403), trying iCal",
+    "Banski dvor: iCal /events/?ical=1 failed (ValueError: no events in the feed)",
+    "Banski dvor: iCal /events/list/?ical=1 failed (ValueError: no events in the feed)",
+    "Banski dvor: page /events/ failed (ValueError: no event data on the page)",
+    "WARNING: Banski dvor gave 0 events. The site may have changed.",
+    "Gradsko pozorište Jazavac: no shows on the page (11983 characters, title: One moment, please...)",
+    "Gradsko pozorište Jazavac: repertoire page, 0 shows (0 with a start time)",
+    "WARNING: Gradsko pozorište Jazavac gave 0 events; kept 1 from the run of 2026-12-18.",
     "Dječije pozorište RS: repertoire, 4 shows playing, 4 performances coming up",
     "SC Borik: table on /?page_id=6913, 79 rows with a date",
     "Gigstix: listing, 3 events in Banja Luka",
     "Cinestar Delta Planet: programme, 19 films, 55 film-days",
+    "Sheet, row 16: skipped (no title)",
     "Sheet Palas: 12 films, 59 film-days, 17.12.–23.12.",
-    "Sheet: 45 events added by hand (18 from the form), 17 picture swaps, 5 rows in Sakrij",
+    "Sheet: 46 events added by hand (19 from the form), 17 picture swaps, 5 rows in Sakrij",
     "WARNING: Instagram radar: the token stopped working (API access blocked.). Meta blocked the access: look for an alert on the app's Dashboard at developers.facebook.com and for a security check on facebook.com, then make a new Page token in Graph API Explorer and save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions.",
     "Narodno pozorište RS: photos for 4 of 6 plays",
     "TMDB: sharper pictures for 23 of 24 films (2 looked up now)",
     "Premieres: Janko Strižić film: Bundevasti kaos (Premijera, 19.12.), Jumanji: Otvoreni svijet (Pretpremijera, 23.12.)",
-    "Events: 1 had an end before the start; the end was dropped (Gradsko pozorište Jazavac)",
     "Sheet Sakrij: 0 events hidden · rows with nothing on the site now: 2, 3, 4, 5, 6"
   ],
   "problems": [
+    "WARNING: Banski dvor gave 0 events. The site may have changed.",
+    "WARNING: Gradsko pozorište Jazavac gave 0 events; kept 1 from the run of 2026-12-18.",
+    "Sheet, row 16: skipped (no title)",
     "WARNING: Instagram radar: the token stopped working (API access blocked.). Meta blocked the access: look for an alert on the app's Dashboard at developers.facebook.com and for a security check on facebook.com, then make a new Page token in Graph API Explorer and save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions."
   ],
   "form": "https://docs.google.com/forms/d/e/1FAIpQLSflNv7M4L31t8sBUV0ctrHxFMpU8Gq9oHSv1_KasTwuyW5OhA/viewform",
@@ -44,6 +53,7 @@ window.KUDA_DATA = {
     "koncert studenata harmonike akademije umjetnosti unibl|2026-12-15",
     "koncert studenata violine akademije umjetnosti unibl|2026-12-16",
     "luton scepa|2026-12-18",
+    "monodrama narode moj jedna stranica dnevnika|2026-12-24",
     "novogodisnja predstava|2026-12-10",
     "novogodisnji sajam umjetnost i rukotvorine|2026-12-25",
     "novogodisnji sajam umjetnost i rukotvorine|2026-12-26",
@@ -54,6 +64,7 @@ window.KUDA_DATA = {
     "revija animiranog filma tokyo godfathers|2026-12-18",
     "sve mi diraj ocevinu ne 30 godina kasnije|2026-12-11",
     "u drustvu sa psihologom ispod novogodisnjih lampica kako se zaista osjecamo|2026-12-16",
+    "ucene zene|2026-12-24",
     "vece kamerne muzike studenata akademije umjetnosti unibl|2026-12-17",
     "vrapcici praznicni mini koncert|2026-12-26",
     "zene ne idu u raj|2026-12-12",
@@ -215,7 +226,7 @@ window.KUDA_DATA = {
       "seen": "2026-12-18"
     }
   },
-  "count": 171,
+  "count": 172,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -4636,20 +4647,16 @@ window.KUDA_DATA = {
     {
       "id": "rucno-20261223-otvaranje-izlozbe-izmedju-kontrakcije-i-",
       "title": "Otvaranje izložbe „Između kontrakcije i ekspanzije“ Milana Krajnovića",
-      "title_original": "Отварање изложбе „ИЗМЕЂУ КОНТРАКЦИЈЕ И ЕКСПАНЗИЈЕ“ аутора Милана Крајновића",
       "category": "Izložbe",
       "start": "2026-12-23T19:00:00+01:00",
-      "end": "2026-12-23T20:00:00+01:00",
       "all_day": false,
       "venue": "Banski dvor Kulturni centar",
       "hall": "Veliki izložbeni salon",
-      "image": "https://drive.google.com/thumbnail?id=1jESpmcQ27Q4eQk42-BTk6ghaVT2-0nXr&sz=w2000",
-      "url": "https://banskidvor.org/program-za-mjesec-decembar-2026-godine/",
-      "description": "U Velikom izložbenom salonu Banskog dvora, u srijedu, 23. decembra 2026. godine, sa početkom u 19.00 časova, biće otvorena izložba „IZMEĐU KONTRAKCIJE I EKSPANZIJE“ autora Milana Krajnovića. Riječ umjetnika: „Crno i bijelo predstavljaju materiju i energiju, maksimalno sažimanje…",
+      "price": "Besplatno",
+      "image": "https://drive.google.com/thumbnail?id=1z4X9TbsGLKqptMl74OjVlQdvsAFbOAOu&sz=w2000",
+      "url": "https://banskidvor.org/event/otvaranje-izlozbe-izmedju-kontrakcije-i-ekspanzije-autora-milana-krajnovica/",
+      "description": "Izložba radova \"Između kontrakcije i ekspanzije\" akademskog umjetnika Milana Krajnovića publici donosi jedinstveno vizuelno istraživanje odnosa forme i praznine, crnog i bijelog, sažimanja i širenja.",
       "source": "kuda.",
-      "also_listed_at": [
-        "Banski dvor"
-      ],
       "score": 13
     },
     {
@@ -4866,6 +4873,20 @@ window.KUDA_DATA = {
       "image": "https://drive.google.com/thumbnail?id=1-tbTlJKXDJUKRRCIpzYQ0GWSMq7ybDPu&sz=w2000",
       "url": "https://www.instagram.com/p/DgzZGjhorum/",
       "description": "Radionica banjalučke književnice Aleksandre Čvorović, koja piše poeziju, priče i knjige za djecu. Dio Snješkova, prazničnog programa Dječijeg pozorišta Republike Srpske, otvorenog do 30. decembra svakog radnog dana od 17 do 20 časova.",
+      "source": "kuda.",
+      "score": 6
+    },
+    {
+      "id": "rucno-20261224-monodrama-narode-moj-jedna-stranica-dnev",
+      "title": "Monodrama Narode moj – jedna stranica dnevnika",
+      "category": "Pozorište",
+      "start": "2026-12-24T19:00:00+01:00",
+      "all_day": false,
+      "venue": "Restoran Slobodni um",
+      "price": "10 KM",
+      "image": "https://drive.google.com/thumbnail?id=1yWbYl0rpRpmM_JvwWNq8UHNANudpjZ5-&sz=w2000",
+      "url": "https://www.instagram.com/p/DhArAtzo7he/",
+      "description": "Humanitarno izvođenje monodrame „Narode moj“, inspirisane životom i zapisima Zorana Radmilovića. Igra Nikola Stane Stanković, a mentorka je Elena Trepetova Kostić, MA, sa Akademije umjetnosti Univerziteta u Banjoj Luci. Sav prikupljeni novac ide porodicama iz Bariča.",
       "source": "kuda.",
       "score": 6
     },
@@ -5174,20 +5195,18 @@ window.KUDA_DATA = {
     {
       "id": "rucno-20261229-cica-mica-i-njihova-prica",
       "title": "Čiča, Miča i njihova priča",
+      "title_original": "ПРЕДСТАВА: ЧИЧА МИЧА И ЊИХОВА ПРИЧА",
       "category": "Za djecu",
       "start": "2026-12-29T19:00:00+01:00",
       "all_day": false,
       "venue": "Gradsko pozorište Jazavac",
       "hall": "Dječija Juhu scena",
       "organizer": "GP Jazavac",
-      "note": "Preostale ulaznice u direktnoj prodaji",
       "image": "https://drive.google.com/thumbnail?id=1svnbARjZuqAQUP60DB80lTuBMeyp2T9f&sz=w2000",
       "url": "https://gpj.ba/repertoar/",
       "description": "Lutkarska predstava za djecu u dramatizaciji Aleksandra Vasiljevića i režiji Belinde Stijak, uz dodjelu paketića sa Deda Mrazom. Igraju Slobodan Perišić, Velimir Blanić i Mila Stanojević.",
       "source": "kuda.",
       "also_listed_at": [
-        "Gradsko pozorište Jazavac",
-        "Gradsko pozorište Jazavac",
         "SC Borik"
       ],
       "score": 23
