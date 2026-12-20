@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T03:51:36+01:00",
+  "generated_at": "2026-12-20T10:11:01+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -9,12 +9,11 @@
     "Gradsko pozorište Jazavac: repertoire page, 2 shows (2 with a start time)",
     "Dječije pozorište RS: repertoire, 3 shows playing, 3 performances coming up",
     "SC Borik: table on /?page_id=6913, 79 rows with a date",
-    "Gigstix: event page https://gigstix.ba/event/docek-nove-godine-banja-luka-31-decembar-2026/ failed (HTTP 522)",
     "Gigstix: listing, 3 events in Banja Luka",
     "Cinestar Delta Planet: programme, 20 films, 75 film-days",
     "Sheet, row 13: skipped (no title)",
     "Sheet Palas: 12 films, 39 film-days, 17.12.–23.12.",
-    "Sheet: 35 events added by hand (15 from the form), 17 picture swaps, 5 rows in Sakrij",
+    "Sheet: 40 events added by hand (20 from the form), 17 picture swaps, 5 rows in Sakrij",
     "WARNING: Instagram radar: the token stopped working (API access blocked.). Meta blocked the access: look for an alert on the app's Dashboard at developers.facebook.com and for a security check on facebook.com, then make a new Page token in Graph API Explorer and save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions.",
     "Narodno pozorište RS: photos for 4 of 6 plays",
     "TMDB: sharper pictures for 22 of 23 films (3 looked up now)",
@@ -38,6 +37,7 @@
     "dani dis teatra total lajk|2026-12-24",
     "dani dis teatra transsibirska zeljeznica|2026-12-21",
     "dani dis teatra vecera budala|2026-12-23",
+    "humanitarni plesni koncert zajedno na sceni|2026-12-23",
     "ig:18111795626198675|2026-12-16",
     "ig:18133103224880622|2026-12-18",
     "izlozba slika sove i promocija knjige u svetu sova|2026-12-15",
@@ -45,7 +45,9 @@
     "ko prirodu prlja nadrlja|2026-12-18",
     "koncert studenata harmonike akademije umjetnosti unibl|2026-12-15",
     "koncert studenata violine akademije umjetnosti unibl|2026-12-16",
+    "kud cajavec koncert izvodjackog ansambla|2026-12-20",
     "luton scepa|2026-12-18",
+    "matinee all day wrong mladen tomic nebs jack dj tibor|2026-12-31",
     "monodrama narode moj jedna stranica dnevnika|2026-12-24",
     "novogodisnja predstava|2026-12-10",
     "novogodisnji sajam umjetnost i rukotvorine|2026-12-25",
@@ -55,6 +57,7 @@
     "promocija knjige pamcenje u stihu marije sarafijanovic|2026-12-22",
     "promocija monografije medjunarodnopravni subjektivitet i digitalno doba|2026-12-16",
     "revija animiranog filma tokyo godfathers|2026-12-18",
+    "sinisa tamamovic house dj set|2026-12-26",
     "sve mi diraj ocevinu ne 30 godina kasnije|2026-12-11",
     "u drustvu sa psihologom ispod novogodisnjih lampica kako se zaista osjecamo|2026-12-16",
     "ucene zene|2026-12-24",
@@ -224,7 +227,7 @@
       "seen": "2026-12-20"
     }
   },
-  "count": 159,
+  "count": 164,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -1054,6 +1057,20 @@
         "https://image.tmdb.org/t/p/w1280/dqXny2emeX5j8mu2C39U6Q90IU6.jpg",
         "https://image.tmdb.org/t/p/w1280/jkQ5YuAWvzUWWqmd9mIfvfXUviu.jpg"
       ]
+    },
+    {
+      "id": "rucno-20261220-kud-cajavec-koncert-izvodjackog-ansambla",
+      "title": "KUD „Čajavec“: Koncert izvođačkog ansambla",
+      "category": "Muzika",
+      "start": "2026-12-20T19:00:00+01:00",
+      "all_day": false,
+      "venue": "Narodno pozorište Republike Srpske",
+      "price": "15 KM",
+      "image": "https://drive.google.com/thumbnail?id=1s6DeqSzRz-GT9zEUsgeMOnuYRpiK6nqq&sz=w2000",
+      "url": "https://www.instagram.com/kud_cajavec/",
+      "description": "Koncert izvođačkog ansambla KUD-a „Čajavec“, u 74. sezoni društva (1952–2026). Poslije koncerta, na izlazu iz pozorišta, biće kutija za dobrovoljne priloge u okviru humanitarne akcije za Barič, kojoj se pridružuje i KUD.",
+      "source": "kuda.",
+      "score": 45
     },
     {
       "id": "cs-6560-20261220",
@@ -3001,6 +3018,19 @@
       "score": 6
     },
     {
+      "id": "rucno-20261223-humanitarni-plesni-koncert-zajedno-na-sc",
+      "title": "Humanitarni plesni koncert „Zajedno na sceni“",
+      "category": "Muzika",
+      "start": "2026-12-23T19:00:00+01:00",
+      "all_day": false,
+      "venue": "Narodno pozorište Republike Srpske",
+      "image": "https://drive.google.com/thumbnail?id=1Ps7cC9h1pPmiVT7VPQBvGpu3FtvA3zWL&sz=w2000",
+      "url": "https://www.instagram.com/p/DhIF4-CIWXU/",
+      "description": "Humanitarni plesni koncert u organizaciji Plesnog kluba Ladies i Udruženja „Plavi svijet“. Plesači kluba i udruženja nastupaju zajedno na sceni, pod motom „Ples nas povezuje“.",
+      "source": "kuda.",
+      "score": 45
+    },
+    {
       "id": "cs-6560-20261223",
       "kind": "kino",
       "title": "Godina nulta: Kristovo rođenje",
@@ -3428,6 +3458,20 @@
       "description": "Humanitarno izvođenje monodrame „Narode moj“, inspirisane životom i zapisima Zorana Radmilovića. Igra Nikola Stane Stanković, a mentorka je Elena Trepetova Kostić, MA, sa Akademije umjetnosti Univerziteta u Banjoj Luci. Sav prikupljeni novac ide porodicama iz Bariča.",
       "source": "kuda.",
       "score": 6
+    },
+    {
+      "id": "rucno-20261224-ucene-zene",
+      "title": "Učene žene",
+      "category": "Pozorište",
+      "start": "2026-12-24T19:00:00+01:00",
+      "all_day": false,
+      "venue": "Banski dvor Kulturni centar",
+      "hall": "Koncertna sala",
+      "image": "https://drive.google.com/thumbnail?id=1d3faDg1eCStd3w00LT-umoOx07n3YrOc&sz=w2000",
+      "url": "https://www.instagram.com/banski_dvor/",
+      "description": "Premijera predstave „Učene žene“ dramskog studija „Atrijum“, po komadu Ž. B. P. Molijera, uz mentorstvo Aleksandre Spasojević. Premijera je pomjerena na novi termin, četvrtak 24. decembar.",
+      "source": "kuda.",
+      "score": 13
     },
     {
       "id": "rucno-20261224-dani-dis-teatra-total-lajk",
@@ -4177,6 +4221,19 @@
         "https://www.np.rs.ba/wp-content/uploads/2026/04/martin-udio-predstava-7.jpg",
         "https://www.np.rs.ba/wp-content/uploads/2026/04/martin-udio-predstava-8.jpg"
       ]
+    },
+    {
+      "id": "rucno-20261226-sinisa-tamamovic-house-dj-set",
+      "title": "Siniša Tamamović: house DJ set",
+      "category": "Muzika",
+      "start": "2026-12-26T21:00:00+01:00",
+      "all_day": false,
+      "venue": "Café Mambo",
+      "image": "https://drive.google.com/thumbnail?id=1P8vhAka32pKk2PktJGHZmDPKIuvREAqK&sz=w2000",
+      "url": "https://sinisatamamovic.com/shows",
+      "description": "House DJ set Siniše Tamamovića u Café Mambo u Gospodskoj ulici. Informacije i rezervacije u kafiću.",
+      "source": "kuda.",
+      "score": 6
     },
     {
       "id": "dp-bf4248e6-202612271100",
@@ -5272,6 +5329,20 @@
       "description": "Autor: Žorž Bize. Režija: Milan Nešković. Igraju: Sofija Petrović, Marko Živković, Milica Damjanac, Vuk Zekić i drugi. Karmen, prva operska romska heroina, ne priča samo priču o velikoj ljubavi i tragediji, već, pre svega, govori o slobodi, o slobodi bivstvovanja, delovanja i naposletku, o slobodi prava na izbor i slobodnu ljubav.",
       "source": "Narodno pozorište RS",
       "score": 45
+    },
+    {
+      "id": "rucno-20261231-matinee-all-day-wrong-mladen-tomic-nebs-",
+      "title": "Matinée „All Day Wrong“: Mladen Tomić, Nebs Jack, DJ Tibor",
+      "category": "Muzika",
+      "start": "2026-12-31T11:00:00+01:00",
+      "all_day": false,
+      "venue": "Café Mambo",
+      "hall": "Prvi sprat",
+      "image": "https://drive.google.com/thumbnail?id=1W51_anUMTlMb83rehP7VwgnUyyE8kpwa&sz=w2000",
+      "url": "https://www.instagram.com/p/Dg-2MhuA0Z2/",
+      "description": "Matine na Staru godinu na prvom spratu Café Mambo. Puštaju Mladen Tomić, Nebs Jack i DJ Tibor, od 11 sati.",
+      "source": "kuda.",
+      "score": 6
     },
     {
       "id": "rucno-20270130-kerim-cutuna-nebitno",
