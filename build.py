@@ -42,7 +42,7 @@ ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "_site"
 CACHE = ROOT / ".cache"  # downloaded and resized pictures, kept between runs
 UA = "kuda-build/0.1 (Banja Luka culture listings; kudaugrad.com)"
-FONTS = ("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800"
+FONTS = ("https://fonts.googleapis.com/css2?family=Commissioner:wght@600..800"
          "&family=Inter:wght@400;500;600;700&display=swap")
 
 try:
@@ -404,7 +404,7 @@ def render_png(markup: str, w: int, h: int, out: Path) -> bool:
 def brand_images() -> None:
     base = f"""<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="{FONTS}">
 <style>html,body{{margin:0;height:100%}}body{{background:#0F0F0F;color:#fff;font-family:Inter,system-ui,sans-serif;overflow:hidden}}
-.logo{{font-family:"Bricolage Grotesque",Inter,sans-serif;font-weight:800;letter-spacing:-.045em;line-height:1}}.logo span{{color:#FF4D00}}</style>"""
+.logo{{font-family:"Commissioner",Inter,sans-serif;font-weight:800;letter-spacing:-.045em;line-height:1}}.logo span{{color:#FF4D00}}</style>"""
     og = base + f"""<style>.wrap{{position:relative;height:630px;padding:64px 72px;box-sizing:border-box}}
 .logo{{font-size:168px}}.tag{{margin-top:28px;max-width:760px;font-size:38px;line-height:1.25;color:#E4E4DD}}
 .url{{position:absolute;left:72px;bottom:56px;font-size:28px;font-weight:600;color:#B5B5AD}}
@@ -435,7 +435,7 @@ TILE = {"Pozorište": ("#FF4D00", "#0F0F0F"), "Muzika": ("#2B4BFF", "#FFFFFF"), 
 MON_SHORT = ["jan.", "feb.", "mar.", "apr.", "maj", "jun", "jul", "avg.", "sep.", "okt.", "nov.", "dec."]
 SOCIAL_CSS = """*{box-sizing:border-box;margin:0;padding:0}html,body{height:100%}
 body{font-family:Inter,system-ui,sans-serif;color:#0F0F0F;background:#fff;overflow:hidden;-webkit-font-smoothing:antialiased}
-.d,.logo,.tile{font-family:"Bricolage Grotesque",Inter,sans-serif;font-weight:800;line-height:1}
+.d,.logo,.tile{font-family:"Commissioner",Inter,sans-serif;font-weight:800;line-height:1}
 .d{letter-spacing:-.03em}.logo{letter-spacing:-.045em}.logo span{color:#FF4D00}
 .c2,.c3{display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden}.c2{-webkit-line-clamp:2}.c3{-webkit-line-clamp:3}
 .one{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -654,8 +654,8 @@ FREE_CSS = """.stack{position:absolute;inset:0;display:flex;flex-direction:colum
 .c4{display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden;-webkit-line-clamp:4}
 .where{margin-top:22px;font-size:32px;line-height:1.3;font-weight:600}.sub{margin-top:18px;font-size:32px;line-height:1.3;font-weight:600}
 .foot{margin-top:28px;padding-top:20px;border-top:2px solid var(--line);font-size:28px;font-weight:600}
-.rows{margin-top:26px;border-bottom:2px solid var(--line)}.r{display:flex;gap:28px;align-items:baseline;padding:16px 0;border-top:2px solid var(--line)}
-.r b{flex:none;width:210px;font-family:"Bricolage Grotesque",Inter,sans-serif;font-weight:800;font-size:38px}
+.rows{margin-top:26px}.r{display:flex;gap:28px;align-items:baseline;padding:16px 0;border-top:2px solid var(--line)}
+.r b{flex:none;width:210px;font-family:"Commissioner",Inter,sans-serif;font-weight:800;font-size:38px}
 .r span{font-size:36px;line-height:1.2;font-weight:600}.more{margin-top:14px;font-size:28px;font-weight:600}
 .wrap{position:absolute;inset:0;padding:80px;display:flex;flex-direction:column}
 .rings{position:absolute;right:-60px;bottom:-60px;width:520px;height:520px}
@@ -724,8 +724,7 @@ def _free_page(category, pic: str, rng: str, inner: str, badge: str = "Besplatno
 
 def free_slide(e: dict, rng: str) -> str:
     start, _ = _times(e)
-    named = _series(e["title"])
-    label, title = named if named else (e.get("category") or "Kultura", e["title"])
+    label, title = e.get("category") or "Kultura", e["title"]  # the pill always names the kind of event; the title stays whole
     when = f"{DAYS[start.weekday()].capitalize()}, {start.day}.{start.month}." + ("" if e.get("all_day") else f" · {start:%H:%M}")
     size = 96 if len(title) <= 18 else 80 if len(title) <= 32 else 66 if len(title) <= 56 else 56
     inner = (f'<span class="pill">{esc(label)}</span><p class="d when">{esc(when)}</p>'
@@ -735,8 +734,12 @@ def free_slide(e: dict, rng: str) -> str:
 
 
 def free_series(name: str, group: list, rng: str) -> str:
-    """One slide for a whole cycle: its films by day, the time and place once if they are the same."""
+    """One slide for a whole cycle: its films by day, the time and place once if they are the same.
+    The same event on several days keeps its whole title, and its rows show only when (and where)."""
     first = group[0][0]
+    alike = len({fold(part) for _, part in group}) == 1
+    if alike:
+        name = first["title"]
     starts = [_times(e)[0] for e, _ in group]
     hours = {s.strftime("%H:%M") for (e, _), s in zip(group, starts) if not e.get("all_day")}
     venues = {place(e) for e, _ in group}
@@ -744,8 +747,9 @@ def free_series(name: str, group: list, rng: str) -> str:
     sub = " · ".join(([next(iter(venues))] if one_venue else []) + ([f"u {next(iter(hours))}"] if one_hour else []))
     rows = ""
     for (e, part), s in list(zip(group, starts))[:6]:
-        extra = ("" if one_hour or e.get("all_day") else f" · {s:%H:%M}") + ("" if one_venue else f" · {place(e)}")
-        rows += f'<div class="r"><b>{DAYS[s.weekday()][:3].capitalize()} {s.day}.{s.month}.</b><span>{esc(part + extra)}</span></div>'
+        bits = ([] if alike else [part]) + ([] if one_hour or e.get("all_day") else [f"{s:%H:%M}"]) \
+            + ([] if one_venue else [place(e)])
+        rows += f'<div class="r"><b>{DAYS[s.weekday()][:3].capitalize()} {s.day}.{s.month}.</b><span>{esc(" · ".join(bits))}</span></div>'
     more = f'<p class="more">I još {len(group) - 6} u programu.</p>' if len(group) > 6 else ""
     size = 96 if len(name) <= 18 else 84 if len(name) <= 30 else 72
     pic = next((p for p in (_photo(e) for e, _ in group) if p), "")
@@ -1041,12 +1045,12 @@ const t = document.getElementById(b.dataset.copy); try {{ await navigator.clipbo
 
 CSS = """
 :root{--ink:#0F0F0F;--muted:#5E5E58;--line:#E2E2DC;--line-strong:#D6D6CF;--soft:#F6F6F2;--soft-2:#F3F3EF;--accent:#FF4D00;
---display:"Bricolage Grotesque","Inter",system-ui,sans-serif;--text:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif}
+--display:"Commissioner","Inter",system-ui,sans-serif;--text:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;background:#fff;color:var(--ink);font:16px/1.5 var(--text)}
 a{color:inherit}:focus-visible{outline:2px solid #2B4BFF;outline-offset:2px}button{font:inherit;color:inherit;cursor:pointer}
 .wrap{width:100%;max-width:1128px;margin:0 auto;padding:0 16px}
 .top{border-bottom:1px solid var(--line)}.bar{display:flex;align-items:center;gap:10px;min-height:60px}
-.logo{font:800 28px/1 "Bricolage Grotesque","Inter",system-ui,sans-serif;letter-spacing:-.04em;text-decoration:none}.logo span{color:var(--accent)}
+.logo{font:800 28px/1 "Commissioner","Inter",system-ui,sans-serif;letter-spacing:-.04em;text-decoration:none}.logo span{color:var(--accent)}
 .city{display:inline-flex;align-items:center;min-height:32px;padding:0 10px;border:1px solid var(--line-strong);border-radius:999px;font-size:13px;font-weight:600}
 .back{margin-left:auto;display:inline-flex;align-items:center;gap:6px;min-height:44px;font-size:14px;font-weight:600;text-decoration:none}
 .event{display:grid;gap:22px;padding-top:16px;padding-bottom:56px}

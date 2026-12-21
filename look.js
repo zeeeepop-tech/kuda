@@ -1,7 +1,7 @@
 // kuda.: how the reader sees the site, the same on every page.
 // Ćirilica: the pages are written in Latin; with Ћирилица chosen, their text turns Cyrillic as it appears, also what the
 // page draws later (lists, an event's detail). Words from other languages (The Road, Cinestar), Roman numerals, the logo
-// and links stay in Latin. The headings' font (Bricolage Grotesque) has no Cyrillic letters, so they take Onest.
+// and links stay in Latin. The headings' font (Commissioner) has Cyrillic with the Serbian letter forms, so it stays.
 // The choices (Ћир/Lat in the home page's header, Tema: Svijetla / Tamna in every footer) stay in this browser; KUDA_LOOK,
 // at the top of each page, has already applied them before anything was drawn. Light is the default.
 (function () {
@@ -64,11 +64,6 @@
   }
 
   if (L.cyr) {
-    var font = document.createElement("link");
-    font.rel = "stylesheet";
-    font.href = "https://fonts.googleapis.com/css2?family=Onest:wght@500..800&display=swap";
-    document.head.appendChild(font);
-    root.style.setProperty("--display", '"Onest", "Inter", system-ui, sans-serif');
     document.title = toCyr(document.title);
     cyrillize(document.body);
     new MutationObserver(function (changes) {
