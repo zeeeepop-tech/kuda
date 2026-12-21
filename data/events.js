@@ -1,5 +1,5 @@
 window.KUDA_DATA = {
-  "generated_at": "2026-12-21T04:00:15+01:00",
+  "generated_at": "2026-12-21T09:30:17+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -13,7 +13,7 @@ window.KUDA_DATA = {
     "Cinestar Delta Planet: programme, 16 films, 63 film-days",
     "Sheet, row 14: skipped (no title)",
     "Sheet Palas: 9 films, 27 film-days, 17.12.–23.12.",
-    "Sheet: 40 events added by hand (20 from the form), 17 picture swaps, 5 rows in Sakrij",
+    "Sheet: 41 events added by hand (21 from the form), 17 picture swaps, 5 rows in Sakrij",
     "WARNING: Instagram radar: the token stopped working (API access blocked.). Meta blocked the access: look for an alert on the app's Dashboard at developers.facebook.com and for a security check on facebook.com, then make a new Page token in Graph API Explorer and save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions.",
     "Narodno pozorište RS: photos for 4 of 6 plays",
     "TMDB: sharper pictures for 17 of 18 films (3 looked up now)",
@@ -230,7 +230,7 @@ window.KUDA_DATA = {
       "seen": "2026-12-21"
     }
   },
-  "count": 139,
+  "count": 140,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -1380,6 +1380,20 @@ window.KUDA_DATA = {
       "description": "„Vrijeme za bajku“ Lutkajućeg pozorišta na Snješkovu, prazničnom programu Dječijeg pozorišta Republike Srpske. Snješkovo je do 30. decembra otvoreno svakog radnog dana od 17 do 20 časova.",
       "source": "kuda.",
       "score": 6
+    },
+    {
+      "id": "rucno-20261222-vece-kamerne-muzike-studenti-akademije-u",
+      "title": "Veče kamerne muzike: studenti Akademije umjetnosti UNIBL",
+      "category": "Muzika",
+      "start": "2026-12-22T19:00:00+01:00",
+      "all_day": false,
+      "venue": "Muzej savremene umjetnosti RS",
+      "price": "Ulaz slobodan",
+      "image": "https://drive.google.com/thumbnail?id=18KB3AkAqCpIVMJBA1iVjrxb8684eJx23&sz=w2000",
+      "url": "https://www.instagram.com/p/DhFrUg6NAgz/",
+      "description": "Koncert kamerne muzike studenata Akademije umjetnosti Univerziteta u Banjoj Luci, iz klasa red. prof. Timee Hotić i doc. Marije Pilipović.",
+      "source": "kuda.",
+      "score": 7
     },
     {
       "id": "cs-6560-20261222",
