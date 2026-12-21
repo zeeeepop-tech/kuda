@@ -1,25 +1,19 @@
 window.KUDA_DATA = {
-  "generated_at": "2026-12-21T10:19:22+01:00",
+  "generated_at": "2026-12-21T10:23:56+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
   "log": [
     "Narodno pozorište RS: REST API, 7 events",
-    "Banski dvor: REST API not available (HTTP 403), trying iCal",
-    "Banski dvor: iCal /events/?ical=1 failed (ValueError: no events in the feed)",
-    "Banski dvor: iCal /events/list/?ical=1 failed (ValueError: no events in the feed)",
-    "Banski dvor: page /events/ failed (ValueError: no event data on the page)",
-    "WARNING: Banski dvor gave 0 events. The site may have changed.",
-    "Gradsko pozorište Jazavac: no shows on the page (11938 characters, title: One moment, please...)",
-    "Gradsko pozorište Jazavac: repertoire page, 0 shows (0 with a start time)",
-    "WARNING: Gradsko pozorište Jazavac gave 0 events. The site may have changed.",
+    "Banski dvor: REST API, 1 events",
+    "Gradsko pozorište Jazavac: repertoire page, 2 shows (2 with a start time)",
     "Dječije pozorište RS: repertoire, 2 shows playing, 2 performances coming up",
     "SC Borik: table on /?page_id=6913, 79 rows with a date",
     "Gigstix: listing, 3 events in Banja Luka",
     "Cinestar Delta Planet: programme, 16 films, 63 film-days",
     "Sheet, row 14: skipped (no title)",
     "Sheet Palas: 9 films, 27 film-days, 17.12.–23.12.",
-    "Sheet: 41 events added by hand (21 from the form), 17 picture swaps, 5 rows in Sakrij",
+    "Sheet: 42 events added by hand (22 from the form), 17 picture swaps, 5 rows in Sakrij",
     "WARNING: Instagram radar: the token stopped working (API access blocked.). Meta blocked the access: look for an alert on the app's Dashboard at developers.facebook.com and for a security check on facebook.com, then make a new Page token in Graph API Explorer and save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions.",
     "Narodno pozorište RS: photos for 4 of 6 plays",
     "TMDB: sharper pictures for 17 of 18 films (3 looked up now)",
@@ -27,8 +21,6 @@ window.KUDA_DATA = {
     "Sheet Sakrij: 0 events hidden · rows with nothing on the site now: 2, 3, 4, 5, 6"
   ],
   "problems": [
-    "WARNING: Banski dvor gave 0 events. The site may have changed.",
-    "WARNING: Gradsko pozorište Jazavac gave 0 events. The site may have changed.",
     "Sheet, row 14: skipped (no title)",
     "WARNING: Instagram radar: the token stopped working (API access blocked.). Meta blocked the access: look for an alert on the app's Dashboard at developers.facebook.com and for a security check on facebook.com, then make a new Page token in Graph API Explorer and save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions."
   ],
@@ -240,7 +232,7 @@ window.KUDA_DATA = {
       "seen": "2026-12-21"
     }
   },
-  "count": 140,
+  "count": 141,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -1323,6 +1315,21 @@ window.KUDA_DATA = {
       "score": 6
     },
     {
+      "id": "rucno-20261222-koncert-klasicne-gitare-andree-obradovic",
+      "title": "Koncert klasične gitare Andree Obradović",
+      "category": "Muzika",
+      "start": "2026-12-22T18:00:00+01:00",
+      "all_day": false,
+      "venue": "Arhitektonsko-građevinsko-geodetski fakultet",
+      "hall": "Amfiteatar",
+      "price": "Besplatno",
+      "image": "https://drive.google.com/thumbnail?id=15AFls9mXWJK8T7dyc7psc8p5oAjRCoCS&sz=w2000",
+      "url": "https://www.instagram.com/p/DhNF1ecI5NY/",
+      "description": "Diplomski koncert Andree Obradović, studentkinje gitare na Akademiji umjetnosti Univerziteta u Banjoj Luci, iz klase prof. Nataše Jokić. Na programu: Y. Smirnov, M. M. Ponce, A. Dumond i F. Tarrega.",
+      "source": "kuda.",
+      "score": 6
+    },
+    {
       "id": "cp-oce-nas-20261222",
       "kind": "kino",
       "title": "Oče naš",
@@ -2053,8 +2060,10 @@ window.KUDA_DATA = {
     {
       "id": "rucno-20261223-otvaranje-izlozbe-izmedju-kontrakcije-i-",
       "title": "Otvaranje izložbe „Između kontrakcije i ekspanzije“ Milana Krajnovića",
+      "title_original": "Отварање изложбе „ИЗМЕЂУ КОНТРАКЦИЈЕ И ЕКСПАНЗИЈЕ“ аутора Милана Крајновића",
       "category": "Izložbe",
       "start": "2026-12-23T19:00:00+01:00",
+      "end": "2026-12-23T20:00:00+01:00",
       "all_day": false,
       "venue": "Banski dvor Kulturni centar",
       "hall": "Veliki izložbeni salon",
@@ -2063,6 +2072,9 @@ window.KUDA_DATA = {
       "url": "https://banskidvor.org/event/otvaranje-izlozbe-izmedju-kontrakcije-i-ekspanzije-autora-milana-krajnovica/",
       "description": "Izložba radova \"Između kontrakcije i ekspanzije\" akademskog umjetnika Milana Krajnovića publici donosi jedinstveno vizuelno istraživanje odnosa forme i praznine, crnog i bijelog, sažimanja i širenja.",
       "source": "kuda.",
+      "also_listed_at": [
+        "Banski dvor"
+      ],
       "score": 13
     },
     {
@@ -4133,18 +4145,20 @@ window.KUDA_DATA = {
     {
       "id": "rucno-20261229-cica-mica-i-njihova-prica",
       "title": "Čiča, Miča i njihova priča",
-      "title_original": "ПРЕДСТАВА: ЧИЧА МИЧА И ЊИХОВА ПРИЧА",
       "category": "Za djecu",
       "start": "2026-12-29T19:00:00+01:00",
       "all_day": false,
       "venue": "Gradsko pozorište Jazavac",
       "hall": "Dječija Juhu scena",
       "organizer": "GP Jazavac",
+      "note": "Preostale ulaznice u direktnoj prodaji",
       "image": "https://drive.google.com/thumbnail?id=1svnbARjZuqAQUP60DB80lTuBMeyp2T9f&sz=w2000",
       "url": "https://gpj.ba/repertoar/",
       "description": "Lutkarska predstava za djecu u dramatizaciji Aleksandra Vasiljevića i režiji Belinde Stijak, uz dodjelu paketića sa Deda Mrazom. Igraju Slobodan Perišić, Velimir Blanić i Mila Stanojević.",
       "source": "kuda.",
       "also_listed_at": [
+        "Gradsko pozorište Jazavac",
+        "Gradsko pozorište Jazavac",
         "SC Borik"
       ],
       "score": 25
