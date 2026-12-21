@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T09:40:00+01:00",
+  "generated_at": "2026-12-21T10:19:22+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -10,7 +10,7 @@
     "Banski dvor: iCal /events/list/?ical=1 failed (ValueError: no events in the feed)",
     "Banski dvor: page /events/ failed (ValueError: no event data on the page)",
     "WARNING: Banski dvor gave 0 events. The site may have changed.",
-    "Gradsko pozorište Jazavac: no shows on the page (11876 characters, title: One moment, please...)",
+    "Gradsko pozorište Jazavac: no shows on the page (11938 characters, title: One moment, please...)",
     "Gradsko pozorište Jazavac: repertoire page, 0 shows (0 with a start time)",
     "WARNING: Gradsko pozorište Jazavac gave 0 events. The site may have changed.",
     "Dječije pozorište RS: repertoire, 2 shows playing, 2 performances coming up",
@@ -52,6 +52,7 @@
     "izlozba slika sove i promocija knjige u svetu sova|2026-12-15",
     "karadjordje poslednja ispoved|2026-12-13",
     "ko prirodu prlja nadrlja|2026-12-18",
+    "koncert klasicne gitare andree obradovic|2026-12-22",
     "koncert studenata harmonike akademije umjetnosti unibl|2026-12-15",
     "koncert studenata violine akademije umjetnosti unibl|2026-12-16",
     "kud cajavec koncert izvodjackog ansambla|2026-12-20",
@@ -71,6 +72,7 @@
     "the first countdown kristijan molnar b2b after affair|2026-12-30",
     "u drustvu sa psihologom ispod novogodisnjih lampica kako se zaista osjecamo|2026-12-16",
     "ucene zene|2026-12-24",
+    "vece kamerne muzike au unibl|2026-12-22",
     "vece kamerne muzike studenata akademije umjetnosti unibl|2026-12-17",
     "vece kamerne muzike studenti akademije umjetnosti unibl|2026-12-22",
     "vrapcici praznicni mini koncert|2026-12-26",
@@ -1390,8 +1392,8 @@
       "score": 6
     },
     {
-      "id": "rucno-20261222-vece-kamerne-muzike-studenti-akademije-u",
-      "title": "Veče kamerne muzike: studenti Akademije umjetnosti UNIBL",
+      "id": "rucno-20261222-vece-kamerne-muzike-au-unibl",
+      "title": "Veče kamerne muzike AU UNIBL",
       "category": "Muzika",
       "start": "2026-12-22T19:00:00+01:00",
       "all_day": false,
