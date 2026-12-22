@@ -1,5 +1,5 @@
 window.KUDA_DATA = {
-  "generated_at": "2026-12-22T03:59:44+01:00",
+  "generated_at": "2026-12-22T09:04:56+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -13,7 +13,7 @@ window.KUDA_DATA = {
     "Cinestar Delta Planet: programme, 19 films, 86 film-days",
     "Sheet, row 13: skipped (no title)",
     "Sheet Palas: 9 films, 18 film-days, 17.12.–23.12.",
-    "Sheet: 41 events added by hand (23 from the form), 17 picture swaps, 7 rows in Sakrij",
+    "Sheet: 42 events added by hand (24 from the form), 17 picture swaps, 7 rows in Sakrij",
     "WARNING: Instagram radar: the token stopped working (API access blocked.). Meta blocked the access: look for an alert on the app's Dashboard at developers.facebook.com and for a security check on facebook.com, then make a new Page token in Graph API Explorer and save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions.",
     "Narodno pozorište RS: photos for 4 of 6 plays",
     "TMDB: sharper pictures for 20 of 21 films (4 looked up now)",
@@ -53,6 +53,7 @@ window.KUDA_DATA = {
     "monodrama narode moj jedna stranica dnevnika|2026-12-24",
     "ni riba ni meso|2026-12-24",
     "novogodisnja predstava|2026-12-10",
+    "novogodisnji koncert muzicke radionice carobne note|2026-12-28",
     "novogodisnji sajam umjetnost i rukotvorine|2026-12-25",
     "novogodisnji sajam umjetnost i rukotvorine|2026-12-26",
     "patrolne sape saobracajni junaci|2026-12-13",
@@ -239,7 +240,7 @@ window.KUDA_DATA = {
       "seen": "2026-12-22"
     }
   },
-  "count": 151,
+  "count": 152,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -3932,6 +3933,19 @@ window.KUDA_DATA = {
         "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
         "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
       ]
+    },
+    {
+      "id": "rucno-20261228-novogodisnji-koncert-muzicke-radionice-c",
+      "title": "Novogodišnji koncert muzičke radionice „Čarobne note“",
+      "category": "Za djecu",
+      "start": "2026-12-28T18:00:00+01:00",
+      "all_day": false,
+      "venue": "Dom omladine Banja Luka",
+      "image": "https://drive.google.com/thumbnail?id=1ng2SJeadAdEaSQY2KKu2d7kTDP4CSPtA&sz=w2000",
+      "url": "https://www.instagram.com/p/DhNu6dJIu4D/",
+      "description": "Novogodišnji koncert djevojčica i dječaka koji pohađaju muzičke programe radionice „Čarobne note“. Gosti su djeca iz Banjalučkog violinskog studija. Na programu su poznate melodije, uz prazničnu atmosferu.",
+      "source": "kuda.",
+      "score": 6
     },
     {
       "id": "cs-6607-20261228",
