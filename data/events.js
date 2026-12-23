@@ -1,12 +1,18 @@
 window.KUDA_DATA = {
-  "generated_at": "2026-12-23T14:53:40+01:00",
+  "generated_at": "2026-12-23T15:22:40+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
   "log": [
     "Narodno pozorište RS: REST API, 5 events",
-    "Banski dvor: REST API, 1 events",
-    "Gradsko pozorište Jazavac: repertoire page, 2 shows (2 with a start time)",
+    "Banski dvor: REST API not available (HTTP 403), trying iCal",
+    "Banski dvor: iCal /events/?ical=1 failed (ValueError: no events in the feed)",
+    "Banski dvor: iCal /events/list/?ical=1 failed (ValueError: no events in the feed)",
+    "Banski dvor: page /events/ failed (ValueError: no event data on the page)",
+    "WARNING: Banski dvor gave 0 events. The site may have changed.",
+    "Gradsko pozorište Jazavac: no shows on the page (12077 characters, title: One moment, please...)",
+    "Gradsko pozorište Jazavac: repertoire page, 0 shows (0 with a start time)",
+    "WARNING: Gradsko pozorište Jazavac gave 0 events. The site may have changed.",
     "Dječije pozorište RS: repertoire, 2 shows playing, 2 performances coming up",
     "SC Borik: table on /?page_id=6913, 79 rows with a date",
     "Gigstix: listing, 3 events in Banja Luka",
@@ -21,6 +27,8 @@ window.KUDA_DATA = {
     "Sheet Sakrij: 0 events hidden · rows with nothing on the site now: 2, 3, 4, 5, 6, 7, 8"
   ],
   "problems": [
+    "WARNING: Banski dvor gave 0 events. The site may have changed.",
+    "WARNING: Gradsko pozorište Jazavac gave 0 events. The site may have changed.",
     "Sheet, row 12: skipped (no title)",
     "WARNING: Instagram radar: the token stopped working (API access blocked.). Meta blocked the access: look for an alert on the app's Dashboard at developers.facebook.com and for a security check on facebook.com, then make a new Page token in Graph API Explorer and save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions."
   ],
@@ -728,10 +736,8 @@ window.KUDA_DATA = {
     {
       "id": "rucno-20261223-otvaranje-izlozbe-izmedju-kontrakcije-i-",
       "title": "Otvaranje izložbe „Između kontrakcije i ekspanzije“ Milana Krajnovića",
-      "title_original": "Отварање изложбе „ИЗМЕЂУ КОНТРАКЦИЈЕ И ЕКСПАНЗИЈЕ“ аутора Милана Крајновића",
       "category": "Izložbe",
       "start": "2026-12-23T19:00:00+01:00",
-      "end": "2026-12-23T20:00:00+01:00",
       "all_day": false,
       "venue": "Banski dvor Kulturni centar",
       "hall": "Veliki izložbeni salon",
@@ -740,9 +746,6 @@ window.KUDA_DATA = {
       "url": "https://banskidvor.org/event/otvaranje-izlozbe-izmedju-kontrakcije-i-ekspanzije-autora-milana-krajnovica/",
       "description": "Izložba radova \"Između kontrakcije i ekspanzije\" akademskog umjetnika Milana Krajnovića publici donosi jedinstveno vizuelno istraživanje odnosa forme i praznine, crnog i bijelog, sažimanja i širenja.",
       "source": "kuda.",
-      "also_listed_at": [
-        "Banski dvor"
-      ],
       "score": 13
     },
     {
@@ -3670,20 +3673,18 @@ window.KUDA_DATA = {
     {
       "id": "rucno-20261229-cica-mica-i-njihova-prica",
       "title": "Čiča, Miča i njihova priča",
+      "title_original": "ПРЕДСТАВА: ЧИЧА МИЧА И ЊИХОВА ПРИЧА",
       "category": "Za djecu",
       "start": "2026-12-29T19:00:00+01:00",
       "all_day": false,
       "venue": "Gradsko pozorište Jazavac",
       "hall": "Dječija Juhu scena",
       "organizer": "GP Jazavac",
-      "note": "Preostale ulaznice u direktnoj prodaji",
       "image": "https://drive.google.com/thumbnail?id=1svnbARjZuqAQUP60DB80lTuBMeyp2T9f&sz=w2000",
       "url": "https://gpj.ba/repertoar/",
       "description": "Lutkarska predstava za djecu u dramatizaciji Aleksandra Vasiljevića i režiji Belinde Stijak, uz dodjelu paketića sa Deda Mrazom. Igraju Slobodan Perišić, Velimir Blanić i Mila Stanojević.",
       "source": "kuda.",
       "also_listed_at": [
-        "Gradsko pozorište Jazavac",
-        "Gradsko pozorište Jazavac",
         "SC Borik"
       ],
       "score": 25
