@@ -20,6 +20,7 @@ original pictures. images.json lets you swap in better pictures (see the file).
 """
 from __future__ import annotations
 
+import base64
 import datetime as dt
 import hashlib
 import html
@@ -1704,6 +1705,30 @@ def list_page(kind: str, events: list, today: dt.date, updated: str, sources: li
 # ------------------------------------------------------------------ build
 
 
+def map_places() -> None:
+    """The places on the city map: mapa/mjesta.json, made by the editable list of places ("Mjesta na mapi"), becomes
+    mapa/mjesta.js, which the map loads. A file uploaded by hand can carry new pictures inside; they are saved here as
+    files. The newest mjesta*.json counts, because a browser names a second download "mjesta (1).json"."""
+    lists = []
+    for f in (ROOT / "mapa").glob("mjesta*.json"):
+        try:
+            found = json.loads(f.read_text(encoding="utf-8"))
+            lists.append((found["kad"], found["mjesta"]))
+        except (ValueError, KeyError, TypeError) as ex:
+            print(f"  mapa/{f.name} not read: {ex}")
+    places = max(lists, key=lambda x: x[0])[1] if lists else []
+    for p in places:
+        picture = re.fullmatch(r"data:image/jpeg;base64,([\w+/]+=*)", p.get("s") or "", re.ASCII)
+        if picture:
+            name = f"{slugify(p['id'], 50)}-{hashlib.sha1(picture[1].encode()).hexdigest()[:8]}.jpg"
+            (OUT / "mapa" / "slike").mkdir(exist_ok=True)
+            (OUT / "mapa" / "slike" / name).write_bytes(base64.b64decode(picture[1]))
+            p["s"] = f"slike/{name}"
+    text = json.dumps(places, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    (OUT / "mapa" / "mjesta.js").write_text(f"window.KUDA_MJESTA={text};\n", encoding="utf-8")
+    print(f"city map: {len(places)} places")
+
+
 def main() -> int:
     data = json.loads((ROOT / "data" / "events.json").read_text(encoding="utf-8"))
     events = data.get("events", [])
@@ -1753,7 +1778,8 @@ def main() -> int:
     (OUT / "dodaj").mkdir()
     (OUT / "dodaj" / "index.html").write_text(add_page(data.get("form"), sources), encoding="utf-8")
     if (ROOT / "mapa").exists():  # the city map is a ready-made page; it gets the same head parts as every other page
-        shutil.copytree(ROOT / "mapa", OUT / "mapa")
+        shutil.copytree(ROOT / "mapa", OUT / "mapa", ignore=shutil.ignore_patterns("*.json"))
+        map_places()
         page = OUT / "mapa" / "index.html"
         page.write_text(page.read_text(encoding="utf-8").replace("<!-- kuda: head -->", f"{LOOK_HEAD}\n{APP_HEAD}\n{GOATCOUNTER}"), encoding="utf-8")
     local_today = _local_today()
