@@ -11,6 +11,7 @@ Writes _site/ with:
   img/                          pictures resized for the site; posters keep their whole design
   og.png, favicon-32.png, apple-touch-icon.png   share image and icons
   manifest.webmanifest, sw.js, icon-*.png        the site as a phone app: home-screen icon, opens offline
+  mapa/                         the illustrated city map, copied from mapa/ (it reads data/events.json)
   sitemap.xml, robots.txt, 404.html
 
 Runs on GitHub every morning after collect.py. Pictures need Pillow (pip install pillow) and the
@@ -1261,7 +1262,7 @@ def mailto(subject: str, body: str = "") -> str:
 def footer(sources: list) -> str:
     return f"""<footer><div class="wrap"><span class="logo">kuda<span>.</span></span>
 <p>Nezavisni vodič kroz kulturu Banjaluke. Podaci se preuzimaju sa zvaničnih stranica ustanova, a svaki događaj vodi na izvor.</p>
-<p class="links"><a href="/danas/">Danas</a> · <a href="/vikend/">Vikend</a> · <a href="/besplatno/">Besplatno</a> · <a href="/dodaj/">Dodaj događaj</a> · <a href="/#app">Aplikacija</a> · Kontakt: <a href="mailto:{CONTACT}">{CONTACT}</a></p>
+<p class="links"><a href="/danas/">Danas</a> · <a href="/vikend/">Vikend</a> · <a href="/besplatno/">Besplatno</a> · <a href="/mapa/">Mapa</a> · <a href="/dodaj/">Dodaj događaj</a> · <a href="/#app">Aplikacija</a> · Kontakt: <a href="mailto:{CONTACT}">{CONTACT}</a></p>
 <p>Izvori: {esc(" · ".join(sources))}</p>{LOOK_SWITCHES}</div></footer>
 <script src="/look.js"></script>"""
 
@@ -1751,6 +1752,10 @@ def main() -> int:
     (OUT / "404.html").write_text(not_found_page(sources), encoding="utf-8")
     (OUT / "dodaj").mkdir()
     (OUT / "dodaj" / "index.html").write_text(add_page(data.get("form"), sources), encoding="utf-8")
+    if (ROOT / "mapa").exists():  # the city map is a ready-made page; it gets the same head parts as every other page
+        shutil.copytree(ROOT / "mapa", OUT / "mapa")
+        page = OUT / "mapa" / "index.html"
+        page.write_text(page.read_text(encoding="utf-8").replace("<!-- kuda: head -->", f"{LOOK_HEAD}\n{APP_HEAD}\n{GOATCOUNTER}"), encoding="utf-8")
     local_today = _local_today()
     try:
         made_at = dt.datetime.fromisoformat(data["generated_at"])
@@ -1763,7 +1768,7 @@ def main() -> int:
 
     today = local_today.isoformat()  # Banja Luka's date, like the pages (just before midnight UTC it's the next day)
     urls = ([f"{SITE_URL}/"] + [f"{SITE_URL}/{kind}/" for kind, _ in LISTS] + [f"{SITE_URL}/dodaj/"]
-            + [f"{SITE_URL}/{e['page']}" for e in events])
+            + ([f"{SITE_URL}/mapa/"] if (OUT / "mapa").exists() else []) + [f"{SITE_URL}/{e['page']}" for e in events])
     (OUT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"  <url><loc>{esc(u)}</loc><lastmod>{today}</lastmod></url>\n" for u in urls) + "</urlset>\n",
