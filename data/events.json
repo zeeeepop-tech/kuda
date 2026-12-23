@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:56:02+01:00",
+  "generated_at": "2026-12-23T16:56:52+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -276,188 +276,6 @@
       "score": 7
     },
     {
-      "id": "cs-6517-20261223",
-      "kind": "kino",
-      "title": "Osvetnici: Uspon Doktora Dooma",
-      "film": "Osvetnici: Uspon Doktora Dooma",
-      "category": "Kino",
-      "start": "2026-12-23T15:45:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "SF",
-      "duration": "2h 30min",
-      "showtimes": [
-        {
-          "time": "15:45",
-          "hall": "Sala 5",
-          "format": "SCREENX - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma/91F01000023IXUNOEM"
-        },
-        {
-          "time": "21:15",
-          "hall": "Sala 5",
-          "format": "SCREENX - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma/B1F01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma/6517",
-      "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
-      "source": "Cinestar Delta Planet",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
-        "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
-        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
-        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg"
-      ]
-    },
-    {
-      "id": "cs-6359-20261223",
-      "kind": "kino",
-      "title": "Dina: Treći dio",
-      "film": "Dina: Treći dio",
-      "category": "Kino",
-      "start": "2026-12-23T16:00:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "SF",
-      "duration": "2h 30min",
-      "showtimes": [
-        {
-          "time": "16:00",
-          "hall": "Sala 2",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dina-treci-dio/08D01000023IXUNOEM"
-        },
-        {
-          "time": "17:30",
-          "hall": "Sala 3",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dina-treci-dio/6DE01000023IXUNOEM"
-        },
-        {
-          "time": "19:00",
-          "hall": "Sala 2",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dina-treci-dio/68D01000023IXUNOEM"
-        },
-        {
-          "time": "21:25",
-          "hall": "Sala 6",
-          "format": "4DX - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dina-treci-dio/D9D01000023IXUNOEM"
-        },
-        {
-          "time": "22:00",
-          "hall": "Sala 2",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dina-treci-dio/C8D01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dina-treci-dio/6359",
-      "description": "Finale trilogije donosi snažniji, brži i vizualno impresivniji spektakl. Radnja se odvija 17 godina nakon prethodnog poglavlja i baca nas ravno u sudbonosni uspon Paula Atreidesa – čovjeka koji više nije samo nasljednik, već arhitekt vlastite, gotovo božanske sudbine. Drevni…",
-      "source": "Cinestar Delta Planet",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
-        "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
-        "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
-        "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
-      ]
-    },
-    {
-      "id": "cs-6612-20261223",
-      "kind": "kino",
-      "title": "Osvetnici: Uspon Doktora Dooma - Infinity Vision",
-      "film": "Osvetnici: Uspon Doktora Dooma",
-      "category": "Kino",
-      "start": "2026-12-23T16:00:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "SF",
-      "duration": "2h 31min",
-      "showtimes": [
-        {
-          "time": "16:00",
-          "hall": "Sala 6",
-          "format": "4DX - 3D - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/57D01000023IXUNOEM"
-        },
-        {
-          "time": "16:25",
-          "hall": "Sala 1",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/66D01000023IXUNOEM"
-        },
-        {
-          "time": "19:15",
-          "hall": "Sala 1",
-          "format": "3D - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/96D01000023IXUNOEM"
-        },
-        {
-          "time": "22:15",
-          "hall": "Sala 1",
-          "format": "3D - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/07D01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/6612",
-      "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
-      "source": "Cinestar Delta Planet",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
-        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
-        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
-        "https://image.tmdb.org/t/p/w1280/vEfc6KRianTgAw66NXxNtHX0zap.jpg"
-      ]
-    },
-    {
-      "id": "cs-6607-20261223",
-      "kind": "kino",
-      "title": "Asterix: Kraljevstvo Nubije",
-      "film": "Asterix: Kraljevstvo Nubije",
-      "category": "Kino",
-      "start": "2026-12-23T16:00:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Animirani",
-      "duration": "1h 26min",
-      "showtimes": [
-        {
-          "time": "16:00",
-          "hall": "Sala 4",
-          "format": "SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/BEE01000023IXUNOEM"
-        },
-        {
-          "time": "17:45",
-          "hall": "Sala 4",
-          "format": "SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/1FE01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/qiJcTzvbjbqDNa4paTkOpRrzH6x.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/sXkqpLj3Ew146Qxuq7SSodKW0xv.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/asterix-kraljevstvo-nubije/6607",
-      "description": "Najhrabriji galski junaci ponovno kreću u nezaboravnu pustolovinu – samo što su ovog puta neustrašivi ratnici pretvoreni u nestašnu djecu! Kada rijedak eliksir mladosti slučajno završi u čarobnom napitku, nepokorivi Gali pretvore se u bezopasne mališane. Kako bi pronašli…",
-      "source": "Cinestar Delta Planet",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/31GB26r31KkcU0IdhYRj8F8KmGc.jpg",
-        "https://image.tmdb.org/t/p/w1280/r8FljaXNSvCLvIRa7GNVcNQ0UQg.jpg",
-        "https://image.tmdb.org/t/p/w1280/kSO0Cex3UlD6lqsugSNmkGLSp1K.jpg",
-        "https://image.tmdb.org/t/p/w1280/8vkIVXQDQTIAigGgYiylrKDvOP1.jpg"
-      ]
-    },
-    {
       "id": "cp-asterix-kraljevstvo-nubije-20261223",
       "kind": "kino",
       "title": "Asterix: Kraljevstvo Nubije",
@@ -630,6 +448,88 @@
       ]
     },
     {
+      "id": "cs-6359-20261223",
+      "kind": "kino",
+      "title": "Dina: Treći dio",
+      "film": "Dina: Treći dio",
+      "category": "Kino",
+      "start": "2026-12-23T17:30:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "SF",
+      "duration": "2h 30min",
+      "showtimes": [
+        {
+          "time": "17:30",
+          "hall": "Sala 3",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dina-treci-dio/6DE01000023IXUNOEM"
+        },
+        {
+          "time": "19:00",
+          "hall": "Sala 2",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dina-treci-dio/68D01000023IXUNOEM"
+        },
+        {
+          "time": "21:25",
+          "hall": "Sala 6",
+          "format": "4DX - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dina-treci-dio/D9D01000023IXUNOEM"
+        },
+        {
+          "time": "22:00",
+          "hall": "Sala 2",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dina-treci-dio/C8D01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dina-treci-dio/6359",
+      "description": "Finale trilogije donosi snažniji, brži i vizualno impresivniji spektakl. Radnja se odvija 17 godina nakon prethodnog poglavlja i baca nas ravno u sudbonosni uspon Paula Atreidesa – čovjeka koji više nije samo nasljednik, već arhitekt vlastite, gotovo božanske sudbine. Drevni…",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+        "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+        "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
+        "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
+      ]
+    },
+    {
+      "id": "cs-6607-20261223",
+      "kind": "kino",
+      "title": "Asterix: Kraljevstvo Nubije",
+      "film": "Asterix: Kraljevstvo Nubije",
+      "category": "Kino",
+      "start": "2026-12-23T17:45:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Animirani",
+      "duration": "1h 26min",
+      "showtimes": [
+        {
+          "time": "17:45",
+          "hall": "Sala 4",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/1FE01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/qiJcTzvbjbqDNa4paTkOpRrzH6x.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/sXkqpLj3Ew146Qxuq7SSodKW0xv.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/asterix-kraljevstvo-nubije/6607",
+      "description": "Najhrabriji galski junaci ponovno kreću u nezaboravnu pustolovinu – samo što su ovog puta neustrašivi ratnici pretvoreni u nestašnu djecu! Kada rijedak eliksir mladosti slučajno završi u čarobnom napitku, nepokorivi Gali pretvore se u bezopasne mališane. Kako bi pronašli…",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/31GB26r31KkcU0IdhYRj8F8KmGc.jpg",
+        "https://image.tmdb.org/t/p/w1280/r8FljaXNSvCLvIRa7GNVcNQ0UQg.jpg",
+        "https://image.tmdb.org/t/p/w1280/kSO0Cex3UlD6lqsugSNmkGLSp1K.jpg",
+        "https://image.tmdb.org/t/p/w1280/8vkIVXQDQTIAigGgYiylrKDvOP1.jpg"
+      ]
+    },
+    {
       "id": "cp-oce-nas-20261223",
       "kind": "kino",
       "title": "Oče naš",
@@ -773,6 +673,44 @@
       "score": 45
     },
     {
+      "id": "cs-6612-20261223",
+      "kind": "kino",
+      "title": "Osvetnici: Uspon Doktora Dooma - Infinity Vision",
+      "film": "Osvetnici: Uspon Doktora Dooma",
+      "category": "Kino",
+      "start": "2026-12-23T19:15:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "SF",
+      "duration": "2h 31min",
+      "showtimes": [
+        {
+          "time": "19:15",
+          "hall": "Sala 1",
+          "format": "3D - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/96D01000023IXUNOEM"
+        },
+        {
+          "time": "22:15",
+          "hall": "Sala 1",
+          "format": "3D - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/07D01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/6612",
+      "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
+        "https://image.tmdb.org/t/p/w1280/vEfc6KRianTgAw66NXxNtHX0zap.jpg"
+      ]
+    },
+    {
       "id": "cs-6560-20261223",
       "kind": "kino",
       "title": "Godina nulta: Kristovo rođenje",
@@ -897,6 +835,38 @@
         "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
         "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
         "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
+      ]
+    },
+    {
+      "id": "cs-6517-20261223",
+      "kind": "kino",
+      "title": "Osvetnici: Uspon Doktora Dooma",
+      "film": "Osvetnici: Uspon Doktora Dooma",
+      "category": "Kino",
+      "start": "2026-12-23T21:15:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "SF",
+      "duration": "2h 30min",
+      "showtimes": [
+        {
+          "time": "21:15",
+          "hall": "Sala 5",
+          "format": "SCREENX - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma/B1F01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma/6517",
+      "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg"
       ]
     },
     {
