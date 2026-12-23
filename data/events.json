@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T03:58:06+01:00",
+  "generated_at": "2026-12-23T08:53:39+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -13,7 +13,7 @@
     "Cinestar Delta Planet: programme, 19 films, 80 film-days",
     "Sheet, row 12: skipped (no title)",
     "Sheet Palas: 9 films, 9 film-days, 17.12.–23.12.",
-    "Sheet: 34 events added by hand (19 from the form), 17 picture swaps, 7 rows in Sakrij",
+    "Sheet: 37 events added by hand (22 from the form), 17 picture swaps, 7 rows in Sakrij",
     "WARNING: Instagram radar: the token stopped working (API access blocked.). Meta blocked the access: look for an alert on the app's Dashboard at developers.facebook.com and for a security check on facebook.com, then make a new Page token in Graph API Explorer and save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions.",
     "Narodno pozorište RS: photos for 4 of 5 plays",
     "TMDB: sharper pictures for 20 of 21 films (4 looked up now)",
@@ -26,6 +26,7 @@
   ],
   "form": "https://docs.google.com/forms/d/e/1FAIpQLSflNv7M4L31t8sBUV0ctrHxFMpU8Gq9oHSv1_KasTwuyW5OhA/viewform",
   "asked": [
+    "back in time vol 2|2027-01-01",
     "banja luka dance fest 2026|2026-12-12",
     "dani dis teatra komedija o odrastanju|2026-12-20",
     "dani dis teatra komedija za odrastanje|2026-12-20",
@@ -51,11 +52,13 @@
     "luton scepa|2026-12-18",
     "matinee all day wrong mladen tomic nebs jack dj tibor|2026-12-31",
     "monodrama narode moj jedna stranica dnevnika|2026-12-24",
+    "natasha afro tech house dj set|2026-12-26",
     "ni riba ni meso|2026-12-24",
     "novogodisnja predstava|2026-12-10",
     "novogodisnji koncert muzicke radionice carobne note|2026-12-28",
     "novogodisnji sajam umjetnost i rukotvorine|2026-12-25",
     "novogodisnji sajam umjetnost i rukotvorine|2026-12-26",
+    "novogodisnji vintage bl|2026-12-27",
     "patrolne sape saobracajni junaci|2026-12-13",
     "poetski teatar saputnici milan rakic izmedju rijeci i tisine|2026-12-22",
     "promocija knjige pamcenje u stihu marije sarafijanovic|2026-12-22",
@@ -240,7 +243,7 @@
       "seen": "2026-12-23"
     }
   },
-  "count": 128,
+  "count": 131,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -2408,6 +2411,19 @@
       "score": 6
     },
     {
+      "id": "rucno-20261226-natasha-afro-tech-house-dj-set",
+      "title": "Natasha, afro tech house DJ set",
+      "category": "Muzika",
+      "start": "2026-12-26T21:00:00+01:00",
+      "all_day": false,
+      "venue": "Eklektik bar",
+      "image": "https://drive.google.com/thumbnail?id=1vi2vjAI3F0_JSTKc3lAmVvpEt9S3htyb&sz=w2000",
+      "url": "https://www.instagram.com/p/DhNLYfngEBS/",
+      "description": "Nataša Radanović, poznata kao Natasha, profesionalno se bavi pokretom, plesom i muzikom. Ovaj put je za DJ pultom, sa selekcijom afro-tech i house muzike. Rezervacije preko Eklektik bara.",
+      "source": "kuda.",
+      "score": 6
+    },
+    {
       "id": "cs-6623-20261226",
       "kind": "kino",
       "title": "Boiúna demon Amazone",
@@ -2438,6 +2454,20 @@
         "https://image.tmdb.org/t/p/w1280/4UUUB9c4GT7pWlBE3DyK0T7FqLC.jpg",
         "https://image.tmdb.org/t/p/w1280/nyDJvkbNGMa31huBvyAgryg0PeM.jpg"
       ]
+    },
+    {
+      "id": "rucno-20261227-novogodisnji-vintage-bl",
+      "title": "Novogodišnji Vintage BL",
+      "category": "Ostalo",
+      "start": "2026-12-27T11:00:00+01:00",
+      "all_day": false,
+      "venue": "Dom omladine Banja Luka",
+      "price": "Besplatno",
+      "image": "https://drive.google.com/thumbnail?id=1Mni4B954a4zEeSJEuqpcpCu7sQSDRnFZ&sz=w2000",
+      "url": "https://www.instagram.com/p/Dgz3tJcgF2Q/",
+      "description": "Zimsko izdanje sajma Vintage BL: kolekcionarstvo, vintage predmeti i rukotvorine, pravo mjesto za praznični vintage ulov. Sajam radi od 11 do 19 sati.",
+      "source": "kuda.",
+      "score": 6
     },
     {
       "id": "dp-bf4248e6-202612271100",
@@ -4131,6 +4161,20 @@
       "image": "https://drive.google.com/thumbnail?id=1W51_anUMTlMb83rehP7VwgnUyyE8kpwa&sz=w2000",
       "url": "https://www.instagram.com/p/Dg-2MhuA0Z2/",
       "description": "Matine na Staru godinu na prvom spratu Café Mambo. Puštaju Mladen Tomić, Nebs Jack i DJ Tibor, od 11 sati.",
+      "source": "kuda.",
+      "score": 6
+    },
+    {
+      "id": "rucno-20270101-back-in-time-vol-2",
+      "title": "Back in Time Vol. 2",
+      "category": "Muzika",
+      "start": "2027-01-01T22:00:00+01:00",
+      "all_day": false,
+      "venue": "KSET",
+      "price": "10 KM",
+      "image": "https://drive.google.com/thumbnail?id=1NWmm8jGSTws_tVG2CfK9MHMkC9ZOmv3q&sz=w2000",
+      "url": "https://www.instagram.com/p/DhQdWY8ROx0/",
+      "description": "Novogodišnja žurka koja vraća u vrijeme kad je elektronska scena u Banjaluci bila najaktivnija. Puštaju DaVinči, Mijović, Red Nine, Robert S, Stef i Wade Newhouse, koji su godinama organizovali žurke u gradu. Ulaznice na ulazu.",
       "source": "kuda.",
       "score": 6
     },
