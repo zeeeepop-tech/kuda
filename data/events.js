@@ -1,5 +1,5 @@
 window.KUDA_DATA = {
-  "generated_at": "2026-12-24T10:25:45+01:00",
+  "generated_at": "2026-12-24T10:53:20+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -17,18 +17,14 @@ window.KUDA_DATA = {
     "Sheet: 33 events added by hand (20 from the form), 17 picture swaps, 7 rows in Sakrij",
     "WARNING: Instagram radar: the token stopped working (API access blocked.). Meta blocked the access: look for an alert on the app's Dashboard at developers.facebook.com and for a security check on facebook.com, then make a new Page token in Graph API Explorer and save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions.",
     "Narodno pozorište RS: photos for 3 of 4 plays",
-    "Sheet Palas: could not find a picture for \"Angry Birds 3 film\" on TMDB (add one in the tab Slike)",
-    "Sheet Palas: could not find a picture for \"Džumandži: Otvoreni svijet\" on TMDB (add one in the tab Slike)",
-    "TMDB: sharper pictures for 20 of 22 films (8 looked up now)",
-    "Premieres: Angry Birds 3 film (Premijera, 24.12.), Angry Birds Film 3 (Pretpremijera, 24.12.), Džumandži: Otvoreni svijet (Premijera, 24.12.), Fantom opere (Premijera, 24.12.), Saligia (Premijera, 24.12.), Zvjerolucija (Pretpremijera, 31.12.)",
+    "TMDB: sharper pictures for 20 of 20 films (6 looked up now)",
+    "Premieres: Angry Birds Film 3 (Premijera, 24.12.), Angry Birds Film 3 (Pretpremijera, 24.12.), Fantom opere (Premijera, 24.12.), Saligia (Premijera, 24.12.), Zvjerolucija (Pretpremijera, 31.12.)",
     "Sheet Sakrij: 0 events hidden · rows with nothing on the site now: 2, 3, 4, 5, 6, 7, 8"
   ],
   "problems": [
     "WARNING: Banski dvor gave 0 events. The site may have changed.",
     "Sheet, row 11: skipped (no title)",
-    "WARNING: Instagram radar: the token stopped working (API access blocked.). Meta blocked the access: look for an alert on the app's Dashboard at developers.facebook.com and for a security check on facebook.com, then make a new Page token in Graph API Explorer and save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions.",
-    "Sheet Palas: could not find a picture for \"Angry Birds 3 film\" on TMDB (add one in the tab Slike)",
-    "Sheet Palas: could not find a picture for \"Džumandži: Otvoreni svijet\" on TMDB (add one in the tab Slike)"
+    "WARNING: Instagram radar: the token stopped working (API access blocked.). Meta blocked the access: look for an alert on the app's Dashboard at developers.facebook.com and for a security check on facebook.com, then make a new Page token in Graph API Explorer and save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions."
   ],
   "form": "https://docs.google.com/forms/d/e/1FAIpQLSflNv7M4L31t8sBUV0ctrHxFMpU8Gq9oHSv1_KasTwuyW5OhA/viewform",
   "asked": [
@@ -318,10 +314,10 @@ window.KUDA_DATA = {
       "score": 13
     },
     {
-      "id": "cp-angry-birds-3-film-20261224",
+      "id": "cp-angry-birds-film-3-20261224",
       "kind": "kino",
-      "title": "Angry Birds 3 film",
-      "film": "Angry Birds 3 film",
+      "title": "Angry Birds Film 3",
+      "film": "Angry Birds Film 3",
       "category": "Kino",
       "start": "2026-12-24T15:30:00+01:00",
       "all_day": false,
@@ -337,8 +333,18 @@ window.KUDA_DATA = {
         }
       ],
       "note": "Sinhronizovano · Novo na repertoaru",
+      "image": "https://image.tmdb.org/t/p/w780/idFS5iEF1CitUWAaezrQW7y69CL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+      "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
+      "description": "Ove zime, jedna ljutita ptica imaće najveći izazov do sada, da preživi roditeljstvo a usput i spasi svijet!",
       "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/bFR8ldO9h3ROEzocDsPQEbRArMV.jpg",
+        "https://image.tmdb.org/t/p/w1280/dPTnuavr8eQ4kJXHBOEJczBYemP.jpg",
+        "https://image.tmdb.org/t/p/w1280/3Wm2WzM4nmK8JHldvET7BxR9N1P.jpg",
+        "https://image.tmdb.org/t/p/w1280/1UxNHqhSoFvNDPyilMZxScEpdhU.jpg"
+      ],
       "premiere": "Premijera"
     },
     {
@@ -571,10 +577,10 @@ window.KUDA_DATA = {
       ]
     },
     {
-      "id": "cp-dzumandzi-otvoreni-svijet-20261224",
+      "id": "cp-jumanji-otvoreni-svijet-20261224",
       "kind": "kino",
-      "title": "Džumandži: Otvoreni svijet",
-      "film": "Džumandži: Otvoreni svijet",
+      "title": "Jumanji: Otvoreni svijet",
+      "film": "Jumanji: Otvoreni svijet",
       "category": "Kino",
       "start": "2026-12-24T16:40:00+01:00",
       "all_day": false,
@@ -602,9 +608,18 @@ window.KUDA_DATA = {
         }
       ],
       "note": "Novo na repertoaru",
+      "image": "https://image.tmdb.org/t/p/w780/3N1f9Ht3WFvjYgFur6lkryDXt68.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
+      "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
+      "description": "Ovog Božića, Dwayne Johnson, Kevin Hart, Jack Black i Karen Gillan ponovno se okupljaju u filmu Jumanji: Otvoreni svijet, urnebesnom finalnom nastavku globalno omiljene akcijsko-avanturističke trilogije. Naši su heroji i prije uspijevali pobjeći iz opasnih džungli Jumanjija, no…",
       "source": "Cineplexx Palas",
-      "premiere": "Premijera"
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/y959Geigvoqahys9jBEs05aPLC0.jpg",
+        "https://image.tmdb.org/t/p/w1280/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
+        "https://image.tmdb.org/t/p/w1280/3u8KLfkVDBwim7XAqMan5zXtber.jpg",
+        "https://image.tmdb.org/t/p/w1280/pYN5Zjc3l1hj2hMeBbzRYDYTC1E.jpg"
+      ]
     },
     {
       "id": "cs-6612-20261224",
@@ -983,10 +998,10 @@ window.KUDA_DATA = {
       "score": 4
     },
     {
-      "id": "cp-angry-birds-3-film-20261225",
+      "id": "cp-angry-birds-film-3-20261225",
       "kind": "kino",
-      "title": "Angry Birds 3 film",
-      "film": "Angry Birds 3 film",
+      "title": "Angry Birds Film 3",
+      "film": "Angry Birds Film 3",
       "category": "Kino",
       "start": "2026-12-25T15:30:00+01:00",
       "all_day": false,
@@ -1002,8 +1017,18 @@ window.KUDA_DATA = {
         }
       ],
       "note": "Sinhronizovano · Novo na repertoaru",
+      "image": "https://image.tmdb.org/t/p/w780/idFS5iEF1CitUWAaezrQW7y69CL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+      "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
-      "source": "Cineplexx Palas"
+      "description": "Ove zime, jedna ljutita ptica imaće najveći izazov do sada, da preživi roditeljstvo a usput i spasi svijet!",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/bFR8ldO9h3ROEzocDsPQEbRArMV.jpg",
+        "https://image.tmdb.org/t/p/w1280/dPTnuavr8eQ4kJXHBOEJczBYemP.jpg",
+        "https://image.tmdb.org/t/p/w1280/3Wm2WzM4nmK8JHldvET7BxR9N1P.jpg",
+        "https://image.tmdb.org/t/p/w1280/1UxNHqhSoFvNDPyilMZxScEpdhU.jpg"
+      ]
     },
     {
       "id": "cp-divlja-noc-2-20261225",
@@ -1234,10 +1259,10 @@ window.KUDA_DATA = {
       ]
     },
     {
-      "id": "cp-dzumandzi-otvoreni-svijet-20261225",
+      "id": "cp-jumanji-otvoreni-svijet-20261225",
       "kind": "kino",
-      "title": "Džumandži: Otvoreni svijet",
-      "film": "Džumandži: Otvoreni svijet",
+      "title": "Jumanji: Otvoreni svijet",
+      "film": "Jumanji: Otvoreni svijet",
       "category": "Kino",
       "start": "2026-12-25T16:40:00+01:00",
       "all_day": false,
@@ -1265,8 +1290,18 @@ window.KUDA_DATA = {
         }
       ],
       "note": "Novo na repertoaru",
+      "image": "https://image.tmdb.org/t/p/w780/3N1f9Ht3WFvjYgFur6lkryDXt68.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
+      "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
-      "source": "Cineplexx Palas"
+      "description": "Ovog Božića, Dwayne Johnson, Kevin Hart, Jack Black i Karen Gillan ponovno se okupljaju u filmu Jumanji: Otvoreni svijet, urnebesnom finalnom nastavku globalno omiljene akcijsko-avanturističke trilogije. Naši su heroji i prije uspijevali pobjeći iz opasnih džungli Jumanjija, no…",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/y959Geigvoqahys9jBEs05aPLC0.jpg",
+        "https://image.tmdb.org/t/p/w1280/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
+        "https://image.tmdb.org/t/p/w1280/3u8KLfkVDBwim7XAqMan5zXtber.jpg",
+        "https://image.tmdb.org/t/p/w1280/pYN5Zjc3l1hj2hMeBbzRYDYTC1E.jpg"
+      ]
     },
     {
       "id": "cs-6612-20261225",
@@ -1963,10 +1998,10 @@ window.KUDA_DATA = {
       ]
     },
     {
-      "id": "cp-angry-birds-3-film-20261226",
+      "id": "cp-angry-birds-film-3-20261226",
       "kind": "kino",
-      "title": "Angry Birds 3 film",
-      "film": "Angry Birds 3 film",
+      "title": "Angry Birds Film 3",
+      "film": "Angry Birds Film 3",
       "category": "Kino",
       "start": "2026-12-26T11:30:00+01:00",
       "all_day": false,
@@ -1994,8 +2029,18 @@ window.KUDA_DATA = {
         }
       ],
       "note": "Sinhronizovano · Novo na repertoaru",
+      "image": "https://image.tmdb.org/t/p/w780/idFS5iEF1CitUWAaezrQW7y69CL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+      "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
-      "source": "Cineplexx Palas"
+      "description": "Ove zime, jedna ljutita ptica imaće najveći izazov do sada, da preživi roditeljstvo a usput i spasi svijet!",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/bFR8ldO9h3ROEzocDsPQEbRArMV.jpg",
+        "https://image.tmdb.org/t/p/w1280/dPTnuavr8eQ4kJXHBOEJczBYemP.jpg",
+        "https://image.tmdb.org/t/p/w1280/3Wm2WzM4nmK8JHldvET7BxR9N1P.jpg",
+        "https://image.tmdb.org/t/p/w1280/1UxNHqhSoFvNDPyilMZxScEpdhU.jpg"
+      ]
     },
     {
       "id": "cs-6607-20261226",
@@ -2072,10 +2117,10 @@ window.KUDA_DATA = {
       ]
     },
     {
-      "id": "cp-dzumandzi-otvoreni-svijet-20261226",
+      "id": "cp-jumanji-otvoreni-svijet-20261226",
       "kind": "kino",
-      "title": "Džumandži: Otvoreni svijet",
-      "film": "Džumandži: Otvoreni svijet",
+      "title": "Jumanji: Otvoreni svijet",
+      "film": "Jumanji: Otvoreni svijet",
       "category": "Kino",
       "start": "2026-12-26T12:00:00+01:00",
       "all_day": false,
@@ -2111,8 +2156,18 @@ window.KUDA_DATA = {
         }
       ],
       "note": "Novo na repertoaru",
+      "image": "https://image.tmdb.org/t/p/w780/3N1f9Ht3WFvjYgFur6lkryDXt68.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
+      "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
-      "source": "Cineplexx Palas"
+      "description": "Ovog Božića, Dwayne Johnson, Kevin Hart, Jack Black i Karen Gillan ponovno se okupljaju u filmu Jumanji: Otvoreni svijet, urnebesnom finalnom nastavku globalno omiljene akcijsko-avanturističke trilogije. Naši su heroji i prije uspijevali pobjeći iz opasnih džungli Jumanjija, no…",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/y959Geigvoqahys9jBEs05aPLC0.jpg",
+        "https://image.tmdb.org/t/p/w1280/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
+        "https://image.tmdb.org/t/p/w1280/3u8KLfkVDBwim7XAqMan5zXtber.jpg",
+        "https://image.tmdb.org/t/p/w1280/pYN5Zjc3l1hj2hMeBbzRYDYTC1E.jpg"
+      ]
     },
     {
       "id": "cp-osvetnici-uspon-doktora-dooma-20261226",
@@ -2975,10 +3030,10 @@ window.KUDA_DATA = {
       ]
     },
     {
-      "id": "cp-angry-birds-3-film-20261227",
+      "id": "cp-angry-birds-film-3-20261227",
       "kind": "kino",
-      "title": "Angry Birds 3 film",
-      "film": "Angry Birds 3 film",
+      "title": "Angry Birds Film 3",
+      "film": "Angry Birds Film 3",
       "category": "Kino",
       "start": "2026-12-27T11:30:00+01:00",
       "all_day": false,
@@ -3006,8 +3061,18 @@ window.KUDA_DATA = {
         }
       ],
       "note": "Sinhronizovano · Novo na repertoaru",
+      "image": "https://image.tmdb.org/t/p/w780/idFS5iEF1CitUWAaezrQW7y69CL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+      "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
-      "source": "Cineplexx Palas"
+      "description": "Ove zime, jedna ljutita ptica imaće najveći izazov do sada, da preživi roditeljstvo a usput i spasi svijet!",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/bFR8ldO9h3ROEzocDsPQEbRArMV.jpg",
+        "https://image.tmdb.org/t/p/w1280/dPTnuavr8eQ4kJXHBOEJczBYemP.jpg",
+        "https://image.tmdb.org/t/p/w1280/3Wm2WzM4nmK8JHldvET7BxR9N1P.jpg",
+        "https://image.tmdb.org/t/p/w1280/1UxNHqhSoFvNDPyilMZxScEpdhU.jpg"
+      ]
     },
     {
       "id": "cs-6607-20261227",
@@ -3084,10 +3149,10 @@ window.KUDA_DATA = {
       ]
     },
     {
-      "id": "cp-dzumandzi-otvoreni-svijet-20261227",
+      "id": "cp-jumanji-otvoreni-svijet-20261227",
       "kind": "kino",
-      "title": "Džumandži: Otvoreni svijet",
-      "film": "Džumandži: Otvoreni svijet",
+      "title": "Jumanji: Otvoreni svijet",
+      "film": "Jumanji: Otvoreni svijet",
       "category": "Kino",
       "start": "2026-12-27T12:00:00+01:00",
       "all_day": false,
@@ -3123,8 +3188,18 @@ window.KUDA_DATA = {
         }
       ],
       "note": "Novo na repertoaru",
+      "image": "https://image.tmdb.org/t/p/w780/3N1f9Ht3WFvjYgFur6lkryDXt68.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
+      "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
-      "source": "Cineplexx Palas"
+      "description": "Ovog Božića, Dwayne Johnson, Kevin Hart, Jack Black i Karen Gillan ponovno se okupljaju u filmu Jumanji: Otvoreni svijet, urnebesnom finalnom nastavku globalno omiljene akcijsko-avanturističke trilogije. Naši su heroji i prije uspijevali pobjeći iz opasnih džungli Jumanjija, no…",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/y959Geigvoqahys9jBEs05aPLC0.jpg",
+        "https://image.tmdb.org/t/p/w1280/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
+        "https://image.tmdb.org/t/p/w1280/3u8KLfkVDBwim7XAqMan5zXtber.jpg",
+        "https://image.tmdb.org/t/p/w1280/pYN5Zjc3l1hj2hMeBbzRYDYTC1E.jpg"
+      ]
     },
     {
       "id": "cp-osvetnici-uspon-doktora-dooma-20261227",
@@ -3548,10 +3623,10 @@ window.KUDA_DATA = {
       ]
     },
     {
-      "id": "cp-angry-birds-3-film-20261228",
+      "id": "cp-angry-birds-film-3-20261228",
       "kind": "kino",
-      "title": "Angry Birds 3 film",
-      "film": "Angry Birds 3 film",
+      "title": "Angry Birds Film 3",
+      "film": "Angry Birds Film 3",
       "category": "Kino",
       "start": "2026-12-28T15:30:00+01:00",
       "all_day": false,
@@ -3567,8 +3642,18 @@ window.KUDA_DATA = {
         }
       ],
       "note": "Sinhronizovano · Novo na repertoaru",
+      "image": "https://image.tmdb.org/t/p/w780/idFS5iEF1CitUWAaezrQW7y69CL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+      "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
-      "source": "Cineplexx Palas"
+      "description": "Ove zime, jedna ljutita ptica imaće najveći izazov do sada, da preživi roditeljstvo a usput i spasi svijet!",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/bFR8ldO9h3ROEzocDsPQEbRArMV.jpg",
+        "https://image.tmdb.org/t/p/w1280/dPTnuavr8eQ4kJXHBOEJczBYemP.jpg",
+        "https://image.tmdb.org/t/p/w1280/3Wm2WzM4nmK8JHldvET7BxR9N1P.jpg",
+        "https://image.tmdb.org/t/p/w1280/1UxNHqhSoFvNDPyilMZxScEpdhU.jpg"
+      ]
     },
     {
       "id": "cp-divlja-noc-2-20261228",
@@ -3799,10 +3884,10 @@ window.KUDA_DATA = {
       ]
     },
     {
-      "id": "cp-dzumandzi-otvoreni-svijet-20261228",
+      "id": "cp-jumanji-otvoreni-svijet-20261228",
       "kind": "kino",
-      "title": "Džumandži: Otvoreni svijet",
-      "film": "Džumandži: Otvoreni svijet",
+      "title": "Jumanji: Otvoreni svijet",
+      "film": "Jumanji: Otvoreni svijet",
       "category": "Kino",
       "start": "2026-12-28T16:40:00+01:00",
       "all_day": false,
@@ -3830,8 +3915,18 @@ window.KUDA_DATA = {
         }
       ],
       "note": "Novo na repertoaru",
+      "image": "https://image.tmdb.org/t/p/w780/3N1f9Ht3WFvjYgFur6lkryDXt68.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
+      "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
-      "source": "Cineplexx Palas"
+      "description": "Ovog Božića, Dwayne Johnson, Kevin Hart, Jack Black i Karen Gillan ponovno se okupljaju u filmu Jumanji: Otvoreni svijet, urnebesnom finalnom nastavku globalno omiljene akcijsko-avanturističke trilogije. Naši su heroji i prije uspijevali pobjeći iz opasnih džungli Jumanjija, no…",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/y959Geigvoqahys9jBEs05aPLC0.jpg",
+        "https://image.tmdb.org/t/p/w1280/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
+        "https://image.tmdb.org/t/p/w1280/3u8KLfkVDBwim7XAqMan5zXtber.jpg",
+        "https://image.tmdb.org/t/p/w1280/pYN5Zjc3l1hj2hMeBbzRYDYTC1E.jpg"
+      ]
     },
     {
       "id": "rucno-20261228-snjeskovo-projekcije-ruskih-animiranih-f",
@@ -4155,10 +4250,10 @@ window.KUDA_DATA = {
       ]
     },
     {
-      "id": "cp-angry-birds-3-film-20261229",
+      "id": "cp-angry-birds-film-3-20261229",
       "kind": "kino",
-      "title": "Angry Birds 3 film",
-      "film": "Angry Birds 3 film",
+      "title": "Angry Birds Film 3",
+      "film": "Angry Birds Film 3",
       "category": "Kino",
       "start": "2026-12-29T15:30:00+01:00",
       "all_day": false,
@@ -4174,8 +4269,18 @@ window.KUDA_DATA = {
         }
       ],
       "note": "Sinhronizovano · Novo na repertoaru",
+      "image": "https://image.tmdb.org/t/p/w780/idFS5iEF1CitUWAaezrQW7y69CL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+      "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
-      "source": "Cineplexx Palas"
+      "description": "Ove zime, jedna ljutita ptica imaće najveći izazov do sada, da preživi roditeljstvo a usput i spasi svijet!",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/bFR8ldO9h3ROEzocDsPQEbRArMV.jpg",
+        "https://image.tmdb.org/t/p/w1280/dPTnuavr8eQ4kJXHBOEJczBYemP.jpg",
+        "https://image.tmdb.org/t/p/w1280/3Wm2WzM4nmK8JHldvET7BxR9N1P.jpg",
+        "https://image.tmdb.org/t/p/w1280/1UxNHqhSoFvNDPyilMZxScEpdhU.jpg"
+      ]
     },
     {
       "id": "cp-divlja-noc-2-20261229",
@@ -4406,10 +4511,10 @@ window.KUDA_DATA = {
       ]
     },
     {
-      "id": "cp-dzumandzi-otvoreni-svijet-20261229",
+      "id": "cp-jumanji-otvoreni-svijet-20261229",
       "kind": "kino",
-      "title": "Džumandži: Otvoreni svijet",
-      "film": "Džumandži: Otvoreni svijet",
+      "title": "Jumanji: Otvoreni svijet",
+      "film": "Jumanji: Otvoreni svijet",
       "category": "Kino",
       "start": "2026-12-29T16:40:00+01:00",
       "all_day": false,
@@ -4437,8 +4542,18 @@ window.KUDA_DATA = {
         }
       ],
       "note": "Novo na repertoaru",
+      "image": "https://image.tmdb.org/t/p/w780/3N1f9Ht3WFvjYgFur6lkryDXt68.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
+      "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
-      "source": "Cineplexx Palas"
+      "description": "Ovog Božića, Dwayne Johnson, Kevin Hart, Jack Black i Karen Gillan ponovno se okupljaju u filmu Jumanji: Otvoreni svijet, urnebesnom finalnom nastavku globalno omiljene akcijsko-avanturističke trilogije. Naši su heroji i prije uspijevali pobjeći iz opasnih džungli Jumanjija, no…",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/y959Geigvoqahys9jBEs05aPLC0.jpg",
+        "https://image.tmdb.org/t/p/w1280/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
+        "https://image.tmdb.org/t/p/w1280/3u8KLfkVDBwim7XAqMan5zXtber.jpg",
+        "https://image.tmdb.org/t/p/w1280/pYN5Zjc3l1hj2hMeBbzRYDYTC1E.jpg"
+      ]
     },
     {
       "id": "rucno-20261229-snjeskovo-projekcije-ruskih-animiranih-f",
@@ -4752,10 +4867,10 @@ window.KUDA_DATA = {
       ]
     },
     {
-      "id": "cp-angry-birds-3-film-20261230",
+      "id": "cp-angry-birds-film-3-20261230",
       "kind": "kino",
-      "title": "Angry Birds 3 film",
-      "film": "Angry Birds 3 film",
+      "title": "Angry Birds Film 3",
+      "film": "Angry Birds Film 3",
       "category": "Kino",
       "start": "2026-12-30T15:30:00+01:00",
       "all_day": false,
@@ -4771,8 +4886,18 @@ window.KUDA_DATA = {
         }
       ],
       "note": "Sinhronizovano · Novo na repertoaru",
+      "image": "https://image.tmdb.org/t/p/w780/idFS5iEF1CitUWAaezrQW7y69CL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+      "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
-      "source": "Cineplexx Palas"
+      "description": "Ove zime, jedna ljutita ptica imaće najveći izazov do sada, da preživi roditeljstvo a usput i spasi svijet!",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/bFR8ldO9h3ROEzocDsPQEbRArMV.jpg",
+        "https://image.tmdb.org/t/p/w1280/dPTnuavr8eQ4kJXHBOEJczBYemP.jpg",
+        "https://image.tmdb.org/t/p/w1280/3Wm2WzM4nmK8JHldvET7BxR9N1P.jpg",
+        "https://image.tmdb.org/t/p/w1280/1UxNHqhSoFvNDPyilMZxScEpdhU.jpg"
+      ]
     },
     {
       "id": "cp-divlja-noc-2-20261230",
@@ -5003,10 +5128,10 @@ window.KUDA_DATA = {
       ]
     },
     {
-      "id": "cp-dzumandzi-otvoreni-svijet-20261230",
+      "id": "cp-jumanji-otvoreni-svijet-20261230",
       "kind": "kino",
-      "title": "Džumandži: Otvoreni svijet",
-      "film": "Džumandži: Otvoreni svijet",
+      "title": "Jumanji: Otvoreni svijet",
+      "film": "Jumanji: Otvoreni svijet",
       "category": "Kino",
       "start": "2026-12-30T16:40:00+01:00",
       "all_day": false,
@@ -5034,8 +5159,18 @@ window.KUDA_DATA = {
         }
       ],
       "note": "Novo na repertoaru",
+      "image": "https://image.tmdb.org/t/p/w780/3N1f9Ht3WFvjYgFur6lkryDXt68.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
+      "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
-      "source": "Cineplexx Palas"
+      "description": "Ovog Božića, Dwayne Johnson, Kevin Hart, Jack Black i Karen Gillan ponovno se okupljaju u filmu Jumanji: Otvoreni svijet, urnebesnom finalnom nastavku globalno omiljene akcijsko-avanturističke trilogije. Naši su heroji i prije uspijevali pobjeći iz opasnih džungli Jumanjija, no…",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/y959Geigvoqahys9jBEs05aPLC0.jpg",
+        "https://image.tmdb.org/t/p/w1280/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
+        "https://image.tmdb.org/t/p/w1280/3u8KLfkVDBwim7XAqMan5zXtber.jpg",
+        "https://image.tmdb.org/t/p/w1280/pYN5Zjc3l1hj2hMeBbzRYDYTC1E.jpg"
+      ]
     },
     {
       "id": "rucno-20261230-snjeskovo-projekcije-ruskih-animiranih-f",
