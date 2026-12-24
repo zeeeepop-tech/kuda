@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:01:56+01:00",
+  "generated_at": "2026-12-24T09:17:28+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -13,19 +13,22 @@
     "Gigstix: listing, 3 events in Banja Luka",
     "Cinestar Delta Planet: programme, 19 films, 79 film-days",
     "Sheet, row 11: skipped (no title)",
-    "Sheet Palas: skipped, the programme ended on 23.12.2026 (paste the new one)",
+    "Sheet Palas: 11 films, 57 film-days, 24.12.–30.12.",
     "Sheet: 33 events added by hand (20 from the form), 17 picture swaps, 7 rows in Sakrij",
     "WARNING: Instagram radar: the token stopped working (API access blocked.). Meta blocked the access: look for an alert on the app's Dashboard at developers.facebook.com and for a security check on facebook.com, then make a new Page token in Graph API Explorer and save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions.",
     "Narodno pozorište RS: photos for 3 of 4 plays",
-    "TMDB: sharper pictures for 15 of 15 films (4 looked up now)",
-    "Premieres: Angry Birds Film 3 (Pretpremijera, 24.12.), Fantom opere (Premijera, 24.12.), Zvjerolucija (Pretpremijera, 31.12.)",
+    "Sheet Palas: could not find a picture for \"Angry Birds 3 film\" on TMDB (add one in the tab Slike)",
+    "Sheet Palas: could not find a picture for \"Džumandži: Otvoreni svijet\" on TMDB (add one in the tab Slike)",
+    "TMDB: sharper pictures for 20 of 22 films (8 looked up now)",
+    "Premieres: Angry Birds 3 film (Premijera, 24.12.), Angry Birds Film 3 (Pretpremijera, 24.12.), Džumandži: Otvoreni svijet (Premijera, 24.12.), Fantom opere (Premijera, 24.12.), Saligia (Premijera, 24.12.), Zvjerolucija (Pretpremijera, 31.12.)",
     "Sheet Sakrij: 0 events hidden · rows with nothing on the site now: 2, 3, 4, 5, 6, 7, 8"
   ],
   "problems": [
     "WARNING: Banski dvor gave 0 events. The site may have changed.",
     "Sheet, row 11: skipped (no title)",
-    "Sheet Palas: skipped, the programme ended on 23.12.2026 (paste the new one)",
-    "WARNING: Instagram radar: the token stopped working (API access blocked.). Meta blocked the access: look for an alert on the app's Dashboard at developers.facebook.com and for a security check on facebook.com, then make a new Page token in Graph API Explorer and save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions."
+    "WARNING: Instagram radar: the token stopped working (API access blocked.). Meta blocked the access: look for an alert on the app's Dashboard at developers.facebook.com and for a security check on facebook.com, then make a new Page token in Graph API Explorer and save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions.",
+    "Sheet Palas: could not find a picture for \"Angry Birds 3 film\" on TMDB (add one in the tab Slike)",
+    "Sheet Palas: could not find a picture for \"Džumandži: Otvoreni svijet\" on TMDB (add one in the tab Slike)"
   ],
   "form": "https://docs.google.com/forms/d/e/1FAIpQLSflNv7M4L31t8sBUV0ctrHxFMpU8Gq9oHSv1_KasTwuyW5OhA/viewform",
   "asked": [
@@ -158,7 +161,7 @@
     "divlja noc 2": {
       "first": "2026-12-13",
       "added": null,
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "hexe: kraljevstvo carolije": {
       "first": "2026-12-13",
@@ -168,7 +171,7 @@
     "dozvola za nove fockere": {
       "first": "2026-12-13",
       "added": null,
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "igre gladi: svitanje nad zetvom": {
       "first": "2026-12-13",
@@ -218,7 +221,7 @@
     "patrolne sape: dino avantura": {
       "first": "2026-12-13",
       "added": null,
-      "seen": "2026-12-20"
+      "seen": "2026-12-24"
     },
     "malci i monstrumi": {
       "first": "2026-12-13",
@@ -233,7 +236,7 @@
     "pepeljuga": {
       "first": "2026-12-17",
       "added": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "angry birds film 3": {
       "first": "2026-12-24",
@@ -249,9 +252,24 @@
       "first": "2026-12-31",
       "added": "2026-12-24",
       "seen": "2026-12-24"
+    },
+    "angry birds 3 film": {
+      "first": "2026-12-24",
+      "added": "2026-12-24",
+      "seen": "2026-12-24"
+    },
+    "dzumandzi: otvoreni svijet": {
+      "first": "2026-12-24",
+      "added": "2026-12-24",
+      "seen": "2026-12-24"
+    },
+    "saligia": {
+      "first": "2026-12-24",
+      "added": "2026-12-24",
+      "seen": "2026-12-24"
     }
   },
-  "count": 116,
+  "count": 173,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -298,6 +316,105 @@
       "description": "Izložba radova \"Između kontrakcije i ekspanzije\" akademskog umjetnika Milana Krajnovića publici donosi jedinstveno vizuelno istraživanje odnosa forme i praznine, crnog i bijelog, sažimanja i širenja.",
       "source": "kuda.",
       "score": 13
+    },
+    {
+      "id": "cp-angry-birds-3-film-20261224",
+      "kind": "kino",
+      "title": "Angry Birds 3 film",
+      "film": "Angry Birds 3 film",
+      "category": "Kino",
+      "start": "2026-12-24T15:30:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "15:30",
+          "format": "2D"
+        },
+        {
+          "time": "16:30",
+          "format": "3D"
+        }
+      ],
+      "note": "Sinhronizovano · Novo na repertoaru",
+      "url": "https://www.cineplexxpalas.ba/",
+      "source": "Cineplexx Palas",
+      "premiere": "Premijera"
+    },
+    {
+      "id": "cp-divlja-noc-2-20261224",
+      "kind": "kino",
+      "title": "Divlja noć 2",
+      "film": "Divlja noć 2",
+      "category": "Kino",
+      "start": "2026-12-24T15:40:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Komedija, akcija",
+      "duration": "1h 50min",
+      "showtimes": [
+        {
+          "time": "15:40"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/xg3NC48ajkI6in4M6NbvYKg7Z4o.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Režija: Tommy Wirkola. Uloge: Kristen Bell, David Harbour, Jared Harris, Daniela Melchior, Andrew Bachelor, Joe Pantoliano.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/78dChJs7doULSEhIiOvGUcXQRGU.jpg",
+        "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
+        "https://image.tmdb.org/t/p/w1280/uvYnQE4I40J5vtj2acWYWSlv672.jpg",
+        "https://image.tmdb.org/t/p/w1280/lfPNThHydiFJ9CBkO0T0EUPAhn3.jpg"
+      ]
+    },
+    {
+      "id": "cp-osvetnici-uspon-doktora-dooma-20261224",
+      "kind": "kino",
+      "title": "Osvetnici: Uspon Doktora Dooma",
+      "film": "Osvetnici: Uspon Doktora Dooma",
+      "category": "Kino",
+      "start": "2026-12-24T15:50:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Akcija, SF",
+      "duration": "2h 30min",
+      "showtimes": [
+        {
+          "time": "15:50",
+          "format": "2D"
+        },
+        {
+          "time": "17:30",
+          "format": "3D"
+        },
+        {
+          "time": "19:00",
+          "format": "2D"
+        },
+        {
+          "time": "20:30",
+          "format": "3D"
+        },
+        {
+          "time": "21:50",
+          "format": "2D"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…\n\nRežija: Anthony Russo, Joe Russo. Uloge: Robert Downey Jr., Pedro Pascal, Chris Hemsworth, Vanessa Kirby, Anthony Mackie, Sebastian Stan, Florence Pugh, Ebon Moss-Bachrach, Simu Liu, Rebecca Romijn, Chris Evans.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg"
+      ]
     },
     {
       "id": "cs-6578-20261224",
@@ -454,6 +571,42 @@
       ]
     },
     {
+      "id": "cp-dzumandzi-otvoreni-svijet-20261224",
+      "kind": "kino",
+      "title": "Džumandži: Otvoreni svijet",
+      "film": "Džumandži: Otvoreni svijet",
+      "category": "Kino",
+      "start": "2026-12-24T16:40:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "16:40",
+          "format": "3D"
+        },
+        {
+          "time": "17:40",
+          "format": "3D"
+        },
+        {
+          "time": "18:40",
+          "format": "3D"
+        },
+        {
+          "time": "20:00",
+          "format": "2D"
+        },
+        {
+          "time": "22:20",
+          "format": "2D"
+        }
+      ],
+      "note": "Novo na repertoaru",
+      "url": "https://www.cineplexxpalas.ba/",
+      "source": "Cineplexx Palas",
+      "premiere": "Premijera"
+    },
+    {
       "id": "cs-6612-20261224",
       "kind": "kino",
       "title": "Osvetnici: Uspon Doktora Dooma - Infinity Vision",
@@ -548,6 +701,27 @@
       ]
     },
     {
+      "id": "cp-saligia-20261224",
+      "kind": "kino",
+      "title": "Saligia",
+      "film": "Saligia",
+      "category": "Kino",
+      "start": "2026-12-24T17:50:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "17:50"
+        }
+      ],
+      "note": "Novo na repertoaru",
+      "image": "https://image.tmdb.org/t/p/w780/qqYr2WVoEqHyLXjv9qk1sAZ5lG0.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "source": "Cineplexx Palas",
+      "premiere": "Premijera"
+    },
+    {
       "id": "cs-6607-20261224",
       "kind": "kino",
       "title": "Asterix: Kraljevstvo Nubije",
@@ -577,6 +751,41 @@
         "https://image.tmdb.org/t/p/w1280/r8FljaXNSvCLvIRa7GNVcNQ0UQg.jpg",
         "https://image.tmdb.org/t/p/w1280/kSO0Cex3UlD6lqsugSNmkGLSp1K.jpg",
         "https://image.tmdb.org/t/p/w1280/8vkIVXQDQTIAigGgYiylrKDvOP1.jpg"
+      ]
+    },
+    {
+      "id": "cp-dina-treci-dio-20261224",
+      "kind": "kino",
+      "title": "Dina: Treći dio",
+      "film": "Dina: Treći dio",
+      "category": "Kino",
+      "start": "2026-12-24T18:45:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Akcija, SF, avantura",
+      "duration": "2h 30min",
+      "showtimes": [
+        {
+          "time": "18:45"
+        },
+        {
+          "time": "20:50"
+        },
+        {
+          "time": "21:35"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Finale trilogije donosi snažniji, brži i vizualno impresivniji spektakl. Radnja se odvija 17 godina nakon prethodnog poglavlja i baca nas ravno u sudbonosni uspon Paula Atreidesa – čovjeka koji više nije samo nasljednik, već arhitekt vlastite, gotovo božanske sudbine. Drevni…\n\nRežija: Denis Villeneuve. Uloge: Jason Momoa, Florence Pugh, Timothée Chalamet, Zendaya.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+        "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+        "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
+        "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
       ]
     },
     {
@@ -667,6 +876,38 @@
       "premiere": "Premijera"
     },
     {
+      "id": "cp-dozvola-za-nove-fockere-20261224",
+      "kind": "kino",
+      "title": "Dozvola za nove Fockere",
+      "film": "Dozvola za nove Fockere",
+      "category": "Kino",
+      "start": "2026-12-24T20:15:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Komedija",
+      "duration": "1h 45min",
+      "showtimes": [
+        {
+          "time": "20:15"
+        },
+        {
+          "time": "22:15"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Režija: John Hamburg. Uloge: Owen Wilson, Ben Stiller, Robert De Niro, Beanie Feldstein, Ariana Grande, Eduardo Franco, Blythe Danner, Teri Polo, Skyler Gisondo.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+        "https://image.tmdb.org/t/p/w1280/1zcCFBcqEQtAtXDh6EoBPy16RLR.jpg",
+        "https://image.tmdb.org/t/p/w1280/gxzFbGgGugDNXdLNPjB5RaTbAXN.jpg",
+        "https://image.tmdb.org/t/p/w1280/AttXyiHvoOlqYXmAgO8EmgSt5ZC.jpg"
+      ]
+    },
+    {
       "id": "rucno-20261224-ni-riba-ni-meso",
       "title": "Ni riba ni meso",
       "title_original": "Ни риба ни месо",
@@ -740,6 +981,104 @@
       "description": "Novogodišnji sajam umjetnosti i rukotvorina u Domu omladine: ručno rađeni nakit, novogodišnji ukrasi, slike, dekoracije i drugi radovi, pravo mjesto za praznične poklone. Sajam organizuje Društvo za promociju nauke Bozon, a radi u petak 25.12. od 14 do 20 i u subotu 26.12. od 11 do 20 sati.",
       "source": "kuda.",
       "score": 4
+    },
+    {
+      "id": "cp-angry-birds-3-film-20261225",
+      "kind": "kino",
+      "title": "Angry Birds 3 film",
+      "film": "Angry Birds 3 film",
+      "category": "Kino",
+      "start": "2026-12-25T15:30:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "15:30",
+          "format": "2D"
+        },
+        {
+          "time": "16:30",
+          "format": "3D"
+        }
+      ],
+      "note": "Sinhronizovano · Novo na repertoaru",
+      "url": "https://www.cineplexxpalas.ba/",
+      "source": "Cineplexx Palas"
+    },
+    {
+      "id": "cp-divlja-noc-2-20261225",
+      "kind": "kino",
+      "title": "Divlja noć 2",
+      "film": "Divlja noć 2",
+      "category": "Kino",
+      "start": "2026-12-25T15:40:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Komedija, akcija",
+      "duration": "1h 50min",
+      "showtimes": [
+        {
+          "time": "15:40"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/xg3NC48ajkI6in4M6NbvYKg7Z4o.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Režija: Tommy Wirkola. Uloge: Kristen Bell, David Harbour, Jared Harris, Daniela Melchior, Andrew Bachelor, Joe Pantoliano.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/78dChJs7doULSEhIiOvGUcXQRGU.jpg",
+        "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
+        "https://image.tmdb.org/t/p/w1280/uvYnQE4I40J5vtj2acWYWSlv672.jpg",
+        "https://image.tmdb.org/t/p/w1280/lfPNThHydiFJ9CBkO0T0EUPAhn3.jpg"
+      ]
+    },
+    {
+      "id": "cp-osvetnici-uspon-doktora-dooma-20261225",
+      "kind": "kino",
+      "title": "Osvetnici: Uspon Doktora Dooma",
+      "film": "Osvetnici: Uspon Doktora Dooma",
+      "category": "Kino",
+      "start": "2026-12-25T15:50:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Akcija, SF",
+      "duration": "2h 30min",
+      "showtimes": [
+        {
+          "time": "15:50",
+          "format": "2D"
+        },
+        {
+          "time": "17:30",
+          "format": "3D"
+        },
+        {
+          "time": "19:00",
+          "format": "2D"
+        },
+        {
+          "time": "20:30",
+          "format": "3D"
+        },
+        {
+          "time": "21:50",
+          "format": "2D"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…\n\nRežija: Anthony Russo, Joe Russo. Uloge: Robert Downey Jr., Pedro Pascal, Chris Hemsworth, Vanessa Kirby, Anthony Mackie, Sebastian Stan, Florence Pugh, Ebon Moss-Bachrach, Simu Liu, Rebecca Romijn, Chris Evans.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg"
+      ]
     },
     {
       "id": "cs-6578-20261225",
@@ -895,6 +1234,41 @@
       ]
     },
     {
+      "id": "cp-dzumandzi-otvoreni-svijet-20261225",
+      "kind": "kino",
+      "title": "Džumandži: Otvoreni svijet",
+      "film": "Džumandži: Otvoreni svijet",
+      "category": "Kino",
+      "start": "2026-12-25T16:40:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "16:40",
+          "format": "3D"
+        },
+        {
+          "time": "17:40",
+          "format": "3D"
+        },
+        {
+          "time": "18:40",
+          "format": "3D"
+        },
+        {
+          "time": "20:00",
+          "format": "2D"
+        },
+        {
+          "time": "22:20",
+          "format": "2D"
+        }
+      ],
+      "note": "Novo na repertoaru",
+      "url": "https://www.cineplexxpalas.ba/",
+      "source": "Cineplexx Palas"
+    },
+    {
       "id": "cs-6612-20261225",
       "kind": "kino",
       "title": "Osvetnici: Uspon Doktora Dooma - Infinity Vision",
@@ -995,6 +1369,26 @@
       ]
     },
     {
+      "id": "cp-saligia-20261225",
+      "kind": "kino",
+      "title": "Saligia",
+      "film": "Saligia",
+      "category": "Kino",
+      "start": "2026-12-25T17:50:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "17:50"
+        }
+      ],
+      "note": "Novo na repertoaru",
+      "image": "https://image.tmdb.org/t/p/w780/qqYr2WVoEqHyLXjv9qk1sAZ5lG0.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "source": "Cineplexx Palas"
+    },
+    {
       "id": "cs-6607-20261225",
       "kind": "kino",
       "title": "Asterix: Kraljevstvo Nubije",
@@ -1024,6 +1418,41 @@
         "https://image.tmdb.org/t/p/w1280/r8FljaXNSvCLvIRa7GNVcNQ0UQg.jpg",
         "https://image.tmdb.org/t/p/w1280/kSO0Cex3UlD6lqsugSNmkGLSp1K.jpg",
         "https://image.tmdb.org/t/p/w1280/8vkIVXQDQTIAigGgYiylrKDvOP1.jpg"
+      ]
+    },
+    {
+      "id": "cp-dina-treci-dio-20261225",
+      "kind": "kino",
+      "title": "Dina: Treći dio",
+      "film": "Dina: Treći dio",
+      "category": "Kino",
+      "start": "2026-12-25T18:45:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Akcija, SF, avantura",
+      "duration": "2h 30min",
+      "showtimes": [
+        {
+          "time": "18:45"
+        },
+        {
+          "time": "20:50"
+        },
+        {
+          "time": "21:35"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Finale trilogije donosi snažniji, brži i vizualno impresivniji spektakl. Radnja se odvija 17 godina nakon prethodnog poglavlja i baca nas ravno u sudbonosni uspon Paula Atreidesa – čovjeka koji više nije samo nasljednik, već arhitekt vlastite, gotovo božanske sudbine. Drevni…\n\nRežija: Denis Villeneuve. Uloge: Jason Momoa, Florence Pugh, Timothée Chalamet, Zendaya.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+        "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+        "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
+        "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
       ]
     },
     {
@@ -1110,6 +1539,38 @@
         "https://image.tmdb.org/t/p/w1280/t5PCMkCWIPc8Yqt9Ofj8gLv66RG.jpg",
         "https://image.tmdb.org/t/p/w1280/mhjCZJZSwuYD7ZGmkVI5lXLqjXJ.jpg",
         "https://image.tmdb.org/t/p/w1280/8AwOrRYCE0sDRb4j093VMjoMV1l.jpg"
+      ]
+    },
+    {
+      "id": "cp-dozvola-za-nove-fockere-20261225",
+      "kind": "kino",
+      "title": "Dozvola za nove Fockere",
+      "film": "Dozvola za nove Fockere",
+      "category": "Kino",
+      "start": "2026-12-25T20:15:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Komedija",
+      "duration": "1h 45min",
+      "showtimes": [
+        {
+          "time": "20:15"
+        },
+        {
+          "time": "22:15"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Režija: John Hamburg. Uloge: Owen Wilson, Ben Stiller, Robert De Niro, Beanie Feldstein, Ariana Grande, Eduardo Franco, Blythe Danner, Teri Polo, Skyler Gisondo.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+        "https://image.tmdb.org/t/p/w1280/1zcCFBcqEQtAtXDh6EoBPy16RLR.jpg",
+        "https://image.tmdb.org/t/p/w1280/gxzFbGgGugDNXdLNPjB5RaTbAXN.jpg",
+        "https://image.tmdb.org/t/p/w1280/AttXyiHvoOlqYXmAgO8EmgSt5ZC.jpg"
       ]
     },
     {
@@ -1369,6 +1830,69 @@
       ]
     },
     {
+      "id": "cp-asterix-kraljevstvo-nubije-20261226",
+      "kind": "kino",
+      "title": "Asterix: Kraljevstvo Nubije",
+      "film": "Asterix: Kraljevstvo Nubije",
+      "category": "Kino",
+      "start": "2026-12-26T11:00:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Animirana avantura",
+      "duration": "1h 26min",
+      "showtimes": [
+        {
+          "time": "11:00"
+        },
+        {
+          "time": "14:15"
+        }
+      ],
+      "note": "Sinhronizovano",
+      "image": "https://image.tmdb.org/t/p/w780/qiJcTzvbjbqDNa4paTkOpRrzH6x.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/sXkqpLj3Ew146Qxuq7SSodKW0xv.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Najhrabriji galski junaci ponovno kreću u nezaboravnu pustolovinu – samo što su ovog puta neustrašivi ratnici pretvoreni u nestašnu djecu! Kada rijedak eliksir mladosti slučajno završi u čarobnom napitku, nepokorivi Gali pretvore se u bezopasne mališane. Kako bi pronašli…\n\nRežija: Alexandre Heboyan.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/31GB26r31KkcU0IdhYRj8F8KmGc.jpg",
+        "https://image.tmdb.org/t/p/w1280/r8FljaXNSvCLvIRa7GNVcNQ0UQg.jpg",
+        "https://image.tmdb.org/t/p/w1280/kSO0Cex3UlD6lqsugSNmkGLSp1K.jpg",
+        "https://image.tmdb.org/t/p/w1280/8vkIVXQDQTIAigGgYiylrKDvOP1.jpg"
+      ]
+    },
+    {
+      "id": "cp-hexe-kraljevstvo-carolije-20261226",
+      "kind": "kino",
+      "title": "Hexe: Kraljevstvo čarolije",
+      "film": "Hexe: Kraljevstvo čarolije",
+      "category": "Kino",
+      "start": "2026-12-26T11:00:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Animirana avantura",
+      "duration": "1h 45min",
+      "showtimes": [
+        {
+          "time": "11:00"
+        }
+      ],
+      "note": "Sinhronizovano",
+      "image": "https://image.tmdb.org/t/p/w780/8mBVhEwQOhnT2ee6pQIuDUlMk3.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Walt Disney Animation Studios predstavlja potpuno novu čarobnu pustolovinu o odrastanju, obitelji i otkrivanju vlastite moći. Živahna i nekonvencionalna tinejdžerica Billie iznenada otkriva da posjeduje tajanstvene čarobne moći. Nakon što ih nenamjerno oslobodi, njezin se život…\n\nRežija: Jason Hand, Josie Trinidad.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/eMcrgrIyeAgMHS5R9LltDnuxB5R.jpg",
+        "https://image.tmdb.org/t/p/w1280/wZ9Me7OndzgBOEAa8nSBNPu3Sl4.jpg",
+        "https://image.tmdb.org/t/p/w1280/puDfHwpfqqfl8GRvEzUeSLwGTYm.jpg",
+        "https://image.tmdb.org/t/p/w1280/nRUAjtySZPGurYv5se3R9pqDwWr.jpg"
+      ]
+    },
+    {
       "id": "cs-6558-20261226",
       "kind": "kino",
       "title": "Hexe: Kraljevstvo čarolije",
@@ -1439,6 +1963,41 @@
       ]
     },
     {
+      "id": "cp-angry-birds-3-film-20261226",
+      "kind": "kino",
+      "title": "Angry Birds 3 film",
+      "film": "Angry Birds 3 film",
+      "category": "Kino",
+      "start": "2026-12-26T11:30:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "11:30",
+          "format": "2D"
+        },
+        {
+          "time": "12:15",
+          "format": "3D"
+        },
+        {
+          "time": "13:30",
+          "format": "2D"
+        },
+        {
+          "time": "15:30",
+          "format": "2D"
+        },
+        {
+          "time": "16:30",
+          "format": "3D"
+        }
+      ],
+      "note": "Sinhronizovano · Novo na repertoaru",
+      "url": "https://www.cineplexxpalas.ba/",
+      "source": "Cineplexx Palas"
+    },
+    {
       "id": "cs-6607-20261226",
       "kind": "kino",
       "title": "Asterix: Kraljevstvo Nubije",
@@ -1480,6 +2039,133 @@
         "https://image.tmdb.org/t/p/w1280/r8FljaXNSvCLvIRa7GNVcNQ0UQg.jpg",
         "https://image.tmdb.org/t/p/w1280/kSO0Cex3UlD6lqsugSNmkGLSp1K.jpg",
         "https://image.tmdb.org/t/p/w1280/8vkIVXQDQTIAigGgYiylrKDvOP1.jpg"
+      ]
+    },
+    {
+      "id": "cp-patrolne-sape-dino-avantura-20261226",
+      "kind": "kino",
+      "title": "Patrolne šape: Dino avantura",
+      "film": "Patrolne šape: Dino avantura",
+      "category": "Kino",
+      "start": "2026-12-26T11:45:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Animirana avantura",
+      "duration": "1h 30min",
+      "showtimes": [
+        {
+          "time": "11:45"
+        }
+      ],
+      "note": "Sinhronizovano",
+      "image": "https://image.tmdb.org/t/p/w780/wthDp7BMEDDMsXNFUK5chHfuiiy.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6TSxLmwT7j1ugtKi8NyMmdzWAGj.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Režija: Cal Brunker.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/dY4LyVSvjk9dN20YsxuouaMIMox.jpg",
+        "https://image.tmdb.org/t/p/w1280/upNeU9FNGAvdhnoThvv64Z0MWKn.jpg",
+        "https://image.tmdb.org/t/p/w1280/A8cbD8HTMUHAzLaGTJgQqb3X95S.jpg",
+        "https://image.tmdb.org/t/p/w1280/rlREba6gEHwcIyxvZLrUebJjxsI.jpg"
+      ]
+    },
+    {
+      "id": "cp-dzumandzi-otvoreni-svijet-20261226",
+      "kind": "kino",
+      "title": "Džumandži: Otvoreni svijet",
+      "film": "Džumandži: Otvoreni svijet",
+      "category": "Kino",
+      "start": "2026-12-26T12:00:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "12:00",
+          "format": "2D"
+        },
+        {
+          "time": "13:15",
+          "format": "3D"
+        },
+        {
+          "time": "16:40",
+          "format": "3D"
+        },
+        {
+          "time": "17:40",
+          "format": "3D"
+        },
+        {
+          "time": "18:40",
+          "format": "3D"
+        },
+        {
+          "time": "20:00",
+          "format": "2D"
+        },
+        {
+          "time": "22:20",
+          "format": "2D"
+        }
+      ],
+      "note": "Novo na repertoaru",
+      "url": "https://www.cineplexxpalas.ba/",
+      "source": "Cineplexx Palas"
+    },
+    {
+      "id": "cp-osvetnici-uspon-doktora-dooma-20261226",
+      "kind": "kino",
+      "title": "Osvetnici: Uspon Doktora Dooma",
+      "film": "Osvetnici: Uspon Doktora Dooma",
+      "category": "Kino",
+      "start": "2026-12-26T12:45:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Akcija, SF",
+      "duration": "2h 30min",
+      "showtimes": [
+        {
+          "time": "12:45",
+          "format": "2D"
+        },
+        {
+          "time": "14:30",
+          "format": "3D"
+        },
+        {
+          "time": "15:50",
+          "format": "2D"
+        },
+        {
+          "time": "17:30",
+          "format": "3D"
+        },
+        {
+          "time": "19:00",
+          "format": "2D"
+        },
+        {
+          "time": "20:30",
+          "format": "3D"
+        },
+        {
+          "time": "21:50",
+          "format": "2D"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…\n\nRežija: Anthony Russo, Joe Russo. Uloge: Robert Downey Jr., Pedro Pascal, Chris Hemsworth, Vanessa Kirby, Anthony Mackie, Sebastian Stan, Florence Pugh, Ebon Moss-Bachrach, Simu Liu, Rebecca Romijn, Chris Evans.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg"
       ]
     },
     {
@@ -1559,6 +2245,33 @@
       ]
     },
     {
+      "id": "cp-pepeljuga-20261226",
+      "kind": "kino",
+      "title": "Pepeljuga",
+      "film": "Pepeljuga",
+      "category": "Kino",
+      "start": "2026-12-26T13:45:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "13:45"
+        }
+      ],
+      "note": "Sinhronizovano",
+      "image": "https://image.tmdb.org/t/p/w780/j91LJmcWo16CArFOoapsz84bwxb.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/q7vmCCmyiHnuKGMzHZlr0fD44b9.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/uKp9bl7yfwOROeGD7BZPPmiKTSm.jpg",
+        "https://image.tmdb.org/t/p/w1280/lnmuXRv0JkdWb8xlUF8GmWHTmEI.jpg",
+        "https://image.tmdb.org/t/p/w1280/pIqppMifhXMnJ5fEgIN4Wch8nTe.jpg",
+        "https://image.tmdb.org/t/p/w1280/xDPiyvQvLuTw3RP711A2IMCG46I.jpg"
+      ]
+    },
+    {
       "id": "cs-6578-20261226",
       "kind": "kino",
       "title": "Angry Birds Film 3",
@@ -1598,6 +2311,35 @@
       ]
     },
     {
+      "id": "cp-divlja-noc-2-20261226",
+      "kind": "kino",
+      "title": "Divlja noć 2",
+      "film": "Divlja noć 2",
+      "category": "Kino",
+      "start": "2026-12-26T15:40:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Komedija, akcija",
+      "duration": "1h 50min",
+      "showtimes": [
+        {
+          "time": "15:40"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/xg3NC48ajkI6in4M6NbvYKg7Z4o.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Režija: Tommy Wirkola. Uloge: Kristen Bell, David Harbour, Jared Harris, Daniela Melchior, Andrew Bachelor, Joe Pantoliano.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/78dChJs7doULSEhIiOvGUcXQRGU.jpg",
+        "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
+        "https://image.tmdb.org/t/p/w1280/uvYnQE4I40J5vtj2acWYWSlv672.jpg",
+        "https://image.tmdb.org/t/p/w1280/lfPNThHydiFJ9CBkO0T0EUPAhn3.jpg"
+      ]
+    },
+    {
       "id": "cs-6560-20261226",
       "kind": "kino",
       "title": "Godina nulta: Kristovo rođenje",
@@ -1630,6 +2372,26 @@
       ]
     },
     {
+      "id": "cp-saligia-20261226",
+      "kind": "kino",
+      "title": "Saligia",
+      "film": "Saligia",
+      "category": "Kino",
+      "start": "2026-12-26T17:50:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "17:50"
+        }
+      ],
+      "note": "Novo na repertoaru",
+      "image": "https://image.tmdb.org/t/p/w780/qqYr2WVoEqHyLXjv9qk1sAZ5lG0.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "source": "Cineplexx Palas"
+    },
+    {
       "id": "dp-b5659d53-202612261800",
       "title": "Čarobnjak iz Oza",
       "title_original": "Чаробњак из Оза",
@@ -1650,6 +2412,41 @@
         "https://djecijepozoristers.ba/wp-content/uploads/2025/10/562363822_10231897324118571_1923885982373649522_n.jpg",
         "https://djecijepozoristers.ba/wp-content/uploads/2025/10/561638549_10231897321718511_4629404303096718112_n.jpg",
         "https://djecijepozoristers.ba/wp-content/uploads/2025/10/plakat-Carobnjak-iz-Oza-scaled.jpg"
+      ]
+    },
+    {
+      "id": "cp-dina-treci-dio-20261226",
+      "kind": "kino",
+      "title": "Dina: Treći dio",
+      "film": "Dina: Treći dio",
+      "category": "Kino",
+      "start": "2026-12-26T18:45:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Akcija, SF, avantura",
+      "duration": "2h 30min",
+      "showtimes": [
+        {
+          "time": "18:45"
+        },
+        {
+          "time": "20:50"
+        },
+        {
+          "time": "21:35"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Finale trilogije donosi snažniji, brži i vizualno impresivniji spektakl. Radnja se odvija 17 godina nakon prethodnog poglavlja i baca nas ravno u sudbonosni uspon Paula Atreidesa – čovjeka koji više nije samo nasljednik, već arhitekt vlastite, gotovo božanske sudbine. Drevni…\n\nRežija: Denis Villeneuve. Uloge: Jason Momoa, Florence Pugh, Timothée Chalamet, Zendaya.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+        "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+        "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
+        "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
       ]
     },
     {
@@ -1736,6 +2533,38 @@
         "https://image.tmdb.org/t/p/w1280/t5PCMkCWIPc8Yqt9Ofj8gLv66RG.jpg",
         "https://image.tmdb.org/t/p/w1280/mhjCZJZSwuYD7ZGmkVI5lXLqjXJ.jpg",
         "https://image.tmdb.org/t/p/w1280/8AwOrRYCE0sDRb4j093VMjoMV1l.jpg"
+      ]
+    },
+    {
+      "id": "cp-dozvola-za-nove-fockere-20261226",
+      "kind": "kino",
+      "title": "Dozvola za nove Fockere",
+      "film": "Dozvola za nove Fockere",
+      "category": "Kino",
+      "start": "2026-12-26T20:15:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Komedija",
+      "duration": "1h 45min",
+      "showtimes": [
+        {
+          "time": "20:15"
+        },
+        {
+          "time": "22:15"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Režija: John Hamburg. Uloge: Owen Wilson, Ben Stiller, Robert De Niro, Beanie Feldstein, Ariana Grande, Eduardo Franco, Blythe Danner, Teri Polo, Skyler Gisondo.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+        "https://image.tmdb.org/t/p/w1280/1zcCFBcqEQtAtXDh6EoBPy16RLR.jpg",
+        "https://image.tmdb.org/t/p/w1280/gxzFbGgGugDNXdLNPjB5RaTbAXN.jpg",
+        "https://image.tmdb.org/t/p/w1280/AttXyiHvoOlqYXmAgO8EmgSt5ZC.jpg"
       ]
     },
     {
@@ -2013,6 +2842,69 @@
       ]
     },
     {
+      "id": "cp-asterix-kraljevstvo-nubije-20261227",
+      "kind": "kino",
+      "title": "Asterix: Kraljevstvo Nubije",
+      "film": "Asterix: Kraljevstvo Nubije",
+      "category": "Kino",
+      "start": "2026-12-27T11:00:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Animirana avantura",
+      "duration": "1h 26min",
+      "showtimes": [
+        {
+          "time": "11:00"
+        },
+        {
+          "time": "14:15"
+        }
+      ],
+      "note": "Sinhronizovano",
+      "image": "https://image.tmdb.org/t/p/w780/qiJcTzvbjbqDNa4paTkOpRrzH6x.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/sXkqpLj3Ew146Qxuq7SSodKW0xv.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Najhrabriji galski junaci ponovno kreću u nezaboravnu pustolovinu – samo što su ovog puta neustrašivi ratnici pretvoreni u nestašnu djecu! Kada rijedak eliksir mladosti slučajno završi u čarobnom napitku, nepokorivi Gali pretvore se u bezopasne mališane. Kako bi pronašli…\n\nRežija: Alexandre Heboyan.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/31GB26r31KkcU0IdhYRj8F8KmGc.jpg",
+        "https://image.tmdb.org/t/p/w1280/r8FljaXNSvCLvIRa7GNVcNQ0UQg.jpg",
+        "https://image.tmdb.org/t/p/w1280/kSO0Cex3UlD6lqsugSNmkGLSp1K.jpg",
+        "https://image.tmdb.org/t/p/w1280/8vkIVXQDQTIAigGgYiylrKDvOP1.jpg"
+      ]
+    },
+    {
+      "id": "cp-hexe-kraljevstvo-carolije-20261227",
+      "kind": "kino",
+      "title": "Hexe: Kraljevstvo čarolije",
+      "film": "Hexe: Kraljevstvo čarolije",
+      "category": "Kino",
+      "start": "2026-12-27T11:00:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Animirana avantura",
+      "duration": "1h 45min",
+      "showtimes": [
+        {
+          "time": "11:00"
+        }
+      ],
+      "note": "Sinhronizovano",
+      "image": "https://image.tmdb.org/t/p/w780/8mBVhEwQOhnT2ee6pQIuDUlMk3.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Walt Disney Animation Studios predstavlja potpuno novu čarobnu pustolovinu o odrastanju, obitelji i otkrivanju vlastite moći. Živahna i nekonvencionalna tinejdžerica Billie iznenada otkriva da posjeduje tajanstvene čarobne moći. Nakon što ih nenamjerno oslobodi, njezin se život…\n\nRežija: Jason Hand, Josie Trinidad.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/eMcrgrIyeAgMHS5R9LltDnuxB5R.jpg",
+        "https://image.tmdb.org/t/p/w1280/wZ9Me7OndzgBOEAa8nSBNPu3Sl4.jpg",
+        "https://image.tmdb.org/t/p/w1280/puDfHwpfqqfl8GRvEzUeSLwGTYm.jpg",
+        "https://image.tmdb.org/t/p/w1280/nRUAjtySZPGurYv5se3R9pqDwWr.jpg"
+      ]
+    },
+    {
       "id": "cs-6558-20261227",
       "kind": "kino",
       "title": "Hexe: Kraljevstvo čarolije",
@@ -2083,6 +2975,41 @@
       ]
     },
     {
+      "id": "cp-angry-birds-3-film-20261227",
+      "kind": "kino",
+      "title": "Angry Birds 3 film",
+      "film": "Angry Birds 3 film",
+      "category": "Kino",
+      "start": "2026-12-27T11:30:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "11:30",
+          "format": "2D"
+        },
+        {
+          "time": "12:15",
+          "format": "3D"
+        },
+        {
+          "time": "13:30",
+          "format": "2D"
+        },
+        {
+          "time": "15:30",
+          "format": "2D"
+        },
+        {
+          "time": "16:30",
+          "format": "3D"
+        }
+      ],
+      "note": "Sinhronizovano · Novo na repertoaru",
+      "url": "https://www.cineplexxpalas.ba/",
+      "source": "Cineplexx Palas"
+    },
+    {
       "id": "cs-6607-20261227",
       "kind": "kino",
       "title": "Asterix: Kraljevstvo Nubije",
@@ -2124,6 +3051,133 @@
         "https://image.tmdb.org/t/p/w1280/r8FljaXNSvCLvIRa7GNVcNQ0UQg.jpg",
         "https://image.tmdb.org/t/p/w1280/kSO0Cex3UlD6lqsugSNmkGLSp1K.jpg",
         "https://image.tmdb.org/t/p/w1280/8vkIVXQDQTIAigGgYiylrKDvOP1.jpg"
+      ]
+    },
+    {
+      "id": "cp-patrolne-sape-dino-avantura-20261227",
+      "kind": "kino",
+      "title": "Patrolne šape: Dino avantura",
+      "film": "Patrolne šape: Dino avantura",
+      "category": "Kino",
+      "start": "2026-12-27T11:45:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Animirana avantura",
+      "duration": "1h 30min",
+      "showtimes": [
+        {
+          "time": "11:45"
+        }
+      ],
+      "note": "Sinhronizovano",
+      "image": "https://image.tmdb.org/t/p/w780/wthDp7BMEDDMsXNFUK5chHfuiiy.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6TSxLmwT7j1ugtKi8NyMmdzWAGj.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Režija: Cal Brunker.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/dY4LyVSvjk9dN20YsxuouaMIMox.jpg",
+        "https://image.tmdb.org/t/p/w1280/upNeU9FNGAvdhnoThvv64Z0MWKn.jpg",
+        "https://image.tmdb.org/t/p/w1280/A8cbD8HTMUHAzLaGTJgQqb3X95S.jpg",
+        "https://image.tmdb.org/t/p/w1280/rlREba6gEHwcIyxvZLrUebJjxsI.jpg"
+      ]
+    },
+    {
+      "id": "cp-dzumandzi-otvoreni-svijet-20261227",
+      "kind": "kino",
+      "title": "Džumandži: Otvoreni svijet",
+      "film": "Džumandži: Otvoreni svijet",
+      "category": "Kino",
+      "start": "2026-12-27T12:00:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "12:00",
+          "format": "2D"
+        },
+        {
+          "time": "13:15",
+          "format": "3D"
+        },
+        {
+          "time": "16:40",
+          "format": "3D"
+        },
+        {
+          "time": "17:40",
+          "format": "3D"
+        },
+        {
+          "time": "18:40",
+          "format": "3D"
+        },
+        {
+          "time": "20:00",
+          "format": "2D"
+        },
+        {
+          "time": "22:20",
+          "format": "2D"
+        }
+      ],
+      "note": "Novo na repertoaru",
+      "url": "https://www.cineplexxpalas.ba/",
+      "source": "Cineplexx Palas"
+    },
+    {
+      "id": "cp-osvetnici-uspon-doktora-dooma-20261227",
+      "kind": "kino",
+      "title": "Osvetnici: Uspon Doktora Dooma",
+      "film": "Osvetnici: Uspon Doktora Dooma",
+      "category": "Kino",
+      "start": "2026-12-27T12:45:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Akcija, SF",
+      "duration": "2h 30min",
+      "showtimes": [
+        {
+          "time": "12:45",
+          "format": "2D"
+        },
+        {
+          "time": "14:30",
+          "format": "3D"
+        },
+        {
+          "time": "15:50",
+          "format": "2D"
+        },
+        {
+          "time": "17:30",
+          "format": "3D"
+        },
+        {
+          "time": "19:00",
+          "format": "2D"
+        },
+        {
+          "time": "20:30",
+          "format": "3D"
+        },
+        {
+          "time": "21:50",
+          "format": "2D"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…\n\nRežija: Anthony Russo, Joe Russo. Uloge: Robert Downey Jr., Pedro Pascal, Chris Hemsworth, Vanessa Kirby, Anthony Mackie, Sebastian Stan, Florence Pugh, Ebon Moss-Bachrach, Simu Liu, Rebecca Romijn, Chris Evans.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg"
       ]
     },
     {
@@ -2203,6 +3257,33 @@
       ]
     },
     {
+      "id": "cp-pepeljuga-20261227",
+      "kind": "kino",
+      "title": "Pepeljuga",
+      "film": "Pepeljuga",
+      "category": "Kino",
+      "start": "2026-12-27T13:45:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "13:45"
+        }
+      ],
+      "note": "Sinhronizovano",
+      "image": "https://image.tmdb.org/t/p/w780/j91LJmcWo16CArFOoapsz84bwxb.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/q7vmCCmyiHnuKGMzHZlr0fD44b9.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/uKp9bl7yfwOROeGD7BZPPmiKTSm.jpg",
+        "https://image.tmdb.org/t/p/w1280/lnmuXRv0JkdWb8xlUF8GmWHTmEI.jpg",
+        "https://image.tmdb.org/t/p/w1280/pIqppMifhXMnJ5fEgIN4Wch8nTe.jpg",
+        "https://image.tmdb.org/t/p/w1280/xDPiyvQvLuTw3RP711A2IMCG46I.jpg"
+      ]
+    },
+    {
       "id": "cs-6578-20261227",
       "kind": "kino",
       "title": "Angry Birds Film 3",
@@ -2242,6 +3323,35 @@
       ]
     },
     {
+      "id": "cp-divlja-noc-2-20261227",
+      "kind": "kino",
+      "title": "Divlja noć 2",
+      "film": "Divlja noć 2",
+      "category": "Kino",
+      "start": "2026-12-27T15:40:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Komedija, akcija",
+      "duration": "1h 50min",
+      "showtimes": [
+        {
+          "time": "15:40"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/xg3NC48ajkI6in4M6NbvYKg7Z4o.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Režija: Tommy Wirkola. Uloge: Kristen Bell, David Harbour, Jared Harris, Daniela Melchior, Andrew Bachelor, Joe Pantoliano.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/78dChJs7doULSEhIiOvGUcXQRGU.jpg",
+        "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
+        "https://image.tmdb.org/t/p/w1280/uvYnQE4I40J5vtj2acWYWSlv672.jpg",
+        "https://image.tmdb.org/t/p/w1280/lfPNThHydiFJ9CBkO0T0EUPAhn3.jpg"
+      ]
+    },
+    {
       "id": "cs-6560-20261227",
       "kind": "kino",
       "title": "Godina nulta: Kristovo rođenje",
@@ -2274,6 +3384,61 @@
       ]
     },
     {
+      "id": "cp-saligia-20261227",
+      "kind": "kino",
+      "title": "Saligia",
+      "film": "Saligia",
+      "category": "Kino",
+      "start": "2026-12-27T17:50:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "17:50"
+        }
+      ],
+      "note": "Novo na repertoaru",
+      "image": "https://image.tmdb.org/t/p/w780/qqYr2WVoEqHyLXjv9qk1sAZ5lG0.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "source": "Cineplexx Palas"
+    },
+    {
+      "id": "cp-dina-treci-dio-20261227",
+      "kind": "kino",
+      "title": "Dina: Treći dio",
+      "film": "Dina: Treći dio",
+      "category": "Kino",
+      "start": "2026-12-27T18:45:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Akcija, SF, avantura",
+      "duration": "2h 30min",
+      "showtimes": [
+        {
+          "time": "18:45"
+        },
+        {
+          "time": "20:50"
+        },
+        {
+          "time": "21:35"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Finale trilogije donosi snažniji, brži i vizualno impresivniji spektakl. Radnja se odvija 17 godina nakon prethodnog poglavlja i baca nas ravno u sudbonosni uspon Paula Atreidesa – čovjeka koji više nije samo nasljednik, već arhitekt vlastite, gotovo božanske sudbine. Drevni…\n\nRežija: Denis Villeneuve. Uloge: Jason Momoa, Florence Pugh, Timothée Chalamet, Zendaya.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+        "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+        "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
+        "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
+      ]
+    },
+    {
       "id": "cs-6625-20261227",
       "kind": "kino",
       "title": "Fantom opere",
@@ -2303,6 +3468,38 @@
         "https://image.tmdb.org/t/p/w1280/t5PCMkCWIPc8Yqt9Ofj8gLv66RG.jpg",
         "https://image.tmdb.org/t/p/w1280/mhjCZJZSwuYD7ZGmkVI5lXLqjXJ.jpg",
         "https://image.tmdb.org/t/p/w1280/8AwOrRYCE0sDRb4j093VMjoMV1l.jpg"
+      ]
+    },
+    {
+      "id": "cp-dozvola-za-nove-fockere-20261227",
+      "kind": "kino",
+      "title": "Dozvola za nove Fockere",
+      "film": "Dozvola za nove Fockere",
+      "category": "Kino",
+      "start": "2026-12-27T20:15:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Komedija",
+      "duration": "1h 45min",
+      "showtimes": [
+        {
+          "time": "20:15"
+        },
+        {
+          "time": "22:15"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Režija: John Hamburg. Uloge: Owen Wilson, Ben Stiller, Robert De Niro, Beanie Feldstein, Ariana Grande, Eduardo Franco, Blythe Danner, Teri Polo, Skyler Gisondo.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+        "https://image.tmdb.org/t/p/w1280/1zcCFBcqEQtAtXDh6EoBPy16RLR.jpg",
+        "https://image.tmdb.org/t/p/w1280/gxzFbGgGugDNXdLNPjB5RaTbAXN.jpg",
+        "https://image.tmdb.org/t/p/w1280/AttXyiHvoOlqYXmAgO8EmgSt5ZC.jpg"
       ]
     },
     {
@@ -2348,6 +3545,104 @@
         "https://image.tmdb.org/t/p/w1280/t1E3oZcpzMBJ6Gkgu1UMN6Ml15p.jpg",
         "https://image.tmdb.org/t/p/w1280/4UUUB9c4GT7pWlBE3DyK0T7FqLC.jpg",
         "https://image.tmdb.org/t/p/w1280/nyDJvkbNGMa31huBvyAgryg0PeM.jpg"
+      ]
+    },
+    {
+      "id": "cp-angry-birds-3-film-20261228",
+      "kind": "kino",
+      "title": "Angry Birds 3 film",
+      "film": "Angry Birds 3 film",
+      "category": "Kino",
+      "start": "2026-12-28T15:30:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "15:30",
+          "format": "2D"
+        },
+        {
+          "time": "16:30",
+          "format": "3D"
+        }
+      ],
+      "note": "Sinhronizovano · Novo na repertoaru",
+      "url": "https://www.cineplexxpalas.ba/",
+      "source": "Cineplexx Palas"
+    },
+    {
+      "id": "cp-divlja-noc-2-20261228",
+      "kind": "kino",
+      "title": "Divlja noć 2",
+      "film": "Divlja noć 2",
+      "category": "Kino",
+      "start": "2026-12-28T15:40:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Komedija, akcija",
+      "duration": "1h 50min",
+      "showtimes": [
+        {
+          "time": "15:40"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/xg3NC48ajkI6in4M6NbvYKg7Z4o.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Režija: Tommy Wirkola. Uloge: Kristen Bell, David Harbour, Jared Harris, Daniela Melchior, Andrew Bachelor, Joe Pantoliano.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/78dChJs7doULSEhIiOvGUcXQRGU.jpg",
+        "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
+        "https://image.tmdb.org/t/p/w1280/uvYnQE4I40J5vtj2acWYWSlv672.jpg",
+        "https://image.tmdb.org/t/p/w1280/lfPNThHydiFJ9CBkO0T0EUPAhn3.jpg"
+      ]
+    },
+    {
+      "id": "cp-osvetnici-uspon-doktora-dooma-20261228",
+      "kind": "kino",
+      "title": "Osvetnici: Uspon Doktora Dooma",
+      "film": "Osvetnici: Uspon Doktora Dooma",
+      "category": "Kino",
+      "start": "2026-12-28T15:50:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Akcija, SF",
+      "duration": "2h 30min",
+      "showtimes": [
+        {
+          "time": "15:50",
+          "format": "2D"
+        },
+        {
+          "time": "17:30",
+          "format": "3D"
+        },
+        {
+          "time": "19:00",
+          "format": "2D"
+        },
+        {
+          "time": "20:30",
+          "format": "3D"
+        },
+        {
+          "time": "21:50",
+          "format": "2D"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…\n\nRežija: Anthony Russo, Joe Russo. Uloge: Robert Downey Jr., Pedro Pascal, Chris Hemsworth, Vanessa Kirby, Anthony Mackie, Sebastian Stan, Florence Pugh, Ebon Moss-Bachrach, Simu Liu, Rebecca Romijn, Chris Evans.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg"
       ]
     },
     {
@@ -2504,6 +3799,41 @@
       ]
     },
     {
+      "id": "cp-dzumandzi-otvoreni-svijet-20261228",
+      "kind": "kino",
+      "title": "Džumandži: Otvoreni svijet",
+      "film": "Džumandži: Otvoreni svijet",
+      "category": "Kino",
+      "start": "2026-12-28T16:40:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "16:40",
+          "format": "3D"
+        },
+        {
+          "time": "17:40",
+          "format": "3D"
+        },
+        {
+          "time": "18:40",
+          "format": "3D"
+        },
+        {
+          "time": "20:00",
+          "format": "2D"
+        },
+        {
+          "time": "22:20",
+          "format": "2D"
+        }
+      ],
+      "note": "Novo na repertoaru",
+      "url": "https://www.cineplexxpalas.ba/",
+      "source": "Cineplexx Palas"
+    },
+    {
       "id": "rucno-20261228-snjeskovo-projekcije-ruskih-animiranih-f",
       "title": "Snješkovo: Projekcije ruskih animiranih filmova",
       "category": "Za djecu",
@@ -2616,6 +3946,26 @@
       ]
     },
     {
+      "id": "cp-saligia-20261228",
+      "kind": "kino",
+      "title": "Saligia",
+      "film": "Saligia",
+      "category": "Kino",
+      "start": "2026-12-28T17:50:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "17:50"
+        }
+      ],
+      "note": "Novo na repertoaru",
+      "image": "https://image.tmdb.org/t/p/w780/qqYr2WVoEqHyLXjv9qk1sAZ5lG0.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "source": "Cineplexx Palas"
+    },
+    {
       "id": "rucno-20261228-novogodisnji-koncert-muzicke-radionice-c",
       "title": "Novogodišnji koncert muzičke radionice „Čarobne note“",
       "category": "Za djecu",
@@ -2658,6 +4008,41 @@
         "https://image.tmdb.org/t/p/w1280/r8FljaXNSvCLvIRa7GNVcNQ0UQg.jpg",
         "https://image.tmdb.org/t/p/w1280/kSO0Cex3UlD6lqsugSNmkGLSp1K.jpg",
         "https://image.tmdb.org/t/p/w1280/8vkIVXQDQTIAigGgYiylrKDvOP1.jpg"
+      ]
+    },
+    {
+      "id": "cp-dina-treci-dio-20261228",
+      "kind": "kino",
+      "title": "Dina: Treći dio",
+      "film": "Dina: Treći dio",
+      "category": "Kino",
+      "start": "2026-12-28T18:45:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Akcija, SF, avantura",
+      "duration": "2h 30min",
+      "showtimes": [
+        {
+          "time": "18:45"
+        },
+        {
+          "time": "20:50"
+        },
+        {
+          "time": "21:35"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Finale trilogije donosi snažniji, brži i vizualno impresivniji spektakl. Radnja se odvija 17 godina nakon prethodnog poglavlja i baca nas ravno u sudbonosni uspon Paula Atreidesa – čovjeka koji više nije samo nasljednik, već arhitekt vlastite, gotovo božanske sudbine. Drevni…\n\nRežija: Denis Villeneuve. Uloge: Jason Momoa, Florence Pugh, Timothée Chalamet, Zendaya.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+        "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+        "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
+        "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
       ]
     },
     {
@@ -2706,6 +4091,38 @@
       ]
     },
     {
+      "id": "cp-dozvola-za-nove-fockere-20261228",
+      "kind": "kino",
+      "title": "Dozvola za nove Fockere",
+      "film": "Dozvola za nove Fockere",
+      "category": "Kino",
+      "start": "2026-12-28T20:15:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Komedija",
+      "duration": "1h 45min",
+      "showtimes": [
+        {
+          "time": "20:15"
+        },
+        {
+          "time": "22:15"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Režija: John Hamburg. Uloge: Owen Wilson, Ben Stiller, Robert De Niro, Beanie Feldstein, Ariana Grande, Eduardo Franco, Blythe Danner, Teri Polo, Skyler Gisondo.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+        "https://image.tmdb.org/t/p/w1280/1zcCFBcqEQtAtXDh6EoBPy16RLR.jpg",
+        "https://image.tmdb.org/t/p/w1280/gxzFbGgGugDNXdLNPjB5RaTbAXN.jpg",
+        "https://image.tmdb.org/t/p/w1280/AttXyiHvoOlqYXmAgO8EmgSt5ZC.jpg"
+      ]
+    },
+    {
       "id": "cs-6623-20261228",
       "kind": "kino",
       "title": "Boiúna demon Amazone",
@@ -2735,6 +4152,104 @@
         "https://image.tmdb.org/t/p/w1280/t1E3oZcpzMBJ6Gkgu1UMN6Ml15p.jpg",
         "https://image.tmdb.org/t/p/w1280/4UUUB9c4GT7pWlBE3DyK0T7FqLC.jpg",
         "https://image.tmdb.org/t/p/w1280/nyDJvkbNGMa31huBvyAgryg0PeM.jpg"
+      ]
+    },
+    {
+      "id": "cp-angry-birds-3-film-20261229",
+      "kind": "kino",
+      "title": "Angry Birds 3 film",
+      "film": "Angry Birds 3 film",
+      "category": "Kino",
+      "start": "2026-12-29T15:30:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "15:30",
+          "format": "2D"
+        },
+        {
+          "time": "16:30",
+          "format": "3D"
+        }
+      ],
+      "note": "Sinhronizovano · Novo na repertoaru",
+      "url": "https://www.cineplexxpalas.ba/",
+      "source": "Cineplexx Palas"
+    },
+    {
+      "id": "cp-divlja-noc-2-20261229",
+      "kind": "kino",
+      "title": "Divlja noć 2",
+      "film": "Divlja noć 2",
+      "category": "Kino",
+      "start": "2026-12-29T15:40:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Komedija, akcija",
+      "duration": "1h 50min",
+      "showtimes": [
+        {
+          "time": "15:40"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/xg3NC48ajkI6in4M6NbvYKg7Z4o.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Režija: Tommy Wirkola. Uloge: Kristen Bell, David Harbour, Jared Harris, Daniela Melchior, Andrew Bachelor, Joe Pantoliano.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/78dChJs7doULSEhIiOvGUcXQRGU.jpg",
+        "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
+        "https://image.tmdb.org/t/p/w1280/uvYnQE4I40J5vtj2acWYWSlv672.jpg",
+        "https://image.tmdb.org/t/p/w1280/lfPNThHydiFJ9CBkO0T0EUPAhn3.jpg"
+      ]
+    },
+    {
+      "id": "cp-osvetnici-uspon-doktora-dooma-20261229",
+      "kind": "kino",
+      "title": "Osvetnici: Uspon Doktora Dooma",
+      "film": "Osvetnici: Uspon Doktora Dooma",
+      "category": "Kino",
+      "start": "2026-12-29T15:50:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Akcija, SF",
+      "duration": "2h 30min",
+      "showtimes": [
+        {
+          "time": "15:50",
+          "format": "2D"
+        },
+        {
+          "time": "17:30",
+          "format": "3D"
+        },
+        {
+          "time": "19:00",
+          "format": "2D"
+        },
+        {
+          "time": "20:30",
+          "format": "3D"
+        },
+        {
+          "time": "21:50",
+          "format": "2D"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…\n\nRežija: Anthony Russo, Joe Russo. Uloge: Robert Downey Jr., Pedro Pascal, Chris Hemsworth, Vanessa Kirby, Anthony Mackie, Sebastian Stan, Florence Pugh, Ebon Moss-Bachrach, Simu Liu, Rebecca Romijn, Chris Evans.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg"
       ]
     },
     {
@@ -2891,6 +4406,41 @@
       ]
     },
     {
+      "id": "cp-dzumandzi-otvoreni-svijet-20261229",
+      "kind": "kino",
+      "title": "Džumandži: Otvoreni svijet",
+      "film": "Džumandži: Otvoreni svijet",
+      "category": "Kino",
+      "start": "2026-12-29T16:40:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "16:40",
+          "format": "3D"
+        },
+        {
+          "time": "17:40",
+          "format": "3D"
+        },
+        {
+          "time": "18:40",
+          "format": "3D"
+        },
+        {
+          "time": "20:00",
+          "format": "2D"
+        },
+        {
+          "time": "22:20",
+          "format": "2D"
+        }
+      ],
+      "note": "Novo na repertoaru",
+      "url": "https://www.cineplexxpalas.ba/",
+      "source": "Cineplexx Palas"
+    },
+    {
       "id": "rucno-20261229-snjeskovo-projekcije-ruskih-animiranih-f",
       "title": "Snješkovo: Projekcije ruskih animiranih filmova",
       "category": "Za djecu",
@@ -2998,6 +4548,26 @@
       ]
     },
     {
+      "id": "cp-saligia-20261229",
+      "kind": "kino",
+      "title": "Saligia",
+      "film": "Saligia",
+      "category": "Kino",
+      "start": "2026-12-29T17:50:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "17:50"
+        }
+      ],
+      "note": "Novo na repertoaru",
+      "image": "https://image.tmdb.org/t/p/w780/qqYr2WVoEqHyLXjv9qk1sAZ5lG0.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "source": "Cineplexx Palas"
+    },
+    {
       "id": "cs-6607-20261229",
       "kind": "kino",
       "title": "Asterix: Kraljevstvo Nubije",
@@ -3027,6 +4597,41 @@
         "https://image.tmdb.org/t/p/w1280/r8FljaXNSvCLvIRa7GNVcNQ0UQg.jpg",
         "https://image.tmdb.org/t/p/w1280/kSO0Cex3UlD6lqsugSNmkGLSp1K.jpg",
         "https://image.tmdb.org/t/p/w1280/8vkIVXQDQTIAigGgYiylrKDvOP1.jpg"
+      ]
+    },
+    {
+      "id": "cp-dina-treci-dio-20261229",
+      "kind": "kino",
+      "title": "Dina: Treći dio",
+      "film": "Dina: Treći dio",
+      "category": "Kino",
+      "start": "2026-12-29T18:45:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Akcija, SF, avantura",
+      "duration": "2h 30min",
+      "showtimes": [
+        {
+          "time": "18:45"
+        },
+        {
+          "time": "20:50"
+        },
+        {
+          "time": "21:35"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Finale trilogije donosi snažniji, brži i vizualno impresivniji spektakl. Radnja se odvija 17 godina nakon prethodnog poglavlja i baca nas ravno u sudbonosni uspon Paula Atreidesa – čovjeka koji više nije samo nasljednik, već arhitekt vlastite, gotovo božanske sudbine. Drevni…\n\nRežija: Denis Villeneuve. Uloge: Jason Momoa, Florence Pugh, Timothée Chalamet, Zendaya.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+        "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+        "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
+        "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
       ]
     },
     {
@@ -3083,6 +4688,38 @@
       ]
     },
     {
+      "id": "cp-dozvola-za-nove-fockere-20261229",
+      "kind": "kino",
+      "title": "Dozvola za nove Fockere",
+      "film": "Dozvola za nove Fockere",
+      "category": "Kino",
+      "start": "2026-12-29T20:15:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Komedija",
+      "duration": "1h 45min",
+      "showtimes": [
+        {
+          "time": "20:15"
+        },
+        {
+          "time": "22:15"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Režija: John Hamburg. Uloge: Owen Wilson, Ben Stiller, Robert De Niro, Beanie Feldstein, Ariana Grande, Eduardo Franco, Blythe Danner, Teri Polo, Skyler Gisondo.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+        "https://image.tmdb.org/t/p/w1280/1zcCFBcqEQtAtXDh6EoBPy16RLR.jpg",
+        "https://image.tmdb.org/t/p/w1280/gxzFbGgGugDNXdLNPjB5RaTbAXN.jpg",
+        "https://image.tmdb.org/t/p/w1280/AttXyiHvoOlqYXmAgO8EmgSt5ZC.jpg"
+      ]
+    },
+    {
       "id": "cs-6623-20261229",
       "kind": "kino",
       "title": "Boiúna demon Amazone",
@@ -3112,6 +4749,104 @@
         "https://image.tmdb.org/t/p/w1280/t1E3oZcpzMBJ6Gkgu1UMN6Ml15p.jpg",
         "https://image.tmdb.org/t/p/w1280/4UUUB9c4GT7pWlBE3DyK0T7FqLC.jpg",
         "https://image.tmdb.org/t/p/w1280/nyDJvkbNGMa31huBvyAgryg0PeM.jpg"
+      ]
+    },
+    {
+      "id": "cp-angry-birds-3-film-20261230",
+      "kind": "kino",
+      "title": "Angry Birds 3 film",
+      "film": "Angry Birds 3 film",
+      "category": "Kino",
+      "start": "2026-12-30T15:30:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "15:30",
+          "format": "2D"
+        },
+        {
+          "time": "16:30",
+          "format": "3D"
+        }
+      ],
+      "note": "Sinhronizovano · Novo na repertoaru",
+      "url": "https://www.cineplexxpalas.ba/",
+      "source": "Cineplexx Palas"
+    },
+    {
+      "id": "cp-divlja-noc-2-20261230",
+      "kind": "kino",
+      "title": "Divlja noć 2",
+      "film": "Divlja noć 2",
+      "category": "Kino",
+      "start": "2026-12-30T15:40:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Komedija, akcija",
+      "duration": "1h 50min",
+      "showtimes": [
+        {
+          "time": "15:40"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/xg3NC48ajkI6in4M6NbvYKg7Z4o.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Režija: Tommy Wirkola. Uloge: Kristen Bell, David Harbour, Jared Harris, Daniela Melchior, Andrew Bachelor, Joe Pantoliano.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/78dChJs7doULSEhIiOvGUcXQRGU.jpg",
+        "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
+        "https://image.tmdb.org/t/p/w1280/uvYnQE4I40J5vtj2acWYWSlv672.jpg",
+        "https://image.tmdb.org/t/p/w1280/lfPNThHydiFJ9CBkO0T0EUPAhn3.jpg"
+      ]
+    },
+    {
+      "id": "cp-osvetnici-uspon-doktora-dooma-20261230",
+      "kind": "kino",
+      "title": "Osvetnici: Uspon Doktora Dooma",
+      "film": "Osvetnici: Uspon Doktora Dooma",
+      "category": "Kino",
+      "start": "2026-12-30T15:50:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Akcija, SF",
+      "duration": "2h 30min",
+      "showtimes": [
+        {
+          "time": "15:50",
+          "format": "2D"
+        },
+        {
+          "time": "17:30",
+          "format": "3D"
+        },
+        {
+          "time": "19:00",
+          "format": "2D"
+        },
+        {
+          "time": "20:30",
+          "format": "3D"
+        },
+        {
+          "time": "21:50",
+          "format": "2D"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…\n\nRežija: Anthony Russo, Joe Russo. Uloge: Robert Downey Jr., Pedro Pascal, Chris Hemsworth, Vanessa Kirby, Anthony Mackie, Sebastian Stan, Florence Pugh, Ebon Moss-Bachrach, Simu Liu, Rebecca Romijn, Chris Evans.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg"
       ]
     },
     {
@@ -3268,6 +5003,41 @@
       ]
     },
     {
+      "id": "cp-dzumandzi-otvoreni-svijet-20261230",
+      "kind": "kino",
+      "title": "Džumandži: Otvoreni svijet",
+      "film": "Džumandži: Otvoreni svijet",
+      "category": "Kino",
+      "start": "2026-12-30T16:40:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "16:40",
+          "format": "3D"
+        },
+        {
+          "time": "17:40",
+          "format": "3D"
+        },
+        {
+          "time": "18:40",
+          "format": "3D"
+        },
+        {
+          "time": "20:00",
+          "format": "2D"
+        },
+        {
+          "time": "22:20",
+          "format": "2D"
+        }
+      ],
+      "note": "Novo na repertoaru",
+      "url": "https://www.cineplexxpalas.ba/",
+      "source": "Cineplexx Palas"
+    },
+    {
       "id": "rucno-20261230-snjeskovo-projekcije-ruskih-animiranih-f",
       "title": "Snješkovo: Projekcije ruskih animiranih filmova",
       "category": "Za djecu",
@@ -3383,6 +5153,26 @@
       ]
     },
     {
+      "id": "cp-saligia-20261230",
+      "kind": "kino",
+      "title": "Saligia",
+      "film": "Saligia",
+      "category": "Kino",
+      "start": "2026-12-30T17:50:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "17:50"
+        }
+      ],
+      "note": "Novo na repertoaru",
+      "image": "https://image.tmdb.org/t/p/w780/qqYr2WVoEqHyLXjv9qk1sAZ5lG0.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "source": "Cineplexx Palas"
+    },
+    {
       "id": "cs-6607-20261230",
       "kind": "kino",
       "title": "Asterix: Kraljevstvo Nubije",
@@ -3412,6 +5202,41 @@
         "https://image.tmdb.org/t/p/w1280/r8FljaXNSvCLvIRa7GNVcNQ0UQg.jpg",
         "https://image.tmdb.org/t/p/w1280/kSO0Cex3UlD6lqsugSNmkGLSp1K.jpg",
         "https://image.tmdb.org/t/p/w1280/8vkIVXQDQTIAigGgYiylrKDvOP1.jpg"
+      ]
+    },
+    {
+      "id": "cp-dina-treci-dio-20261230",
+      "kind": "kino",
+      "title": "Dina: Treći dio",
+      "film": "Dina: Treći dio",
+      "category": "Kino",
+      "start": "2026-12-30T18:45:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Akcija, SF, avantura",
+      "duration": "2h 30min",
+      "showtimes": [
+        {
+          "time": "18:45"
+        },
+        {
+          "time": "20:50"
+        },
+        {
+          "time": "21:35"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Finale trilogije donosi snažniji, brži i vizualno impresivniji spektakl. Radnja se odvija 17 godina nakon prethodnog poglavlja i baca nas ravno u sudbonosni uspon Paula Atreidesa – čovjeka koji više nije samo nasljednik, već arhitekt vlastite, gotovo božanske sudbine. Drevni…\n\nRežija: Denis Villeneuve. Uloge: Jason Momoa, Florence Pugh, Timothée Chalamet, Zendaya.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+        "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+        "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
+        "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
       ]
     },
     {
@@ -3471,6 +5296,38 @@
         "https://image.tmdb.org/t/p/w1280/t5PCMkCWIPc8Yqt9Ofj8gLv66RG.jpg",
         "https://image.tmdb.org/t/p/w1280/mhjCZJZSwuYD7ZGmkVI5lXLqjXJ.jpg",
         "https://image.tmdb.org/t/p/w1280/8AwOrRYCE0sDRb4j093VMjoMV1l.jpg"
+      ]
+    },
+    {
+      "id": "cp-dozvola-za-nove-fockere-20261230",
+      "kind": "kino",
+      "title": "Dozvola za nove Fockere",
+      "film": "Dozvola za nove Fockere",
+      "category": "Kino",
+      "start": "2026-12-30T20:15:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Komedija",
+      "duration": "1h 45min",
+      "showtimes": [
+        {
+          "time": "20:15"
+        },
+        {
+          "time": "22:15"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Režija: John Hamburg. Uloge: Owen Wilson, Ben Stiller, Robert De Niro, Beanie Feldstein, Ariana Grande, Eduardo Franco, Blythe Danner, Teri Polo, Skyler Gisondo.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+        "https://image.tmdb.org/t/p/w1280/1zcCFBcqEQtAtXDh6EoBPy16RLR.jpg",
+        "https://image.tmdb.org/t/p/w1280/gxzFbGgGugDNXdLNPjB5RaTbAXN.jpg",
+        "https://image.tmdb.org/t/p/w1280/AttXyiHvoOlqYXmAgO8EmgSt5ZC.jpg"
       ]
     },
     {
