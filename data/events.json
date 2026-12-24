@@ -1,28 +1,34 @@
 {
-  "generated_at": "2026-12-24T19:39:09+01:00",
+  "generated_at": "2026-12-24T20:32:02+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
   "log": [
     "Narodno pozorište RS: REST API, 4 events",
-    "Banski dvor: REST API, 0 events",
+    "Banski dvor: REST API not available (HTTP 403), trying iCal",
+    "Banski dvor: iCal /events/?ical=1 failed (ValueError: no events in the feed)",
+    "Banski dvor: iCal /events/list/?ical=1 failed (ValueError: no events in the feed)",
+    "Banski dvor: page /events/ failed (ValueError: no event data on the page)",
     "WARNING: Banski dvor gave 0 events. The site may have changed.",
-    "Gradsko pozorište Jazavac: repertoire page, 2 shows (2 with a start time)",
+    "Gradsko pozorište Jazavac: no shows on the page (11992 characters, title: One moment, please...)",
+    "Gradsko pozorište Jazavac: repertoire page, 0 shows (0 with a start time)",
+    "WARNING: Gradsko pozorište Jazavac gave 0 events. The site may have changed.",
     "Dječije pozorište RS: repertoire, 2 shows playing, 2 performances coming up",
     "SC Borik: table on /?page_id=6913, 79 rows with a date",
     "Gigstix: listing, 3 events in Banja Luka",
-    "Cinestar Delta Planet: programme, 19 films, 75 film-days",
+    "Cinestar Delta Planet: programme, 19 films, 73 film-days",
     "Sheet, row 11: skipped (no title)",
     "Sheet Palas: 11 films, 57 film-days, 24.12.–30.12.",
     "Sheet: 33 events added by hand (20 from the form), 17 picture swaps, 7 rows in Sakrij",
     "WARNING: Instagram radar: the token stopped working (API access blocked.). Meta blocked the access: look for an alert on the app's Dashboard at developers.facebook.com and for a security check on facebook.com, then make a new Page token in Graph API Explorer and save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions.",
     "Narodno pozorište RS: photos for 3 of 4 plays",
     "TMDB: sharper pictures for 20 of 20 films (6 looked up now)",
-    "Premieres: Angry Birds Film 3 (Premijera, 24.12.), Fantom opere (Premijera, 24.12.), Saligia (Premijera, 24.12.), Zvjerolucija (Pretpremijera, 31.12.)",
+    "Premieres: Angry Birds Film 3 (Premijera, 24.12.), Saligia (Premijera, 24.12.), Zvjerolucija (Pretpremijera, 31.12.)",
     "Sheet Sakrij: 0 events hidden · rows with nothing on the site now: 2, 3, 4, 5, 6, 7, 8"
   ],
   "problems": [
     "WARNING: Banski dvor gave 0 events. The site may have changed.",
+    "WARNING: Gradsko pozorište Jazavac gave 0 events. The site may have changed.",
     "Sheet, row 11: skipped (no title)",
     "WARNING: Instagram radar: the token stopped working (API access blocked.). Meta blocked the access: look for an alert on the app's Dashboard at developers.facebook.com and for a security check on facebook.com, then make a new Page token in Graph API Explorer and save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions."
   ],
@@ -265,7 +271,7 @@
       "seen": "2026-12-24"
     }
   },
-  "count": 169,
+  "count": 167,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -576,71 +582,6 @@
       "description": "Dis teatar, pozorište mladih iz Banje Luke, slavi 35. rođendan: od 20. do 28. decembra svako veče igra drugu predstavu sa svog repertoara. Rezervacija ulaznica je obavezna, putem Vibera, SMS-a ili WhatsAppa.",
       "source": "kuda.",
       "score": 3
-    },
-    {
-      "id": "cs-6625-20261224",
-      "kind": "kino",
-      "title": "Fantom opere",
-      "film": "Fantom opere",
-      "category": "Kino",
-      "start": "2026-12-24T20:00:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Fantazija",
-      "duration": "2h 14min",
-      "showtimes": [
-        {
-          "time": "20:00",
-          "hall": "Sala 4",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/fantom-opere/A9F01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/aTsp2VTaCBiGs8w05OTXfD97FRZ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/gCzcARFFx50QCeFSh0zKsn734wi.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/fantom-opere/6625",
-      "description": "Deva Cassel u glavnoj ulozi donosi novu dozu zavodljivosti i jeze u svijet Fantoma iz opere — književnog klasika Gastona Lerouxa koji je nadahnuo svjetski poznati mjuzikl. Mladoj plesačici Anastasiji ostvaruje se san kada se pridruži slavnoj pariškoj opernoj kući Palais Garnier…",
-      "source": "Cinestar Delta Planet",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/p3P0eTh8AnqauhRZg0wgoBFvcjF.jpg",
-        "https://image.tmdb.org/t/p/w1280/t5PCMkCWIPc8Yqt9Ofj8gLv66RG.jpg",
-        "https://image.tmdb.org/t/p/w1280/mhjCZJZSwuYD7ZGmkVI5lXLqjXJ.jpg",
-        "https://image.tmdb.org/t/p/w1280/8AwOrRYCE0sDRb4j093VMjoMV1l.jpg"
-      ],
-      "premiere": "Premijera"
-    },
-    {
-      "id": "cs-6612-20261224",
-      "kind": "kino",
-      "title": "Osvetnici: Uspon Doktora Dooma - Infinity Vision",
-      "film": "Osvetnici: Uspon Doktora Dooma",
-      "category": "Kino",
-      "start": "2026-12-24T20:00:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "SF",
-      "duration": "2h 31min",
-      "showtimes": [
-        {
-          "time": "20:00",
-          "hall": "Sala 1",
-          "format": "3D - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/E1F01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/6612",
-      "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
-      "source": "Cinestar Delta Planet",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
-        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
-        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
-        "https://image.tmdb.org/t/p/w1280/vEfc6KRianTgAw66NXxNtHX0zap.jpg"
-      ]
     },
     {
       "id": "cs-6631-20261224",
@@ -4589,20 +4530,18 @@
     {
       "id": "rucno-20261229-cica-mica-i-njihova-prica",
       "title": "Čiča, Miča i njihova priča",
+      "title_original": "ПРЕДСТАВА: ЧИЧА МИЧА И ЊИХОВА ПРИЧА",
       "category": "Za djecu",
       "start": "2026-12-29T19:00:00+01:00",
       "all_day": false,
       "venue": "Gradsko pozorište Jazavac",
       "hall": "Dječija Juhu scena",
       "organizer": "GP Jazavac",
-      "note": "Preostale ulaznice u direktnoj prodaji",
       "image": "https://drive.google.com/thumbnail?id=1svnbARjZuqAQUP60DB80lTuBMeyp2T9f&sz=w2000",
       "url": "https://gpj.ba/repertoar/",
       "description": "Lutkarska predstava za djecu u dramatizaciji Aleksandra Vasiljevića i režiji Belinde Stijak, uz dodjelu paketića sa Deda Mrazom. Igraju Slobodan Perišić, Velimir Blanić i Mila Stanojević.",
       "source": "kuda.",
       "also_listed_at": [
-        "Gradsko pozorište Jazavac",
-        "Gradsko pozorište Jazavac",
         "SC Borik"
       ],
       "score": 25
