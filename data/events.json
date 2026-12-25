@@ -1,34 +1,28 @@
 {
-  "generated_at": "2026-12-24T20:32:02+01:00",
+  "generated_at": "2026-12-25T03:58:54+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
   "log": [
-    "Narodno pozorište RS: REST API, 4 events",
-    "Banski dvor: REST API not available (HTTP 403), trying iCal",
-    "Banski dvor: iCal /events/?ical=1 failed (ValueError: no events in the feed)",
-    "Banski dvor: iCal /events/list/?ical=1 failed (ValueError: no events in the feed)",
-    "Banski dvor: page /events/ failed (ValueError: no event data on the page)",
+    "Narodno pozorište RS: REST API, 3 events",
+    "Banski dvor: REST API, 0 events",
     "WARNING: Banski dvor gave 0 events. The site may have changed.",
-    "Gradsko pozorište Jazavac: no shows on the page (11992 characters, title: One moment, please...)",
-    "Gradsko pozorište Jazavac: repertoire page, 0 shows (0 with a start time)",
-    "WARNING: Gradsko pozorište Jazavac gave 0 events. The site may have changed.",
+    "Gradsko pozorište Jazavac: repertoire page, 2 shows (2 with a start time)",
     "Dječije pozorište RS: repertoire, 2 shows playing, 2 performances coming up",
     "SC Borik: table on /?page_id=6913, 79 rows with a date",
     "Gigstix: listing, 3 events in Banja Luka",
-    "Cinestar Delta Planet: programme, 19 films, 73 film-days",
+    "Cinestar Delta Planet: programme, 19 films, 70 film-days",
     "Sheet, row 11: skipped (no title)",
-    "Sheet Palas: 11 films, 57 film-days, 24.12.–30.12.",
-    "Sheet: 33 events added by hand (20 from the form), 17 picture swaps, 7 rows in Sakrij",
+    "Sheet Palas: 11 films, 50 film-days, 24.12.–30.12.",
+    "Sheet: 28 events added by hand (16 from the form), 17 picture swaps, 7 rows in Sakrij",
     "WARNING: Instagram radar: the token stopped working (API access blocked.). Meta blocked the access: look for an alert on the app's Dashboard at developers.facebook.com and for a security check on facebook.com, then make a new Page token in Graph API Explorer and save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions.",
-    "Narodno pozorište RS: photos for 3 of 4 plays",
+    "Narodno pozorište RS: photos for 2 of 3 plays",
     "TMDB: sharper pictures for 20 of 20 films (6 looked up now)",
-    "Premieres: Angry Birds Film 3 (Premijera, 24.12.), Saligia (Premijera, 24.12.), Zvjerolucija (Pretpremijera, 31.12.)",
+    "Premieres: Zvjerolucija (Pretpremijera, 31.12.)",
     "Sheet Sakrij: 0 events hidden · rows with nothing on the site now: 2, 3, 4, 5, 6, 7, 8"
   ],
   "problems": [
     "WARNING: Banski dvor gave 0 events. The site may have changed.",
-    "WARNING: Gradsko pozorište Jazavac gave 0 events. The site may have changed.",
     "Sheet, row 11: skipped (no title)",
     "WARNING: Instagram radar: the token stopped working (API access blocked.). Meta blocked the access: look for an alert on the app's Dashboard at developers.facebook.com and for a security check on facebook.com, then make a new Page token in Graph API Explorer and save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions."
   ],
@@ -108,32 +102,32 @@
     "dina: treci dio": {
       "first": "2026-12-15",
       "added": "2026-12-13",
-      "seen": "2026-12-24"
+      "seen": "2026-12-25"
     },
     "osvetnici: uspon doktora dooma": {
       "first": "2026-12-16",
       "added": "2026-12-13",
-      "seen": "2026-12-24"
+      "seen": "2026-12-25"
     },
     "godina nulta: kristovo rodjenje": {
       "first": "2026-12-13",
       "added": null,
-      "seen": "2026-12-24"
+      "seen": "2026-12-25"
     },
     "asterix: kraljevstvo nubije": {
       "first": "2026-12-13",
       "added": null,
-      "seen": "2026-12-24"
+      "seen": "2026-12-25"
     },
     "jumanji: otvoreni svijet": {
       "first": "2026-12-23",
       "added": "2026-12-13",
-      "seen": "2026-12-24"
+      "seen": "2026-12-25"
     },
     "boiuna demon amazone": {
       "first": "2026-12-13",
       "added": null,
-      "seen": "2026-12-24"
+      "seen": "2026-12-25"
     },
     "oni koje volimo": {
       "first": "2026-12-13",
@@ -163,17 +157,17 @@
     "divlja noc 2": {
       "first": "2026-12-13",
       "added": null,
-      "seen": "2026-12-24"
+      "seen": "2026-12-25"
     },
     "hexe: kraljevstvo carolije": {
       "first": "2026-12-13",
       "added": null,
-      "seen": "2026-12-24"
+      "seen": "2026-12-25"
     },
     "dozvola za nove fockere": {
       "first": "2026-12-13",
       "added": null,
-      "seen": "2026-12-24"
+      "seen": "2026-12-25"
     },
     "igre gladi: svitanje nad zetvom": {
       "first": "2026-12-13",
@@ -183,7 +177,7 @@
     "macak u sesiru": {
       "first": "2026-12-13",
       "added": null,
-      "seen": "2026-12-24"
+      "seen": "2026-12-25"
     },
     "zivotinjska farma": {
       "first": "2026-12-13",
@@ -223,7 +217,7 @@
     "patrolne sape: dino avantura": {
       "first": "2026-12-13",
       "added": null,
-      "seen": "2026-12-24"
+      "seen": "2026-12-25"
     },
     "malci i monstrumi": {
       "first": "2026-12-13",
@@ -233,27 +227,27 @@
     "janko strizic film: bundevasti kaos": {
       "first": "2026-12-19",
       "added": "2026-12-16",
-      "seen": "2026-12-24"
+      "seen": "2026-12-25"
     },
     "pepeljuga": {
       "first": "2026-12-17",
       "added": "2026-12-17",
-      "seen": "2026-12-24"
+      "seen": "2026-12-25"
     },
     "angry birds film 3": {
       "first": "2026-12-24",
       "added": "2026-12-20",
-      "seen": "2026-12-24"
+      "seen": "2026-12-25"
     },
     "fantom opere": {
       "first": "2026-12-24",
       "added": "2026-12-22",
-      "seen": "2026-12-24"
+      "seen": "2026-12-25"
     },
     "zvjerolucija": {
       "first": "2026-12-31",
       "added": "2026-12-24",
-      "seen": "2026-12-24"
+      "seen": "2026-12-25"
     },
     "angry birds 3 film": {
       "first": "2026-12-24",
@@ -268,10 +262,10 @@
     "saligia": {
       "first": "2026-12-24",
       "added": "2026-12-24",
-      "seen": "2026-12-24"
+      "seen": "2026-12-25"
     }
   },
-  "count": 167,
+  "count": 152,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -318,445 +312,6 @@
       "description": "Izložba radova \"Između kontrakcije i ekspanzije\" akademskog umjetnika Milana Krajnovića publici donosi jedinstveno vizuelno istraživanje odnosa forme i praznine, crnog i bijelog, sažimanja i širenja.",
       "source": "kuda.",
       "score": 13
-    },
-    {
-      "id": "cp-angry-birds-film-3-20261224",
-      "kind": "kino",
-      "title": "Angry Birds Film 3",
-      "film": "Angry Birds Film 3",
-      "category": "Kino",
-      "start": "2026-12-24T15:30:00+01:00",
-      "all_day": false,
-      "venue": "Cineplexx Palas",
-      "showtimes": [
-        {
-          "time": "15:30",
-          "format": "2D"
-        },
-        {
-          "time": "16:30",
-          "format": "3D"
-        }
-      ],
-      "note": "Sinhronizovano · Novo na repertoaru",
-      "image": "https://image.tmdb.org/t/p/w780/idFS5iEF1CitUWAaezrQW7y69CL.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
-      "image_credit": "TMDB",
-      "url": "https://www.cineplexxpalas.ba/",
-      "description": "Ove zime, jedna ljutita ptica imaće najveći izazov do sada, da preživi roditeljstvo a usput i spasi svijet!",
-      "source": "Cineplexx Palas",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/bFR8ldO9h3ROEzocDsPQEbRArMV.jpg",
-        "https://image.tmdb.org/t/p/w1280/dPTnuavr8eQ4kJXHBOEJczBYemP.jpg",
-        "https://image.tmdb.org/t/p/w1280/3Wm2WzM4nmK8JHldvET7BxR9N1P.jpg",
-        "https://image.tmdb.org/t/p/w1280/1UxNHqhSoFvNDPyilMZxScEpdhU.jpg"
-      ],
-      "premiere": "Premijera"
-    },
-    {
-      "id": "cp-divlja-noc-2-20261224",
-      "kind": "kino",
-      "title": "Divlja noć 2",
-      "film": "Divlja noć 2",
-      "category": "Kino",
-      "start": "2026-12-24T15:40:00+01:00",
-      "all_day": false,
-      "venue": "Cineplexx Palas",
-      "genre": "Komedija, akcija",
-      "duration": "1h 50min",
-      "showtimes": [
-        {
-          "time": "15:40"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/xg3NC48ajkI6in4M6NbvYKg7Z4o.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
-      "image_credit": "TMDB",
-      "url": "https://www.cineplexxpalas.ba/",
-      "description": "Režija: Tommy Wirkola. Uloge: Kristen Bell, David Harbour, Jared Harris, Daniela Melchior, Andrew Bachelor, Joe Pantoliano.",
-      "source": "Cineplexx Palas",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/78dChJs7doULSEhIiOvGUcXQRGU.jpg",
-        "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
-        "https://image.tmdb.org/t/p/w1280/uvYnQE4I40J5vtj2acWYWSlv672.jpg",
-        "https://image.tmdb.org/t/p/w1280/lfPNThHydiFJ9CBkO0T0EUPAhn3.jpg"
-      ]
-    },
-    {
-      "id": "cp-osvetnici-uspon-doktora-dooma-20261224",
-      "kind": "kino",
-      "title": "Osvetnici: Uspon Doktora Dooma",
-      "film": "Osvetnici: Uspon Doktora Dooma",
-      "category": "Kino",
-      "start": "2026-12-24T15:50:00+01:00",
-      "all_day": false,
-      "venue": "Cineplexx Palas",
-      "genre": "Akcija, SF",
-      "duration": "2h 30min",
-      "showtimes": [
-        {
-          "time": "15:50",
-          "format": "2D"
-        },
-        {
-          "time": "17:30",
-          "format": "3D"
-        },
-        {
-          "time": "19:00",
-          "format": "2D"
-        },
-        {
-          "time": "20:30",
-          "format": "3D"
-        },
-        {
-          "time": "21:50",
-          "format": "2D"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-      "image_credit": "TMDB",
-      "url": "https://www.cineplexxpalas.ba/",
-      "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…\n\nRežija: Anthony Russo, Joe Russo. Uloge: Robert Downey Jr., Pedro Pascal, Chris Hemsworth, Vanessa Kirby, Anthony Mackie, Sebastian Stan, Florence Pugh, Ebon Moss-Bachrach, Simu Liu, Rebecca Romijn, Chris Evans.",
-      "source": "Cineplexx Palas",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
-        "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
-        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
-        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg"
-      ]
-    },
-    {
-      "id": "cp-jumanji-otvoreni-svijet-20261224",
-      "kind": "kino",
-      "title": "Jumanji: Otvoreni svijet",
-      "film": "Jumanji: Otvoreni svijet",
-      "category": "Kino",
-      "start": "2026-12-24T16:40:00+01:00",
-      "all_day": false,
-      "venue": "Cineplexx Palas",
-      "showtimes": [
-        {
-          "time": "16:40",
-          "format": "3D"
-        },
-        {
-          "time": "17:40",
-          "format": "3D"
-        },
-        {
-          "time": "18:40",
-          "format": "3D"
-        },
-        {
-          "time": "20:00",
-          "format": "2D"
-        },
-        {
-          "time": "22:20",
-          "format": "2D"
-        }
-      ],
-      "note": "Novo na repertoaru",
-      "image": "https://image.tmdb.org/t/p/w780/3N1f9Ht3WFvjYgFur6lkryDXt68.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
-      "image_credit": "TMDB",
-      "url": "https://www.cineplexxpalas.ba/",
-      "description": "Ovog Božića, Dwayne Johnson, Kevin Hart, Jack Black i Karen Gillan ponovno se okupljaju u filmu Jumanji: Otvoreni svijet, urnebesnom finalnom nastavku globalno omiljene akcijsko-avanturističke trilogije. Naši su heroji i prije uspijevali pobjeći iz opasnih džungli Jumanjija, no…",
-      "source": "Cineplexx Palas",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/y959Geigvoqahys9jBEs05aPLC0.jpg",
-        "https://image.tmdb.org/t/p/w1280/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
-        "https://image.tmdb.org/t/p/w1280/3u8KLfkVDBwim7XAqMan5zXtber.jpg",
-        "https://image.tmdb.org/t/p/w1280/pYN5Zjc3l1hj2hMeBbzRYDYTC1E.jpg"
-      ]
-    },
-    {
-      "id": "cp-saligia-20261224",
-      "kind": "kino",
-      "title": "Saligia",
-      "film": "Saligia",
-      "category": "Kino",
-      "start": "2026-12-24T17:50:00+01:00",
-      "all_day": false,
-      "venue": "Cineplexx Palas",
-      "showtimes": [
-        {
-          "time": "17:50"
-        }
-      ],
-      "note": "Novo na repertoaru",
-      "image": "https://image.tmdb.org/t/p/w780/qqYr2WVoEqHyLXjv9qk1sAZ5lG0.jpg",
-      "image_credit": "TMDB",
-      "url": "https://www.cineplexxpalas.ba/",
-      "source": "Cineplexx Palas",
-      "premiere": "Premijera"
-    },
-    {
-      "id": "cp-dina-treci-dio-20261224",
-      "kind": "kino",
-      "title": "Dina: Treći dio",
-      "film": "Dina: Treći dio",
-      "category": "Kino",
-      "start": "2026-12-24T18:45:00+01:00",
-      "all_day": false,
-      "venue": "Cineplexx Palas",
-      "genre": "Akcija, SF, avantura",
-      "duration": "2h 30min",
-      "showtimes": [
-        {
-          "time": "18:45"
-        },
-        {
-          "time": "20:50"
-        },
-        {
-          "time": "21:35"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-      "image_credit": "TMDB",
-      "url": "https://www.cineplexxpalas.ba/",
-      "description": "Finale trilogije donosi snažniji, brži i vizualno impresivniji spektakl. Radnja se odvija 17 godina nakon prethodnog poglavlja i baca nas ravno u sudbonosni uspon Paula Atreidesa – čovjeka koji više nije samo nasljednik, već arhitekt vlastite, gotovo božanske sudbine. Drevni…\n\nRežija: Denis Villeneuve. Uloge: Jason Momoa, Florence Pugh, Timothée Chalamet, Zendaya.",
-      "source": "Cineplexx Palas",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
-        "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
-        "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
-        "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
-      ]
-    },
-    {
-      "id": "rucno-20261224-snjeskovo-radionica-sve-sumbabine-tajne-",
-      "title": "Snješkovo: radionica „Sve Šumbabine tajne: od korice do pozornice“",
-      "category": "Za djecu",
-      "start": "2026-12-24T19:00:00+01:00",
-      "all_day": false,
-      "venue": "Dječije pozorište Republike Srpske",
-      "image": "https://drive.google.com/thumbnail?id=1-tbTlJKXDJUKRRCIpzYQ0GWSMq7ybDPu&sz=w2000",
-      "url": "https://www.instagram.com/p/DgzZGjhorum/",
-      "description": "Radionica banjalučke književnice Aleksandre Čvorović, koja piše poeziju, priče i knjige za djecu. Dio Snješkova, prazničnog programa Dječijeg pozorišta Republike Srpske, otvorenog do 30. decembra svakog radnog dana od 17 do 20 časova.",
-      "source": "kuda.",
-      "score": 6
-    },
-    {
-      "id": "rucno-20261224-monodrama-narode-moj-jedna-stranica-dnev",
-      "title": "Monodrama Narode moj – jedna stranica dnevnika",
-      "category": "Pozorište",
-      "start": "2026-12-24T19:00:00+01:00",
-      "all_day": false,
-      "venue": "Restoran Slobodni um",
-      "price": "10 KM",
-      "image": "https://drive.google.com/thumbnail?id=1yWbYl0rpRpmM_JvwWNq8UHNANudpjZ5-&sz=w2000",
-      "url": "https://www.instagram.com/p/DhArAtzo7he/",
-      "description": "Humanitarno izvođenje monodrame „Narode moj“, inspirisane životom i zapisima Zorana Radmilovića. Igra Nikola Stane Stanković, a mentorka je Elena Trepetova Kostić, MA, sa Akademije umjetnosti Univerziteta u Banjoj Luci. Sav prikupljeni novac ide porodicama iz Bariča.",
-      "source": "kuda.",
-      "score": 6
-    },
-    {
-      "id": "rucno-20261224-ucene-zene",
-      "title": "Učene žene",
-      "category": "Pozorište",
-      "start": "2026-12-24T19:00:00+01:00",
-      "all_day": false,
-      "venue": "Banski dvor Kulturni centar",
-      "hall": "Koncertna sala",
-      "price": "Besplatno",
-      "image": "https://drive.google.com/thumbnail?id=1d3faDg1eCStd3w00LT-umoOx07n3YrOc&sz=w2000",
-      "url": "https://www.instagram.com/banski_dvor/",
-      "description": "Premijera predstave „Učene žene“ dramskog studija „Atrijum“, po komadu Ž. B. P. Molijera, uz mentorstvo Aleksandre Spasojević. Premijera je pomjerena na novi termin, četvrtak 24. decembar.",
-      "source": "kuda.",
-      "score": 13
-    },
-    {
-      "id": "rucno-20261224-dani-dis-teatra-total-lajk",
-      "title": "Dani Dis-teatra: Total lajk",
-      "category": "Pozorište",
-      "start": "2026-12-24T20:00:00+01:00",
-      "all_day": false,
-      "venue": "Dom omladine Banja Luka",
-      "url": "https://www.instagram.com/dis_teatar/",
-      "description": "Dis teatar, pozorište mladih iz Banje Luke, slavi 35. rođendan: od 20. do 28. decembra svako veče igra drugu predstavu sa svog repertoara. Rezervacija ulaznica je obavezna, putem Vibera, SMS-a ili WhatsAppa.",
-      "source": "kuda.",
-      "score": 3
-    },
-    {
-      "id": "cs-6631-20261224",
-      "kind": "kino",
-      "title": "Jumanji: Otvoreni svijet",
-      "film": "Jumanji: Otvoreni svijet",
-      "category": "Kino",
-      "start": "2026-12-24T20:15:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Avantura",
-      "duration": "2h 1min",
-      "showtimes": [
-        {
-          "time": "20:15",
-          "hall": "Sala 2",
-          "format": "3D - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/jumanji-otvoreni-svijet/13F01000023IXUNOEM"
-        },
-        {
-          "time": "22:00",
-          "hall": "Sala 5",
-          "format": "SCREENX - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/jumanji-otvoreni-svijet/D5F01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/3N1f9Ht3WFvjYgFur6lkryDXt68.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/jumanji-otvoreni-svijet/6631",
-      "description": "Ovog Božića, Dwayne Johnson, Kevin Hart, Jack Black i Karen Gillan ponovno se okupljaju u filmu Jumanji: Otvoreni svijet, urnebesnom finalnom nastavku globalno omiljene akcijsko-avanturističke trilogije. Naši su heroji i prije uspijevali pobjeći iz opasnih džungli Jumanjija, no…",
-      "source": "Cinestar Delta Planet",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/y959Geigvoqahys9jBEs05aPLC0.jpg",
-        "https://image.tmdb.org/t/p/w1280/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
-        "https://image.tmdb.org/t/p/w1280/3u8KLfkVDBwim7XAqMan5zXtber.jpg",
-        "https://image.tmdb.org/t/p/w1280/pYN5Zjc3l1hj2hMeBbzRYDYTC1E.jpg"
-      ]
-    },
-    {
-      "id": "cp-dozvola-za-nove-fockere-20261224",
-      "kind": "kino",
-      "title": "Dozvola za nove Fockere",
-      "film": "Dozvola za nove Fockere",
-      "category": "Kino",
-      "start": "2026-12-24T20:15:00+01:00",
-      "all_day": false,
-      "venue": "Cineplexx Palas",
-      "genre": "Komedija",
-      "duration": "1h 45min",
-      "showtimes": [
-        {
-          "time": "20:15"
-        },
-        {
-          "time": "22:15"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
-      "image_credit": "TMDB",
-      "url": "https://www.cineplexxpalas.ba/",
-      "description": "Režija: John Hamburg. Uloge: Owen Wilson, Ben Stiller, Robert De Niro, Beanie Feldstein, Ariana Grande, Eduardo Franco, Blythe Danner, Teri Polo, Skyler Gisondo.",
-      "source": "Cineplexx Palas",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
-        "https://image.tmdb.org/t/p/w1280/1zcCFBcqEQtAtXDh6EoBPy16RLR.jpg",
-        "https://image.tmdb.org/t/p/w1280/gxzFbGgGugDNXdLNPjB5RaTbAXN.jpg",
-        "https://image.tmdb.org/t/p/w1280/AttXyiHvoOlqYXmAgO8EmgSt5ZC.jpg"
-      ]
-    },
-    {
-      "id": "rucno-20261224-ni-riba-ni-meso",
-      "title": "Ni riba ni meso",
-      "title_original": "Ни риба ни месо",
-      "category": "Pozorište",
-      "start": "2026-12-24T20:30:00+01:00",
-      "end": "2026-12-24T22:10:00+01:00",
-      "all_day": false,
-      "venue": "Narodno pozorište Republike Srpske",
-      "hall": "Scena „Petar Kočić“",
-      "age": "14+",
-      "image": "https://www.np.rs.ba/wp-content/uploads/2024/11/ni-riba-ni-meso-9.jpg",
-      "url": "https://www.np.rs.ba/predstave/20230/ni-riba-ni-meso/",
-      "description": "Komad Franca Ksavera Kreca u režiji Nikole Bundala. Igraju Danilo Kerkez, Smiljana Marinković, Ilija Ivanović i Nataša Perić. Dva bračna para iz susjednih stanova suočavaju se sa promjenama na poslu i u životu koje stavljaju na probu njihove vrijednosti. Igra se umjesto „Čeličnih magnolija“, zbog bolesti glumice. Već kupljene ulaznice važe za ovu predstavu.",
-      "source": "kuda.",
-      "also_listed_at": [
-        "Narodno pozorište RS"
-      ],
-      "score": 45,
-      "gallery": [
-        "https://www.np.rs.ba/wp-content/uploads/2024/11/ni-riba-ni-meso-17.jpg",
-        "https://www.np.rs.ba/wp-content/uploads/2024/11/ni-riba-ni-meso-16.jpg",
-        "https://www.np.rs.ba/wp-content/uploads/2024/11/ni-riba-ni-meso-15.jpg",
-        "https://www.np.rs.ba/wp-content/uploads/2024/11/ni-riba-ni-meso-14.jpg",
-        "https://www.np.rs.ba/wp-content/uploads/2024/11/ni-riba-ni-meso-13.jpg",
-        "https://www.np.rs.ba/wp-content/uploads/2024/11/ni-riba-ni-meso-12.jpg",
-        "https://www.np.rs.ba/wp-content/uploads/2024/11/ni-riba-ni-meso-11.jpg"
-      ]
-    },
-    {
-      "id": "cs-6359-20261224",
-      "kind": "kino",
-      "title": "Dina: Treći dio",
-      "film": "Dina: Treći dio",
-      "category": "Kino",
-      "start": "2026-12-24T20:30:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "SF",
-      "duration": "2h 30min",
-      "showtimes": [
-        {
-          "time": "20:30",
-          "hall": "Sala 3",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dina-treci-dio/B4F01000023IXUNOEM"
-        },
-        {
-          "time": "21:45",
-          "hall": "Sala 6",
-          "format": "4DX - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dina-treci-dio/27F01000023IXUNOEM"
-        },
-        {
-          "time": "22:40",
-          "hall": "Sala 2",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dina-treci-dio/19F01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dina-treci-dio/6359",
-      "description": "Finale trilogije donosi snažniji, brži i vizualno impresivniji spektakl. Radnja se odvija 17 godina nakon prethodnog poglavlja i baca nas ravno u sudbonosni uspon Paula Atreidesa – čovjeka koji više nije samo nasljednik, već arhitekt vlastite, gotovo božanske sudbine. Drevni…",
-      "source": "Cinestar Delta Planet",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
-        "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
-        "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
-        "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
-      ]
-    },
-    {
-      "id": "cs-6623-20261224",
-      "kind": "kino",
-      "title": "Boiúna demon Amazone",
-      "film": "Boiúna demon Amazone",
-      "category": "Kino",
-      "start": "2026-12-24T22:35:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Horor",
-      "duration": "1h 44min",
-      "showtimes": [
-        {
-          "time": "22:35",
-          "hall": "Sala 4",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/boiuna-demon-amazone/B9F01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/tENVMxKvOkslv8kagVNdIEQ13RT.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/grYvFUiuzBdKQjtcuV7UWRRvAyr.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/boiuna-demon-amazone/6623",
-      "description": "Ogromna zmija. Još veći teror. Ovo se gleda na velikom platnu. Duboko u Amazoni, medicinska misija pretvara se u borbu za opstanak kada se probudi Boiúna, golema drevna grabežljivica, kako bi ponovno zavladala svojim teritorijem. U džungli u kojoj priroda ima apsolutnu moć, ona…",
-      "source": "Cinestar Delta Planet",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/khwKaOfPN3dYuDYjtzuUUJCLsTk.jpg",
-        "https://image.tmdb.org/t/p/w1280/t1E3oZcpzMBJ6Gkgu1UMN6Ml15p.jpg",
-        "https://image.tmdb.org/t/p/w1280/4UUUB9c4GT7pWlBE3DyK0T7FqLC.jpg",
-        "https://image.tmdb.org/t/p/w1280/nyDJvkbNGMa31huBvyAgryg0PeM.jpg"
-      ]
     },
     {
       "id": "rucno-20261225-novogodisnji-sajam-umjetnost-i-rukotvori",
@@ -4530,18 +4085,20 @@
     {
       "id": "rucno-20261229-cica-mica-i-njihova-prica",
       "title": "Čiča, Miča i njihova priča",
-      "title_original": "ПРЕДСТАВА: ЧИЧА МИЧА И ЊИХОВА ПРИЧА",
       "category": "Za djecu",
       "start": "2026-12-29T19:00:00+01:00",
       "all_day": false,
       "venue": "Gradsko pozorište Jazavac",
       "hall": "Dječija Juhu scena",
       "organizer": "GP Jazavac",
+      "note": "Preostale ulaznice u direktnoj prodaji",
       "image": "https://drive.google.com/thumbnail?id=1svnbARjZuqAQUP60DB80lTuBMeyp2T9f&sz=w2000",
       "url": "https://gpj.ba/repertoar/",
       "description": "Lutkarska predstava za djecu u dramatizaciji Aleksandra Vasiljevića i režiji Belinde Stijak, uz dodjelu paketića sa Deda Mrazom. Igraju Slobodan Perišić, Velimir Blanić i Mila Stanojević.",
       "source": "kuda.",
       "also_listed_at": [
+        "Gradsko pozorište Jazavac",
+        "Gradsko pozorište Jazavac",
         "SC Borik"
       ],
       "score": 25
