@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-25T10:29:32+01:00",
+  "generated_at": "2026-12-25T18:25:51+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
   "log": [
-    "Narodno pozorište RS: REST API, 3 events",
+    "Narodno pozorište RS: REST API, 12 events",
     "Banski dvor: REST API, 0 events",
     "WARNING: Banski dvor gave 0 events. The site may have changed.",
     "Gradsko pozorište Jazavac: repertoire page, 2 shows (2 with a start time)",
     "Dječije pozorište RS: repertoire, 2 shows playing, 2 performances coming up",
     "SC Borik: table on /?page_id=6913, 79 rows with a date",
     "Gigstix: listing, 3 events in Banja Luka",
-    "Cinestar Delta Planet: programme, 19 films, 70 film-days",
+    "Cinestar Delta Planet: programme, 19 films, 68 film-days",
     "Sheet, row 11: skipped (no title)",
     "Sheet Palas: 11 films, 50 film-days, 24.12.–30.12.",
     "Sheet: 28 events added by hand (16 from the form), 17 picture swaps, 7 rows in Sakrij",
     "WARNING: Instagram radar: the token stopped working (API access blocked.). Meta blocked the access: look for an alert on the app's Dashboard at developers.facebook.com and for a security check on facebook.com, then make a new Page token in Graph API Explorer and save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions.",
-    "Narodno pozorište RS: photos for 2 of 3 plays",
+    "Narodno pozorište RS: photos for 6 of 9 plays",
     "TMDB: sharper pictures for 20 of 20 films (6 looked up now)",
     "Premieres: Zvjerolucija (Pretpremijera, 31.12.)",
     "Sheet Sakrij: 0 events hidden · rows with nothing on the site now: 2, 3, 4, 5, 6, 7, 8"
@@ -265,7 +265,7 @@
       "seen": "2026-12-25"
     }
   },
-  "count": 152,
+  "count": 159,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -436,159 +436,6 @@
       ]
     },
     {
-      "id": "cs-6578-20261225",
-      "kind": "kino",
-      "title": "Angry Birds Film 3",
-      "film": "Angry Birds Film 3",
-      "category": "Kino",
-      "start": "2026-12-25T16:00:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Animirani",
-      "duration": "1h 38min",
-      "showtimes": [
-        {
-          "time": "16:00",
-          "hall": "Sala 2",
-          "format": "3D - SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/angry-birds-film-3/23F01000023IXUNOEM"
-        }
-      ],
-      "note": "Pretpremijera",
-      "image": "https://image.tmdb.org/t/p/w780/idFS5iEF1CitUWAaezrQW7y69CL.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/angry-birds-film-3/6578",
-      "description": "Ove zime, jedna ljutita ptica imaće najveći izazov do sada, da preživi roditeljstvo a usput i spasi svijet!",
-      "source": "Cinestar Delta Planet",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/bFR8ldO9h3ROEzocDsPQEbRArMV.jpg",
-        "https://image.tmdb.org/t/p/w1280/dPTnuavr8eQ4kJXHBOEJczBYemP.jpg",
-        "https://image.tmdb.org/t/p/w1280/3Wm2WzM4nmK8JHldvET7BxR9N1P.jpg",
-        "https://image.tmdb.org/t/p/w1280/1UxNHqhSoFvNDPyilMZxScEpdhU.jpg"
-      ]
-    },
-    {
-      "id": "cs-6631-20261225",
-      "kind": "kino",
-      "title": "Jumanji: Otvoreni svijet",
-      "film": "Jumanji: Otvoreni svijet",
-      "category": "Kino",
-      "start": "2026-12-25T16:00:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Avantura",
-      "duration": "2h 1min",
-      "showtimes": [
-        {
-          "time": "16:00",
-          "hall": "Sala 6",
-          "format": "4DX - 3D - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/jumanji-otvoreni-svijet/47F01000023IXUNOEM"
-        },
-        {
-          "time": "17:55",
-          "hall": "Sala 2",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/jumanji-otvoreni-svijet/83F01000023IXUNOEM"
-        },
-        {
-          "time": "19:15",
-          "hall": "Sala 5",
-          "format": "SCREENX - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/jumanji-otvoreni-svijet/56F01000023IXUNOEM"
-        },
-        {
-          "time": "20:15",
-          "hall": "Sala 2",
-          "format": "3D - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/jumanji-otvoreni-svijet/E3F01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/3N1f9Ht3WFvjYgFur6lkryDXt68.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/jumanji-otvoreni-svijet/6631",
-      "description": "Ovog Božića, Dwayne Johnson, Kevin Hart, Jack Black i Karen Gillan ponovno se okupljaju u filmu Jumanji: Otvoreni svijet, urnebesnom finalnom nastavku globalno omiljene akcijsko-avanturističke trilogije. Naši su heroji i prije uspijevali pobjeći iz opasnih džungli Jumanjija, no…",
-      "source": "Cinestar Delta Planet",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/y959Geigvoqahys9jBEs05aPLC0.jpg",
-        "https://image.tmdb.org/t/p/w1280/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
-        "https://image.tmdb.org/t/p/w1280/3u8KLfkVDBwim7XAqMan5zXtber.jpg",
-        "https://image.tmdb.org/t/p/w1280/pYN5Zjc3l1hj2hMeBbzRYDYTC1E.jpg"
-      ]
-    },
-    {
-      "id": "cs-6560-20261225",
-      "kind": "kino",
-      "title": "Godina nulta: Kristovo rođenje",
-      "film": "Godina nulta: Kristovo rođenje",
-      "category": "Kino",
-      "start": "2026-12-25T16:00:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Drama",
-      "duration": "1h 55min",
-      "showtimes": [
-        {
-          "time": "16:00",
-          "hall": "Sala 4",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/godina-nulta-kristovo-roenje/C9F01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/38YBXvRa5FoAcQ0oAF8hTe8LMfy.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/hYYbcAWCGN301QEhz08cXq6RhH9.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/godina-nulta-kristovo-roenje/6560",
-      "description": "Od redatelja Alejandra Monteverdea, autora velikog filmskog hita Zvuk slobode, stiže epski povijesni spektakl koji iz nove perspektive oživljava jednu od najvažnijih priča u povijesti čovječanstva. Dok se carstvo nalazi na rubu propasti, a okrutni kralj, obuzet strahom od…",
-      "source": "Cinestar Delta Planet",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/AgfqjmXN5VSoXjN2Y9MQT9CVzOD.jpg",
-        "https://image.tmdb.org/t/p/w1280/mH4RXqdkpOzdV3730HDfssPUQvb.jpg",
-        "https://image.tmdb.org/t/p/w1280/3dVJvgOkeyyNrqQBCZGIzSvLtTE.jpg",
-        "https://image.tmdb.org/t/p/w1280/8pyfHSdbzMl6AIDudkhoHymrleV.jpg"
-      ]
-    },
-    {
-      "id": "cs-6517-20261225",
-      "kind": "kino",
-      "title": "Osvetnici: Uspon Doktora Dooma",
-      "film": "Osvetnici: Uspon Doktora Dooma",
-      "category": "Kino",
-      "start": "2026-12-25T16:15:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "SF",
-      "duration": "2h 30min",
-      "showtimes": [
-        {
-          "time": "16:15",
-          "hall": "Sala 5",
-          "format": "SCREENX - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma/F5F01000023IXUNOEM"
-        },
-        {
-          "time": "21:45",
-          "hall": "Sala 5",
-          "format": "SCREENX - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma/B6F01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma/6517",
-      "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
-      "source": "Cinestar Delta Planet",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
-        "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
-        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
-        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg"
-      ]
-    },
-    {
       "id": "cp-jumanji-otvoreni-svijet-20261225",
       "kind": "kino",
       "title": "Jumanji: Otvoreni svijet",
@@ -631,106 +478,6 @@
         "https://image.tmdb.org/t/p/w1280/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
         "https://image.tmdb.org/t/p/w1280/3u8KLfkVDBwim7XAqMan5zXtber.jpg",
         "https://image.tmdb.org/t/p/w1280/pYN5Zjc3l1hj2hMeBbzRYDYTC1E.jpg"
-      ]
-    },
-    {
-      "id": "cs-6612-20261225",
-      "kind": "kino",
-      "title": "Osvetnici: Uspon Doktora Dooma - Infinity Vision",
-      "film": "Osvetnici: Uspon Doktora Dooma",
-      "category": "Kino",
-      "start": "2026-12-25T17:00:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "SF",
-      "duration": "2h 31min",
-      "showtimes": [
-        {
-          "time": "17:00",
-          "hall": "Sala 1",
-          "format": "3D - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/F1F01000023IXUNOEM"
-        },
-        {
-          "time": "18:30",
-          "hall": "Sala 6",
-          "format": "4DX - 3D - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/A7F01000023IXUNOEM"
-        },
-        {
-          "time": "20:00",
-          "hall": "Sala 1",
-          "format": "3D - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/52F01000023IXUNOEM"
-        },
-        {
-          "time": "23:00",
-          "hall": "Sala 1",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/A8F01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/6612",
-      "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
-      "source": "Cinestar Delta Planet",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
-        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
-        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
-        "https://image.tmdb.org/t/p/w1280/vEfc6KRianTgAw66NXxNtHX0zap.jpg"
-      ]
-    },
-    {
-      "id": "cs-6359-20261225",
-      "kind": "kino",
-      "title": "Dina: Treći dio",
-      "film": "Dina: Treći dio",
-      "category": "Kino",
-      "start": "2026-12-25T17:30:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "SF",
-      "duration": "2h 30min",
-      "showtimes": [
-        {
-          "time": "17:30",
-          "hall": "Sala 3",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dina-treci-dio/C4F01000023IXUNOEM"
-        },
-        {
-          "time": "20:30",
-          "hall": "Sala 3",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dina-treci-dio/25F01000023IXUNOEM"
-        },
-        {
-          "time": "21:30",
-          "hall": "Sala 6",
-          "format": "4DX - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dina-treci-dio/08F01000023IXUNOEM"
-        },
-        {
-          "time": "22:40",
-          "hall": "Sala 2",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dina-treci-dio/29F01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dina-treci-dio/6359",
-      "description": "Finale trilogije donosi snažniji, brži i vizualno impresivniji spektakl. Radnja se odvija 17 godina nakon prethodnog poglavlja i baca nas ravno u sudbonosni uspon Paula Atreidesa – čovjeka koji više nije samo nasljednik, već arhitekt vlastite, gotovo božanske sudbine. Drevni…",
-      "source": "Cinestar Delta Planet",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
-        "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
-        "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
-        "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
       ]
     },
     {
@@ -783,6 +530,50 @@
         "https://image.tmdb.org/t/p/w1280/r8FljaXNSvCLvIRa7GNVcNQ0UQg.jpg",
         "https://image.tmdb.org/t/p/w1280/kSO0Cex3UlD6lqsugSNmkGLSp1K.jpg",
         "https://image.tmdb.org/t/p/w1280/8vkIVXQDQTIAigGgYiylrKDvOP1.jpg"
+      ]
+    },
+    {
+      "id": "cs-6612-20261225",
+      "kind": "kino",
+      "title": "Osvetnici: Uspon Doktora Dooma - Infinity Vision",
+      "film": "Osvetnici: Uspon Doktora Dooma",
+      "category": "Kino",
+      "start": "2026-12-25T18:30:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "SF",
+      "duration": "2h 31min",
+      "showtimes": [
+        {
+          "time": "18:30",
+          "hall": "Sala 6",
+          "format": "4DX - 3D - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/A7F01000023IXUNOEM"
+        },
+        {
+          "time": "20:00",
+          "hall": "Sala 1",
+          "format": "3D - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/52F01000023IXUNOEM"
+        },
+        {
+          "time": "23:00",
+          "hall": "Sala 1",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/A8F01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/6612",
+      "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
+        "https://image.tmdb.org/t/p/w1280/vEfc6KRianTgAw66NXxNtHX0zap.jpg"
       ]
     },
     {
@@ -846,6 +637,44 @@
       "score": 3
     },
     {
+      "id": "cs-6631-20261225",
+      "kind": "kino",
+      "title": "Jumanji: Otvoreni svijet",
+      "film": "Jumanji: Otvoreni svijet",
+      "category": "Kino",
+      "start": "2026-12-25T19:15:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Avantura",
+      "duration": "2h 1min",
+      "showtimes": [
+        {
+          "time": "19:15",
+          "hall": "Sala 5",
+          "format": "SCREENX - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/jumanji-otvoreni-svijet/56F01000023IXUNOEM"
+        },
+        {
+          "time": "20:15",
+          "hall": "Sala 2",
+          "format": "3D - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/jumanji-otvoreni-svijet/E3F01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/3N1f9Ht3WFvjYgFur6lkryDXt68.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/jumanji-otvoreni-svijet/6631",
+      "description": "Ovog Božića, Dwayne Johnson, Kevin Hart, Jack Black i Karen Gillan ponovno se okupljaju u filmu Jumanji: Otvoreni svijet, urnebesnom finalnom nastavku globalno omiljene akcijsko-avanturističke trilogije. Naši su heroji i prije uspijevali pobjeći iz opasnih džungli Jumanjija, no…",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/y959Geigvoqahys9jBEs05aPLC0.jpg",
+        "https://image.tmdb.org/t/p/w1280/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
+        "https://image.tmdb.org/t/p/w1280/3u8KLfkVDBwim7XAqMan5zXtber.jpg",
+        "https://image.tmdb.org/t/p/w1280/pYN5Zjc3l1hj2hMeBbzRYDYTC1E.jpg"
+      ]
+    },
+    {
       "id": "rucno-20261225-razbijeni-krcag",
       "title": "Razbijeni krčag",
       "title_original": "Разбијени крчаг",
@@ -863,7 +692,7 @@
       "also_listed_at": [
         "Narodno pozorište RS"
       ],
-      "score": 45,
+      "score": 43,
       "gallery": [
         "https://www.np.rs.ba/wp-content/uploads/2024/12/razbijeni-krcag-2.jpg",
         "https://www.np.rs.ba/wp-content/uploads/2024/12/razbijeni-krcag-3.jpg",
@@ -939,6 +768,50 @@
       ]
     },
     {
+      "id": "cs-6359-20261225",
+      "kind": "kino",
+      "title": "Dina: Treći dio",
+      "film": "Dina: Treći dio",
+      "category": "Kino",
+      "start": "2026-12-25T20:30:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "SF",
+      "duration": "2h 30min",
+      "showtimes": [
+        {
+          "time": "20:30",
+          "hall": "Sala 3",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dina-treci-dio/25F01000023IXUNOEM"
+        },
+        {
+          "time": "21:30",
+          "hall": "Sala 6",
+          "format": "4DX - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dina-treci-dio/08F01000023IXUNOEM"
+        },
+        {
+          "time": "22:40",
+          "hall": "Sala 2",
+          "format": "TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dina-treci-dio/29F01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dina-treci-dio/6359",
+      "description": "Finale trilogije donosi snažniji, brži i vizualno impresivniji spektakl. Radnja se odvija 17 godina nakon prethodnog poglavlja i baca nas ravno u sudbonosni uspon Paula Atreidesa – čovjeka koji više nije samo nasljednik, već arhitekt vlastite, gotovo božanske sudbine. Drevni…",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+        "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+        "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
+        "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
+      ]
+    },
+    {
       "id": "rucno-20261225-prekidac",
       "title": "Prekidač",
       "category": "Muzika",
@@ -952,6 +825,38 @@
       "source": "kuda.",
       "highlight": true,
       "score": 106
+    },
+    {
+      "id": "cs-6517-20261225",
+      "kind": "kino",
+      "title": "Osvetnici: Uspon Doktora Dooma",
+      "film": "Osvetnici: Uspon Doktora Dooma",
+      "category": "Kino",
+      "start": "2026-12-25T21:45:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "SF",
+      "duration": "2h 30min",
+      "showtimes": [
+        {
+          "time": "21:45",
+          "hall": "Sala 5",
+          "format": "SCREENX - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma/B6F01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma/6517",
+      "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg"
+      ]
     },
     {
       "id": "cs-6623-20261225",
@@ -1877,7 +1782,7 @@
       "url": "https://www.np.rs.ba/predstava/martin-udio-9/",
       "description": "Autorka: Sanja Savić Milosavljević. Režija: Nikola Bundalo. Igraju: Nataša Perić, Smiljana Marinković, Aleksandar Stojković, Jovo Maksić i drugi. Narodno pozorište Republike Srpske dugo je tragalo za komadom koji na ovako autentičan način tretira sudbine ljudi s ove strane Drine. Pred nama je epsko djelo i kompleksna struktura u kojoj kroz tri paralelna toka pratimo likove koje prepoznajemo u sopstvenim porodicama.",
       "source": "Narodno pozorište RS",
-      "score": 45,
+      "score": 43,
       "gallery": [
         "https://www.np.rs.ba/wp-content/uploads/2026/04/martin-udio-predstava-1.jpg",
         "https://www.np.rs.ba/wp-content/uploads/2026/04/martin-udio-predstava-3.jpg",
@@ -5153,6 +5058,184 @@
       ]
     },
     {
+      "id": "np-25909",
+      "title": "Novogodišnji koncert: Kuća puna naroda",
+      "title_original": "Новогодишњи концерт: Кућа пуна народа",
+      "category": "Muzika",
+      "start": "2027-01-14T20:00:00+01:00",
+      "end": "2027-01-14T22:00:00+01:00",
+      "all_day": false,
+      "venue": "Narodno pozorište Republike Srpske",
+      "hall": "Velika scena",
+      "image": "https://www.np.rs.ba/wp-content/uploads/2023/04/velika-sala-1200x800px.jpg",
+      "url": "https://www.np.rs.ba/predstava/novogodisnji-koncert-p%d1%98esme-p%d1%98eva%d1%98-mi/",
+      "description": "Režija: Nikola Bundalo.",
+      "source": "Narodno pozorište RS",
+      "score": 43
+    },
+    {
+      "id": "np-26009",
+      "title": "Novogodišnji koncert: Kuća puna naroda",
+      "title_original": "Новогодишњи концерт: Кућа пуна народа",
+      "category": "Muzika",
+      "start": "2027-01-15T20:00:00+01:00",
+      "end": "2027-01-15T22:00:00+01:00",
+      "all_day": false,
+      "venue": "Narodno pozorište Republike Srpske",
+      "hall": "Velika scena",
+      "image": "https://www.np.rs.ba/wp-content/uploads/2023/04/velika-sala-1200x800px.jpg",
+      "url": "https://www.np.rs.ba/predstava/novogodisnji-koncert-p%d1%98esme-p%d1%98eva%d1%98-mi-2/",
+      "description": "Režija: Nikola Bundalo.",
+      "source": "Narodno pozorište RS",
+      "score": 43
+    },
+    {
+      "id": "np-26017",
+      "title": "Razbijeni krčag",
+      "title_original": "Разбијени крчаг",
+      "category": "Pozorište",
+      "start": "2027-01-22T20:00:00+01:00",
+      "end": "2027-01-22T21:30:00+01:00",
+      "all_day": false,
+      "venue": "Narodno pozorište Republike Srpske",
+      "hall": "Velika scena",
+      "age": "14+",
+      "image": "https://www.np.rs.ba/wp-content/uploads/2024/12/razbijeni-krcag-11.jpg",
+      "url": "https://www.np.rs.ba/predstava/razbi%d1%98eni-krcag-13/",
+      "description": "Autor: Hajnrih fon Klajst. Režija: Tatjana Mandić Rigonat. Igraju: Aleksandar Stojković, Ljubiša Savanović, Boris Šavija, Miljka Brđanin i drugi. Krčag je razbijen. Pitanje glasi: ko ga je razbio? Ova Klajstova komedija koja se igra na njemačkim pozornicama preko 200 godina, postavlja ozbiljna pitanja koja su i sada aktuelna.",
+      "source": "Narodno pozorište RS",
+      "score": 43,
+      "gallery": [
+        "https://www.np.rs.ba/wp-content/uploads/2024/12/razbijeni-krcag-2.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2024/12/razbijeni-krcag-3.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2024/12/razbijeni-krcag-4.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2024/12/razbijeni-krcag-5.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2024/12/razbijeni-krcag-6.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2024/12/razbijeni-krcag-7.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2024/12/razbijeni-krcag-8.jpg"
+      ]
+    },
+    {
+      "id": "np-26019",
+      "title": "Ni riba ni meso",
+      "title_original": "Ни риба ни месо",
+      "category": "Pozorište",
+      "start": "2027-01-23T20:30:00+01:00",
+      "end": "2027-01-23T22:10:00+01:00",
+      "all_day": false,
+      "venue": "Narodno pozorište Republike Srpske",
+      "hall": "Scena „Petar Kočić“",
+      "age": "14+",
+      "image": "https://www.np.rs.ba/wp-content/uploads/2024/11/ni-riba-ni-meso-14.jpg",
+      "url": "https://www.np.rs.ba/predstava/ni-riba-ni-meso-23/",
+      "description": "Autor: Franc Ksaver Krec. Režija: Nikola Bundalo. Igraju: Danilo Kerkez, Smiljana Marinković, Ilija Ivanović i Nataša Perić. U jednoj zgradi su dva stana, u njima su dva bračna para, a svaki od njih vodi bitku sa odlukama koje će im izmjestiti život iz ustaljenosti i dovesti ih do preispitivanja sistema vrijednosti društva u kojem žive.",
+      "source": "Narodno pozorište RS",
+      "score": 45,
+      "gallery": [
+        "https://www.np.rs.ba/wp-content/uploads/2024/11/ni-riba-ni-meso-17.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2024/11/ni-riba-ni-meso-16.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2024/11/ni-riba-ni-meso-15.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2024/11/ni-riba-ni-meso-13.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2024/11/ni-riba-ni-meso-12.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2024/11/ni-riba-ni-meso-11.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2024/11/ni-riba-ni-meso-10.jpg"
+      ]
+    },
+    {
+      "id": "np-26021",
+      "title": "Martin udio",
+      "title_original": "Мартин удио",
+      "category": "Pozorište",
+      "start": "2027-01-26T20:00:00+01:00",
+      "end": "2027-01-26T22:30:00+01:00",
+      "all_day": false,
+      "venue": "Narodno pozorište Republike Srpske",
+      "hall": "Velika scena",
+      "age": "14+",
+      "image": "https://drive.google.com/thumbnail?id=1hLE0o0mDCn6kR7CbwGxEHi7PpNIU6qx5&sz=w2000",
+      "url": "https://www.np.rs.ba/predstava/martin-udio-10/",
+      "description": "Autorka: Sanja Savić Milosavljević. Režija: Nikola Bundalo. Igraju: Nataša Perić, Smiljana Marinković, Aleksandar Stojković, Jovo Maksić i drugi. Narodno pozorište Republike Srpske dugo je tragalo za komadom koji na ovako autentičan način tretira sudbine ljudi s ove strane Drine. Pred nama je epsko djelo i kompleksna struktura u kojoj kroz tri paralelna toka pratimo likove koje prepoznajemo u sopstvenim porodicama.",
+      "source": "Narodno pozorište RS",
+      "score": 43,
+      "gallery": [
+        "https://www.np.rs.ba/wp-content/uploads/2026/04/martin-udio-predstava-1.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2026/04/martin-udio-predstava-2.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2026/04/martin-udio-predstava-3.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2026/04/martin-udio-predstava-4.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2026/04/martin-udio-predstava-5.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2026/04/martin-udio-predstava-6.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2026/04/martin-udio-predstava-7.jpg"
+      ]
+    },
+    {
+      "id": "np-26023",
+      "title": "Srećno nam, Adi",
+      "title_original": "Срећно нам, Ади",
+      "category": "Pozorište",
+      "start": "2027-01-27T20:30:00+01:00",
+      "end": "2027-01-27T22:00:00+01:00",
+      "all_day": false,
+      "venue": "Narodno pozorište Republike Srpske",
+      "hall": "Scena „Petar Kočić“",
+      "age": "14+",
+      "image": "https://www.np.rs.ba/wp-content/uploads/2025/12/srecno.nam_.adi_.9.jpg",
+      "url": "https://www.np.rs.ba/predstava/srecno-nam-adi-14/",
+      "description": "Režija: Dajana Josipović. Igraju: Nataša Ivančević, Ilija Ivanović i Ana Vinčić. Specifičnost projekta leži i u njegovom balkanskom kontekstu. Žena koja šapuće želju ili gasi svjetlo kad se presvlači nije samo metafora intime, već i znak kolektivnog nasljeđa: generacije koje su učene da je preživljavanje važnije od uživanja, da se tijelo koristi za rad i reprodukciju, ali ne i za zadovoljstvo.",
+      "source": "Narodno pozorište RS",
+      "score": 45,
+      "gallery": [
+        "https://www.np.rs.ba/wp-content/uploads/2025/12/srecno.nam_.adi_.2.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2025/12/srecno.nam_.adi_.3.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2025/12/srecno.nam_.adi_.4.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2025/12/srecno.nam_.adi_.5.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2025/12/srecno.nam_.adi_.6.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2025/12/srecno.nam_.adi_.7.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2025/12/srecno.nam_.adi_.8.jpg"
+      ]
+    },
+    {
+      "id": "np-26007",
+      "title": "Dan za goste: Sjeme (Pozorište Prijedor)",
+      "title_original": "Дан за госте: Сјеме (Позориште Приједор)",
+      "category": "Pozorište",
+      "start": "2027-01-28T20:00:00+01:00",
+      "end": "2027-01-28T21:30:00+01:00",
+      "all_day": false,
+      "venue": "Narodno pozorište Republike Srpske",
+      "hall": "Velika scena",
+      "image": "https://www.np.rs.ba/wp-content/uploads/2026/12/pozoriste-prijedor-sjeme.jpg",
+      "url": "https://www.np.rs.ba/predstava/dan-za-goste-s%d1%98eme-pozoriste-pri%d1%98edor/",
+      "description": "Autor: Miroljub Nedović. Režija: Željko Kasap.",
+      "source": "Narodno pozorište RS",
+      "score": 45
+    },
+    {
+      "id": "np-26032",
+      "title": "Sin",
+      "title_original": "Син",
+      "category": "Pozorište",
+      "start": "2027-01-29T20:30:00+01:00",
+      "end": "2027-01-29T22:00:00+01:00",
+      "all_day": false,
+      "venue": "Narodno pozorište Republike Srpske",
+      "hall": "Scena „Petar Kočić“",
+      "age": "16+",
+      "image": "https://www.np.rs.ba/wp-content/uploads/2026/11/sin-predstava-1.jpg",
+      "url": "https://www.np.rs.ba/predstava/sin-3/",
+      "description": "Autor: Florijan Zeler. Režija: Belinda Stijak. Igraju: Ilija Ivanović, Boris Šavija, Nataša Perić, Snježana Mišić i drugi. Postoje trenuci kada shvatimo da više ne poznajemo svoje dijete. Ne zato što se ono preko noći promijenilo, nego zato što smo možda predugo gledali ono što smo željeli da vidimo. Najteže je prihvatiti da nekoga možemo beskrajno voljeti, a ipak ne znati kako da mu pomognemo.",
+      "source": "Narodno pozorište RS",
+      "score": 45,
+      "gallery": [
+        "https://www.np.rs.ba/wp-content/uploads/2026/11/sin-predstava-15.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2026/11/sin-predstava-13.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2026/11/sin-predstava-12.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2026/11/sin-predstava-11.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2026/11/sin-predstava-10.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2026/11/sin-predstava-9.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2026/11/sin-predstava-8.jpg"
+      ]
+    },
+    {
       "id": "rucno-20270130-kerim-cutuna-nebitno",
       "title": "Kerim Čutuna \"Nebitno\"",
       "category": "Pozorište",
@@ -5165,6 +5248,32 @@
       "description": "“Nebitno” je satirična monodrama koja govori o položaju jednog glumca u društvu u kojem danas živimo. Priča o arhetipskim likovima koje susrećemo svakodnevno, borbama i dilemama koje stoje ispred svakog individualca koji ne želi biti dio sistema koji već odavno ne funkcioniše. Kerim Čutuna se kroz satiru suočava sa svojim razvojnim putem i ljudima koje je sretao na istom. Od suradnje sa najvećim bh. redateljima, do rada u donerhani pa sve do algoritamskih visina. Kroz introspektivan autorski tekst, secira okolinu i kolektivne stavove prema pojedincu. Postavlja pitanje da li je bolje “ šutiti i guliti” ili se dignuti na more jada i borbom ih okončati, al’ nebitno.",
       "source": "kuda.",
       "score": 25
+    },
+    {
+      "id": "np-26034",
+      "title": "Stranci u noći",
+      "title_original": "Странци у ноћи",
+      "category": "Pozorište",
+      "start": "2027-01-30T20:00:00+01:00",
+      "end": "2027-01-30T22:00:00+01:00",
+      "all_day": false,
+      "venue": "Narodno pozorište Republike Srpske",
+      "hall": "Velika scena",
+      "age": "15+",
+      "image": "https://www.np.rs.ba/wp-content/uploads/2021/02/stranci-u-noci-predstava-21.jpg",
+      "url": "https://www.np.rs.ba/predstava/stranci-u-noci-28/",
+      "description": "Autor: Ana Đorđević. Režija: Slađana Kilibarda. „Stranci u noći” nisu samo puki prikaz utjecaja razvoja tehnologije (u konkretnom slučaju mobilnih telefona i društvenih mreža) na međusobne odnose između ljudi. Oni su minuciozni portret ogoljenosti i samoće današnjeg modernog svijeta. S partnerom ili solo, s potomstvom ili bez njega, ljubav kao iskonska potreba za pripadanjem, modernom čovjeku postaje teren iskliznuća.",
+      "source": "Narodno pozorište RS",
+      "score": 45,
+      "gallery": [
+        "https://www.np.rs.ba/wp-content/uploads/2021/02/stranci-u-noci-predstava-1.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2021/02/stranci-u-noci-predstava-2.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2021/02/stranci-u-noci-predstava-3.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2021/02/stranci-u-noci-predstava-4.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2021/02/stranci-u-noci-predstava-5.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2021/02/stranci-u-noci-predstava-6.jpg",
+        "https://www.np.rs.ba/wp-content/uploads/2021/02/stranci-u-noci-predstava-7.jpg"
+      ]
     },
     {
       "id": "cs-6568-20270203-1745",
