@@ -1,4 +1,4 @@
-{"kad":"2026-12-24T17:33:08Z","mjesta":[
+{"kad":"2026-12-25T09:27:28Z","mjesta":[
 {"id":"abacija","n":"Abacija","a":"Između Zelenog i Gradskog mosta","la":44.76157,"lo":17.18438,"v":["kupaliste"],"g":"Gradska plaža na Vrbasu","d":"Pristanište za dajak čamce, sunčanje","o":"Između Zelenog i Gradskog mosta."},
 {"id":"agi-pasta","n":"AGI Pasta","a":"Vidovdanska 2","la":44.77416,"lo":17.19099,"v":["pasta"],"g":"Pasta","d":"Posna jela, deserti, dostava"},
 {"id":"alas","n":"Restoran Alas","a":"Braće Mažar i majke Marije 48","la":44.76971,"lo":17.18174,"v":["riblji-restoran"],"j":["pasta"],"g":"Riba i plodovi mora","d":"Doručak, čorbe, pasta i rižoto, jela od mesa, dostava","pr":1},
@@ -18,9 +18,9 @@
 {"id":"bomba-smash-burgers","n":"Bomba smash burgers","a":"Vladike Platona 3","la":44.77571,"lo":17.19758,"v":["burger"],"g":"Burgeri","d":"Pomfrit i dostava","pr":1},
 {"id":"boom-boom-room","n":"Boom Boom Room","a":"Veselina Masleše 15","la":44.77118,"lo":17.19073,"v":["nocni-klub"],"g":"Noćni klub","d":"Vina i dostava"},
 {"id":"botanicka-basta","n":"Botanička bašta","la":44.77514,"lo":17.21437,"v":["park"],"g":"Botanička bašta Instituta za genetičke resurse","pr":1},
-{"id":"burger-king","n":"Burger King","a":"Kralja Alfonsa XIII 2","la":44.7711,"lo":17.19113,"v":["burger"],"j":["piletina"],"g":"Burgeri","d":"Piletina, bašta, za ponijeti, dostava","pr":1},
+{"id":"burger-king","n":"Burger King","a":"Kralja Alfonsa XIII 2","la":44.7711,"lo":17.19113,"v":["burger"],"j":["piletina"],"g":"Burgeri","d":"Piletina, bašta, za ponijeti, dostava"},
 {"id":"cafe-mambo","n":"Cafe Mambo","a":"Veselina Masleše 12","la":44.77104,"lo":17.19095,"v":["kafe","picerija"],"g":"Kafa i piće, pica","d":"Dostava","kul":"Café Mambo|Cafe Mambo","pr":1},
-{"id":"caffe-pizzeria-perla","n":"Caffe Pizzeria Perla","a":"Cara Lazara 30","la":44.76269,"lo":17.19071,"v":["picerija"],"g":"Pica","pr":1},
+{"id":"caffe-pizzeria-perla","n":"Caffe Pizzeria Perla","a":"Cara Lazara 30","la":44.76269,"lo":17.19071,"v":["picerija"],"g":"Pica"},
 {"id":"candela","n":"Candela","a":"Kralja Nikole","la":44.7653,"lo":17.18293,"v":["kafe"],"g":"Kafa i piće"},
 {"id":"castra","n":"Castra","a":"Teodora Kolokotronisa","la":44.76586,"lo":17.18956,"v":["kafe"],"g":"Kafa i piće","d":"Bašta","pr":1},
 {"id":"chiquita-meksicka-kuhinja","n":"Chiquita, meksička kuhinja","a":"Zdravka Čelara 8","la":44.7675,"lo":17.18804,"v":["meksicka-kuhinja"],"g":"Meksička jela","d":"Posna jela, doručak, dječiji meni, deserti, bašta, dostava","pr":1},
@@ -113,7 +113,7 @@
 {"id":"piccola-caffeteria","n":"Piccola Caffeteria","a":"Pave Radana 2","la":44.77761,"lo":17.19547,"v":["kafe"],"g":"Kafa i piće","pr":1},
 {"id":"picerija-kod-brke","n":"Picerija Kod Brke","a":"Srpska 36","la":44.7703,"lo":17.19547,"v":["picerija"],"j":["sendvic","piletina","pasta"],"g":"Pica i pasta","d":"Doručak, proteinski obroci, salate, posna jela, rižoto, sendviči, piletina, bašta, dostava","pr":1},
 {"id":"pod-lipom","n":"Pod Lipom","a":"Kralja Petra I Karađorđevića 10","la":44.76563,"lo":17.18524,"v":["rostiljnica"],"g":"Roštilj","d":"Dostava","pr":1},
-{"id":"pop-s-caffe-food-tc-delta","n":"Pop's Caffe Food, TC Delta","a":"Bulevar srpske vojske 8","la":44.7799,"lo":17.20684,"v":["burger","kafe","palacinkarnica"],"j":["giros","piletina"],"g":"Burgeri, kafa i piće, palačinke","d":"Piletina, junetina i teletina, deserti, riba i plodovi mora, dječiji meni, giros i kebab, Wi-Fi, dostava","pr":1},
+{"id":"pop-s-caffe-food-tc-delta","n":"Pop's Caffe Food, TC Delta","a":"Bulevar srpske vojske 8","la":44.7799,"lo":17.20684,"v":["burger","kafe","palacinkarnica"],"j":["giros","piletina"],"g":"Burgeri, kafa i piće, palačinke","d":"Piletina, junetina i teletina, deserti, riba i plodovi mora, dječiji meni, giros i kebab, Wi-Fi, dostava"},
 {"id":"porodicni-park","n":"Porodični park","a":"Krajiških brigada","la":44.78573,"lo":17.19582,"v":["park"],"g":"Park","pr":1},
 {"id":"pozorisna-dvorana-obilicevo","n":"Pozorišna dvorana Obilićevo","a":"Carice Milice 9","la":44.76441,"lo":17.19143,"g":"Predstave i stendap","d":"Gostovanja","kul":"Pozorišna dvorana Obilićevo"},
 {"id":"provence","n":"Provence","a":"Miloša Obilića 37","la":44.76139,"lo":17.18854,"v":["fine-dining","restoran"],"g":"Fine dining i jela po narudžbi","d":"Wi-Fi","pr":1},
@@ -161,5 +161,6 @@
 {"id":"chocology","n":"Chocology","a":"Prvog krajiškog korpusa 132","la":44.77978,"lo":17.1974,"v":["poslasticarnica"],"j":["sladoled"],"g":"Praline, moči i sladoled","d":"Dostava"},
 {"id":"zees-cup-of-tea","n":"Zee's Cup of Tea","a":"Kralja Petra I Karađorđevića 53","la":44.76774,"lo":17.18683,"v":["kafe"],"g":"Čajdžinica","d":"Više od 70 vrsta čaja, kafa, radionice","pr":1},
 {"id":"wine-room","n":"Wine Room","a":"Vidovdanska 2","la":44.7739,"lo":17.19074,"v":["vinski-bar"],"g":"Vinoteka i degustacije vina","pr":1},
-{"id":"pite-ispod-saca","n":"Pite ispod sača","a":"Patrijarha Makarija Sokolovića","la":44.76723,"lo":17.18693,"v":["buregdzinica"],"g":"Pite ispod sača","pr":1}
+{"id":"pite-ispod-saca","n":"Pite ispod sača","a":"Patrijarha Makarija Sokolovića","la":44.76723,"lo":17.18693,"v":["buregdzinica"],"g":"Pite ispod sača","pr":1},
+{"id":"babuska","n":"Babuška","a":"Branka Ćopića 13, Banja Luka 78000","la":44.77626,"lo":17.20277,"v":["kafe"],"pr":1}
 ]}
