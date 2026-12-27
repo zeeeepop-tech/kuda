@@ -1075,6 +1075,7 @@ h1{margin:6px 0 0;font:800 clamp(34px,6vw,56px)/1 var(--display);letter-spacing:
 .facts{margin:0;padding:0;list-style:none;border:1px solid var(--line);border-radius:16px}
 .facts li{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border-bottom:1px solid var(--line)}.facts li:last-child{border-bottom:0}
 .facts svg{flex:none;margin-top:2px;color:var(--muted)}.facts b{display:block}.facts span{display:block;font-size:14px;color:var(--muted)}
+.facts .onmap{flex:none;align-self:center;margin:-10px 0 -10px auto;padding:12px 0 12px 8px;font-size:14px;font-weight:600;color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 .actions{display:flex;flex-wrap:wrap;gap:10px}
 .btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 18px;border:1px solid var(--line-strong);border-radius:999px;background:#fff;font-size:15px;font-weight:600;text-decoration:none}
 .btn.primary{background:var(--accent);border-color:var(--accent);font-weight:700}
@@ -1294,8 +1295,9 @@ def event_page(e: dict, others: list, sources: list, twins: list = ()) -> str:
                f'<img class="bg" src="{esc(e["image"])}" alt="" aria-hidden="true" referrerpolicy="no-referrer">'
                f'<img class="fg" src="{esc(e["image"])}" alt="" referrerpolicy="no-referrer">' if safe(e.get("image")) else "")
     hall = f"<span>{esc(e.get('hall'))}</span>" if e.get("hall") else ""
+    on_map = f'<a class="onmap" href="/mapa/#{esc(e["map"])}">Vidi na mapi</a>' if e.get("map") else ""
     facts = [f'<li>{icon("cal")}<div><b>{esc(date_range(start, end) if span else long_date(start))}</b>{f"<span>{esc(when)}</span>" if when else ""}</div></li>',
-             f'<li>{icon("pin")}<div><b>{esc(place(e))}</b>{hall}</div></li>']
+             f'<li>{icon("pin")}<div><b>{esc(place(e))}</b>{hall}</div>{on_map}</li>']
     if e.get("genre") or e.get("duration"):
         duration = f"<span>{esc(e.get('duration'))}</span>" if e.get("duration") else ""
         facts.append(f'<li>{icon("film")}<div><b>{esc(e.get("genre") or "Film")}</b>{duration}</div></li>')
@@ -1729,6 +1731,20 @@ def map_places() -> None:
     print(f"city map: {len(places)} places")
 
 
+def mark_on_map(events: list) -> None:
+    """e["map"]: the venue's place on the city map (mapa/mjesta.json; its field kul holds the venue's names in the
+    program), so that the event can link straight to it: /mapa/#<id>. Venues that aren't on the map get no link."""
+    try:
+        places = json.loads((ROOT / "mapa" / "mjesta.json").read_text(encoding="utf-8"))["mjesta"]
+    except (OSError, ValueError, KeyError):
+        return
+    spots = {fold(name).strip(): p["id"] for p in places for name in (p.get("kul") or "").split("|") if name.strip()}
+    for e in events:
+        spot = spots.get(fold(e.get("venue")).strip())
+        if spot:
+            e["map"] = spot
+
+
 def main() -> int:
     data = json.loads((ROOT / "data" / "events.json").read_text(encoding="utf-8"))
     events = data.get("events", [])
@@ -1738,6 +1754,7 @@ def main() -> int:
     (OUT / "assets").mkdir()
     (OUT / "assets" / "event.css").write_text(CSS.strip() + "\n" + LIST_CSS.strip() + "\n" + DARK_CSS.strip() + "\n", encoding="utf-8")
     apply_image_rules(events)
+    mark_on_map(events)
 
     made = 0
     for e in events:

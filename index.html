@@ -136,6 +136,13 @@ svg { flex: none; }
 .chip-sep { flex: none; width: 1px; margin: 8px 2px; background: var(--line-strong); }
 [data-save][aria-pressed="true"] svg, [data-toggle="saved"][aria-pressed="true"] svg { fill: currentColor; }
 
+/* the city map in a strip: a picture of the real map (mapa/traka.webp); the words and the link follow the chosen day */
+.mapstrip { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 3px; height: 104px; padding: 0 20px; border-radius: 22px; overflow: hidden; background: #D7E779 url("mapa/traka.webp") no-repeat -258px 32% / 960px auto; color: #0F0F0F; text-decoration: none; }
+.mapstrip b { font: 800 22px/1.05 var(--display); letter-spacing: -0.02em; }
+.mapstrip b::after { content: ""; display: inline-block; width: 9px; height: 9px; margin: 0 0 2px 8px; border: solid currentColor; border-width: 2.5px 2.5px 0 0; transform: rotate(45deg); }
+.mapstrip span { font-size: 14px; font-weight: 600; }
+.mapstrip b, .mapstrip span { text-shadow: 0 0 5px #D7E779, 0 0 5px #D7E779, 0 0 3px #D7E779; }
+.mapstrip:active { transform: scale(0.985); }
 /* featured: "Preporuka dana", the photo fills the card and a dark fade carries the text; the heart sits top right */
 .feature { position: relative; height: 320px; height: clamp(290px, 40svh, 350px); border-radius: 22px; overflow: hidden; background: var(--ink); color: #fff; isolation: isolate; }
 .feature .media { position: absolute; inset: 0; }
@@ -297,6 +304,7 @@ dialog.detail::backdrop { background: rgba(15, 15, 15, 0.55); }
 .facts li > svg { margin-top: 2px; color: var(--muted); }
 .facts b { display: block; font-weight: 700; }
 .facts span { display: block; font-size: 14px; color: var(--muted); }
+.facts .onmap { flex: none; align-self: center; margin: -10px 0 -10px auto; padding: 12px 0 12px 8px; font-size: 14px; font-weight: 600; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
 .mini { margin: 0 0 8px; font-size: 14px; font-weight: 700; }
 .others { display: flex; flex-wrap: wrap; gap: 8px; }
 .desc-full { margin: 0; font-size: 16px; line-height: 1.6; white-space: pre-line; }
@@ -342,6 +350,9 @@ footer .links { margin-top: 12px; }
   .daytitle { font-size: clamp(52px, 6vw, 76px); }
   .day b { font-size: 22px; }
   .feature { height: 360px; }
+  .mapstrip { height: 124px; padding: 0 32px; background-position: 100% 34%; background-size: 1200px auto; }
+  .mapstrip b { font-size: 26px; }
+  .mapstrip span { font-size: 15px; }
   .feature .media::after { background: linear-gradient(90deg, rgba(15, 15, 15, 0.9) 0%, rgba(15, 15, 15, 0.55) 42%, rgba(15, 15, 15, 0) 72%), linear-gradient(180deg, rgba(15, 15, 15, 0) 45%, rgba(15, 15, 15, 0.6) 100%); }
   .feature .info { right: auto; max-width: 620px; gap: 12px; padding: 36px 40px; }
   .badge { padding: 5px 11px; font-size: 12px; }
@@ -427,6 +438,7 @@ footer .links { margin-top: 12px; }
   <div id="days-sentinel" aria-hidden="true"></div>
   <div class="daysbar" id="daysbar"><div class="wrap"><div class="scroller" id="days" role="group" aria-label="Izaberi dan"></div></div></div>
   <section class="wrap lead lead-rest" id="lead" aria-label="Izbor dana i kategorije">
+    <a class="mapstrip" id="mapstrip" href="/mapa/"><b>Mapa grada</b><span>Gdje jesti, izaći i prošetati</span></a>
     <div id="featured"></div>
     <div class="scroller" id="filters" role="group" aria-label="Filteri"></div>
   </section>
@@ -786,6 +798,19 @@ footer .links { margin-top: 12px; }
     </article>`;
   }
 
+  // The strip with the map: how many venues have a program on the chosen day, and a link to the map filtered to it
+  // (it knows today and the weekend; other days open all of culture).
+  function renderMap() {
+    const ahead = (e) => e.span || e.all_day || [+e.start, ...(e.showtimes || []).map((s) => new Date(e.start).setHours(...s.time.split(":")))].some((t) => t > now - 18e5);  // like the map: what began stays for half an hour
+    const strip = $("#mapstrip"), n = new Set(all.filter((e) => inView(e) && ahead(e)).map((e) => e.venue)).size;
+    const w = (today.getDay() + 6) % 7, friday = keyOf(addDays(today, w < 4 ? 4 - w : 0)), sunday = keyOf(addDays(today, 6 - w));
+    const [title, hash] = !n ? ["Mapa grada", ""] : state.day === todayKey ? ["Danas na mapi", "#danas"]
+      : state.day >= friday && state.day <= sunday ? ["Vikend na mapi", "#vikend"] : ["Program na mapi", "#kultura"];
+    strip.hidden = !!state.q || state.savedOnly;
+    strip.href = "/mapa/" + hash;
+    strip.innerHTML = `<b>${title}</b><span>${n ? `${n} ${n % 10 === 1 && n % 100 !== 11 ? "mjesto" : "mjesta"} sa programom` : "Gdje jesti, izaći i prošetati"}</span>`;
+  }
+
   // Tabs: the day on top and its date below; days without events are dimmed. The arrow tab opens "Kasnije".
   function renderDays() {
     const counted = (e) => (state.cat === "Kino" ? isKino(e) : !isKino(e));
@@ -966,6 +991,7 @@ footer .links { margin-top: 12px; }
   function render() {
     renderDays();
     renderFilters();
+    renderMap();
     renderFeatured();
     renderList();
     // pictures the browser already had show at once (their fade-in is for pictures still loading)
@@ -1055,7 +1081,7 @@ footer .links { margin-top: 12px; }
         <div class="body-side">
         <ul class="facts">
           <li>${ICON.cal}<div><b>${esc(span ? days : longDate(e.start))}</b>${time ? `<span>${esc(time)}</span>` : ""}</div></li>
-          <li>${ICON.pin}<div><b>${esc(e.place)}</b>${e.hall ? `<span>${esc(e.hall)}</span>` : ""}</div></li>
+          <li>${ICON.pin}<div><b>${esc(e.place)}</b>${e.hall ? `<span>${esc(e.hall)}</span>` : ""}</div>${e.map ? `<a class="onmap" href="/mapa/#${esc(e.map)}">Vidi na mapi</a>` : ""}</li>
           ${e.genre || e.duration ? `<li>${ICON.film}<div><b>${esc(e.genre || "Film")}</b>${e.duration ? `<span>${esc(e.duration)}</span>` : ""}</div></li>` : ""}
           <li>${ICON.ticket}<div><b>${esc(e.price || "Cijena na sajtu izvora")}</b>${e.age ? `<span>Uzrast ${esc(e.age)}</span>` : ""}${e.note ? `<span>${esc(e.note)}</span>` : ""}</div></li>
           ${e.organizer ? `<li>${ICON.user}<div><b>${esc(e.organizer)}</b><span>Organizator</span></div></li>` : ""}
