@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T00:15:32+01:00",
+  "generated_at": "2026-12-27T09:49:56+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -12,7 +12,7 @@
     "SC Borik: table on /?page_id=6913, 79 rows with a date",
     "Gigstix: listing, 2 events in Banja Luka",
     "Cinestar Delta Planet: programme, 19 films, 49 film-days",
-    "Sheet, row 10: skipped (no title)",
+    "Sheet, row 9: skipped (no title)",
     "Sheet Palas: 11 films, 32 film-days, 24.12.–30.12.",
     "Sheet: 17 events added by hand (8 from the form), 17 picture swaps, 7 rows in Sakrij",
     "WARNING: Instagram radar: the token stopped working (API access blocked.). Meta blocked the access: look for an alert on the app's Dashboard at developers.facebook.com and for a security check on facebook.com, then make a new Page token in Graph API Explorer and save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions.",
@@ -23,7 +23,7 @@
   ],
   "problems": [
     "WARNING: Banski dvor gave 0 events. The site may have changed.",
-    "Sheet, row 10: skipped (no title)",
+    "Sheet, row 9: skipped (no title)",
     "WARNING: Instagram radar: the token stopped working (API access blocked.). Meta blocked the access: look for an alert on the app's Dashboard at developers.facebook.com and for a security check on facebook.com, then make a new Page token in Graph API Explorer and save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions."
   ],
   "form": "https://docs.google.com/forms/d/e/1FAIpQLSflNv7M4L31t8sBUV0ctrHxFMpU8Gq9oHSv1_KasTwuyW5OhA/viewform",
