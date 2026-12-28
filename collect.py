@@ -1235,22 +1235,94 @@ def palas_events(films: list, kept: list, title_fixes: dict) -> list:
     return films
 
 
+def announced_from_tab(raw: str, today: dt.date, horizon: dt.date, log: list) -> list:
+    """The sheet's tab "Uskoro": films a cinema has announced before their times are out. "Film" as the cinema writes
+    it, "Kino" (Palas, Cinestar or oba), "Od" (the first day, e.g. 7.1.2027) and, if wanted, "Izvorni naslov" (helps
+    TMDB find the poster), "Link" and "Slika". Each row gives the film's first day at each cinema it names, all day and
+    without times; announced_premieres() leaves it out once that cinema's programme has the film."""
+    rows = list(csv.reader(io.StringIO(raw)))
+    head = [fold(h).strip() for h in rows[0]] if rows else []
+    col = lambda name: next((i for i, h in enumerate(head) if h.startswith(name)), None)
+    c_film, c_kino, c_od = col("film"), col("kino"), col("od")
+    if c_film is None or c_od is None:
+        return []  # no such tab (Google then sends the first tab instead)
+    c_orig, c_link, c_pic = col("izvorni"), col("link"), col("slika")
+    cell = lambda r, i: r[i].strip() if i is not None and i < len(r) else ""
+    cs = next(s for s in SOURCES if s["key"] == "cs")
+    homes = {"palas": (PALAS["key"], PALAS["name"], "https://www.cineplexxpalas.ba/"),
+             "cinestar": (cs["key"], cs["name"], cs["base"] + cs["html"][0])}
+    events, odd = [], []
+    for r in rows[1:]:
+        name, kino = cell(r, c_film), fold(cell(r, c_kino))
+        if not name:
+            continue
+        day = _sheet_date(cell(r, c_od), today)
+        cinemas = [homes[k] for k, words in (("palas", ("palas", "cineplexx")), ("cinestar", ("cinestar", "delta")))
+                   if any(w in kino for w in words)] or (list(homes.values()) if re.search(r"\b(oba|obje|sva)\b", kino) else [])
+        if not (day and cinemas):
+            odd.append(name)
+            continue
+        if not today <= day <= horizon:
+            continue
+        title = smart_case(film_title(name), sentence=True)
+        link = cell(r, c_link) if re.match(r"https?://", cell(r, c_link)) else None
+        picture = _sheet_picture(cell(r, c_pic)) if cell(r, c_pic) else None
+        slug = re.sub(r"[^a-z0-9]+", "-", fold(title)).strip("-")[:40]
+        for key, venue, home in cinemas:
+            e = {"title": title, "kind": "kino", "category": "Kino", "start": _day_start(day), "end": None,
+                 "all_day": True, "venue": venue, "source": venue, "showtimes": [], "url": link or home,
+                 "image": picture, "announced": True, "source_id": f"uskoro-{slug}-{day:%Y%m%d}"}
+            if not picture:  # the poster from TMDB, by the original title if the row has it
+                e["tmdb"] = {"titles": [t for t in (cell(r, c_orig), title) if t], "year": day.year}
+            e["id"] = make_id(key, e)
+            events.append(e)
+    if odd:
+        log.append("Sheet Uskoro: skipped " + ", ".join(odd[:5]) + " (write Kino: Palas, Cinestar or oba, and Od, e.g. 7.1.2027)")
+    log.append(f"Sheet Uskoro: {len(events)} announced film-days")
+    return events
+
+
+def announced_premieres(announced: list, kept: list, title_fixes: dict) -> list:
+    """The announced films (tab "Uskoro") that still go on the page: one a cinema's programme already has is left out
+    there, as its own screenings carry the premiere. A film the other cinema shows takes that title, so both share one
+    card (and its poster, in share_film_pictures)."""
+    films = [e for e in kept if e.get("kind") == "kino"]
+    playing = {(film_key(e["title"]), e.get("venue")) for e in films}
+    twins = {film_key(e["title"]): film_title(e["title"]) for e in films}
+    out = []
+    for e in announced:
+        key = film_key(e["title"])
+        if (key, e["venue"]) in playing:
+            continue
+        if key in twins:
+            e["title"] = twins[key]
+            e.pop("tmdb", None)
+        else:
+            e["title"] = title_fixes.get(title_key(e["title"]), e["title"])
+        out.append(e)
+    return out
+
+
 def mark_premieres(events: list, seen, today: dt.date) -> dict:
     """A film's first day in Banja Luka gets "premiere", so the site also lists it once with that day's events:
     "Pretpremijera" when that day's screenings are pre-premiere ones, else "Premijera". Cinestar labels a film's whole
     early run "Pretpremijera", so only the first day counts. `seen` remembers each film's first day across runs; a film
     already playing when it was first seen gets nothing (on the very first run: any film playing today). Returns `seen`."""
     first_run, seen, days, now = seen is None, dict(seen or {}), {}, today.isoformat()
-    for e in events:
-        if e.get("kind") == "kino":
+    for e in events:  # an announced film (tab "Uskoro") isn't remembered: its date may still move
+        if e.get("kind") == "kino" and not e.get("announced"):
             k, d = fold(e.get("film") or e["title"]), e["start"].date().isoformat()
             days[k] = min(days.get(k, d), d)
     for k, d in days.items():
         r = seen.setdefault(k, {"first": d, "added": None if first_run and d <= now else now})
         r["first"], r["seen"] = min(r["first"], d), now
     for e in events:
-        r = seen.get(fold(e.get("film") or e["title"])) if e.get("kind") == "kino" else None
-        if r and r.get("added") and r["first"] >= r["added"] and e["start"].date().isoformat() == r["first"]:
+        if e.get("kind") != "kino":
+            continue
+        r, d = seen.get(fold(e.get("film") or e["title"])), e["start"].date().isoformat()
+        if e.get("announced"):  # times not out yet: a premiere, unless the film already plays in Banja Luka
+            e["premiere"] = "Premijera" if not r or r["first"] >= d else None
+        elif r and r.get("added") and r["first"] >= r["added"] and d == r["first"]:
             e["premiere"] = "Pretpremijera" if "pretpremijer" in fold(e.get("note") or "") else "Premijera"
     old = (today - dt.timedelta(days=120)).isoformat()
     return {k: v for k, v in seen.items() if v.get("seen", "") >= old}
@@ -1347,6 +1419,8 @@ def from_sheet(today: dt.date, horizon: dt.date, log: list) -> tuple:
     Prijave, approved or not (None when the tab can't be read), so nothing is sent twice.
     Tab "Upute": holds the form's link, for kudaugrad.com/dodaj.
     Tab "Sakrij": a title, or words from one, to keep off the site; with a date in "Datum", only on that day.
+    Tab "Palas": Cineplexx Palas's weekly programme. Tab "Uskoro": films the cinemas have announced, on their first
+    day until their times are out (announced_from_tab).
     Rows starting with "Primjer" (the template's examples) are skipped."""
     sheet = re.search(r"/spreadsheets/d/([\w-]{20,})", os.environ.get("SHEET_URL", ""))
     if not sheet:
@@ -1465,6 +1539,14 @@ def from_sheet(today: dt.date, horizon: dt.date, log: list) -> tuple:
     except Exception as ex:
         extras["palas"] = None  # unread: main() keeps the last run's films
         log.append(f"Sheet Palas: not read ({err(ex)})")
+    try:  # Uskoro: films the cinemas have announced, before their times are out
+        text = _download(tab("Uskoro"), "text/csv").decode("utf-8-sig", "replace")
+        if text.lstrip()[:200].lower().startswith(("<!doctype", "<html")):
+            raise ValueError("the sheet is not shared as 'Anyone with the link can view'")
+        extras["uskoro"] = announced_from_tab(text, today, horizon, log)
+    except Exception as ex:
+        extras["uskoro"] = []
+        log.append(f"Sheet Uskoro: not read ({err(ex)})")
     try:  # Instagram: the venues' accounts for the Instagram radar (Nalog, Mjesto, Kategorija)
         accounts = []
         for n, row in enumerate(_sheet_rows(tab("Instagram")), start=2):
@@ -2819,6 +2901,7 @@ def main() -> int:
     else:
         palas = palas_events(palas or [], kept, title_fixes)
     kept += palas
+    kept += announced_premieres(extras.get("uskoro") or [], kept, title_fixes)  # on their first day, until times are out
     for e in kept:
         if e.get("kind") == "kino":
             e["film"] = film_title(e["title"])  # one card a film, whichever cinema and screening

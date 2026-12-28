@@ -682,7 +682,8 @@ footer .links { margin-top: 12px; }
     const by = new Map();
     group.forEach((e) => { const c = cinemaOf(e); if (!by.has(c)) by.set(c, []); by.get(c).push(e); });
     const named = CINEMAS.length > 1;
-    return [...by.keys()].sort().map((c) => `<p class="ktimes">${named ? `<b>${esc(c)}</b> ` : ""}${esc(text(by.get(c)))}</p>`).join("");
+    // an announced film (sheet tab "Uskoro") has no times until the cinema publishes them
+    return [...by.keys()].sort().map((c) => `<p class="ktimes">${named ? `<b>${esc(c)}</b> ` : ""}${esc(text(by.get(c)) || "termini uskoro")}</p>`).join("");
   }
 
   function groupFilms(films) {
@@ -1065,6 +1066,7 @@ footer .links { margin-top: 12px; }
       ? `${e.start.getDate()}–${e.end.getDate()}. ${MONTHS[e.end.getMonth()]}`
       : `${e.start.getDate()}. ${MONTHS[e.start.getMonth()]} – ${e.end.getDate()}. ${MONTHS[e.end.getMonth()]}`);
     const time = shows.length ? "Projekcije: " + shows.map((s) => s.time).join(", ")
+      : isKino(e) && e.all_day ? "Termini još nisu objavljeni"
       : span ? (e.all_day || e.start < now ? "" : (e.category === "Izložbe" ? "Otvaranje u " : "Početak u ") + hhmm(e.start))
       : e.all_day ? "Početak na sajtu izvora" : hhmm(e.start) + (e.end && keyOf(e.end) === keyOf(e.start) ? "–" + hhmm(e.end) : "");
     return `<div class="dlg-bar"><button class="close" type="button" data-close aria-label="Zatvori">${ICON.close}</button></div>
@@ -1101,7 +1103,7 @@ footer .links { margin-top: 12px; }
           return safeUrl(s.ticket) ? `<a class="chip" href="${esc(safeUrl(s.ticket))}" target="_blank" rel="noopener">${label}</a>` : `<span class="chip">${label}</span>`;
         }).join("")}</div></div>` : ""}
         ${twins.length ? `<div><h3 class="mini">Isti film tog dana</h3><div class="others">${twins.map((o) =>
-          `<a class="chip" href="#e=${encodeURIComponent(o.id)}">${esc([cinemaOf(o), variant(o), (o.showtimes || []).map((s) => s.time).join(", ")].filter(Boolean).join(" · "))}</a>`).join("")}</div></div>` : ""}
+          `<a class="chip" href="#e=${encodeURIComponent(o.id)}">${esc([cinemaOf(o), variant(o), (o.showtimes || []).map((s) => s.time).join(", ") || (o.all_day ? "termini uskoro" : "")].filter(Boolean).join(" · "))}</a>`).join("")}</div></div>` : ""}
         ${others.length ? `<div><h3 class="mini">${shows.length ? "Drugi dani" : "Druga izvođenja"}</h3><div class="others">${others.map((o) =>
           `<a class="chip" href="#e=${encodeURIComponent(o.id)}">${esc(shortDate(o.start))}${o.all_day ? "" : " · " + hhmm(o.start)}</a>`).join("")}</div></div>` : ""}
         <p class="source">Izvor: <b>${esc(e.source)}</b>${url ? ` · <a href="${esc(url)}" target="_blank" rel="noopener">originalna objava</a>` : ""}${pic(e, true) ? " · foto: " + esc(e.image_credit || e.source) : ""}${e.page ? ` · <a href="${esc(e.page)}">stranica događaja</a>` : ""}. Podaci se preuzimaju automatski, pa konačne informacije provjeri kod izvora.${e.image_credit === "TMDB" ? " Poster i fotografija filma: TMDB." : ""} Nešto nije tačno? <a href="${esc(fixMail(e))}">Javi nam</a>.</p>

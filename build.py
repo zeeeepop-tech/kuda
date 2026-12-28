@@ -1278,6 +1278,7 @@ def event_page(e: dict, others: list, sources: list, twins: list = ()) -> str:
     shows = e.get("showtimes") or []
     span = bool(end) and end - start > dt.timedelta(days=1)  # runs over several days, e.g. an exhibition
     when = ("Projekcije: " + ", ".join(s["time"] for s in shows) if shows else
+            "Termini još nisu objavljeni" if e.get("kind") == "kino" and e.get("all_day") else  # tab "Uskoro"
             ("" if e.get("all_day") or start < dt.datetime.now(start.tzinfo) else
              ("Otvaranje u " if e.get("category") == "Izložbe" else "Početak u ") + f"{start:%H:%M}") if span else
             "Početak na sajtu izvora" if e.get("all_day") else
@@ -1326,7 +1327,8 @@ def event_page(e: dict, others: list, sources: list, twins: list = ()) -> str:
         extra = lambda o: o["title"][len(o["film"]):].strip(" –—-") if o.get("film") and o["title"] != o["film"] else ""
         blocks.append('<div><h2 class="mini">Isti film tog dana</h2><div class="chips">' + "".join(
             f'<a class="chip" href="../../{esc(o["page"])}">'
-            f'{esc(" · ".join(x for x in (cinema(o), extra(o), ", ".join(s["time"] for s in o.get("showtimes") or [])) if x))}</a>'
+            f'{esc(" · ".join(x for x in (cinema(o), extra(o), ", ".join(s["time"] for s in o.get("showtimes") or [])
+                                         or ("termini uskoro" if o.get("all_day") else "")) if x))}</a>'
             for o in twins) + "</div></div>")
     if others:
         label = "Drugi dani" if shows else "Druga izvođenja"
