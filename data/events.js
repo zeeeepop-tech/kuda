@@ -1,5 +1,5 @@
 window.KUDA_DATA = {
-  "generated_at": "2026-12-28T00:11:47+01:00",
+  "generated_at": "2026-12-28T09:57:35+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -12,21 +12,19 @@ window.KUDA_DATA = {
     "WARNING: Dječije pozorište RS gave 0 events. The site may have changed.",
     "SC Borik: table on /?page_id=6913, 79 rows with a date",
     "Gigstix: listing, 2 events in Banja Luka",
-    "Cinestar Delta Planet: programme, 0 films, 0 film-days",
-    "WARNING: Cinestar Delta Planet gave 0 events; kept 37 from the run of 2026-12-27.",
+    "Cinestar Delta Planet: programme, 16 films, 37 film-days",
     "Sheet, row 9: skipped (no title)",
     "Sheet Palas: 7 films, 21 film-days, 24.12.–30.12.",
-    "Sheet: 15 events added by hand (6 from the form), 17 picture swaps, 7 rows in Sakrij",
+    "Sheet: 18 events added by hand (9 from the form), 17 picture swaps, 7 rows in Sakrij",
     "WARNING: Instagram radar: the token stopped working (API access blocked.). Meta blocked the access: look for an alert on the app's Dashboard at developers.facebook.com and for a security check on facebook.com, then make a new Page token in Graph API Explorer and save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions.",
     "Narodno pozorište RS: photos for 6 of 9 plays",
-    "TMDB: sharper pictures for 13 of 15 films (5 looked up now)",
+    "TMDB: sharper pictures for 15 of 15 films (5 looked up now)",
     "Premieres: Zvjerolucija (Pretpremijera, 31.12.)",
     "Sheet Sakrij: 0 events hidden · rows with nothing on the site now: 2, 3, 4, 5, 6, 7, 8"
   ],
   "problems": [
     "WARNING: Banski dvor gave 0 events. The site may have changed.",
     "WARNING: Dječije pozorište RS gave 0 events. The site may have changed.",
-    "WARNING: Cinestar Delta Planet gave 0 events; kept 37 from the run of 2026-12-27.",
     "Sheet, row 9: skipped (no title)",
     "WARNING: Instagram radar: the token stopped working (API access blocked.). Meta blocked the access: look for an alert on the app's Dashboard at developers.facebook.com and for a security check on facebook.com, then make a new Page token in Graph API Explorer and save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions."
   ],
@@ -55,6 +53,7 @@ window.KUDA_DATA = {
     "koncert studenata harmonike akademije umjetnosti unibl|2026-12-15",
     "koncert studenata violine akademije umjetnosti unibl|2026-12-16",
     "kud cajavec koncert izvodjackog ansambla|2026-12-20",
+    "kulhor na zimzobalu|2026-12-28",
     "luton scepa|2026-12-18",
     "matinee all day wrong mladen tomic nebs jack dj tibor|2026-12-31",
     "monodrama narode moj jedna stranica dnevnika|2026-12-24",
@@ -62,8 +61,10 @@ window.KUDA_DATA = {
     "ni riba ni meso|2026-12-24",
     "novogodisnja predstava|2026-12-10",
     "novogodisnji koncert muzicke radionice carobne note|2026-12-28",
+    "novogodisnji koncert ucenika pripremnog razreda|2026-12-28",
     "novogodisnji sajam umjetnost i rukotvorine|2026-12-25",
     "novogodisnji sajam umjetnost i rukotvorine|2026-12-26",
+    "novogodisnji solidarni djir bkm a|2026-12-29",
     "novogodisnji vintage bl|2026-12-27",
     "patrolne sape saobracajni junaci|2026-12-13",
     "poetski teatar saputnici milan rakic izmedju rijeci i tisine|2026-12-22",
@@ -269,7 +270,7 @@ window.KUDA_DATA = {
       "seen": "2026-12-28"
     }
   },
-  "count": 83,
+  "count": 86,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -769,6 +770,21 @@ window.KUDA_DATA = {
       "score": 6
     },
     {
+      "id": "rucno-20261228-novogodisnji-koncert-ucenika-pripremnog-",
+      "title": "Novogodišnji koncert učenika pripremnog razreda",
+      "category": "Muzika",
+      "start": "2026-12-28T18:00:00+01:00",
+      "all_day": false,
+      "venue": "Umjetnička škola „Vlado Milošević“",
+      "hall": "Koncertna sala škole",
+      "price": "Besplatno",
+      "image": "https://drive.google.com/thumbnail?id=1IpXB3TjfhN7BFTJ1ZEAM8Caz3GFRgLXI&sz=w2000",
+      "url": "https://www.instagram.com/p/DhfDa6ulRAz/",
+      "description": "Učenici pripremnog razreda iz klase Andree Mihajlović pokazuju svoje prve muzičke korake na prazničnom koncertu. Klavirska saradnja: Zlatan Mirić.",
+      "source": "kuda.",
+      "score": 6
+    },
+    {
       "id": "cs-6607-20261228",
       "kind": "kino",
       "title": "Asterix: Kraljevstvo Nubije",
@@ -845,6 +861,20 @@ window.KUDA_DATA = {
       "image": "https://drive.google.com/thumbnail?id=1udm4BJWHH1PKIDwjXb6GZTkjGVKk4Lta&sz=w2000",
       "url": "https://www.instagram.com/dis_teatar/",
       "description": "Dis teatar, pozorište mladih iz Banje Luke, slavi 35. rođendan: od 20. do 28. decembra svako veče igra drugu predstavu sa svog repertoara. Rezervacija ulaznica je obavezna, putem Vibera, SMS-a ili WhatsAppa.",
+      "source": "kuda.",
+      "score": 6
+    },
+    {
+      "id": "rucno-20261228-kulhor-na-zimzobalu",
+      "title": "KULhor na Zimzobalu",
+      "category": "Muzika",
+      "start": "2026-12-28T19:00:00+01:00",
+      "all_day": false,
+      "venue": "Park Petar Kočić",
+      "hall": "Staklenac, Zimzobal",
+      "image": "https://drive.google.com/thumbnail?id=1JPGG7FDRueNs1uqTmoeJNJpqkSlOVK6y&sz=w2000",
+      "url": "https://www.instagram.com/p/DhdHYRhOUE7/",
+      "description": "KULhor poziva na zajedničko pjevanje na Zimzobalu: muzičko druženje u prazničnoj atmosferi, za kraj 2026. godine.",
       "source": "kuda.",
       "score": 6
     },
@@ -1464,6 +1494,20 @@ window.KUDA_DATA = {
         "SC Borik"
       ],
       "score": 25
+    },
+    {
+      "id": "rucno-20261229-novogodisnji-solidarni-djir-bkm-a",
+      "title": "Novogodišnji solidarni đir BKM-a",
+      "category": "Ostalo",
+      "start": "2026-12-29T19:00:00+01:00",
+      "all_day": false,
+      "venue": "Tvrđava Kastel",
+      "hall": "Zapadna kapija, prema ETF-u",
+      "image": "https://drive.google.com/thumbnail?id=1mo6FU5-4RVy0hT38RnAOs8NLJCRgv5Dc&sz=w2000",
+      "url": "https://www.instagram.com/p/DhXkiYZqYLG/",
+      "description": "Banjalučka kritična masa vozi novogodišnju solidarnu turu od oko 6 km, a prikupljeni novac ide mještanima Bariča koji su pogođeni nesrećom. Donaciju možete dati u kešu članovima BKM-a ili uplatiti na namjenski račun iz njihove objave. Svi voze na sopstvenu odgovornost.",
+      "source": "kuda.",
+      "score": 6
     },
     {
       "id": "cs-6625-20261229",
@@ -2662,7 +2706,7 @@ window.KUDA_DATA = {
       "hall": "Velika scena",
       "image": "https://www.np.rs.ba/wp-content/uploads/2026/12/pozoriste-prijedor-sjeme.jpg",
       "url": "https://www.np.rs.ba/predstava/dan-za-goste-s%d1%98eme-pozoriste-pri%d1%98edor/",
-      "description": "Autor: Miroljub Nedović. Režija: Željko Kasap.",
+      "description": "Tekst: Miroljub Nedović. Režija: Željko Kasap. Igraju: Dean Batoz, Marko Vukosav, Srđan Knjeginić, Dubravko Vukadinović i drugi. Na pragu Drugog svjetskog rata, dok se naslućuje nadolazeća katastrofa, u jednoj porodici već se vodi tiha borba za potomstvo, čast i opstanak. Pritisnut očekivanjima porodice i činjenicom da nema poroda, Dobrivoje odlučuje da se dobrovoljno prijavi u rat.",
       "source": "Narodno pozorište RS",
       "score": 45
     },
