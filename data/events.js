@@ -1,5 +1,5 @@
 window.KUDA_DATA = {
-  "generated_at": "2026-12-28T09:57:35+01:00",
+  "generated_at": "2026-12-28T10:19:24+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -7,7 +7,7 @@ window.KUDA_DATA = {
     "Narodno pozorište RS: REST API, 10 events",
     "Banski dvor: REST API, 0 events",
     "WARNING: Banski dvor gave 0 events. The site may have changed.",
-    "Gradsko pozorište Jazavac: repertoire page, 2 shows (2 with a start time)",
+    "Gradsko pozorište Jazavac: repertoire page, 8 shows (8 with a start time)",
     "Dječije pozorište RS: repertoire, 0 shows playing, 0 performances coming up",
     "WARNING: Dječije pozorište RS gave 0 events. The site may have changed.",
     "SC Borik: table on /?page_id=6913, 79 rows with a date",
@@ -15,18 +15,24 @@ window.KUDA_DATA = {
     "Cinestar Delta Planet: programme, 16 films, 37 film-days",
     "Sheet, row 9: skipped (no title)",
     "Sheet Palas: 7 films, 21 film-days, 24.12.–30.12.",
+    "Sheet Uskoro: 10 announced film-days",
     "Sheet: 18 events added by hand (9 from the form), 17 picture swaps, 7 rows in Sakrij",
     "WARNING: Instagram radar: the token stopped working (API access blocked.). Meta blocked the access: look for an alert on the app's Dashboard at developers.facebook.com and for a security check on facebook.com, then make a new Page token in Graph API Explorer and save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions.",
     "Narodno pozorište RS: photos for 6 of 9 plays",
-    "TMDB: sharper pictures for 15 of 15 films (5 looked up now)",
-    "Premieres: Zvjerolucija (Pretpremijera, 31.12.)",
+    "Sheet: could not find \"Sve je samo iluzija\" on TMDB; check the film in its Slika column",
+    "Sheet: could not find \"Mačke mumije 2\" on TMDB; check the film in its Slika column",
+    "TMDB: sharper pictures for 22 of 24 films (14 looked up now)",
+    "Premieres: Debi (Premijera, 31.12.), Djeca krvi i kosti (Premijera, 21.01.), Gatto (Premijera, 04.03.), Mačke mumije 2 (Premijera, 14.01.), Pčelar 2 (Premijera, 14.01.), Sve je samo iluzija (Premijera, 07.01.), Twice: This Is For... You (Premijera, 04.02.), Umjetna inteligencija (Premijera, 07.01.), Vukodlak (Premijera, 14.01.), Zvjerolucija (Pretpremijera, 31.12.)",
+    "Events: 6 had an end before the start; the end was dropped (Gradsko pozorište Jazavac)",
     "Sheet Sakrij: 0 events hidden · rows with nothing on the site now: 2, 3, 4, 5, 6, 7, 8"
   ],
   "problems": [
     "WARNING: Banski dvor gave 0 events. The site may have changed.",
     "WARNING: Dječije pozorište RS gave 0 events. The site may have changed.",
     "Sheet, row 9: skipped (no title)",
-    "WARNING: Instagram radar: the token stopped working (API access blocked.). Meta blocked the access: look for an alert on the app's Dashboard at developers.facebook.com and for a security check on facebook.com, then make a new Page token in Graph API Explorer and save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions."
+    "WARNING: Instagram radar: the token stopped working (API access blocked.). Meta blocked the access: look for an alert on the app's Dashboard at developers.facebook.com and for a security check on facebook.com, then make a new Page token in Graph API Explorer and save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions.",
+    "Sheet: could not find \"Sve je samo iluzija\" on TMDB; check the film in its Slika column",
+    "Sheet: could not find \"Mačke mumije 2\" on TMDB; check the film in its Slika column"
   ],
   "form": "https://docs.google.com/forms/d/e/1FAIpQLSflNv7M4L31t8sBUV0ctrHxFMpU8Gq9oHSv1_KasTwuyW5OhA/viewform",
   "asked": [
@@ -270,7 +276,7 @@ window.KUDA_DATA = {
       "seen": "2026-12-28"
     }
   },
-  "count": 86,
+  "count": 102,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -2251,6 +2257,28 @@ window.KUDA_DATA = {
       ]
     },
     {
+      "id": "cp-uskoro-debi-20261231",
+      "kind": "kino",
+      "title": "Debi",
+      "film": "Debi",
+      "category": "Kino",
+      "start": "2026-12-31T00:00:00+01:00",
+      "all_day": true,
+      "venue": "Cineplexx Palas",
+      "image": "https://image.tmdb.org/t/p/w780/9hGIRFpf3r2CSEqhNDUtmF8zmSR.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/aHLsPqNXjWCj0gpva8PeBiojcN3.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/2bSnx3rqVH4Lb5slqtBG58OkKGV.jpg",
+        "https://image.tmdb.org/t/p/w1280/s6YrfI6oLocLswcybC14aZAWmjJ.jpg",
+        "https://image.tmdb.org/t/p/w1280/7Isf0F9S7wilM37jOB51g5DHEjz.jpg",
+        "https://image.tmdb.org/t/p/w1280/nR3HoUX6zvO6PigYAFOBWjQoYUD.jpg"
+      ],
+      "premiere": "Premijera"
+    },
+    {
       "id": "rucno-20261231-matinee-all-day-wrong-mladen-tomic-nebs-",
       "title": "Matinée „All Day Wrong“: Mladen Tomić, Nebs Jack, DJ Tibor",
       "category": "Muzika",
@@ -2559,6 +2587,120 @@ window.KUDA_DATA = {
       ]
     },
     {
+      "id": "cp-uskoro-sve-je-samo-iluzija-20270107",
+      "kind": "kino",
+      "title": "Sve je samo iluzija",
+      "film": "Sve je samo iluzija",
+      "category": "Kino",
+      "start": "2027-01-07T00:00:00+01:00",
+      "all_day": true,
+      "venue": "Cineplexx Palas",
+      "url": "https://www.cineplexxpalas.ba/",
+      "source": "Cineplexx Palas",
+      "premiere": "Premijera"
+    },
+    {
+      "id": "cp-uskoro-zvjerolucija-20270107",
+      "kind": "kino",
+      "title": "Zvjerolucija",
+      "film": "Zvjerolucija",
+      "category": "Kino",
+      "start": "2027-01-07T00:00:00+01:00",
+      "all_day": true,
+      "venue": "Cineplexx Palas",
+      "image": "https://image.tmdb.org/t/p/w780/8tMZOnlFUa6zxlEF84QfghXnjuD.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/w5zG29cJAPOWF0p8vIIKuxBb7Jp.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Što kad ti narastu kandže, a tvoji ljubimci napokon dobiju priliku reći ti što misle? Dvanaestogodišnja Zoe slučajno pojede tajanstvene bobice donesene s arktičke ekspedicije i preko noći stekne životinjske supermoći. A kad se istih bobica dočepaju i njezini ljubimci, pretvore…",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/4U3zfh7ANqyGspvAsjglgueZLnX.jpg",
+        "https://image.tmdb.org/t/p/w1280/R7ZZOrniR3olyOqyGJ7pdomkJI.jpg",
+        "https://image.tmdb.org/t/p/w1280/qyphMLMICrblqFPcmgAr6k4D0Y0.jpg",
+        "https://image.tmdb.org/t/p/w1280/6xhPgyW5gVDngReqbrh49mnoLeP.jpg"
+      ]
+    },
+    {
+      "id": "cp-uskoro-umjetna-inteligencija-20270107",
+      "kind": "kino",
+      "title": "Umjetna inteligencija",
+      "film": "Umjetna inteligencija",
+      "category": "Kino",
+      "start": "2027-01-07T00:00:00+01:00",
+      "all_day": true,
+      "venue": "Cineplexx Palas",
+      "image": "https://image.tmdb.org/t/p/w780/qx35dTa0DIBg9deUKB8jL4DtUNG.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/eDDLyGyMkYwcpINifQWbqOI5goN.jpg",
+        "https://image.tmdb.org/t/p/w1280/qT1m1WfdUpx56jiEtXqb2QKsOG1.jpg",
+        "https://image.tmdb.org/t/p/w1280/phWDsVnIRcO4SI8ZHqxcU6qfbbx.jpg",
+        "https://image.tmdb.org/t/p/w1280/qt79gpmITExaeb3Y74gxgkVSvaZ.jpg"
+      ],
+      "premiere": "Premijera"
+    },
+    {
+      "id": "cp-uskoro-vukodlak-20270114",
+      "kind": "kino",
+      "title": "Vukodlak",
+      "film": "Vukodlak",
+      "category": "Kino",
+      "start": "2027-01-14T00:00:00+01:00",
+      "all_day": true,
+      "venue": "Cineplexx Palas",
+      "image": "https://image.tmdb.org/t/p/w780/dF52WbLnXeerTAgSSR0LD5Grixq.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/1FJ1T657TcQFqavlf4blZayajOr.jpg",
+        "https://image.tmdb.org/t/p/w1280/uE8hkVemHF0pd8D0bKRPQ5xg7AC.jpg",
+        "https://image.tmdb.org/t/p/w1280/76XsCUNn7ZeHW0fOqSMkcG3Dgc9.jpg",
+        "https://image.tmdb.org/t/p/w1280/sasrHm7U7z037RygKADnzRozbEa.jpg"
+      ],
+      "premiere": "Premijera"
+    },
+    {
+      "id": "cp-uskoro-pcelar-2-20270114",
+      "kind": "kino",
+      "title": "Pčelar 2",
+      "film": "Pčelar 2",
+      "category": "Kino",
+      "start": "2027-01-14T00:00:00+01:00",
+      "all_day": true,
+      "venue": "Cineplexx Palas",
+      "image": "https://image.tmdb.org/t/p/w780/q4vCvbZN8Lzs7E3R36KbcgTjRAT.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/zrjfnlSoBOdl6V5ph86tysQ6xBa.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/zdZmiPdzrBlioFVvROuA57kPs4G.jpg",
+        "https://image.tmdb.org/t/p/w1280/tKTCTuG63KFQD82M5fvQbfO4fra.jpg",
+        "https://image.tmdb.org/t/p/w1280/wkyJuKCmJwApsZbBfPG0K7sIyTz.jpg",
+        "https://image.tmdb.org/t/p/w1280/smdkH5T2xiK30dHWPm2LfJcdPME.jpg"
+      ],
+      "premiere": "Premijera"
+    },
+    {
+      "id": "cp-uskoro-macke-mumije-2-20270114",
+      "kind": "kino",
+      "title": "Mačke mumije 2",
+      "film": "Mačke mumije 2",
+      "category": "Kino",
+      "start": "2027-01-14T00:00:00+01:00",
+      "all_day": true,
+      "venue": "Cineplexx Palas",
+      "url": "https://www.cineplexxpalas.ba/",
+      "source": "Cineplexx Palas",
+      "premiere": "Premijera"
+    },
+    {
       "id": "np-25909",
       "title": "Novogodišnji koncert: Kuća puna naroda",
       "title_original": "Новогодишњи концерт: Кућа пуна народа",
@@ -2589,6 +2731,54 @@ window.KUDA_DATA = {
       "description": "Režija: Nikola Bundalo.",
       "source": "Narodno pozorište RS",
       "score": 43
+    },
+    {
+      "id": "gpj-12842",
+      "title": "Carevo novo odijelo",
+      "category": "Za djecu",
+      "start": "2027-01-17T18:00:00+01:00",
+      "all_day": false,
+      "venue": "Gradsko pozorište Jazavac",
+      "image": "https://gpj.ba/wp-content/uploads/2026/03/Jazavac-plakat-WEBSAJT-724x1024.jpg",
+      "url": "https://gpj.ba/repertoar/carevo-novo-ofijelo-2/",
+      "description": "Dječija JUHU scena",
+      "source": "Gradsko pozorište Jazavac",
+      "score": 25
+    },
+    {
+      "id": "cp-uskoro-djeca-krvi-i-kosti-20270121",
+      "kind": "kino",
+      "title": "Djeca krvi i kosti",
+      "film": "Djeca krvi i kosti",
+      "category": "Kino",
+      "start": "2027-01-21T00:00:00+01:00",
+      "all_day": true,
+      "venue": "Cineplexx Palas",
+      "image": "https://image.tmdb.org/t/p/w780/5nrwKCyqVvGAoXSE5B1G1UqYNP6.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/IaYrR6ZYJ0sjrQO4plGYv4yk1B.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/iJHHwaFZumvMLx96apZPNhhIb1A.jpg",
+        "https://image.tmdb.org/t/p/w1280/gIDMRLyOAgZ9grx0NNJEK4AiqtX.jpg",
+        "https://image.tmdb.org/t/p/w1280/d07ti5TTwpQlawCKtA41k09rv68.jpg",
+        "https://image.tmdb.org/t/p/w1280/raVHvYn42r733tNCoEHimS6NusB.jpg"
+      ],
+      "premiere": "Premijera"
+    },
+    {
+      "id": "gpj-11210",
+      "title": "Ljepotica i zvijer",
+      "category": "Za djecu",
+      "start": "2027-01-22T18:00:00+01:00",
+      "all_day": false,
+      "venue": "Gradsko pozorište Jazavac",
+      "image": "https://gpj.ba/wp-content/uploads/2024/11/Facebook-Post-1080x1350-1-768x957.jpg",
+      "url": "https://gpj.ba/repertoar/ljepotica-i-zvijer-2-2-2/",
+      "description": "Dječija JUHU scena",
+      "source": "Gradsko pozorište Jazavac",
+      "score": 25
     },
     {
       "id": "np-26017",
@@ -2641,6 +2831,31 @@ window.KUDA_DATA = {
         "https://www.np.rs.ba/wp-content/uploads/2024/11/ni-riba-ni-meso-11.jpg",
         "https://www.np.rs.ba/wp-content/uploads/2024/11/ni-riba-ni-meso-10.jpg"
       ]
+    },
+    {
+      "id": "gpj-9755",
+      "title": "Celo telo tu me boli",
+      "category": "Pozorište",
+      "start": "2027-01-24T20:00:00+01:00",
+      "all_day": false,
+      "venue": "Gradsko pozorište Jazavac",
+      "image": "https://gpj.ba/wp-content/uploads/2022/05/Jazavac-Celo-Telo-Plakat-WEB.jpg",
+      "url": "https://gpj.ba/repertoar/celo-telo-tu-me-boli-komedija-nikole-kolje-pejakovica-2-2/",
+      "description": "komedija Nikole Kolje Pejakovića",
+      "source": "Gradsko pozorište Jazavac",
+      "score": 25
+    },
+    {
+      "id": "gpj-13885",
+      "title": "I Živjele SU Sretno…? – druga repriza",
+      "category": "Pozorište",
+      "start": "2027-01-25T20:00:00+01:00",
+      "all_day": false,
+      "venue": "Gradsko pozorište Jazavac",
+      "image": "https://gpj.ba/wp-content/uploads/2026/10/ZAJEBI-BAJKU-PLAKAT-731x1024.jpg",
+      "url": "https://gpj.ba/repertoar/i-zivjele-su-sretno-premijera-gradsko-pozoriste-jazavac-3/",
+      "source": "Gradsko pozorište Jazavac",
+      "score": 25
     },
     {
       "id": "np-26021",
@@ -2711,6 +2926,19 @@ window.KUDA_DATA = {
       "score": 45
     },
     {
+      "id": "gpj-12907",
+      "title": "Istina",
+      "category": "Pozorište",
+      "start": "2027-01-28T20:00:00+01:00",
+      "all_day": false,
+      "venue": "Gradsko pozorište Jazavac",
+      "image": "https://gpj.ba/wp-content/uploads/2022/05/Istina-WEB.jpg",
+      "url": "https://gpj.ba/repertoar/istina-2-2-2-2/",
+      "description": "komedija F. Zelera",
+      "source": "Gradsko pozorište Jazavac",
+      "score": 25
+    },
+    {
       "id": "np-26032",
       "title": "Sin",
       "title_original": "Син",
@@ -2777,6 +3005,18 @@ window.KUDA_DATA = {
       ]
     },
     {
+      "id": "gpj-13870",
+      "title": "I živjele su sretno…?",
+      "category": "Pozorište",
+      "start": "2027-01-31T20:00:00+01:00",
+      "all_day": false,
+      "venue": "Gradsko pozorište Jazavac",
+      "image": "https://gpj.ba/wp-content/uploads/2026/10/ZAJEBI-BAJKU-PLAKAT-731x1024.jpg",
+      "url": "https://gpj.ba/repertoar/i-zivjele-su-sretno-premijera-gradsko-pozoriste-jazavac-2/",
+      "source": "Gradsko pozorište Jazavac",
+      "score": 25
+    },
+    {
       "id": "cs-6568-20270203-1745",
       "title": "Sumrak bogova - Uživo",
       "category": "Muzika",
@@ -2793,6 +3033,22 @@ window.KUDA_DATA = {
       "description": "Zemlja u ruševinama. Sumrak bogova. Obmana vodi ka izdaji, a zatim i ka uništenju, kada Siegfried biva prevaren i naveden da izda Brünnhildu. Nakon što sazna istinu o nevinosti svog voljenog, Brünnhilde napokon vraća prsten rajnskim kćerima, prije nego što naredi da Valhallu…",
       "source": "Cinestar Delta Planet",
       "score": 6
+    },
+    {
+      "id": "cp-uskoro-twice-this-is-for-you-20270204",
+      "kind": "kino",
+      "title": "Twice: This Is For... You",
+      "film": "Twice: This Is For... You",
+      "category": "Kino",
+      "start": "2027-02-04T00:00:00+01:00",
+      "all_day": true,
+      "venue": "Cineplexx Palas",
+      "image": "https://image.tmdb.org/t/p/w780/d45wX9TgMJbAmOleP2sZM24evZL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/dUrv1DlZIYnioF3JmUYSlSUneC4.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "source": "Cineplexx Palas",
+      "premiere": "Premijera"
     },
     {
       "id": "rucno-20270220-srdjan-dincic-katran-i-perje",
@@ -2826,6 +3082,28 @@ window.KUDA_DATA = {
       "description": "Podstaknuta opkladom, dvojica mladića smišljaju plan kako bi iskušali vjernost svojih djevojaka. Slijedi opasna igra zavođenja i moći, u kojoj četvero zaljubljenih uranja u vrtoglavi svijet promjenjive stvarnosti, gdje istina postaje sve nesigurnija. Opera Cosi fan tutte nije…",
       "source": "Cinestar Delta Planet",
       "score": 6
+    },
+    {
+      "id": "cp-uskoro-gatto-20270304",
+      "kind": "kino",
+      "title": "Gatto",
+      "film": "Gatto",
+      "category": "Kino",
+      "start": "2027-03-04T00:00:00+01:00",
+      "all_day": true,
+      "venue": "Cineplexx Palas",
+      "image": "https://image.tmdb.org/t/p/w780/z3VYxs83gGhCHa3xUATejiyJhCw.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/etB2OT0nUknOAPZV7EgbEbt6HJh.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/oamsyu9AULsZB9Xt4JY9JgSaf79.jpg",
+        "https://image.tmdb.org/t/p/w1280/tNV0obutMWp7wIIGFyoapwPWRpH.jpg",
+        "https://image.tmdb.org/t/p/w1280/nyZlW332DjHPmKraDgjV3eyzOaT.jpg",
+        "https://image.tmdb.org/t/p/w1280/11qFslM1dn6JQ4UmkW6mmDv3NAv.jpg"
+      ],
+      "premiere": "Premijera"
     },
     {
       "id": "cs-6570-20270323-2015",
