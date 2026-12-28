@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T10:49:55+01:00",
+  "generated_at": "2026-12-28T12:00:17+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -19,10 +19,9 @@
     "Sheet: 18 events added by hand (9 from the form), 17 picture swaps, 7 rows in Sakrij",
     "WARNING: Instagram radar: the token stopped working (API access blocked.). Meta blocked the access: look for an alert on the app's Dashboard at developers.facebook.com and for a security check on facebook.com, then make a new Page token in Graph API Explorer and save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions.",
     "Narodno pozorište RS: photos for 6 of 9 plays",
-    "TMDB: Godina nulta: Kristovo rođenje not looked up (HTTP 522)",
     "Sheet: could not find \"Sve je samo iluzija\" on TMDB; check the film in its Slika column",
     "Sheet: could not find \"Mačke mumije 2\" on TMDB; check the film in its Slika column",
-    "TMDB: sharper pictures for 21 of 24 films (14 looked up now)",
+    "TMDB: sharper pictures for 22 of 24 films (14 looked up now)",
     "Premieres: Debi (Premijera, 31.12.), Djeca krvi i kosti (Premijera, 21.01.), Gatto (Premijera, 04.03.), Mačke mumije 2 (Premijera, 14.01.), Pčelar 2 (Premijera, 14.01.), Sve je samo iluzija (Premijera, 07.01.), Twice: This Is For... You (Premijera, 04.02.), Umjetna inteligencija (Premijera, 07.01.), Vukodlak (Premijera, 14.01.), Zvjerolucija (Pretpremijera, 31.12.)",
     "Events: 6 had an end before the start; the end was dropped (Gradsko pozorište Jazavac)",
     "Sheet Sakrij: 0 events hidden · rows with nothing on the site now: 2, 3, 4, 5, 6, 7, 8"
@@ -492,10 +491,18 @@
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/godina-nulta-kristovo-roenje/F9F01000023IXUNOEM"
         }
       ],
-      "image": "https://cinestarcinemas.ba/remote/185.155.226.145/movies/Zero%20AD/300x400_ZERO_AD_FINAL_NOVI_TT_v2_HR.jpg?preset=film",
+      "image": "https://image.tmdb.org/t/p/w780/38YBXvRa5FoAcQ0oAF8hTe8LMfy.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hYYbcAWCGN301QEhz08cXq6RhH9.jpg",
+      "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/godina-nulta-kristovo-roenje/6560",
       "description": "Od redatelja Alejandra Monteverdea, autora velikog filmskog hita Zvuk slobode, stiže epski povijesni spektakl koji iz nove perspektive oživljava jednu od najvažnijih priča u povijesti čovječanstva. Dok se carstvo nalazi na rubu propasti, a okrutni kralj, obuzet strahom od…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/AgfqjmXN5VSoXjN2Y9MQT9CVzOD.jpg",
+        "https://image.tmdb.org/t/p/w1280/mH4RXqdkpOzdV3730HDfssPUQvb.jpg",
+        "https://image.tmdb.org/t/p/w1280/3dVJvgOkeyyNrqQBCZGIzSvLtTE.jpg",
+        "https://image.tmdb.org/t/p/w1280/8pyfHSdbzMl6AIDudkhoHymrleV.jpg"
+      ]
     },
     {
       "id": "cs-6517-20261228",
@@ -1190,10 +1197,18 @@
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/godina-nulta-kristovo-roenje/0AF01000023IXUNOEM"
         }
       ],
-      "image": "https://cinestarcinemas.ba/remote/185.155.226.145/movies/Zero%20AD/300x400_ZERO_AD_FINAL_NOVI_TT_v2_HR.jpg?preset=film",
+      "image": "https://image.tmdb.org/t/p/w780/38YBXvRa5FoAcQ0oAF8hTe8LMfy.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hYYbcAWCGN301QEhz08cXq6RhH9.jpg",
+      "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/godina-nulta-kristovo-roenje/6560",
       "description": "Od redatelja Alejandra Monteverdea, autora velikog filmskog hita Zvuk slobode, stiže epski povijesni spektakl koji iz nove perspektive oživljava jednu od najvažnijih priča u povijesti čovječanstva. Dok se carstvo nalazi na rubu propasti, a okrutni kralj, obuzet strahom od…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/AgfqjmXN5VSoXjN2Y9MQT9CVzOD.jpg",
+        "https://image.tmdb.org/t/p/w1280/mH4RXqdkpOzdV3730HDfssPUQvb.jpg",
+        "https://image.tmdb.org/t/p/w1280/3dVJvgOkeyyNrqQBCZGIzSvLtTE.jpg",
+        "https://image.tmdb.org/t/p/w1280/8pyfHSdbzMl6AIDudkhoHymrleV.jpg"
+      ]
     },
     {
       "id": "cs-6517-20261229",
@@ -1763,10 +1778,18 @@
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/godina-nulta-kristovo-roenje/1AF01000023IXUNOEM"
         }
       ],
-      "image": "https://cinestarcinemas.ba/remote/185.155.226.145/movies/Zero%20AD/300x400_ZERO_AD_FINAL_NOVI_TT_v2_HR.jpg?preset=film",
+      "image": "https://image.tmdb.org/t/p/w780/38YBXvRa5FoAcQ0oAF8hTe8LMfy.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hYYbcAWCGN301QEhz08cXq6RhH9.jpg",
+      "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/godina-nulta-kristovo-roenje/6560",
       "description": "Od redatelja Alejandra Monteverdea, autora velikog filmskog hita Zvuk slobode, stiže epski povijesni spektakl koji iz nove perspektive oživljava jednu od najvažnijih priča u povijesti čovječanstva. Dok se carstvo nalazi na rubu propasti, a okrutni kralj, obuzet strahom od…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/AgfqjmXN5VSoXjN2Y9MQT9CVzOD.jpg",
+        "https://image.tmdb.org/t/p/w1280/mH4RXqdkpOzdV3730HDfssPUQvb.jpg",
+        "https://image.tmdb.org/t/p/w1280/3dVJvgOkeyyNrqQBCZGIzSvLtTE.jpg",
+        "https://image.tmdb.org/t/p/w1280/8pyfHSdbzMl6AIDudkhoHymrleV.jpg"
+      ]
     },
     {
       "id": "cs-6517-20261230",
