@@ -1,5 +1,5 @@
 window.KUDA_DATA = {
-  "generated_at": "2026-12-28T12:00:17+01:00",
+  "generated_at": "2026-12-28T15:37:25+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -12,23 +12,28 @@ window.KUDA_DATA = {
     "WARNING: Dječije pozorište RS gave 0 events. The site may have changed.",
     "SC Borik: table on /?page_id=6913, 79 rows with a date",
     "Gigstix: listing, 2 events in Banja Luka",
-    "Cinestar Delta Planet: programme, 16 films, 37 film-days",
+    "Cinestar Delta Planet: programme failed (TimeoutError: The read operation timed out)",
+    "WARNING: Cinestar Delta Planet gave 0 events; kept 37 from the run of 2026-12-28.",
     "Sheet, row 9: skipped (no title)",
     "Sheet Palas: 7 films, 21 film-days, 24.12.–30.12.",
     "Sheet Uskoro: 10 announced film-days",
-    "Sheet: 18 events added by hand (9 from the form), 17 picture swaps, 7 rows in Sakrij",
+    "Sheet: 26 events added by hand (17 from the form), 17 picture swaps, 7 rows in Sakrij",
     "WARNING: Instagram radar: the token stopped working (API access blocked.). Meta blocked the access: look for an alert on the app's Dashboard at developers.facebook.com and for a security check on facebook.com, then make a new Page token in Graph API Explorer and save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions.",
     "Narodno pozorište RS: photos for 6 of 9 plays",
+    "TMDB: Angry Birds Film 3 not looked up (TimeoutError: The read operation timed out)",
+    "TMDB: Godina nulta: Kristovo rođenje not looked up (HTTP 502)",
+    "TMDB: Fantom opere not looked up (HTTP 502)",
+    "TMDB: Zvjerolucija not looked up (HTTP 502)",
     "Sheet: could not find \"Sve je samo iluzija\" on TMDB; check the film in its Slika column",
     "Sheet: could not find \"Mačke mumije 2\" on TMDB; check the film in its Slika column",
-    "TMDB: sharper pictures for 22 of 24 films (14 looked up now)",
+    "TMDB: sharper pictures for 18 of 24 films (14 looked up now)",
     "Premieres: Debi (Premijera, 31.12.), Djeca krvi i kosti (Premijera, 21.01.), Gatto (Premijera, 04.03.), Mačke mumije 2 (Premijera, 14.01.), Pčelar 2 (Premijera, 14.01.), Sve je samo iluzija (Premijera, 07.01.), Twice: This Is For... You (Premijera, 04.02.), Umjetna inteligencija (Premijera, 07.01.), Vukodlak (Premijera, 14.01.), Zvjerolucija (Pretpremijera, 31.12.)",
-    "Events: 6 had an end before the start; the end was dropped (Gradsko pozorište Jazavac)",
     "Sheet Sakrij: 0 events hidden · rows with nothing on the site now: 2, 3, 4, 5, 6, 7, 8"
   ],
   "problems": [
     "WARNING: Banski dvor gave 0 events. The site may have changed.",
     "WARNING: Dječije pozorište RS gave 0 events. The site may have changed.",
+    "WARNING: Cinestar Delta Planet gave 0 events; kept 37 from the run of 2026-12-28.",
     "Sheet, row 9: skipped (no title)",
     "WARNING: Instagram radar: the token stopped working (API access blocked.). Meta blocked the access: look for an alert on the app's Dashboard at developers.facebook.com and for a security check on facebook.com, then make a new Page token in Graph API Explorer and save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions.",
     "Sheet: could not find \"Sve je samo iluzija\" on TMDB; check the film in its Slika column",
@@ -87,6 +92,7 @@ window.KUDA_DATA = {
     "revija animiranog filma tokyo godfathers|2026-12-18",
     "sinisa tamamovic house dj set|2026-12-26",
     "sve mi diraj ocevinu ne 30 godina kasnije|2026-12-11",
+    "technasia i nebs jack|2027-01-02",
     "the first countdown kristijan molnar b2b after affair|2026-12-30",
     "u drustvu sa psihologom ispod novogodisnjih lampica kako se zaista osjecamo|2026-12-16",
     "ucene zene|2026-12-24",
@@ -283,7 +289,7 @@ window.KUDA_DATA = {
       "seen": "2026-12-28"
     }
   },
-  "count": 102,
+  "count": 103,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -2438,6 +2444,20 @@ window.KUDA_DATA = {
       ]
     },
     {
+      "id": "rucno-20270102-technasia-i-nebs-jack",
+      "title": "Technasia i Nebs Jack",
+      "category": "Muzika",
+      "start": "2027-01-02T22:00:00+01:00",
+      "all_day": false,
+      "venue": "KSET",
+      "price": "20 KM",
+      "image": "https://drive.google.com/thumbnail?id=1ZYvpfuoTcsUbUTMLhiL3E0Dp0NFwUaNq&sz=w2000",
+      "url": "https://www.instagram.com/reel/DhV0hlbge8N/",
+      "description": "Prvi ozbiljan plesni zadatak u 2027: u KSET stiže Technasia, uz domaću podršku Nebs Jacka. Organizuje Freshwave fest, ulaznice su u prodaji od ponedjeljka.",
+      "source": "kuda.",
+      "score": 6
+    },
+    {
       "id": "cs-6661-20270103",
       "kind": "kino",
       "title": "Zvjerolucija",
@@ -2740,16 +2760,20 @@ window.KUDA_DATA = {
       "score": 43
     },
     {
-      "id": "gpj-12842",
+      "id": "rucno-20270117-carevo-novo-odijelo",
       "title": "Carevo novo odijelo",
       "category": "Za djecu",
       "start": "2027-01-17T18:00:00+01:00",
       "all_day": false,
       "venue": "Gradsko pozorište Jazavac",
-      "image": "https://gpj.ba/wp-content/uploads/2026/03/Jazavac-plakat-WEBSAJT-724x1024.jpg",
+      "hall": "Dječija JUHU scena",
+      "image": "https://gpj.ba/wp-content/uploads/2026/03/Jazavac-plakat-WEBSAJT.jpg",
       "url": "https://gpj.ba/repertoar/carevo-novo-ofijelo-2/",
-      "description": "Dječija JUHU scena",
-      "source": "Gradsko pozorište Jazavac",
+      "description": "Duhovita priča po bajci H. K. Andersena o pohlepi, skromnosti i iskrenosti, prije svega prema sebi. Režija Belinda Stijak.",
+      "source": "kuda.",
+      "also_listed_at": [
+        "Gradsko pozorište Jazavac"
+      ],
       "score": 25
     },
     {
@@ -2775,16 +2799,20 @@ window.KUDA_DATA = {
       "premiere": "Premijera"
     },
     {
-      "id": "gpj-11210",
+      "id": "rucno-20270122-ljepotica-i-zvijer",
       "title": "Ljepotica i zvijer",
       "category": "Za djecu",
       "start": "2027-01-22T18:00:00+01:00",
       "all_day": false,
       "venue": "Gradsko pozorište Jazavac",
-      "image": "https://gpj.ba/wp-content/uploads/2024/11/Facebook-Post-1080x1350-1-768x957.jpg",
+      "hall": "Dječija JUHU scena",
+      "image": "https://gpj.ba/wp-content/uploads/2024/11/Facebook-Post-1080x1350-1.jpg",
       "url": "https://gpj.ba/repertoar/ljepotica-i-zvijer-2-2-2/",
-      "description": "Dječija JUHU scena",
-      "source": "Gradsko pozorište Jazavac",
+      "description": "Predstava po bajci Šarla Peroa o unutrašnjoj ljepoti, ljubavi, hrabrosti i promjeni.",
+      "source": "kuda.",
+      "also_listed_at": [
+        "Gradsko pozorište Jazavac"
+      ],
       "score": 25
     },
     {
@@ -2840,7 +2868,7 @@ window.KUDA_DATA = {
       ]
     },
     {
-      "id": "gpj-9755",
+      "id": "rucno-20270124-celo-telo-tu-me-boli",
       "title": "Celo telo tu me boli",
       "category": "Pozorište",
       "start": "2027-01-24T20:00:00+01:00",
@@ -2848,21 +2876,28 @@ window.KUDA_DATA = {
       "venue": "Gradsko pozorište Jazavac",
       "image": "https://gpj.ba/wp-content/uploads/2022/05/Jazavac-Celo-Telo-Plakat-WEB.jpg",
       "url": "https://gpj.ba/repertoar/celo-telo-tu-me-boli-komedija-nikole-kolje-pejakovica-2-2/",
-      "description": "komedija Nikole Kolje Pejakovića",
-      "source": "Gradsko pozorište Jazavac",
+      "description": "Komedija koju je napisao i režirao Nikola Kolja Pejaković, sa Nikolinom Friganović, Ljubišom Savanovićem i Velimirom Blanićem. Polazi od Joneskove „Lekcije“ i ismijava svakodnevni apsurd javnog života.",
+      "source": "kuda.",
+      "also_listed_at": [
+        "Gradsko pozorište Jazavac"
+      ],
       "score": 25
     },
     {
-      "id": "gpj-13885",
-      "title": "I Živjele SU Sretno…? – druga repriza",
+      "id": "rucno-20270125-i-zivjele-su-sretno",
+      "title": "I živjele su sretno…?",
       "category": "Pozorište",
       "start": "2027-01-25T20:00:00+01:00",
       "all_day": false,
       "venue": "Gradsko pozorište Jazavac",
-      "image": "https://gpj.ba/wp-content/uploads/2026/10/ZAJEBI-BAJKU-PLAKAT-731x1024.jpg",
+      "image": "https://gpj.ba/wp-content/uploads/2026/10/ZAJEBI-BAJKU-PLAKAT.jpg",
       "url": "https://gpj.ba/repertoar/i-zivjele-su-sretno-premijera-gradsko-pozoriste-jazavac-3/",
-      "source": "Gradsko pozorište Jazavac",
-      "score": 25
+      "description": "Gorka i duhovita komedija po tekstu Nine Horvat o četiri generacije žena, od pedesetogodišnje Pepeljuge do dvadesetogodišnje mlade bez imena, i o braku i odnosima polova. Režija Slađana Kilibarda.",
+      "source": "kuda.",
+      "also_listed_at": [
+        "Gradsko pozorište Jazavac"
+      ],
+      "score": 23
     },
     {
       "id": "np-26021",
@@ -2917,6 +2952,22 @@ window.KUDA_DATA = {
       ]
     },
     {
+      "id": "rucno-20270128-istina",
+      "title": "Istina",
+      "category": "Pozorište",
+      "start": "2027-01-28T20:00:00+01:00",
+      "all_day": false,
+      "venue": "Gradsko pozorište Jazavac",
+      "image": "https://gpj.ba/wp-content/uploads/2022/05/Istina-WEB.jpg",
+      "url": "https://gpj.ba/repertoar/istina-2-2-2-2/",
+      "description": "Komedija Florijana Zelera o tome koliko je teško reći istinu u bliskim odnosima i kako se laži gomilaju. Režija Željko Stjepanović, igraju Dragana Marić, Ljubiša Savanović, Aleksandra Spasojević i Željko Stjepanović.",
+      "source": "kuda.",
+      "also_listed_at": [
+        "Gradsko pozorište Jazavac"
+      ],
+      "score": 25
+    },
+    {
       "id": "np-26007",
       "title": "Dan za goste: Sjeme (Pozorište Prijedor)",
       "title_original": "Дан за госте: Сјеме (Позориште Приједор)",
@@ -2931,19 +2982,6 @@ window.KUDA_DATA = {
       "description": "Tekst: Miroljub Nedović. Režija: Željko Kasap. Igraju: Dean Batoz, Marko Vukosav, Srđan Knjeginić, Dubravko Vukadinović i drugi. Na pragu Drugog svjetskog rata, dok se naslućuje nadolazeća katastrofa, u jednoj porodici već se vodi tiha borba za potomstvo, čast i opstanak. Pritisnut očekivanjima porodice i činjenicom da nema poroda, Dobrivoje odlučuje da se dobrovoljno prijavi u rat.",
       "source": "Narodno pozorište RS",
       "score": 45
-    },
-    {
-      "id": "gpj-12907",
-      "title": "Istina",
-      "category": "Pozorište",
-      "start": "2027-01-28T20:00:00+01:00",
-      "all_day": false,
-      "venue": "Gradsko pozorište Jazavac",
-      "image": "https://gpj.ba/wp-content/uploads/2022/05/Istina-WEB.jpg",
-      "url": "https://gpj.ba/repertoar/istina-2-2-2-2/",
-      "description": "komedija F. Zelera",
-      "source": "Gradsko pozorište Jazavac",
-      "score": 25
     },
     {
       "id": "np-26032",
@@ -3012,16 +3050,20 @@ window.KUDA_DATA = {
       ]
     },
     {
-      "id": "gpj-13870",
+      "id": "rucno-20270131-i-zivjele-su-sretno",
       "title": "I živjele su sretno…?",
       "category": "Pozorište",
       "start": "2027-01-31T20:00:00+01:00",
       "all_day": false,
       "venue": "Gradsko pozorište Jazavac",
-      "image": "https://gpj.ba/wp-content/uploads/2026/10/ZAJEBI-BAJKU-PLAKAT-731x1024.jpg",
+      "image": "https://gpj.ba/wp-content/uploads/2026/10/ZAJEBI-BAJKU-PLAKAT.jpg",
       "url": "https://gpj.ba/repertoar/i-zivjele-su-sretno-premijera-gradsko-pozoriste-jazavac-2/",
-      "source": "Gradsko pozorište Jazavac",
-      "score": 25
+      "description": "Gorka i duhovita komedija po tekstu Nine Horvat o četiri generacije žena, od pedesetogodišnje Pepeljuge do dvadesetogodišnje mlade bez imena, i o braku i odnosima polova. Režija Slađana Kilibarda.",
+      "source": "kuda.",
+      "also_listed_at": [
+        "Gradsko pozorište Jazavac"
+      ],
+      "score": 23
     },
     {
       "id": "cs-6568-20270203-1745",
