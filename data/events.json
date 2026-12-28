@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:37:25+01:00",
+  "generated_at": "2026-12-28T15:56:34+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -12,32 +12,28 @@
     "WARNING: Dječije pozorište RS gave 0 events. The site may have changed.",
     "SC Borik: table on /?page_id=6913, 79 rows with a date",
     "Gigstix: listing, 2 events in Banja Luka",
-    "Cinestar Delta Planet: programme failed (TimeoutError: The read operation timed out)",
-    "WARNING: Cinestar Delta Planet gave 0 events; kept 37 from the run of 2026-12-28.",
+    "Cinestar Delta Planet: programme, 16 films, 61 film-days",
     "Sheet, row 9: skipped (no title)",
     "Sheet Palas: 7 films, 21 film-days, 24.12.–30.12.",
-    "Sheet Uskoro: 10 announced film-days",
+    "Sheet Uskoro: 27 announced film-days",
     "Sheet: 26 events added by hand (17 from the form), 17 picture swaps, 7 rows in Sakrij",
     "WARNING: Instagram radar: the token stopped working (API access blocked.). Meta blocked the access: look for an alert on the app's Dashboard at developers.facebook.com and for a security check on facebook.com, then make a new Page token in Graph API Explorer and save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions.",
     "Narodno pozorište RS: photos for 6 of 9 plays",
-    "TMDB: Angry Birds Film 3 not looked up (TimeoutError: The read operation timed out)",
-    "TMDB: Godina nulta: Kristovo rođenje not looked up (HTTP 502)",
-    "TMDB: Fantom opere not looked up (HTTP 502)",
-    "TMDB: Zvjerolucija not looked up (HTTP 502)",
-    "Sheet: could not find \"Sve je samo iluzija\" on TMDB; check the film in its Slika column",
-    "Sheet: could not find \"Mačke mumije 2\" on TMDB; check the film in its Slika column",
-    "TMDB: sharper pictures for 18 of 24 films (14 looked up now)",
-    "Premieres: Debi (Premijera, 31.12.), Djeca krvi i kosti (Premijera, 21.01.), Gatto (Premijera, 04.03.), Mačke mumije 2 (Premijera, 14.01.), Pčelar 2 (Premijera, 14.01.), Sve je samo iluzija (Premijera, 07.01.), Twice: This Is For... You (Premijera, 04.02.), Umjetna inteligencija (Premijera, 07.01.), Vukodlak (Premijera, 14.01.), Zvjerolucija (Pretpremijera, 31.12.)",
+    "Sheet: could not find \"Sumrak bogova - uživo\" on TMDB; check the film in its Slika column",
+    "Sheet: could not find \"Ostani\" on TMDB; check the film in its Slika column",
+    "Sheet: could not find \"Cosi fan tutte - uživo\" on TMDB; check the film in its Slika column",
+    "TMDB: sharper pictures for 32 of 35 films (25 looked up now)",
+    "Premieres: Braća Maserati (Premijera, 18.02.), Bunker (Premijera, 28.01.), Cosi fan tutte - uživo (Premijera, 23.02.), Debi (Premijera, 31.12.), Djeca krvi i kosti (Premijera, 21.01.), Gatto (Premijera, 04.03.), Gospodari rata (Premijera, 21.01.), Karoshi (Premijera, 04.02.), Ledeno doba: Vulkan se budi (Premijera, 04.02.), Mačke mumije 2 (Premijera, 14.01.), Ostani (Premijera, 04.02.), Pčelar 2 (Premijera, 14.01.), Ratovi zvijezda - 50. godišnjica (Premijera, 18.02.), Rijeka (Premijera, 28.01.), Sumrak bogova - uživo (Premijera, 03.02.), Sve je samo iluzija (Premijera, 07.01.), Twice: This Is For... You (Premijera, 04.02.), Umjetna inteligencija (Premijera, 07.01.), Vukodlak (Premijera, 14.01.), Zvjerolucija (Pretpremijera, 31.12.), Žena i pas (Premijera, 11.02.)",
     "Sheet Sakrij: 0 events hidden · rows with nothing on the site now: 2, 3, 4, 5, 6, 7, 8"
   ],
   "problems": [
     "WARNING: Banski dvor gave 0 events. The site may have changed.",
     "WARNING: Dječije pozorište RS gave 0 events. The site may have changed.",
-    "WARNING: Cinestar Delta Planet gave 0 events; kept 37 from the run of 2026-12-28.",
     "Sheet, row 9: skipped (no title)",
     "WARNING: Instagram radar: the token stopped working (API access blocked.). Meta blocked the access: look for an alert on the app's Dashboard at developers.facebook.com and for a security check on facebook.com, then make a new Page token in Graph API Explorer and save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions.",
-    "Sheet: could not find \"Sve je samo iluzija\" on TMDB; check the film in its Slika column",
-    "Sheet: could not find \"Mačke mumije 2\" on TMDB; check the film in its Slika column"
+    "Sheet: could not find \"Sumrak bogova - uživo\" on TMDB; check the film in its Slika column",
+    "Sheet: could not find \"Ostani\" on TMDB; check the film in its Slika column",
+    "Sheet: could not find \"Cosi fan tutte - uživo\" on TMDB; check the film in its Slika column"
   ],
   "form": "https://docs.google.com/forms/d/e/1FAIpQLSflNv7M4L31t8sBUV0ctrHxFMpU8Gq9oHSv1_KasTwuyW5OhA/viewform",
   "asked": [
@@ -289,7 +285,7 @@
       "seen": "2026-12-28"
     }
   },
-  "count": 103,
+  "count": 143,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -2292,6 +2288,28 @@
       "premiere": "Premijera"
     },
     {
+      "id": "cs-uskoro-debi-20261231",
+      "kind": "kino",
+      "title": "Debi",
+      "film": "Debi",
+      "category": "Kino",
+      "start": "2026-12-31T00:00:00+01:00",
+      "all_day": true,
+      "venue": "Cinestar Delta Planet",
+      "image": "https://image.tmdb.org/t/p/w780/9hGIRFpf3r2CSEqhNDUtmF8zmSR.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/aHLsPqNXjWCj0gpva8PeBiojcN3.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/2bSnx3rqVH4Lb5slqtBG58OkKGV.jpg",
+        "https://image.tmdb.org/t/p/w1280/s6YrfI6oLocLswcybC14aZAWmjJ.jpg",
+        "https://image.tmdb.org/t/p/w1280/7Isf0F9S7wilM37jOB51g5DHEjz.jpg",
+        "https://image.tmdb.org/t/p/w1280/nR3HoUX6zvO6PigYAFOBWjQoYUD.jpg"
+      ],
+      "premiere": "Premijera"
+    },
+    {
       "id": "rucno-20261231-matinee-all-day-wrong-mladen-tomic-nebs-",
       "title": "Matinée „All Day Wrong“: Mladen Tomić, Nebs Jack, DJ Tibor",
       "category": "Muzika",
@@ -2346,23 +2364,152 @@
       "premiere": "Pretpremijera"
     },
     {
+      "id": "cs-6631-20261231",
+      "kind": "kino",
+      "title": "Jumanji: Otvoreni svijet",
+      "film": "Jumanji: Otvoreni svijet",
+      "category": "Kino",
+      "start": "2026-12-31T11:00:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Avantura",
+      "duration": "2h 1min",
+      "showtimes": [
+        {
+          "time": "11:00",
+          "hall": "Sala 6",
+          "format": "4DX - 3D - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/jumanji-otvoreni-svijet/E0011000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/3N1f9Ht3WFvjYgFur6lkryDXt68.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/jumanji-otvoreni-svijet/6631",
+      "description": "Ovog Božića, Dwayne Johnson, Kevin Hart, Jack Black i Karen Gillan ponovno se okupljaju u filmu Jumanji: Otvoreni svijet, urnebesnom finalnom nastavku globalno omiljene akcijsko-avanturističke trilogije. Naši su heroji i prije uspijevali pobjeći iz opasnih džungli Jumanjija, no…",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/y959Geigvoqahys9jBEs05aPLC0.jpg",
+        "https://image.tmdb.org/t/p/w1280/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
+        "https://image.tmdb.org/t/p/w1280/3u8KLfkVDBwim7XAqMan5zXtber.jpg",
+        "https://image.tmdb.org/t/p/w1280/pYN5Zjc3l1hj2hMeBbzRYDYTC1E.jpg"
+      ]
+    },
+    {
+      "id": "cs-6612-20261231",
+      "kind": "kino",
+      "title": "Osvetnici: Uspon Doktora Dooma - Infinity Vision",
+      "film": "Osvetnici: Uspon Doktora Dooma",
+      "category": "Kino",
+      "start": "2026-12-31T13:30:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "SF",
+      "duration": "2h 31min",
+      "showtimes": [
+        {
+          "time": "13:30",
+          "hall": "Sala 6",
+          "format": "4DX - 3D - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/80011000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/6612",
+      "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
+        "https://image.tmdb.org/t/p/w1280/vEfc6KRianTgAw66NXxNtHX0zap.jpg"
+      ]
+    },
+    {
+      "id": "cs-6578-20270101",
+      "kind": "kino",
+      "title": "Angry Birds Film 3",
+      "film": "Angry Birds Film 3",
+      "category": "Kino",
+      "start": "2027-01-01T16:15:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Animirani",
+      "duration": "1h 38min",
+      "showtimes": [
+        {
+          "time": "16:15",
+          "hall": "Sala 2",
+          "format": "3D - SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/angry-birds-film-3/2EF01000023IXUNOEM"
+        }
+      ],
+      "note": "Pretpremijera",
+      "image": "https://image.tmdb.org/t/p/w780/idFS5iEF1CitUWAaezrQW7y69CL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/angry-birds-film-3/6578",
+      "description": "Ove zime, jedna ljutita ptica imaće najveći izazov do sada, da preživi roditeljstvo a usput i spasi svijet!",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/bFR8ldO9h3ROEzocDsPQEbRArMV.jpg",
+        "https://image.tmdb.org/t/p/w1280/dPTnuavr8eQ4kJXHBOEJczBYemP.jpg",
+        "https://image.tmdb.org/t/p/w1280/3Wm2WzM4nmK8JHldvET7BxR9N1P.jpg",
+        "https://image.tmdb.org/t/p/w1280/1UxNHqhSoFvNDPyilMZxScEpdhU.jpg"
+      ]
+    },
+    {
+      "id": "cs-6631-20270101",
+      "kind": "kino",
+      "title": "Jumanji: Otvoreni svijet",
+      "film": "Jumanji: Otvoreni svijet",
+      "category": "Kino",
+      "start": "2027-01-01T16:30:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Avantura",
+      "duration": "2h 1min",
+      "showtimes": [
+        {
+          "time": "16:30",
+          "hall": "Sala 6",
+          "format": "4DX - 3D - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/jumanji-otvoreni-svijet/21011000023IXUNOEM"
+        },
+        {
+          "time": "18:15",
+          "hall": "Sala 5",
+          "format": "SCREENX - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/jumanji-otvoreni-svijet/20011000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/3N1f9Ht3WFvjYgFur6lkryDXt68.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/jumanji-otvoreni-svijet/6631",
+      "description": "Ovog Božića, Dwayne Johnson, Kevin Hart, Jack Black i Karen Gillan ponovno se okupljaju u filmu Jumanji: Otvoreni svijet, urnebesnom finalnom nastavku globalno omiljene akcijsko-avanturističke trilogije. Naši su heroji i prije uspijevali pobjeći iz opasnih džungli Jumanjija, no…",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/y959Geigvoqahys9jBEs05aPLC0.jpg",
+        "https://image.tmdb.org/t/p/w1280/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
+        "https://image.tmdb.org/t/p/w1280/3u8KLfkVDBwim7XAqMan5zXtber.jpg",
+        "https://image.tmdb.org/t/p/w1280/pYN5Zjc3l1hj2hMeBbzRYDYTC1E.jpg"
+      ]
+    },
+    {
       "id": "cs-6661-20270101",
       "kind": "kino",
       "title": "Zvjerolucija",
       "film": "Zvjerolucija",
       "category": "Kino",
-      "start": "2027-01-01T15:30:00+01:00",
+      "start": "2027-01-01T17:30:00+01:00",
       "all_day": false,
       "venue": "Cinestar Delta Planet",
       "genre": "Animirani",
       "duration": "1h 35min",
       "showtimes": [
-        {
-          "time": "15:30",
-          "hall": "Sala 3",
-          "format": "SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/zvjerolucija/ABF01000023IXUNOEM"
-        },
         {
           "time": "17:30",
           "hall": "Sala 3",
@@ -2385,6 +2532,70 @@
       ]
     },
     {
+      "id": "cs-6612-20270101",
+      "kind": "kino",
+      "title": "Osvetnici: Uspon Doktora Dooma - Infinity Vision",
+      "film": "Osvetnici: Uspon Doktora Dooma",
+      "category": "Kino",
+      "start": "2027-01-01T19:00:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "SF",
+      "duration": "2h 31min",
+      "showtimes": [
+        {
+          "time": "19:00",
+          "hall": "Sala 6",
+          "format": "4DX - 3D - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/71011000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/6612",
+      "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
+        "https://image.tmdb.org/t/p/w1280/vEfc6KRianTgAw66NXxNtHX0zap.jpg"
+      ]
+    },
+    {
+      "id": "cs-6517-20270101",
+      "kind": "kino",
+      "title": "Osvetnici: Uspon Doktora Dooma",
+      "film": "Osvetnici: Uspon Doktora Dooma",
+      "category": "Kino",
+      "start": "2027-01-01T20:45:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "SF",
+      "duration": "2h 30min",
+      "showtimes": [
+        {
+          "time": "20:45",
+          "hall": "Sala 5",
+          "format": "SCREENX - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma/DFF01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma/6517",
+      "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg"
+      ]
+    },
+    {
       "id": "rucno-20270101-back-in-time-vol-2",
       "title": "Back in Time Vol. 2",
       "category": "Muzika",
@@ -2397,6 +2608,107 @@
       "description": "Novogodišnja žurka koja vraća u vrijeme kad je elektronska scena u Banjaluci bila najaktivnija. Puštaju DaVinči, Mijović, Red Nine, Robert S, Stef i Wade Newhouse, koji su godinama organizovali žurke u gradu. Ulaznice na ulazu.",
       "source": "kuda.",
       "score": 6
+    },
+    {
+      "id": "cs-6578-20270102",
+      "kind": "kino",
+      "title": "Angry Birds Film 3",
+      "film": "Angry Birds Film 3",
+      "category": "Kino",
+      "start": "2027-01-02T11:00:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Animirani",
+      "duration": "1h 38min",
+      "showtimes": [
+        {
+          "time": "11:00",
+          "hall": "Sala 1",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/angry-birds-film-3/CDF01000023IXUNOEM"
+        },
+        {
+          "time": "13:00",
+          "hall": "Sala 1",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/angry-birds-film-3/DDF01000023IXUNOEM"
+        },
+        {
+          "time": "14:15",
+          "hall": "Sala 2",
+          "format": "3D - SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/angry-birds-film-3/8EF01000023IXUNOEM"
+        },
+        {
+          "time": "15:00",
+          "hall": "Sala 1",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/angry-birds-film-3/7DF01000023IXUNOEM"
+        },
+        {
+          "time": "16:15",
+          "hall": "Sala 2",
+          "format": "3D - SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/angry-birds-film-3/3EF01000023IXUNOEM"
+        }
+      ],
+      "note": "Pretpremijera",
+      "image": "https://image.tmdb.org/t/p/w780/idFS5iEF1CitUWAaezrQW7y69CL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/angry-birds-film-3/6578",
+      "description": "Ove zime, jedna ljutita ptica imaće najveći izazov do sada, da preživi roditeljstvo a usput i spasi svijet!",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/bFR8ldO9h3ROEzocDsPQEbRArMV.jpg",
+        "https://image.tmdb.org/t/p/w1280/dPTnuavr8eQ4kJXHBOEJczBYemP.jpg",
+        "https://image.tmdb.org/t/p/w1280/3Wm2WzM4nmK8JHldvET7BxR9N1P.jpg",
+        "https://image.tmdb.org/t/p/w1280/1UxNHqhSoFvNDPyilMZxScEpdhU.jpg"
+      ]
+    },
+    {
+      "id": "cs-6631-20270102",
+      "kind": "kino",
+      "title": "Jumanji: Otvoreni svijet",
+      "film": "Jumanji: Otvoreni svijet",
+      "category": "Kino",
+      "start": "2027-01-02T11:00:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Avantura",
+      "duration": "2h 1min",
+      "showtimes": [
+        {
+          "time": "11:00",
+          "hall": "Sala 6",
+          "format": "4DX - 3D - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/jumanji-otvoreni-svijet/F0011000023IXUNOEM"
+        },
+        {
+          "time": "16:30",
+          "hall": "Sala 6",
+          "format": "4DX - 3D - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/jumanji-otvoreni-svijet/31011000023IXUNOEM"
+        },
+        {
+          "time": "18:15",
+          "hall": "Sala 5",
+          "format": "SCREENX - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/jumanji-otvoreni-svijet/30011000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/3N1f9Ht3WFvjYgFur6lkryDXt68.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/jumanji-otvoreni-svijet/6631",
+      "description": "Ovog Božića, Dwayne Johnson, Kevin Hart, Jack Black i Karen Gillan ponovno se okupljaju u filmu Jumanji: Otvoreni svijet, urnebesnom finalnom nastavku globalno omiljene akcijsko-avanturističke trilogije. Naši su heroji i prije uspijevali pobjeći iz opasnih džungli Jumanjija, no…",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/y959Geigvoqahys9jBEs05aPLC0.jpg",
+        "https://image.tmdb.org/t/p/w1280/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
+        "https://image.tmdb.org/t/p/w1280/3u8KLfkVDBwim7XAqMan5zXtber.jpg",
+        "https://image.tmdb.org/t/p/w1280/pYN5Zjc3l1hj2hMeBbzRYDYTC1E.jpg"
+      ]
     },
     {
       "id": "cs-6661-20270102",
@@ -2444,6 +2756,88 @@
       ]
     },
     {
+      "id": "cs-6517-20270102",
+      "kind": "kino",
+      "title": "Osvetnici: Uspon Doktora Dooma",
+      "film": "Osvetnici: Uspon Doktora Dooma",
+      "category": "Kino",
+      "start": "2027-01-02T12:15:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "SF",
+      "duration": "2h 30min",
+      "showtimes": [
+        {
+          "time": "12:15",
+          "hall": "Sala 5",
+          "format": "SCREENX - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma/EEF01000023IXUNOEM"
+        },
+        {
+          "time": "15:15",
+          "hall": "Sala 5",
+          "format": "SCREENX - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma/4FF01000023IXUNOEM"
+        },
+        {
+          "time": "20:45",
+          "hall": "Sala 5",
+          "format": "SCREENX - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma/CFF01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma/6517",
+      "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg"
+      ]
+    },
+    {
+      "id": "cs-6612-20270102",
+      "kind": "kino",
+      "title": "Osvetnici: Uspon Doktora Dooma - Infinity Vision",
+      "film": "Osvetnici: Uspon Doktora Dooma",
+      "category": "Kino",
+      "start": "2027-01-02T13:30:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "SF",
+      "duration": "2h 31min",
+      "showtimes": [
+        {
+          "time": "13:30",
+          "hall": "Sala 6",
+          "format": "4DX - 3D - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/90011000023IXUNOEM"
+        },
+        {
+          "time": "19:00",
+          "hall": "Sala 6",
+          "format": "4DX - 3D - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/81011000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/6612",
+      "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
+        "https://image.tmdb.org/t/p/w1280/vEfc6KRianTgAw66NXxNtHX0zap.jpg"
+      ]
+    },
+    {
       "id": "rucno-20270102-technasia-i-nebs-jack",
       "title": "Technasia i Nebs Jack",
       "category": "Muzika",
@@ -2456,6 +2850,107 @@
       "description": "Prvi ozbiljan plesni zadatak u 2027: u KSET stiže Technasia, uz domaću podršku Nebs Jacka. Organizuje Freshwave fest, ulaznice su u prodaji od ponedjeljka.",
       "source": "kuda.",
       "score": 6
+    },
+    {
+      "id": "cs-6578-20270103",
+      "kind": "kino",
+      "title": "Angry Birds Film 3",
+      "film": "Angry Birds Film 3",
+      "category": "Kino",
+      "start": "2027-01-03T11:00:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Animirani",
+      "duration": "1h 38min",
+      "showtimes": [
+        {
+          "time": "11:00",
+          "hall": "Sala 1",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/angry-birds-film-3/EDF01000023IXUNOEM"
+        },
+        {
+          "time": "13:00",
+          "hall": "Sala 1",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/angry-birds-film-3/FDF01000023IXUNOEM"
+        },
+        {
+          "time": "14:15",
+          "hall": "Sala 2",
+          "format": "3D - SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/angry-birds-film-3/9EF01000023IXUNOEM"
+        },
+        {
+          "time": "15:00",
+          "hall": "Sala 1",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/angry-birds-film-3/8DF01000023IXUNOEM"
+        },
+        {
+          "time": "16:15",
+          "hall": "Sala 2",
+          "format": "3D - SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/angry-birds-film-3/4EF01000023IXUNOEM"
+        }
+      ],
+      "note": "Pretpremijera",
+      "image": "https://image.tmdb.org/t/p/w780/idFS5iEF1CitUWAaezrQW7y69CL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/angry-birds-film-3/6578",
+      "description": "Ove zime, jedna ljutita ptica imaće najveći izazov do sada, da preživi roditeljstvo a usput i spasi svijet!",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/bFR8ldO9h3ROEzocDsPQEbRArMV.jpg",
+        "https://image.tmdb.org/t/p/w1280/dPTnuavr8eQ4kJXHBOEJczBYemP.jpg",
+        "https://image.tmdb.org/t/p/w1280/3Wm2WzM4nmK8JHldvET7BxR9N1P.jpg",
+        "https://image.tmdb.org/t/p/w1280/1UxNHqhSoFvNDPyilMZxScEpdhU.jpg"
+      ]
+    },
+    {
+      "id": "cs-6631-20270103",
+      "kind": "kino",
+      "title": "Jumanji: Otvoreni svijet",
+      "film": "Jumanji: Otvoreni svijet",
+      "category": "Kino",
+      "start": "2027-01-03T11:00:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Avantura",
+      "duration": "2h 1min",
+      "showtimes": [
+        {
+          "time": "11:00",
+          "hall": "Sala 6",
+          "format": "4DX - 3D - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/jumanji-otvoreni-svijet/01011000023IXUNOEM"
+        },
+        {
+          "time": "16:30",
+          "hall": "Sala 6",
+          "format": "4DX - 3D - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/jumanji-otvoreni-svijet/41011000023IXUNOEM"
+        },
+        {
+          "time": "18:15",
+          "hall": "Sala 5",
+          "format": "SCREENX - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/jumanji-otvoreni-svijet/10011000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/3N1f9Ht3WFvjYgFur6lkryDXt68.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/jumanji-otvoreni-svijet/6631",
+      "description": "Ovog Božića, Dwayne Johnson, Kevin Hart, Jack Black i Karen Gillan ponovno se okupljaju u filmu Jumanji: Otvoreni svijet, urnebesnom finalnom nastavku globalno omiljene akcijsko-avanturističke trilogije. Naši su heroji i prije uspijevali pobjeći iz opasnih džungli Jumanjija, no…",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/y959Geigvoqahys9jBEs05aPLC0.jpg",
+        "https://image.tmdb.org/t/p/w1280/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
+        "https://image.tmdb.org/t/p/w1280/3u8KLfkVDBwim7XAqMan5zXtber.jpg",
+        "https://image.tmdb.org/t/p/w1280/pYN5Zjc3l1hj2hMeBbzRYDYTC1E.jpg"
+      ]
     },
     {
       "id": "cs-6661-20270103",
@@ -2503,6 +2998,209 @@
       ]
     },
     {
+      "id": "cs-6517-20270103",
+      "kind": "kino",
+      "title": "Osvetnici: Uspon Doktora Dooma",
+      "film": "Osvetnici: Uspon Doktora Dooma",
+      "category": "Kino",
+      "start": "2027-01-03T12:15:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "SF",
+      "duration": "2h 30min",
+      "showtimes": [
+        {
+          "time": "12:15",
+          "hall": "Sala 5",
+          "format": "SCREENX - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma/0FF01000023IXUNOEM"
+        },
+        {
+          "time": "15:15",
+          "hall": "Sala 5",
+          "format": "SCREENX - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma/5FF01000023IXUNOEM"
+        },
+        {
+          "time": "20:45",
+          "hall": "Sala 5",
+          "format": "SCREENX - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma/EFF01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma/6517",
+      "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg"
+      ]
+    },
+    {
+      "id": "cs-6612-20270103",
+      "kind": "kino",
+      "title": "Osvetnici: Uspon Doktora Dooma - Infinity Vision",
+      "film": "Osvetnici: Uspon Doktora Dooma",
+      "category": "Kino",
+      "start": "2027-01-03T13:30:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "SF",
+      "duration": "2h 31min",
+      "showtimes": [
+        {
+          "time": "13:30",
+          "hall": "Sala 6",
+          "format": "4DX - 3D - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/A0011000023IXUNOEM"
+        },
+        {
+          "time": "19:00",
+          "hall": "Sala 6",
+          "format": "4DX - 3D - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/91011000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/6612",
+      "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
+        "https://image.tmdb.org/t/p/w1280/vEfc6KRianTgAw66NXxNtHX0zap.jpg"
+      ]
+    },
+    {
+      "id": "cs-6612-20270104",
+      "kind": "kino",
+      "title": "Osvetnici: Uspon Doktora Dooma - Infinity Vision",
+      "film": "Osvetnici: Uspon Doktora Dooma",
+      "category": "Kino",
+      "start": "2027-01-04T13:30:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "SF",
+      "duration": "2h 31min",
+      "showtimes": [
+        {
+          "time": "13:30",
+          "hall": "Sala 6",
+          "format": "4DX - 3D - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/B0011000023IXUNOEM"
+        },
+        {
+          "time": "19:00",
+          "hall": "Sala 6",
+          "format": "4DX - 3D - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/A1011000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/6612",
+      "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
+        "https://image.tmdb.org/t/p/w1280/vEfc6KRianTgAw66NXxNtHX0zap.jpg"
+      ]
+    },
+    {
+      "id": "cs-6578-20270104",
+      "kind": "kino",
+      "title": "Angry Birds Film 3",
+      "film": "Angry Birds Film 3",
+      "category": "Kino",
+      "start": "2027-01-04T14:15:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Animirani",
+      "duration": "1h 38min",
+      "showtimes": [
+        {
+          "time": "14:15",
+          "hall": "Sala 2",
+          "format": "3D - SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/angry-birds-film-3/AEF01000023IXUNOEM"
+        },
+        {
+          "time": "15:00",
+          "hall": "Sala 1",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/angry-birds-film-3/9DF01000023IXUNOEM"
+        },
+        {
+          "time": "16:15",
+          "hall": "Sala 2",
+          "format": "3D - SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/angry-birds-film-3/5EF01000023IXUNOEM"
+        }
+      ],
+      "note": "Pretpremijera",
+      "image": "https://image.tmdb.org/t/p/w780/idFS5iEF1CitUWAaezrQW7y69CL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/angry-birds-film-3/6578",
+      "description": "Ove zime, jedna ljutita ptica imaće najveći izazov do sada, da preživi roditeljstvo a usput i spasi svijet!",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/bFR8ldO9h3ROEzocDsPQEbRArMV.jpg",
+        "https://image.tmdb.org/t/p/w1280/dPTnuavr8eQ4kJXHBOEJczBYemP.jpg",
+        "https://image.tmdb.org/t/p/w1280/3Wm2WzM4nmK8JHldvET7BxR9N1P.jpg",
+        "https://image.tmdb.org/t/p/w1280/1UxNHqhSoFvNDPyilMZxScEpdhU.jpg"
+      ]
+    },
+    {
+      "id": "cs-6517-20270104",
+      "kind": "kino",
+      "title": "Osvetnici: Uspon Doktora Dooma",
+      "film": "Osvetnici: Uspon Doktora Dooma",
+      "category": "Kino",
+      "start": "2027-01-04T15:15:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "SF",
+      "duration": "2h 30min",
+      "showtimes": [
+        {
+          "time": "15:15",
+          "hall": "Sala 5",
+          "format": "SCREENX - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma/6FF01000023IXUNOEM"
+        },
+        {
+          "time": "20:45",
+          "hall": "Sala 5",
+          "format": "SCREENX - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma/FFF01000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma/6517",
+      "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg"
+      ]
+    },
+    {
       "id": "cs-6661-20270104",
       "kind": "kino",
       "title": "Zvjerolucija",
@@ -2539,6 +3237,159 @@
         "https://image.tmdb.org/t/p/w1280/R7ZZOrniR3olyOqyGJ7pdomkJI.jpg",
         "https://image.tmdb.org/t/p/w1280/qyphMLMICrblqFPcmgAr6k4D0Y0.jpg",
         "https://image.tmdb.org/t/p/w1280/6xhPgyW5gVDngReqbrh49mnoLeP.jpg"
+      ]
+    },
+    {
+      "id": "cs-6631-20270104",
+      "kind": "kino",
+      "title": "Jumanji: Otvoreni svijet",
+      "film": "Jumanji: Otvoreni svijet",
+      "category": "Kino",
+      "start": "2027-01-04T16:30:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Avantura",
+      "duration": "2h 1min",
+      "showtimes": [
+        {
+          "time": "16:30",
+          "hall": "Sala 6",
+          "format": "4DX - 3D - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/jumanji-otvoreni-svijet/51011000023IXUNOEM"
+        },
+        {
+          "time": "18:15",
+          "hall": "Sala 5",
+          "format": "SCREENX - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/jumanji-otvoreni-svijet/40011000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/3N1f9Ht3WFvjYgFur6lkryDXt68.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/jumanji-otvoreni-svijet/6631",
+      "description": "Ovog Božića, Dwayne Johnson, Kevin Hart, Jack Black i Karen Gillan ponovno se okupljaju u filmu Jumanji: Otvoreni svijet, urnebesnom finalnom nastavku globalno omiljene akcijsko-avanturističke trilogije. Naši su heroji i prije uspijevali pobjeći iz opasnih džungli Jumanjija, no…",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/y959Geigvoqahys9jBEs05aPLC0.jpg",
+        "https://image.tmdb.org/t/p/w1280/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
+        "https://image.tmdb.org/t/p/w1280/3u8KLfkVDBwim7XAqMan5zXtber.jpg",
+        "https://image.tmdb.org/t/p/w1280/pYN5Zjc3l1hj2hMeBbzRYDYTC1E.jpg"
+      ]
+    },
+    {
+      "id": "cs-6612-20270105",
+      "kind": "kino",
+      "title": "Osvetnici: Uspon Doktora Dooma - Infinity Vision",
+      "film": "Osvetnici: Uspon Doktora Dooma",
+      "category": "Kino",
+      "start": "2027-01-05T13:30:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "SF",
+      "duration": "2h 31min",
+      "showtimes": [
+        {
+          "time": "13:30",
+          "hall": "Sala 6",
+          "format": "4DX - 3D - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/C0011000023IXUNOEM"
+        },
+        {
+          "time": "19:00",
+          "hall": "Sala 6",
+          "format": "4DX - 3D - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/B1011000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/6612",
+      "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
+        "https://image.tmdb.org/t/p/w1280/vEfc6KRianTgAw66NXxNtHX0zap.jpg"
+      ]
+    },
+    {
+      "id": "cs-6578-20270105",
+      "kind": "kino",
+      "title": "Angry Birds Film 3",
+      "film": "Angry Birds Film 3",
+      "category": "Kino",
+      "start": "2027-01-05T15:00:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Animirani",
+      "duration": "1h 38min",
+      "showtimes": [
+        {
+          "time": "15:00",
+          "hall": "Sala 1",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/angry-birds-film-3/ADF01000023IXUNOEM"
+        },
+        {
+          "time": "16:15",
+          "hall": "Sala 2",
+          "format": "3D - SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/angry-birds-film-3/6EF01000023IXUNOEM"
+        }
+      ],
+      "note": "Pretpremijera",
+      "image": "https://image.tmdb.org/t/p/w780/idFS5iEF1CitUWAaezrQW7y69CL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/angry-birds-film-3/6578",
+      "description": "Ove zime, jedna ljutita ptica imaće najveći izazov do sada, da preživi roditeljstvo a usput i spasi svijet!",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/bFR8ldO9h3ROEzocDsPQEbRArMV.jpg",
+        "https://image.tmdb.org/t/p/w1280/dPTnuavr8eQ4kJXHBOEJczBYemP.jpg",
+        "https://image.tmdb.org/t/p/w1280/3Wm2WzM4nmK8JHldvET7BxR9N1P.jpg",
+        "https://image.tmdb.org/t/p/w1280/1UxNHqhSoFvNDPyilMZxScEpdhU.jpg"
+      ]
+    },
+    {
+      "id": "cs-6517-20270105",
+      "kind": "kino",
+      "title": "Osvetnici: Uspon Doktora Dooma",
+      "film": "Osvetnici: Uspon Doktora Dooma",
+      "category": "Kino",
+      "start": "2027-01-05T15:15:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "SF",
+      "duration": "2h 30min",
+      "showtimes": [
+        {
+          "time": "15:15",
+          "hall": "Sala 5",
+          "format": "SCREENX - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma/7FF01000023IXUNOEM"
+        },
+        {
+          "time": "20:45",
+          "hall": "Sala 5",
+          "format": "SCREENX - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma/00011000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma/6517",
+      "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg"
       ]
     },
     {
@@ -2581,36 +3432,150 @@
       ]
     },
     {
-      "id": "cs-6661-20270106",
+      "id": "cs-6631-20270105",
       "kind": "kino",
-      "title": "Zvjerolucija",
-      "film": "Zvjerolucija",
+      "title": "Jumanji: Otvoreni svijet",
+      "film": "Jumanji: Otvoreni svijet",
       "category": "Kino",
-      "start": "2027-01-06T11:30:00+01:00",
+      "start": "2027-01-05T16:30:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Avantura",
+      "duration": "2h 1min",
+      "showtimes": [
+        {
+          "time": "16:30",
+          "hall": "Sala 6",
+          "format": "4DX - 3D - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/jumanji-otvoreni-svijet/61011000023IXUNOEM"
+        },
+        {
+          "time": "18:15",
+          "hall": "Sala 5",
+          "format": "SCREENX - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/jumanji-otvoreni-svijet/50011000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/3N1f9Ht3WFvjYgFur6lkryDXt68.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/jumanji-otvoreni-svijet/6631",
+      "description": "Ovog Božića, Dwayne Johnson, Kevin Hart, Jack Black i Karen Gillan ponovno se okupljaju u filmu Jumanji: Otvoreni svijet, urnebesnom finalnom nastavku globalno omiljene akcijsko-avanturističke trilogije. Naši su heroji i prije uspijevali pobjeći iz opasnih džungli Jumanjija, no…",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/y959Geigvoqahys9jBEs05aPLC0.jpg",
+        "https://image.tmdb.org/t/p/w1280/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
+        "https://image.tmdb.org/t/p/w1280/3u8KLfkVDBwim7XAqMan5zXtber.jpg",
+        "https://image.tmdb.org/t/p/w1280/pYN5Zjc3l1hj2hMeBbzRYDYTC1E.jpg"
+      ]
+    },
+    {
+      "id": "cs-6578-20270106",
+      "kind": "kino",
+      "title": "Angry Birds Film 3",
+      "film": "Angry Birds Film 3",
+      "category": "Kino",
+      "start": "2027-01-06T11:00:00+01:00",
       "all_day": false,
       "venue": "Cinestar Delta Planet",
       "genre": "Animirani",
-      "duration": "1h 35min",
+      "duration": "1h 38min",
       "showtimes": [
         {
-          "time": "11:30",
-          "hall": "Sala 3",
+          "time": "11:00",
+          "hall": "Sala 1",
           "format": "SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/zvjerolucija/6CF01000023IXUNOEM"
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/angry-birds-film-3/0EF01000023IXUNOEM"
+        },
+        {
+          "time": "13:00",
+          "hall": "Sala 1",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/angry-birds-film-3/1EF01000023IXUNOEM"
+        },
+        {
+          "time": "15:00",
+          "hall": "Sala 1",
+          "format": "SINK",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/angry-birds-film-3/BDF01000023IXUNOEM"
         }
       ],
       "note": "Pretpremijera",
-      "image": "https://image.tmdb.org/t/p/w780/8tMZOnlFUa6zxlEF84QfghXnjuD.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/w5zG29cJAPOWF0p8vIIKuxBb7Jp.jpg",
+      "image": "https://image.tmdb.org/t/p/w780/idFS5iEF1CitUWAaezrQW7y69CL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
       "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/zvjerolucija/6661",
-      "description": "Što kad ti narastu kandže, a tvoji ljubimci napokon dobiju priliku reći ti što misle? Dvanaestogodišnja Zoe slučajno pojede tajanstvene bobice donesene s arktičke ekspedicije i preko noći stekne životinjske supermoći. A kad se istih bobica dočepaju i njezini ljubimci, pretvore…",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/angry-birds-film-3/6578",
+      "description": "Ove zime, jedna ljutita ptica imaće najveći izazov do sada, da preživi roditeljstvo a usput i spasi svijet!",
       "source": "Cinestar Delta Planet",
       "gallery": [
-        "https://image.tmdb.org/t/p/w1280/4U3zfh7ANqyGspvAsjglgueZLnX.jpg",
-        "https://image.tmdb.org/t/p/w1280/R7ZZOrniR3olyOqyGJ7pdomkJI.jpg",
-        "https://image.tmdb.org/t/p/w1280/qyphMLMICrblqFPcmgAr6k4D0Y0.jpg",
-        "https://image.tmdb.org/t/p/w1280/6xhPgyW5gVDngReqbrh49mnoLeP.jpg"
+        "https://image.tmdb.org/t/p/w1280/bFR8ldO9h3ROEzocDsPQEbRArMV.jpg",
+        "https://image.tmdb.org/t/p/w1280/dPTnuavr8eQ4kJXHBOEJczBYemP.jpg",
+        "https://image.tmdb.org/t/p/w1280/3Wm2WzM4nmK8JHldvET7BxR9N1P.jpg",
+        "https://image.tmdb.org/t/p/w1280/1UxNHqhSoFvNDPyilMZxScEpdhU.jpg"
+      ]
+    },
+    {
+      "id": "cs-6631-20270106",
+      "kind": "kino",
+      "title": "Jumanji: Otvoreni svijet",
+      "film": "Jumanji: Otvoreni svijet",
+      "category": "Kino",
+      "start": "2027-01-06T11:00:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "Avantura",
+      "duration": "2h 1min",
+      "showtimes": [
+        {
+          "time": "11:00",
+          "hall": "Sala 6",
+          "format": "4DX - 3D - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/jumanji-otvoreni-svijet/11011000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/3N1f9Ht3WFvjYgFur6lkryDXt68.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/jumanji-otvoreni-svijet/6631",
+      "description": "Ovog Božića, Dwayne Johnson, Kevin Hart, Jack Black i Karen Gillan ponovno se okupljaju u filmu Jumanji: Otvoreni svijet, urnebesnom finalnom nastavku globalno omiljene akcijsko-avanturističke trilogije. Naši su heroji i prije uspijevali pobjeći iz opasnih džungli Jumanjija, no…",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/y959Geigvoqahys9jBEs05aPLC0.jpg",
+        "https://image.tmdb.org/t/p/w1280/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
+        "https://image.tmdb.org/t/p/w1280/3u8KLfkVDBwim7XAqMan5zXtber.jpg",
+        "https://image.tmdb.org/t/p/w1280/pYN5Zjc3l1hj2hMeBbzRYDYTC1E.jpg"
+      ]
+    },
+    {
+      "id": "cs-6612-20270106",
+      "kind": "kino",
+      "title": "Osvetnici: Uspon Doktora Dooma - Infinity Vision",
+      "film": "Osvetnici: Uspon Doktora Dooma",
+      "category": "Kino",
+      "start": "2027-01-06T13:30:00+01:00",
+      "all_day": false,
+      "venue": "Cinestar Delta Planet",
+      "genre": "SF",
+      "duration": "2h 31min",
+      "showtimes": [
+        {
+          "time": "13:30",
+          "hall": "Sala 6",
+          "format": "4DX - 3D - TITL",
+          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/D0011000023IXUNOEM"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/6612",
+      "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
+        "https://image.tmdb.org/t/p/w1280/vEfc6KRianTgAw66NXxNtHX0zap.jpg"
       ]
     },
     {
@@ -2622,8 +3587,17 @@
       "start": "2027-01-07T00:00:00+01:00",
       "all_day": true,
       "venue": "Cineplexx Palas",
+      "image": "https://image.tmdb.org/t/p/w780/zkQdcvpjZwUzIfHWJkbPi6wrwY3.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/3ZJW3mLqfG8kBxt6illE8I2qW7t.jpg",
+      "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/fmprosgpjQCChlEq635eJXj650d.jpg",
+        "https://image.tmdb.org/t/p/w1280/wWfZbRdWunal2v44Tt4CeFzn1fn.jpg",
+        "https://image.tmdb.org/t/p/w1280/cRQ2GBxMBbjIT4FFUM8KzuG7S3z.jpg",
+        "https://image.tmdb.org/t/p/w1280/l1fhfzNclQcp4oBz550KMY0CTre.jpg"
+      ],
       "premiere": "Premijera"
     },
     {
@@ -2671,6 +3645,28 @@
       "premiere": "Premijera"
     },
     {
+      "id": "cs-uskoro-umjetna-inteligencija-20270107",
+      "kind": "kino",
+      "title": "Umjetna inteligencija",
+      "film": "Umjetna inteligencija",
+      "category": "Kino",
+      "start": "2027-01-07T00:00:00+01:00",
+      "all_day": true,
+      "venue": "Cinestar Delta Planet",
+      "image": "https://image.tmdb.org/t/p/w780/qx35dTa0DIBg9deUKB8jL4DtUNG.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/eDDLyGyMkYwcpINifQWbqOI5goN.jpg",
+        "https://image.tmdb.org/t/p/w1280/qT1m1WfdUpx56jiEtXqb2QKsOG1.jpg",
+        "https://image.tmdb.org/t/p/w1280/phWDsVnIRcO4SI8ZHqxcU6qfbbx.jpg",
+        "https://image.tmdb.org/t/p/w1280/qt79gpmITExaeb3Y74gxgkVSvaZ.jpg"
+      ],
+      "premiere": "Premijera"
+    },
+    {
       "id": "cp-uskoro-vukodlak-20270114",
       "kind": "kino",
       "title": "Vukodlak",
@@ -2684,6 +3680,28 @@
       "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/1FJ1T657TcQFqavlf4blZayajOr.jpg",
+        "https://image.tmdb.org/t/p/w1280/uE8hkVemHF0pd8D0bKRPQ5xg7AC.jpg",
+        "https://image.tmdb.org/t/p/w1280/76XsCUNn7ZeHW0fOqSMkcG3Dgc9.jpg",
+        "https://image.tmdb.org/t/p/w1280/sasrHm7U7z037RygKADnzRozbEa.jpg"
+      ],
+      "premiere": "Premijera"
+    },
+    {
+      "id": "cs-uskoro-vukodlak-20270114",
+      "kind": "kino",
+      "title": "Vukodlak",
+      "film": "Vukodlak",
+      "category": "Kino",
+      "start": "2027-01-14T00:00:00+01:00",
+      "all_day": true,
+      "venue": "Cinestar Delta Planet",
+      "image": "https://image.tmdb.org/t/p/w780/dF52WbLnXeerTAgSSR0LD5Grixq.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet",
+      "source": "Cinestar Delta Planet",
       "gallery": [
         "https://image.tmdb.org/t/p/w1280/1FJ1T657TcQFqavlf4blZayajOr.jpg",
         "https://image.tmdb.org/t/p/w1280/uE8hkVemHF0pd8D0bKRPQ5xg7AC.jpg",
@@ -2715,6 +3733,28 @@
       "premiere": "Premijera"
     },
     {
+      "id": "cs-uskoro-pcelar-2-20270114",
+      "kind": "kino",
+      "title": "Pčelar 2",
+      "film": "Pčelar 2",
+      "category": "Kino",
+      "start": "2027-01-14T00:00:00+01:00",
+      "all_day": true,
+      "venue": "Cinestar Delta Planet",
+      "image": "https://image.tmdb.org/t/p/w780/q4vCvbZN8Lzs7E3R36KbcgTjRAT.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/zrjfnlSoBOdl6V5ph86tysQ6xBa.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/zdZmiPdzrBlioFVvROuA57kPs4G.jpg",
+        "https://image.tmdb.org/t/p/w1280/tKTCTuG63KFQD82M5fvQbfO4fra.jpg",
+        "https://image.tmdb.org/t/p/w1280/wkyJuKCmJwApsZbBfPG0K7sIyTz.jpg",
+        "https://image.tmdb.org/t/p/w1280/smdkH5T2xiK30dHWPm2LfJcdPME.jpg"
+      ],
+      "premiere": "Premijera"
+    },
+    {
       "id": "cp-uskoro-macke-mumije-2-20270114",
       "kind": "kino",
       "title": "Mačke mumije 2",
@@ -2723,8 +3763,17 @@
       "start": "2027-01-14T00:00:00+01:00",
       "all_day": true,
       "venue": "Cineplexx Palas",
+      "image": "https://image.tmdb.org/t/p/w780/aHoC5cTWxdeo0vBHqgeNVewdb7m.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/cEq9KqXxkGVFV5d7h5uP9ZMKg8d.jpg",
+      "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/zEHme7hwdFrOrqaRkn7MOujAqLN.jpg",
+        "https://image.tmdb.org/t/p/w1280/py4AOlJZk5QYMbiGnY0fWcvxtmj.jpg",
+        "https://image.tmdb.org/t/p/w1280/nlbw7xxImAhqjx5q5bRMdZihRzo.jpg",
+        "https://image.tmdb.org/t/p/w1280/frZ1lbLwAJCNdlzl0xyW5ZUiCPS.jpg"
+      ],
       "premiere": "Premijera"
     },
     {
@@ -2795,6 +3844,50 @@
         "https://image.tmdb.org/t/p/w1280/gIDMRLyOAgZ9grx0NNJEK4AiqtX.jpg",
         "https://image.tmdb.org/t/p/w1280/d07ti5TTwpQlawCKtA41k09rv68.jpg",
         "https://image.tmdb.org/t/p/w1280/raVHvYn42r733tNCoEHimS6NusB.jpg"
+      ],
+      "premiere": "Premijera"
+    },
+    {
+      "id": "cs-uskoro-djeca-krvi-i-kosti-20270121",
+      "kind": "kino",
+      "title": "Djeca krvi i kosti",
+      "film": "Djeca krvi i kosti",
+      "category": "Kino",
+      "start": "2027-01-21T00:00:00+01:00",
+      "all_day": true,
+      "venue": "Cinestar Delta Planet",
+      "image": "https://image.tmdb.org/t/p/w780/5nrwKCyqVvGAoXSE5B1G1UqYNP6.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/IaYrR6ZYJ0sjrQO4plGYv4yk1B.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/iJHHwaFZumvMLx96apZPNhhIb1A.jpg",
+        "https://image.tmdb.org/t/p/w1280/gIDMRLyOAgZ9grx0NNJEK4AiqtX.jpg",
+        "https://image.tmdb.org/t/p/w1280/d07ti5TTwpQlawCKtA41k09rv68.jpg",
+        "https://image.tmdb.org/t/p/w1280/raVHvYn42r733tNCoEHimS6NusB.jpg"
+      ],
+      "premiere": "Premijera"
+    },
+    {
+      "id": "cs-uskoro-gospodari-rata-20270121",
+      "kind": "kino",
+      "title": "Gospodari rata",
+      "film": "Gospodari rata",
+      "category": "Kino",
+      "start": "2027-01-21T00:00:00+01:00",
+      "all_day": true,
+      "venue": "Cinestar Delta Planet",
+      "image": "https://image.tmdb.org/t/p/w780/1FUXmKIBqalPjaHQFWCHhrC4hWg.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/bi09GxFu3SezbZI35IRi9XOuxaK.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/3VzDu5gtVMtXLTnpEj6jPn110LV.jpg",
+        "https://image.tmdb.org/t/p/w1280/wtXlWvapBwhIeoZgCq3ZaI0nubm.jpg",
+        "https://image.tmdb.org/t/p/w1280/q2hDN1fuKpUcGwd4lTCHaz0XcUO.jpg",
+        "https://image.tmdb.org/t/p/w1280/xyyMzTSsbUvoeXu6hB6UV7VX6qD.jpg"
       ],
       "premiere": "Premijera"
     },
@@ -2952,6 +4045,50 @@
       ]
     },
     {
+      "id": "cs-uskoro-bunker-20270128",
+      "kind": "kino",
+      "title": "Bunker",
+      "film": "Bunker",
+      "category": "Kino",
+      "start": "2027-01-28T00:00:00+01:00",
+      "all_day": true,
+      "venue": "Cinestar Delta Planet",
+      "image": "https://image.tmdb.org/t/p/w780/gPo96q7vKzoCiZlLH4T78FYStk0.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6wGVsj5R33KSSCiZpQy6akylJ0y.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/jpYjtr6ceSLqinE8q7riuZ9Lidn.jpg",
+        "https://image.tmdb.org/t/p/w1280/1eopUoZLbhLElIixa6I1StF2JAB.jpg",
+        "https://image.tmdb.org/t/p/w1280/iIaRdGfjWnqmrcPwxCVdwoY7NZn.jpg",
+        "https://image.tmdb.org/t/p/w1280/vPcRfd4HLde6W6uUiVeSuiF4Jw6.jpg"
+      ],
+      "premiere": "Premijera"
+    },
+    {
+      "id": "cs-uskoro-rijeka-20270128",
+      "kind": "kino",
+      "title": "Rijeka",
+      "film": "Rijeka",
+      "category": "Kino",
+      "start": "2027-01-28T00:00:00+01:00",
+      "all_day": true,
+      "venue": "Cinestar Delta Planet",
+      "image": "https://image.tmdb.org/t/p/w780/vFpPnusFSleeFENlWoz7QNeLpQx.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/sD6k5s3f2XwlTPsHOMoMCmmaFzg.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/6wg1yoSjhPZCTuTCJDYg97aB5Ar.jpg",
+        "https://image.tmdb.org/t/p/w1280/d73IzKzDY2AFl5GnYWH6FMw71aR.jpg",
+        "https://image.tmdb.org/t/p/w1280/oQyaR5wnm2SpCniS5owtA9YLayq.jpg",
+        "https://image.tmdb.org/t/p/w1280/88fMvKzOCYpHHxeszLNrCGADZWE.jpg"
+      ],
+      "premiere": "Premijera"
+    },
+    {
       "id": "rucno-20270128-istina",
       "title": "Istina",
       "category": "Pozorište",
@@ -3066,6 +4203,19 @@
       "score": 23
     },
     {
+      "id": "cs-uskoro-sumrak-bogova-uzivo-20270203",
+      "kind": "kino",
+      "title": "Sumrak bogova - uživo",
+      "film": "Sumrak bogova - uživo",
+      "category": "Kino",
+      "start": "2027-02-03T00:00:00+01:00",
+      "all_day": true,
+      "venue": "Cinestar Delta Planet",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet",
+      "source": "Cinestar Delta Planet",
+      "premiere": "Premijera"
+    },
+    {
       "id": "cs-6568-20270203-1745",
       "title": "Sumrak bogova - Uživo",
       "category": "Muzika",
@@ -3100,6 +4250,127 @@
       "premiere": "Premijera"
     },
     {
+      "id": "cs-uskoro-karoshi-20270204",
+      "kind": "kino",
+      "title": "Karoshi",
+      "film": "Karoshi",
+      "category": "Kino",
+      "start": "2027-02-04T00:00:00+01:00",
+      "all_day": true,
+      "venue": "Cinestar Delta Planet",
+      "image": "https://image.tmdb.org/t/p/w780/baF6UbecAxa9bMfaPsqm3GWDeHW.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/xaSqwGqBBPNglJVbdFbghXFeCSP.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/9BV0sX13uzERMgamOFslyFD5Dqk.jpg",
+        "https://image.tmdb.org/t/p/w1280/4pnt1fA2r0xnc3M3qmWBBN9FIj6.jpg",
+        "https://image.tmdb.org/t/p/w1280/mKGuFu5rg4LldCGyciGH13PHm9x.jpg",
+        "https://image.tmdb.org/t/p/w1280/vJcT77l9xW65o8WdbVAOIsphN4p.jpg"
+      ],
+      "premiere": "Premijera"
+    },
+    {
+      "id": "cs-uskoro-ledeno-doba-vulkan-se-budi-20270204",
+      "kind": "kino",
+      "title": "Ledeno doba: Vulkan se budi",
+      "film": "Ledeno doba: Vulkan se budi",
+      "category": "Kino",
+      "start": "2027-02-04T00:00:00+01:00",
+      "all_day": true,
+      "venue": "Cinestar Delta Planet",
+      "image": "https://image.tmdb.org/t/p/w780/tB22ntZGfcjenvasbm9VioiaOyl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/nTPXdweuKyYcNyFpyumEY1pCWvX.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/pJfMliqzzVzTU634zpYDMfYNX6c.jpg",
+        "https://image.tmdb.org/t/p/w1280/1QUe4ShpyvOLGzqXRvU86WRBpuy.jpg",
+        "https://image.tmdb.org/t/p/w1280/hCWnrLwmws76h6DvZfaBr897hrj.jpg",
+        "https://image.tmdb.org/t/p/w1280/5Jmw6B6QHdbRKgi4MYYCZgQTx44.jpg"
+      ],
+      "premiere": "Premijera"
+    },
+    {
+      "id": "cs-uskoro-ostani-20270204",
+      "kind": "kino",
+      "title": "Ostani",
+      "film": "Ostani",
+      "category": "Kino",
+      "start": "2027-02-04T00:00:00+01:00",
+      "all_day": true,
+      "venue": "Cinestar Delta Planet",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet",
+      "source": "Cinestar Delta Planet",
+      "premiere": "Premijera"
+    },
+    {
+      "id": "cs-uskoro-zena-i-pas-20270211",
+      "kind": "kino",
+      "title": "Žena i pas",
+      "film": "Žena i pas",
+      "category": "Kino",
+      "start": "2027-02-11T00:00:00+01:00",
+      "all_day": true,
+      "venue": "Cinestar Delta Planet",
+      "image": "https://image.tmdb.org/t/p/w780/aRgu6xEsq3T7LcX0t0NzV6O5eYZ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/mLYvTT1wwOydcKmxh5vnwF0Cfj2.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/fOdKHbtVZm9t2mMPpIraWgc1kle.jpg",
+        "https://image.tmdb.org/t/p/w1280/tATzvgpDxmcRDnAS1Ajm00oGrv7.jpg",
+        "https://image.tmdb.org/t/p/w1280/u5B21xEGpXu7ca7dIbOPZHTTbPc.jpg",
+        "https://image.tmdb.org/t/p/w1280/51HVBwTPFWYmSOVJ0UDmbk5APkA.jpg"
+      ],
+      "premiere": "Premijera"
+    },
+    {
+      "id": "cs-uskoro-braca-maserati-20270218",
+      "kind": "kino",
+      "title": "Braća Maserati",
+      "film": "Braća Maserati",
+      "category": "Kino",
+      "start": "2027-02-18T00:00:00+01:00",
+      "all_day": true,
+      "venue": "Cinestar Delta Planet",
+      "image": "https://image.tmdb.org/t/p/w780/k0335C4iFXuGN9LJerhEw9Ktq6b.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/2DFlJCi9QtRQSVcNdnPvOvLcH0A.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/mcMYqliR70suJMdxCKtU2qNy6Eh.jpg",
+        "https://image.tmdb.org/t/p/w1280/9NSrpoeVHtP79XfhF2AktaB9Lu3.jpg"
+      ],
+      "premiere": "Premijera"
+    },
+    {
+      "id": "cs-uskoro-ratovi-zvijezda-50-godisnjica-20270218",
+      "kind": "kino",
+      "title": "Ratovi zvijezda - 50. godišnjica",
+      "film": "Ratovi zvijezda - 50. godišnjica",
+      "category": "Kino",
+      "start": "2027-02-18T00:00:00+01:00",
+      "all_day": true,
+      "venue": "Cinestar Delta Planet",
+      "image": "https://image.tmdb.org/t/p/w780/wjdiPSd8PkjHRPVtFKYu1QJ3RP5.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg",
+      "image_credit": "TMDB",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet",
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/4qCqAdHcNKeAHcK8tJ8wNJZa9cx.jpg",
+        "https://image.tmdb.org/t/p/w1280/3H94YlnYWVLKQKEnfTBKvrCmHmt.jpg",
+        "https://image.tmdb.org/t/p/w1280/yrdAamkeqXHm0UYukk8xgoCvc7G.jpg",
+        "https://image.tmdb.org/t/p/w1280/jBFxXKCrViA88hhO59fDx0Av4P.jpg"
+      ],
+      "premiere": "Premijera"
+    },
+    {
       "id": "rucno-20270220-srdjan-dincic-katran-i-perje",
       "title": "Srđan Dinčić „Katran i perje“",
       "category": "Pozorište",
@@ -3113,6 +4384,19 @@
       "description": "Novi stand-up šou Srđana Dinčića, jednog od poznatijih komičara u regionu. Oštar humor i priče iz svakodnevice u kojima i ozbiljne stvari postaju razlog za smijeh, a obećava da će u nekom trenutku pomenuti i katran i perje.",
       "source": "kuda.",
       "score": 6
+    },
+    {
+      "id": "cs-uskoro-cosi-fan-tutte-uzivo-20270223",
+      "kind": "kino",
+      "title": "Cosi fan tutte - uživo",
+      "film": "Cosi fan tutte - uživo",
+      "category": "Kino",
+      "start": "2027-02-23T00:00:00+01:00",
+      "all_day": true,
+      "venue": "Cinestar Delta Planet",
+      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet",
+      "source": "Cinestar Delta Planet",
+      "premiere": "Premijera"
     },
     {
       "id": "cs-6569-20270223-1945",
