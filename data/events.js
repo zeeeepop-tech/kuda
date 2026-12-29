@@ -1,5 +1,5 @@
 window.KUDA_DATA = {
-  "generated_at": "2026-12-29T10:09:42+01:00",
+  "generated_at": "2026-12-29T10:25:22+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -13,7 +13,6 @@ window.KUDA_DATA = {
     "SC Borik: table on /?page_id=6913, 79 rows with a date",
     "Gigstix: listing, 2 events in Banja Luka",
     "Cinestar Delta Planet: programme, 16 films, 52 film-days",
-    "Sheet, row 9: skipped (no title)",
     "Sheet Palas: 7 films, 14 film-days, 24.12.–30.12.",
     "Sheet Uskoro: 27 announced film-days",
     "Sheet: 23 events added by hand (15 from the form), 17 picture swaps, 7 rows in Sakrij",
@@ -29,7 +28,6 @@ window.KUDA_DATA = {
   "problems": [
     "WARNING: Banski dvor gave 0 events. The site may have changed.",
     "WARNING: Dječije pozorište RS gave 0 events. The site may have changed.",
-    "Sheet, row 9: skipped (no title)",
     "WARNING: Instagram radar: the token stopped working (API access blocked.). Meta blocked the access: look for an alert on the app's Dashboard at developers.facebook.com and for a security check on facebook.com, then make a new Page token in Graph API Explorer and save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions.",
     "Sheet: could not find \"Sumrak bogova - uživo\" on TMDB; check the film in its Slika column",
     "Sheet: could not find \"Ostani\" on TMDB; check the film in its Slika column",
@@ -1482,8 +1480,12 @@ window.KUDA_DATA = {
       "all_day": false,
       "venue": "Banski dvor Kulturni centar",
       "hall": "Vijećnica",
+      "price": "Besplatno",
+      "image": "https://drive.google.com/thumbnail?id=1ZV5mUygGO_O0SZMcITv1dBRE3_bC09LX&sz=w2000",
+      "url": "https://www.facebook.com/photo.php?fbid=1196629853016981&set=pb.100080099322640.-2207520000&type=3",
+      "description": "Novogodišnji koncert, završni nastup ansambla „Banjalučki vez“ u 2026. godini i njihov 35. ove godine, rekordan po broju nastupa. Gosti su književnica Sava Guslov Marčeta i učenica Tea Stevandić na violini, uz korepeticiju profesorice Sanje Šeranić.",
       "source": "kuda.",
-      "score": 5
+      "score": 8
     },
     {
       "id": "rucno-20261230-vagon-movie-night",
