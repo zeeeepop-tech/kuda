@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T09:41:46+01:00",
+  "generated_at": "2026-12-29T10:09:42+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -16,7 +16,7 @@
     "Sheet, row 9: skipped (no title)",
     "Sheet Palas: 7 films, 14 film-days, 24.12.–30.12.",
     "Sheet Uskoro: 27 announced film-days",
-    "Sheet: 22 events added by hand (14 from the form), 17 picture swaps, 7 rows in Sakrij",
+    "Sheet: 23 events added by hand (15 from the form), 17 picture swaps, 7 rows in Sakrij",
     "WARNING: Instagram radar: the token stopped working (API access blocked.). Meta blocked the access: look for an alert on the app's Dashboard at developers.facebook.com and for a security check on facebook.com, then make a new Page token in Graph API Explorer and save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions.",
     "Narodno pozorište RS: photos for 6 of 9 plays",
     "Sheet: could not find \"Sumrak bogova - uživo\" on TMDB; check the film in its Slika column",
@@ -93,6 +93,7 @@
     "the first countdown kristijan molnar b2b after affair|2026-12-30",
     "u drustvu sa psihologom ispod novogodisnjih lampica kako se zaista osjecamo|2026-12-16",
     "ucene zene|2026-12-24",
+    "vagon movie night|2026-12-30",
     "vece kamerne muzike au unibl|2026-12-22",
     "vece kamerne muzike studenata akademije umjetnosti unibl|2026-12-17",
     "vece kamerne muzike studenti akademije umjetnosti unibl|2026-12-22",
@@ -286,7 +287,7 @@
       "seen": "2026-12-29"
     }
   },
-  "count": 123,
+  "count": 124,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -1483,6 +1484,20 @@
       "hall": "Vijećnica",
       "source": "kuda.",
       "score": 5
+    },
+    {
+      "id": "rucno-20261230-vagon-movie-night",
+      "title": "Vagon Movie Night",
+      "category": "Film",
+      "start": "2026-12-30T20:00:00+01:00",
+      "all_day": false,
+      "venue": "Vagon Gallery",
+      "price": "Besplatno",
+      "image": "https://drive.google.com/thumbnail?id=1-PQrHd_nVFzM9DtD2Nh-nktts219xwCi&sz=w2000",
+      "url": "https://www.instagram.com/vagongallery/",
+      "description": "Za kraj godine Vagon poziva na još jedno okupljanje, druženje i film.",
+      "source": "kuda.",
+      "score": 6
     },
     {
       "id": "np-25823",
