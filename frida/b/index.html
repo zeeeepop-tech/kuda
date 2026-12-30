@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="bs" data-theme="b">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frida demo B</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="../fonts/fonts-b.css">
+<link rel="stylesheet" href="../theme-b.css">
+<style>
+:root{ /* plan: telefon širine 390 u sredini, traka dema iznad; jedan ekran u isto vrijeme; žuta samo za naljepnicu i glavnu akciju */
+  --bg:#FFFFFF; --ink:#0A0A0A; --muted:#555555; --subtle:#F2F2F2; --accent:#FFE500; --photo:#FFF6B3; --board:#EFEFEF; --danger:#B3261E; --on-accent:#0A0A0A; --tag:#FFE500; --hair:#0A0A0A;
+  --display:"Unbounded","Arial Black",system-ui,sans-serif; --text:"Golos Text",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --line:1.5px solid var(--ink); color-scheme:light }
+*,*::before,*::after{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--board);color:var(--ink);font:400 16px/24px var(--text);-webkit-text-size-adjust:100%}
+button,input,select,textarea{font:inherit;color:inherit;margin:0}
+button{cursor:pointer;-webkit-tap-highlight-color:transparent}
+h1,h2,h3,p,ul,dl,dd{margin:0;padding:0} ul{list-style:none} img{display:block;max-width:100%;height:auto}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px} [tabindex="-1"]:focus{outline:none}
+[hidden]{display:none!important}
+.i{width:24px;height:24px;flex:none;fill:currentColor}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<!-- Ikone: Phosphor Icons, debljina Bold, licenca MIT -->
+<symbol id="i-search" viewBox="0 0 256 256"><path d="M232.49,215.51,185,168a92.12,92.12,0,1,0-17,17l47.53,47.54a12,12,0,0,0,17-17ZM44,112a68,68,0,1,1,68,68A68.07,68.07,0,0,1,44,112Z"/></symbol>
+<symbol id="i-pin" viewBox="0 0 256 256"><path d="M128,60a44,44,0,1,0,44,44A44.05,44.05,0,0,0,128,60Zm0,64a20,20,0,1,1,20-20A20,20,0,0,1,128,124Zm0-112a92.1,92.1,0,0,0-92,92c0,77.36,81.64,135.4,85.12,137.83a12,12,0,0,0,13.76,0,259,259,0,0,0,42.18-39C205.15,170.57,220,136.37,220,104A92.1,92.1,0,0,0,128,12Zm31.3,174.71A249.35,249.35,0,0,1,128,216.89a249.35,249.35,0,0,1-31.3-30.18C80,167.37,60,137.31,60,104a68,68,0,0,1,136,0C196,137.31,176,167.37,159.3,186.71Z"/></symbol>
+<symbol id="i-caret" viewBox="0 0 256 256"><path d="M216.49,104.49l-80,80a12,12,0,0,1-17,0l-80-80a12,12,0,0,1,17-17L128,159l71.51-71.52a12,12,0,0,1,17,17Z"/></symbol>
+<symbol id="i-grid" viewBox="0 0 256 256"><path d="M100,36H56A20,20,0,0,0,36,56v44a20,20,0,0,0,20,20h44a20,20,0,0,0,20-20V56A20,20,0,0,0,100,36ZM96,96H60V60H96ZM200,36H156a20,20,0,0,0-20,20v44a20,20,0,0,0,20,20h44a20,20,0,0,0,20-20V56A20,20,0,0,0,200,36Zm-4,60H160V60h36Zm-96,40H56a20,20,0,0,0-20,20v44a20,20,0,0,0,20,20h44a20,20,0,0,0,20-20V156A20,20,0,0,0,100,136Zm-4,60H60V160H96Zm104-60H156a20,20,0,0,0-20,20v44a20,20,0,0,0,20,20h44a20,20,0,0,0,20-20V156A20,20,0,0,0,200,136Zm-4,60H160V160h36Z"/></symbol>
+<symbol id="i-camera" viewBox="0 0 256 256"><path d="M208,52H182.42L170,33.34A12,12,0,0,0,160,28H96a12,12,0,0,0-10,5.34L73.57,52H48A28,28,0,0,0,20,80V192a28,28,0,0,0,28,28H208a28,28,0,0,0,28-28V80A28,28,0,0,0,208,52Zm4,140a4,4,0,0,1-4,4H48a4,4,0,0,1-4-4V80a4,4,0,0,1,4-4H80a12,12,0,0,0,10-5.34L102.42,52h51.15L166,70.66A12,12,0,0,0,176,76h32a4,4,0,0,1,4,4ZM128,84a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,84Zm0,72a24,24,0,1,1,24-24A24,24,0,0,1,128,156Z"/></symbol>
+<symbol id="i-user" viewBox="0 0 256 256"><path d="M234.38,210a123.36,123.36,0,0,0-60.78-53.23,76,76,0,1,0-91.2,0A123.36,123.36,0,0,0,21.62,210a12,12,0,1,0,20.77,12c18.12-31.32,50.12-50,85.61-50s67.49,18.69,85.61,50a12,12,0,0,0,20.77-12ZM76,96a52,52,0,1,1,52,52A52.06,52.06,0,0,1,76,96Z"/></symbol>
+<symbol id="i-x" viewBox="0 0 256 256"><path d="M208.49,191.51a12,12,0,0,1-17,17L128,145,64.49,208.49a12,12,0,0,1-17-17L111,128,47.51,64.49a12,12,0,0,1,17-17L128,111l63.51-63.52a12,12,0,0,1,17,17L145,128Z"/></symbol>
+<symbol id="i-back" viewBox="0 0 256 256"><path d="M228,128a12,12,0,0,1-12,12H69l51.52,51.51a12,12,0,0,1-17,17l-72-72a12,12,0,0,1,0-17l72-72a12,12,0,0,1,17,17L69,116H216A12,12,0,0,1,228,128Z"/></symbol>
+<symbol id="i-share" viewBox="0 0 256 256"><path d="M220,112v96a20,20,0,0,1-20,20H56a20,20,0,0,1-20-20V112A20,20,0,0,1,56,92H76a12,12,0,0,1,0,24H60v88H196V116H180a12,12,0,0,1,0-24h20A20,20,0,0,1,220,112ZM96.49,72.49,116,53v83a12,12,0,0,0,24,0V53l19.51,19.52a12,12,0,1,0,17-17l-40-40a12,12,0,0,0-17,0l-40,40a12,12,0,1,0,17,17Z"/></symbol>
+<symbol id="i-check" viewBox="0 0 256 256"><path d="M232.49,80.49l-128,128a12,12,0,0,1-17,0l-56-56a12,12,0,1,1,17-17L96,183,215.51,63.51a12,12,0,0,1,17,17Z"/></symbol>
+<symbol id="i-plus" viewBox="0 0 256 256"><path d="M228,128a12,12,0,0,1-12,12H140v76a12,12,0,0,1-24,0V140H40a12,12,0,0,1,0-24h76V40a12,12,0,0,1,24,0v76h76A12,12,0,0,1,228,128Z"/></symbol>
+<symbol id="i-clock" viewBox="0 0 256 256"><path d="M128,20A108,108,0,1,0,236,128,108.12,108.12,0,0,0,128,20Zm0,192a84,84,0,1,1,84-84A84.09,84.09,0,0,1,128,212Zm68-84a12,12,0,0,1-12,12H128a12,12,0,0,1-12-12V72a12,12,0,0,1,24,0v44h44A12,12,0,0,1,196,128Z"/></symbol>
+</svg>
+
+<style>
+/* okvir dema: traka gore, vodič lijevo, telefon u sredini */
+.stage{height:100%;display:flex;flex-direction:column}
+.demobar{flex:none;display:flex;align-items:center;gap:12px;padding:8px 16px;background:var(--bg);border-bottom:var(--line)}
+.demobar .note{flex:1;min-width:0;font:400 13px/18px var(--text);color:var(--muted)}
+.demobar .tag{margin-right:auto}
+.mini{flex:none;height:44px;padding:0 12px 2px;border:var(--line);border-radius:8px;background:var(--bg);font:500 14px/20px var(--text);white-space:nowrap}
+.only-narrow{display:none}
+.demobody{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;gap:56px;padding:20px 16px}
+.guide{flex:none;width:300px;display:flex;flex-direction:column;gap:12px}
+.guide h1{font:700 22px/28px var(--display)}
+#guide-body{display:flex;flex-direction:column;gap:12px}
+.guide li{position:relative;padding:0 0 8px 18px}
+.guide li::before{content:"";position:absolute;left:0;top:9px;width:7px;height:7px;background:var(--ink)}
+.guide .fine{font:400 13px/18px var(--text);color:var(--muted)}
+.phone{position:relative;flex:none;width:390px;height:min(844px,100%);display:flex;flex-direction:column;overflow:hidden;background:var(--bg);border:var(--line);border-radius:24px}
+@media (max-width:780px){.guide,.demobar .note{display:none}.only-narrow{display:revert}.mini{height:44px}}
+@media (max-width:480px){.demobody{padding:0}.phone{width:100%;height:100%;border:0;border-radius:0}.demobar{padding:6px 12px}}
+
+/* zajednički dijelovi aplikacije; tekst u kutijama je podignut 2 px jer Golos sjedi nisko */
+.screens{position:relative;flex:1;min-height:0}
+.screen{position:absolute;inset:0;display:none;flex-direction:column;background:var(--bg)}
+.screen.on{display:flex}
+.scroll{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;height:52px;padding:0 20px 2px;border:var(--line);border-radius:8px;background:var(--accent);color:var(--on-accent);font:600 16px/24px var(--text);text-align:center}
+a.btn{text-decoration:none}
+.btn.sec{background:var(--bg);color:var(--ink)}
+.btn.text{height:44px;border:0;background:none;color:inherit;font-weight:500;text-decoration:underline;text-underline-offset:3px}
+.btn.auto{width:auto;min-width:148px;flex:none}
+.chip{flex:none;display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 14px 2px;border:var(--line);border-radius:8px;background:var(--subtle);font:500 14px/20px var(--text);white-space:nowrap}
+.chip .i{display:none;width:16px;height:16px}
+.chip[aria-pressed="true"]{background:var(--ink);color:#fff;padding-left:10px}
+.chip[aria-pressed="true"] .i{display:block}
+.chip:disabled{cursor:default;background:var(--bg);color:var(--muted);border-color:#BDBDBD}
+.chip:disabled[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.chip.add{background:var(--bg);border:1px solid var(--muted)} .chip.add .i{display:block}
+.tag{flex:none;display:inline-flex;align-items:center;height:26px;padding:0 6px 2px;border:var(--line);border-radius:8px;background:var(--bg);font:500 12px/16px var(--text);white-space:nowrap}
+.tag.sm{height:22px} .tag.y{background:var(--tag)} .tag.plain{border:0;background:var(--subtle)}
+.iconbtn{flex:none;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:0;border-radius:8px;background:none}
+.iconbtn.box{border:var(--line);background:var(--bg)} .iconbtn.box .i{width:20px;height:20px}
+.demo-btn{min-height:44px;padding:0 12px 2px;border:1.5px dashed var(--ink);border-radius:8px;background:none;font:500 13px/18px var(--text)}
+.topbar{flex:none;display:flex;align-items:center;height:52px;padding:0 4px}
+.topbar h1{flex:1;margin-right:44px;text-align:center;font:600 19px/26px var(--text)}
+.body{display:flex;flex-direction:column;gap:12px;padding:16px 12px 24px}
+.h2{font:600 19px/26px var(--text)}
+.big{font:700 22px/28px var(--display);text-wrap:balance}
+.help{font:400 13px/18px var(--text);color:var(--muted)}
+.rule{width:100%;height:1px;margin:4px 0;border:0;background:var(--hair)}
+.slots{display:flex;flex-wrap:wrap;gap:6px}
+.avatar{flex:none;display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:8px;background:var(--subtle);font:600 16px/24px var(--text)}
+.thumb{flex:none;width:56px;height:56px;object-fit:cover;border:var(--line);border-radius:6px;background:var(--photo)}
+.summary,.person{display:flex;align-items:center;gap:12px}
+.summary b,.person b{display:block;font:500 16px/24px var(--text)}
+.summary span span,.person span span{display:block;font:400 13px/18px var(--text);color:var(--muted)}
+.bar{flex:none;display:flex;flex-direction:column;gap:4px;padding:8px 12px 12px;background:var(--bg);border-top:var(--line)}
+.bar .row{display:flex;align-items:center;gap:12px}
+.bar .info{flex:1;min-width:0} .bar .info b{display:block;font:500 14px/20px var(--text)} .bar .info span{display:block;font:400 13px/18px var(--text);color:var(--muted)}
+</style>
+
+<div class="stage">
+<header class="demobar">
+  <span class="tag sm y">demo B</span>
+  <p class="note">Klikabilni demo s primjerima sadržaja.</p>
+  <button class="mini only-narrow" id="guide-btn" type="button">Šta probati</button>
+  <button class="mini" id="reset" type="button">Ispočetka</button>
+</header>
+<div class="demobody">
+<aside class="guide" id="guide">
+  <h1>Probaj Fridu</h1>
+  <div id="guide-body">
+    <p>Aplikacija za poklanjanje stvari u Banjoj Luci. Ovdje je sve na dodir, a ništa se ne šalje dalje od ovog ekrana.</p>
+    <ul>
+      <li>Nađi stvar koja ti treba i dodirni „Želim“.</li>
+      <li>Pokloni nešto: uslikaj i objavi.</li>
+      <li>U „Moje“ izaberi kome ide lampa.</li>
+    </ul>
+    <p class="fine">Dugmad s isprekidanim rubom postoje samo u demo verziji i preskaču čekanje.</p>
+    <p class="fine">Imena, adrese i termini su primjeri. Fotografije: Pexels.</p>
+    <a class="btn sec" href="../c/">Otvori verziju C</a>
+  </div>
+</aside>
+
+<main class="phone" id="app" aria-label="Frida">
+<div class="screens" id="screens">
+
+<style>
+/* ekran Stvari */
+.head{flex:none;display:flex;align-items:center;justify-content:space-between;padding:8px 4px 0 12px}
+.lockup{display:flex;align-items:center;gap:6px}
+.wordmark{font:700 28px/32px var(--display)}
+.sticker{border-radius:4px}
+.naselje{flex:none;align-self:flex-start;display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 12px;border:0;border-radius:8px;background:none;font:500 14px/20px var(--text)}
+.naselje .i{width:18px;height:18px} .naselje .caret{width:16px;height:16px;color:var(--muted)}
+.searchrow{flex:none;padding:4px 12px 4px}
+.searchrow input,.addrow input{width:100%;height:44px;padding:0 12px 2px;border:var(--line);border-radius:8px;background:var(--bg)}
+.chips{flex:none;display:flex;gap:6px;padding:0 12px 8px;overflow-x:auto;scrollbar-width:none} .chips::-webkit-scrollbar{display:none}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px 8px;padding:0 12px 24px}
+.card{display:flex;flex-direction:column;min-width:0;padding:0;border:0;border-radius:6px;background:none;text-align:left}
+.card .ph{position:relative;display:block;aspect-ratio:179/188;overflow:hidden;border:var(--line);border-radius:6px;background:var(--photo)}
+.card img{width:100%;height:100%;object-fit:cover}
+.card .tag{position:absolute;left:8px;bottom:8px}
+.card .ct{margin-top:8px;font:500 17px/22px var(--text);overflow-wrap:anywhere}
+.card .cm{font:400 13px/18px var(--text);color:var(--muted)}
+.empty{grid-column:1/-1;display:flex;flex-direction:column;gap:8px;padding:24px 0}
+</style>
+<section class="screen on" id="s-stvari" aria-label="Stvari">
+  <div class="head">
+    <div class="lockup"><h1 class="wordmark" tabindex="-1" data-focus>frida</h1><span class="tag sm y sticker">sve je besplatno</span></div>
+    <button class="iconbtn" id="search-btn" type="button" data-act="search" aria-label="Pretraži" aria-expanded="false"><svg class="i" aria-hidden="true"><use href="#i-search"/></svg></button>
+  </div>
+  <div class="searchrow" id="searchrow" hidden><label class="vh" for="q">Pretraži stvari</label><input id="q" type="search" placeholder="Na primjer: stolica" autocomplete="off"></div>
+  <button class="naselje" type="button" data-act="naselja" aria-haspopup="dialog"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg><span id="naselje-label">Sva naselja</span><svg class="i caret" aria-hidden="true"><use href="#i-caret"/></svg></button>
+  <div class="chips" id="cats" role="group" aria-label="Kategorije">
+    <button class="chip" type="button" data-act="cat" data-v="sve" aria-pressed="true"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Sve</button>
+    <button class="chip" type="button" data-act="cat" data-v="namjestaj" aria-pressed="false">Namještaj</button>
+    <button class="chip" type="button" data-act="cat" data-v="sport" aria-pressed="false">Sport</button>
+    <button class="chip" type="button" data-act="cat" data-v="dom" aria-pressed="false">Dom</button>
+    <button class="chip" type="button" data-act="cat" data-v="knjige" aria-pressed="false">Knjige i ploče</button>
+    <button class="chip" type="button" data-act="cat" data-v="tehnika" aria-pressed="false">Tehnika</button>
+  </div>
+  <div class="scroll"><div class="grid" id="grid">
+    <button class="card" type="button" data-act="open" data-id="stolica"><span class="ph"><img src="../img/stolica.jpg" alt="" width="800" height="800"></span><span class="ct">Tapacirana stolica</span><span class="cm">Borik · danas od 17 h</span></button>
+    <button class="card" type="button" data-act="open" data-id="reket"><span class="ph"><img src="../img/reket.jpg" alt="" width="800" height="800"></span><span class="ct">Teniski reket</span><span class="cm">Lauš · sutra do 12 h</span></button>
+    <button class="card" type="button" data-act="open" data-id="lampa"><span class="ph"><img src="../img/lampa.jpg" alt="" width="800" height="800"><span class="tag">Tvoje</span></span><span class="ct">Podna lampa od drveta</span><span class="cm">Rosulje · danas od 17 h</span></button>
+    <button class="card" type="button" data-act="open" data-id="lopta"><span class="ph"><img src="../img/lopta-1.jpg" alt="" width="800" height="800"></span><span class="ct">Lopta za američki fudbal</span><span class="cm">Centar · danas od 18 h</span></button>
+    <button class="card" type="button" data-act="open" data-id="ukras"><span class="ph"><img src="../img/ukras.jpg" alt="" loading="lazy" width="800" height="800"></span><span class="ct">Novogodišnji ukras s autićem</span><span class="cm">Lazarevo · sutra od 9 h</span></button>
+    <button class="card" type="button" data-act="open" data-id="jelen"><span class="ph"><img src="../img/jelen.jpg" alt="" loading="lazy" width="800" height="800"><span class="tag">Rezervisano</span></span><span class="ct">Bijela figura jelena</span><span class="cm">Obilićevo · za vikend</span></button>
+  </div></div>
+</section>
+
+<style>
+/* ekran stvari (detalj) */
+.hero{position:relative}
+.gallery{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;background:var(--photo)} .gallery::-webkit-scrollbar{display:none}
+.gallery img{flex:0 0 100%;min-width:0;width:100%;aspect-ratio:1/1;object-fit:cover;scroll-snap-align:start}
+.hero .iconbtn{position:absolute} .hero .back{left:12px;top:12px} .hero .share{right:12px;top:12px}
+.hero .prev{left:12px;top:calc(50% - 22px)} .hero .next{right:12px;top:calc(50% - 22px)}
+.hero .prev .i{transform:rotate(90deg)} .hero .next .i{transform:rotate(-90deg)}
+.hero .count{position:absolute;right:12px;bottom:12px}
+.title{font:700 19px/24px var(--display);text-wrap:balance}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font:400 14px/20px var(--text);color:var(--muted)}
+.meta .tag{color:var(--ink)}
+</style>
+<section class="screen" id="s-detalj" aria-label="Stvar"></section>
+
+<style>
+/* kamera: tamna podloga, žuti okidač */
+.cam{background:var(--ink);color:#fff}
+.cam .topbar h1{color:#fff} .cam :focus-visible{outline-color:#fff}
+.viewfinder{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;padding:0 12px}
+.viewfinder img{width:100%;max-height:100%;aspect-ratio:1/1;object-fit:cover;border-radius:6px}
+.camnote{flex:none;padding:12px 20px 0;text-align:center;font:400 14px/20px var(--text);color:#D9D9D9}
+.shutterrow{flex:none;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;padding:16px 12px 24px}
+.shutter{width:76px;height:76px;padding:0;border:4px solid #fff;border-radius:50%;background:var(--accent);box-shadow:inset 0 0 0 3px var(--ink)}
+.cam .demo-btn{justify-self:start;color:#fff;border-color:#fff}
+.camempty{display:flex;flex-direction:column;gap:12px}
+</style>
+<section class="screen cam" id="s-kamera" aria-label="Kamera"></section>
+
+<style>
+/* nova objava: polja kao redovi s crnom linijom */
+.form{display:flex;flex-direction:column;padding:0 12px 24px}
+.shot{position:relative;overflow:hidden;border:var(--line);border-radius:6px;background:var(--photo)}
+.shot img{width:100%;aspect-ratio:366/240;object-fit:cover}
+.shot .chip{position:absolute;right:12px;bottom:12px;background:var(--bg)} .shot .chip .i{display:block}
+.form .note{padding:8px 0 2px}
+.field{display:flex;flex-direction:column;gap:2px;padding:10px 0;border-bottom:1px solid var(--hair)}
+.field label,.lab{font:400 13px/18px var(--text);color:var(--muted)}
+.field input,.field textarea,.field select{width:100%;padding:0;border:0;border-radius:0;background:none;font:400 16px/24px var(--text);outline-offset:4px}
+.field textarea{display:block;min-height:48px;resize:none;overflow:hidden}
+.sel{position:relative;display:block} .sel select{appearance:none;-webkit-appearance:none;padding-right:28px}
+.sel .i{position:absolute;right:0;top:2px;width:20px;height:20px;color:var(--muted);pointer-events:none}
+.err{font:500 13px/18px var(--text);color:var(--danger)}
+.group{display:flex;flex-direction:column;gap:8px;padding:12px 0;border-bottom:1px solid var(--hair)} .group.last{border-bottom:0}
+.seg{display:flex;gap:4px;padding:4px;border-radius:8px;background:var(--subtle)}
+.seg button{position:relative;flex:1;height:36px;padding:0 8px 2px;border:1.5px solid transparent;border-radius:6px;background:none;font:500 14px/20px var(--text);color:var(--muted)}
+.seg button::after{content:"";position:absolute;inset:-5.5px -2px} /* dodirna površina 44 px */
+.seg button[aria-pressed="true"]{border-color:var(--ink);background:var(--bg);color:var(--ink)}
+.form .sec{margin-top:20px}
+.addrow{display:flex;gap:8px} .addrow input{flex:1;min-width:0} .addrow .mini{height:44px}
+.skeleton i{display:block;height:16px;margin:18px 0;border-radius:4px;background:var(--subtle)} .skeleton i:nth-child(even){width:62%}
+</style>
+<section class="screen" id="s-objava" aria-label="Nova objava"></section>
+
+<style>
+/* izbor primaoca i preuzimanje */
+.who{display:flex;align-items:flex-start;gap:12px;width:100%;padding:12px 0;border:0;border-bottom:1px solid var(--hair);border-radius:0;background:none;text-align:left}
+.who .mid{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+.who .nm{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font:600 16px/24px var(--text)}
+.who .sl{display:flex;align-items:center;gap:6px;font:500 14px/20px var(--text)} .who .sl .i{width:16px;height:16px;color:var(--muted)}
+.who .tr{font:400 13px/18px var(--text);color:var(--muted)} .who .msg{font:400 14px/20px var(--text)}
+.radio{flex:none;display:flex;align-items:center;justify-content:center;width:24px;height:24px;margin-top:2px;border:1.5px solid var(--muted);border-radius:50%;color:#fff}
+.radio .i{display:none;width:16px;height:16px}
+.who[aria-checked="true"] .radio{border-color:var(--ink);background:var(--ink)} .who[aria-checked="true"] .radio .i{display:block}
+.facts{border-top:1px solid var(--hair)}
+.facts div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--hair)}
+.facts dt{font:400 14px/24px var(--text);color:var(--muted)} .facts dd{font:500 16px/24px var(--text);text-align:right}
+</style>
+<section class="screen" id="s-izbor" aria-label="Zainteresovani"></section>
+<section class="screen" id="s-preuzimanje" aria-label="Preuzimanje"></section>
+
+<style>
+/* Moje: dvije liste */
+.pagehead{flex:none;padding:14px 12px 0} .pagehead h1{font:700 22px/28px var(--display)}
+.rows{border-top:1px solid var(--hair)} .rows li{border-bottom:1px solid var(--hair)}
+.rowbtn{display:flex;align-items:center;gap:12px;width:100%;padding:10px 0;border:0;border-radius:0;background:none;text-align:left}
+.rowbtn .mid{flex:1;min-width:0} .rowbtn b{display:block;font:500 16px/24px var(--text)} .rowbtn .st{display:block;font:400 13px/18px var(--text);color:var(--muted)}
+.rowbtn>.i{width:16px;height:16px;color:var(--muted);transform:rotate(-90deg)}
+.rows .demo-btn{margin:0 0 12px}
+#s-moje section{display:flex;flex-direction:column;gap:8px;margin-bottom:12px}
+</style>
+<section class="screen" id="s-moje" aria-label="Moje"></section>
+</div>
+
+<style>
+/* donja navigacija, list odozdo i poruka */
+.tabs{flex:none;display:flex;align-items:center;justify-content:space-between;padding:6px 20px 10px;background:var(--bg);border-top:var(--line)}
+.tab{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:72px;height:48px;border:0;border-radius:8px;background:none;font:500 12px/16px var(--text);color:var(--muted)}
+.tab .i{width:22px;height:22px}
+.tab[aria-current="page"]{background:var(--subtle);color:var(--ink)}
+.give{display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 16px 2px 12px;border:var(--line);border-radius:8px;background:var(--accent);color:var(--on-accent);font:600 16px/24px var(--text)}
+.give .i{width:20px;height:20px}
+.veil{position:absolute;inset:0;z-index:5;display:flex;align-items:flex-end;background:rgba(10,10,10,.5)}
+.sheet{display:flex;flex-direction:column;align-items:flex-start;gap:12px;width:100%;max-height:86%;overflow-y:auto;padding:20px 12px 16px;background:var(--bg);border-top:var(--line);border-radius:16px 16px 0 0}
+.sheet h2{font:700 19px/24px var(--display);text-wrap:balance}
+.sheet li{position:relative;padding:0 0 8px 18px} .sheet li::before{content:"";position:absolute;left:0;top:9px;width:7px;height:7px;background:var(--ink)}
+.sheet .fine{font:400 13px/18px var(--text);color:var(--muted)}
+.opts{align-self:stretch;display:flex;flex-direction:column;border-top:1px solid var(--hair)}
+.opt{display:flex;align-items:center;justify-content:space-between;height:48px;padding:0 0 2px;border:0;border-bottom:1px solid var(--hair);border-radius:0;background:none;font:500 16px/24px var(--text);text-align:left}
+.opt .i{width:18px;height:18px;visibility:hidden} .opt[aria-checked="true"] .i{visibility:visible}
+.toast{position:absolute;left:12px;right:12px;bottom:96px;z-index:6;padding:12px 14px;border-radius:8px;background:var(--ink);color:#fff;font:500 14px/20px var(--text)}
+</style>
+<nav class="tabs" id="tabs" aria-label="Glavna navigacija">
+  <button class="tab" type="button" data-act="tab" data-v="stvari" data-tab="stvari" aria-current="page"><svg class="i" aria-hidden="true"><use href="#i-grid"/></svg>Stvari</button>
+  <button class="give" type="button" data-act="give"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>Pokloni</button>
+  <button class="tab" type="button" data-act="tab" data-v="moje" data-tab="moje"><svg class="i" aria-hidden="true"><use href="#i-user"/></svg>Moje</button>
+</nav>
+<div class="veil" id="veil" hidden><div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-h"></div></div>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</main>
+</div>
+</div>
+
+<script>
+(() => {
+'use strict';
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const ic = n => `<svg class="i" aria-hidden="true"><use href="#i-${n}"/></svg>`;
+const img = id => `../img/${id}.jpg`;
+const low = s => s.charAt(0).toLowerCase() + s.slice(1);
+const reduced = () => !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
+/* nedjeljiv razmak između broja i „h“, da sat ne ostane sam u novom redu */
+function nb(root) { const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT); let n; while ((n = w.nextNode())) if (n.parentNode.nodeName !== 'TEXTAREA' && /\d h(?![a-zčćšžđ])/i.test(n.nodeValue)) n.nodeValue = n.nodeValue.replace(/(\d) h(?![a-zčćšžđ])/gi, '$1\u00a0h'); }
+
+/* ---- primjeri sadržaja ---- */
+const CATS = [['sve', 'Sve'], ['namjestaj', 'Namještaj'], ['sport', 'Sport'], ['dom', 'Dom'], ['knjige', 'Knjige i ploče'], ['tehnika', 'Tehnika']];
+const NASELJA = ['Borik', 'Centar', 'Kočićev vijenac', 'Lauš', 'Lazarevo', 'Nova Varoš', 'Obilićevo', 'Rosulje', 'Starčevica'];
+const STANJA = ['Kao novo', 'Korišteno', 'Za popravku'];
+const TERMINI = ['Danas od 17 h', 'Sutra prije podne', 'Vikend'];
+const PEOPLE = { milica: { n: 'Milica', g: 12 }, dragan: { n: 'Dragan', g: 3 }, ana: { n: 'Ana', g: 7 }, ivana: { n: 'Ivana', g: 5 }, maja: { n: 'Maja', g: 9 }, stefan: { n: 'Stefan', g: 2 }, luka: { n: 'Luka', g: 4 }, marko: { n: 'Marko', g: 1 } };
+const ITEMS = [
+  { id: 'stolica', t: 'Tapacirana stolica', cat: 'namjestaj', n: 'Borik', slots: ['Danas od 17 h', 'Sutra prije podne'], by: 'milica', ago: 'prije 2 h', stanje: 'Korišteno', javilo: 2, rok: 'sutra u 18 h', img: ['stolica'], d: 'Siva tapacirana stolica s drvenim nogama. Stabilna, bez klimanja. Tkanina ima par sitnih tragova korištenja.' },
+  { id: 'reket', t: 'Teniski reket', cat: 'sport', n: 'Lauš', slots: ['Sutra do 12 h', 'Vikend'], by: 'dragan', ago: 'prije 5 h', stanje: 'Korišteno', javilo: 1, rok: 'sutra u 20 h', img: ['reket'], d: 'Reket za rekreativce, uz njega ide jedna loptica. Žice su dobre, grip treba zamijeniti.' },
+  { id: 'lampa', t: 'Podna lampa od drveta', cat: 'namjestaj', n: 'Rosulje', slots: ['Danas od 17 h', 'Sutra prije podne', 'Vikend'], by: 'ti', ago: 'juče', stanje: 'Kao novo', javilo: 3, rok: '', img: ['lampa'], d: 'Podna lampa s drvenim postoljem i LED trakom. Radi ispravno, svjetlo je toplo.' },
+  { id: 'lopta', t: 'Lopta za američki fudbal', cat: 'sport', n: 'Centar', slots: ['Danas od 18 h', 'Sutra poslije 16 h'], by: 'ana', ago: 'juče', stanje: 'Kao novo', javilo: 0, rok: 'petka u 18 h', img: ['lopta-1', 'lopta-2'], d: 'Kožna lopta, korištena nekoliko puta. Dobro drži vazduh.' },
+  { id: 'ukras', t: 'Novogodišnji ukras s autićem', cat: 'dom', n: 'Lazarevo', slots: ['Sutra od 9 h', 'Sutra poslije 17 h'], by: 'maja', ago: 'prije 1 h', stanje: 'Kao novo', javilo: 0, rok: 'sutra u 20 h', img: ['ukras'], d: 'Ukras na drvenom postolju: crveni autić, jelkica i paketić. Kolačići nisu dio poklona.' },
+  { id: 'jelen', t: 'Bijela figura jelena', cat: 'dom', n: 'Obilićevo', slots: ['Za vikend'], by: 'ivana', ago: 'prije 3 dana', stanje: 'Kao novo', javilo: 3, rok: '', rez: true, img: ['jelen'], d: 'Bijela figura jelena za policu ili prozor. Bez oštećenja.' },
+  { id: 'knjige', t: 'Knjige poezije', cat: 'knjige', n: 'Starčevica', slots: ['Danas od 16 h', 'Vikend'], by: 'stefan', ago: 'prije 6 h', stanje: 'Korišteno', javilo: 1, rok: 'sutra u 12 h', img: ['knjige'], d: 'Tri knjige poezije na turskom jeziku. Očuvane, bez podvlačenja.' },
+  { id: 'ploca', t: 'Singl ploča', cat: 'knjige', n: 'Nova Varoš', slots: ['Sutra prije podne'], by: 'luka', ago: 'juče', stanje: 'Korišteno', javilo: 2, rok: 'sutra u 18 h', img: ['ploca'], d: 'Stara singl ploča. Bez omota, s par površinskih ogrebotina.' },
+  { id: 'kamera', t: 'Stara filmska kamera', cat: 'tehnika', n: 'Kočićev vijenac', slots: ['Vikend'], by: 'marko', ago: 'prije 4 h', stanje: 'Za popravku', javilo: 4, rok: 'subote u 10 h', img: ['kamera'], d: 'Stara kamera za film od 8 mm. Ne znamo radi li, a lijepa je i kao ukras na polici.' }
+];
+/* stvari koje se u demou mogu objaviti: prijedlog iz fotografije u dva tona */
+const POOL = [
+  { id: 'solja', t: 'Žuta šolja sa smajlijem', cat: 'dom', stanje: 'Kao novo', cinj: 'Keramička šolja, žuta, s nacrtanim smajlijem. Bez okrznuća.', razig: 'Šolja koja se smije i ponedjeljkom. Traži nekog ko kafu pije prije osam.' },
+  { id: 'stoni-tenis', t: 'Reketi za stoni tenis', cat: 'sport', stanje: 'Korišteno', cinj: 'Dva reketa za stoni tenis i jedna loptica. Guma na jednom reketu je malo izlizana.', razig: 'Dva reketa i loptica koja uvijek pobjegne pod kauč. Za revanš koji se odgađa godinama.' }
+];
+const ASKERS = [
+  { id: 'jovana', n: 'Jovana', dat: 'Jovani', track: '9 preuzimanja, sva uredna', msg: '„Mogu doći čim završim posao.“' },
+  { id: 'nikola', n: 'Nikola', dat: 'Nikoli', track: 'Prvi put na Fridi' },
+  { id: 'sara', n: 'Sara', dat: 'Sari', track: '3 preuzimanja, jedno propušteno' }
+];
+
+/* ---- stanje dema: običan JSON, da preživi novu verziju stranice ---- */
+let S, drafting = false, toastT = 0, opener = null;
+const fresh = () => ({ v: 1, screen: 'stvari', id: null, from: 'stvari', izFrom: 'moje', cat: 'sve', naselje: '', q: '', search: false, slot: {}, wants: {}, mine: { lampa: { st: 'troje' } }, posted: [], pick: 'jovana', draft: null, cam: 0 });
+const all = () => S.posted.concat(ITEMS);
+const item = id => all().find(i => i.id === id);
+const mineSt = it => S.mine[it.id] || { st: 'nista' };
+const askers = it => ASKERS.map((a, i) => Object.assign({ slot: it.slots[i % it.slots.length], first: i === 0 }, a));
+const pool = () => POOL.filter(p => !S.posted.some(x => x.id === p.id));
+const cnt = n => ['Još se niko nije javio', 'Javila se jedna osoba', 'Javilo se dvoje', 'Javilo se troje', 'Javilo se četvoro', 'Javilo se petoro'][n] || `Javilo se ${n} ljudi`;
+const gave = n => { const a = n % 10, b = n % 100; return n + (a === 1 && b !== 11 ? ' poklonjena stvar' : a >= 2 && a <= 4 && (b < 12 || b > 14) ? ' poklonjene stvari' : ' poklonjenih stvari'); };
+const cardTag = it => it.by === 'ti' ? (mineSt(it).st === 'ide' ? 'Rezervisano' : 'Tvoje') : it.rez ? 'Rezervisano' : S.wants[it.id] ? 'Želiš' : '';
+
+/* ---- crtanje ekrana ---- */
+const card = it => { const tg = cardTag(it); return `<button class="card" type="button" data-act="open" data-id="${it.id}"><span class="ph"><img src="${img(it.img[0])}" alt="" loading="lazy" width="800" height="800">${tg ? `<span class="tag">${tg}</span>` : ''}</span><span class="ct">${esc(it.t)}</span><span class="cm">${esc(it.n)} · ${esc(low(it.slots[0]))}</span></button>`; };
+
+function rGrid() {
+  const q = S.q.trim().toLowerCase();
+  const list = all().filter(i => (S.cat === 'sve' || i.cat === S.cat) && (!S.naselje || i.n === S.naselje) && (!q || i.t.toLowerCase().includes(q)));
+  $('#grid').innerHTML = list.length ? list.map(card).join('') : `<div class="empty"><p class="h2">Nema stvari za ovaj izbor.</p><p class="help">Probaj drugu kategoriju ili drugo naselje.</p><button class="btn sec" type="button" data-act="clear">Prikaži sve</button></div>`;
+}
+function rStvari() {
+  $('#naselje-label').textContent = S.naselje || 'Sva naselja';
+  $('#searchrow').hidden = !S.search;
+  $('#search-btn').setAttribute('aria-expanded', String(S.search));
+  if ($('#q').value !== S.q) $('#q').value = S.q;
+  $('#cats').innerHTML = CATS.map(([k, l]) => `<button class="chip" type="button" data-act="cat" data-v="${k}" aria-pressed="${S.cat === k}">${ic('check')}${esc(l)}</button>`).join('');
+  rGrid();
+}
+
+function rDetalj() {
+  const it = item(S.id); if (!it) return go('stvari');
+  const box = $('#s-detalj'), old = $('.scroll', box);
+  const keep = box.dataset.id === it.id && old ? old.scrollTop : 0;
+  const own = it.by === 'ti', p = own ? null : PEOPLE[it.by], w = S.wants[it.id], m = mineSt(it);
+  const sel = (w && w.slot) || S.slot[it.id] || it.slots[0];
+  const locked = own || !!it.rez || !!w, many = it.img.length > 1;
+  let info, btn = '';
+  if (own) {
+    if (m.st === 'troje') { info = [cnt(3), 'Izaberi kome ide']; btn = `<button class="btn auto" type="button" data-act="izbor" data-id="${it.id}">Izaberi</button>`; }
+    else if (m.st === 'ide') { const a = askers(it).find(x => x.id === m.who) || askers(it)[0]; info = ['Rezervisano', `${a.n} dolazi: ${low(a.slot)}`]; }
+    else info = [cnt(0), 'Javićemo ti čim se neko javi'];
+  } else if (it.rez) info = ['Rezervisano', 'Ako preuzimanje propadne, stvar se vraća na listu'];
+  else if (!w) { info = [cnt(it.javilo), `${p.n} bira do ${it.rok}`]; btn = `<button class="btn auto" type="button" data-act="want" data-id="${it.id}">Želim</button>`; }
+  else if (w.st === 'ceka') { info = ['Tvoj zahtjev je poslan', `${p.n} bira do ${it.rok}`]; btn = `<button class="btn sec auto" type="button" data-act="unwant" data-id="${it.id}">Odustani</button>`; }
+  else { info = w.st === 'tvoje' ? ['Stvar je tvoja', 'Potvrdi dolazak do 22 h'] : ['Dogovoreno', `${w.slot}, ${it.n}`]; btn = `<button class="btn auto" type="button" data-act="pickup" data-id="${it.id}">Preuzimanje</button>`; }
+  box.innerHTML = `
+  <div class="scroll">
+    <div class="hero">
+      <div class="gallery" id="gal"${many ? ' tabindex="0" role="group" aria-label="Fotografije, strelice lijevo i desno listaju"' : ''}>${it.img.map((g, i) => `<img src="${img(g)}" alt="${esc(it.t)}, fotografija ${i + 1}" width="800" height="800">`).join('')}</div>
+      <button class="iconbtn box back" type="button" data-act="go" data-v="${S.from === 'moje' ? 'moje' : 'stvari'}" aria-label="Nazad">${ic('back')}</button>
+      <button class="iconbtn box share" type="button" data-act="share" aria-label="Podijeli">${ic('share')}</button>
+      ${many ? `<button class="iconbtn box prev" type="button" data-act="gal" data-v="-1" aria-label="Prethodna fotografija">${ic('caret')}</button><button class="iconbtn box next" type="button" data-act="gal" data-v="1" aria-label="Sljedeća fotografija">${ic('caret')}</button><span class="tag count" id="galn">1 / ${it.img.length}</span>` : ''}
+    </div>
+    <div class="body">
+      <h1 class="title" tabindex="-1" data-focus>${esc(it.t)}</h1>
+      <p class="meta">${esc(it.n)} · objavljeno ${esc(it.ago)} <span class="tag sm plain">${esc(it.stanje)}</span></p>
+      <p>${esc(it.d)}</p>
+      <hr class="rule">
+      <h2 class="h2">${own ? 'Kada se može doći' : 'Kada možeš doći?'}</h2>
+      <div class="slots">${it.slots.map(s => `<button class="chip" type="button" data-act="slot" data-id="${it.id}" data-v="${esc(s)}" aria-pressed="${!own && !it.rez && s === sel}"${locked ? ' disabled' : ''}>${ic('check')}${esc(s)}</button>`).join('')}</div>
+      ${own || it.rez ? '' : `<p class="help">Adresu dobiješ kad te ${esc(p.n)} izabere.</p>`}
+      <hr class="rule">
+      <div class="person"><span class="avatar" aria-hidden="true">${own ? 'T' : esc(p.n[0])}</span><span><b>${own ? 'Ti' : esc(p.n)}</b><span>${own ? 'Tvoja objava' : gave(p.g)}</span></span></div>
+    </div>
+  </div>
+  <div class="bar"><div class="row"><div class="info"><b>${esc(info[0])}</b><span>${esc(info[1])}</span></div>${btn}</div></div>`;
+  box.dataset.id = it.id;
+  $('.scroll', box).scrollTop = keep;
+  const gal = $('#gal');
+  if (many) gal.addEventListener('scroll', () => { const n = $('#galn'); if (n && gal.clientWidth) n.textContent = `${Math.round(gal.scrollLeft / gal.clientWidth) + 1} / ${it.img.length}`; }, { passive: true });
+}
+
+function rKamera() {
+  const av = pool(), smp = av.length ? av[S.cam % av.length] : null;
+  $('#s-kamera').innerHTML = `
+  <div class="topbar"><button class="iconbtn" type="button" data-act="go" data-v="stvari" aria-label="Zatvori kameru">${ic('x')}</button><h1 tabindex="-1" data-focus>Uslikaj stvar</h1></div>
+  ${smp ? `<div class="viewfinder"><img src="${img(smp.id)}" alt="${esc(smp.t)} u kadru" width="800" height="800"></div>
+  <p class="camnote">U demo verziji je fotografija već u kadru. U aplikaciji se ovdje otvara kamera.</p>
+  <div class="shutterrow">${av.length > 1 ? '<button class="demo-btn" type="button" data-act="nextSample">Demo: druga stvar</button>' : '<span></span>'}<button class="shutter" type="button" data-act="shutter" data-id="${smp.id}" aria-label="Uslikaj"></button><span></span></div>`
+  : `<div class="viewfinder"><div class="camempty"><p class="h2">Obje stvari su objavljene.</p><p>U demo verziji možeš objaviti dvije stvari. Vrati demo na početak da probaš ponovo.</p><button class="btn" type="button" data-act="reset">Počni ispočetka</button></div></div>`}`;
+}
+
+function autosize() { const ta = $('#f-opis'); if (ta) { ta.style.height = 'auto'; ta.style.height = ta.scrollHeight + 'px'; } }
+function rObjava() {
+  const d = S.draft; if (!d) return go('kamera');
+  const box = $('#s-objava'), old = $('.scroll', box), keep = old ? old.scrollTop : 0;
+  const p = POOL.find(x => x.id === d.src), terms = TERMINI.concat(d.extra);
+  const top = `<div class="topbar"><button class="iconbtn" type="button" data-act="closeDraft" aria-label="Zatvori">${ic('x')}</button><h1 tabindex="-1" data-focus>Nova objava</h1></div>`;
+  const shot = `<div class="shot"><img src="${img(d.src)}" alt="Fotografija stvari" width="800" height="800"><button class="chip" type="button" data-act="retake">${ic('camera')}Promijeni</button></div>`;
+  if (drafting) { box.innerHTML = `${top}<div class="scroll"><div class="form">${shot}<p class="help note" role="status">Čitamo fotografiju…</p><div class="skeleton" aria-hidden="true"><i></i><i></i><i></i><i></i></div></div></div>`; return; }
+  box.innerHTML = `${top}
+  <div class="scroll"><form class="form" id="f" novalidate>
+    ${shot}
+    <p class="help note">Popunili smo ovo s fotografije. Promijeni šta želiš.</p>
+    <div class="field"><label for="f-naslov">Naslov</label><input id="f-naslov" type="text" value="${esc(d.t)}" maxlength="60" autocomplete="off"><p class="err" id="e-naslov" role="alert" hidden>Upiši naslov, na primjer „${esc(p.t)}“.</p></div>
+    <div class="field"><label for="f-kat">Kategorija</label><span class="sel"><select id="f-kat">${CATS.slice(1).map(([k, l]) => `<option value="${k}"${d.cat === k ? ' selected' : ''}>${esc(l)}</option>`).join('')}</select>${ic('caret')}</span></div>
+    <div class="field"><label for="f-opis">Opis</label><textarea id="f-opis" rows="2" maxlength="300">${esc(d.d)}</textarea></div>
+    <div class="group"><span class="lab" id="l-ton">Ton opisa</span><div class="seg" role="group" aria-labelledby="l-ton"><button type="button" data-act="ton" data-v="cinj" aria-pressed="${d.ton === 'cinj'}">Činjenično</button><button type="button" data-act="ton" data-v="razig" aria-pressed="${d.ton === 'razig'}">Razigrano</button></div></div>
+    <div class="group"><span class="lab" id="l-stanje">Stanje</span><div class="slots" role="group" aria-labelledby="l-stanje">${STANJA.map(s => `<button class="chip" type="button" data-act="stanje" data-v="${s}" aria-pressed="${d.stanje === s}">${ic('check')}${s}</button>`).join('')}</div></div>
+    <h2 class="h2 sec">Preuzimanje</h2>
+    <div class="field"><label for="f-naselje">Naselje</label><span class="sel"><select id="f-naselje">${NASELJA.map(n => `<option${d.naselje === n ? ' selected' : ''}>${esc(n)}</option>`).join('')}</select>${ic('caret')}</span></div>
+    <div class="group last"><span class="lab" id="l-term">Kada se može doći</span>
+      <div class="slots" role="group" aria-labelledby="l-term">${terms.map(s => `<button class="chip" type="button" data-act="term" data-v="${esc(s)}" aria-pressed="${d.slots.includes(s)}">${ic('check')}${esc(s)}</button>`).join('')}<button class="chip add" type="button" data-act="addOpen" aria-expanded="${!!d.adding}">${ic('plus')}Drugi termin</button></div>
+      ${d.adding ? `<div class="addrow"><label class="vh" for="f-termin">Drugi termin</label><input id="f-termin" type="text" placeholder="Na primjer: petak poslije 16 h" maxlength="40" autocomplete="off"><button class="mini" type="button" data-act="addTerm">Dodaj</button></div>` : ''}
+      <p class="err" id="e-term" role="alert" hidden>Izaberi bar jedan termin.</p>
+      <p class="help">Tačnu adresu vidi samo osoba koju izabereš.</p>
+    </div>
+  </form></div>
+  <div class="bar"><button class="btn" type="button" data-act="publish">Objavi</button></div>`;
+  autosize();
+  $('.scroll', box).scrollTop = keep;
+}
+
+function rIzbor() {
+  const it = item(S.id); if (!it || it.by !== 'ti' || mineSt(it).st !== 'troje') return go('moje');
+  const as = askers(it), sel = as.find(a => a.id === S.pick) || as[0];
+  S.pick = sel.id;
+  $('#s-izbor').innerHTML = `
+  <div class="topbar"><button class="iconbtn" type="button" data-act="go" data-v="${S.izFrom === 'detalj' ? 'detalj' : 'moje'}" aria-label="Nazad">${ic('back')}</button><h1>Zainteresovani</h1></div>
+  <div class="scroll"><div class="body">
+    <div class="summary"><img class="thumb" src="${img(it.img[0])}" alt="" width="800" height="800"><span><b>${esc(it.t)}</b><span>${esc(it.n)} · objavljeno ${esc(it.ago)}</span></span></div>
+    <h2 class="big" tabindex="-1" data-focus>Javilo se troje.<br>Izaberi kome ide.</h2>
+    <div role="radiogroup" aria-label="Kome ide">${as.map(a => `<button class="who" type="button" role="radio" aria-checked="${a.id === sel.id}" data-act="pick" data-v="${a.id}">
+      <span class="avatar" aria-hidden="true">${a.n[0]}</span>
+      <span class="mid"><span class="nm">${a.n}${a.first ? ' <span class="tag sm y">Može najranije</span>' : ''}</span><span class="sl">${ic('clock')}${esc(a.slot)}</span><span class="tr">${a.track}</span>${a.msg ? `<span class="msg">${a.msg}</span>` : ''}</span>
+      <span class="radio" aria-hidden="true">${ic('check')}</span></button>`).join('')}</div>
+    <p class="help" id="who-help">Ostali ostaju u redu. Ako ${sel.n} ne potvrdi do 22 h, stvar ide sljedećem.</p>
+  </div></div>
+  <div class="bar"><button class="btn" id="gift-btn" type="button" data-act="gift" data-id="${it.id}">Pokloni ${sel.dat}</button></div>`;
+}
+
+function rMoje() {
+  const mine = all().filter(i => i.by === 'ti'), want = Object.keys(S.wants).map(item).filter(Boolean);
+  const row = (it, st, act, tag) => `<button class="rowbtn" type="button" data-act="${act}" data-id="${it.id}" data-v="moje"><img class="thumb" src="${img(it.img[0])}" alt="" width="800" height="800"><span class="mid"><b>${esc(it.t)}</b><span class="st">${esc(st)}</span></span>${tag || ''}${ic('caret')}</button>`;
+  const mineRows = mine.map(it => { const m = mineSt(it);
+    if (m.st === 'troje') return `<li>${row(it, 'Javilo se troje. Izaberi kome ide.', 'izbor')}</li>`;
+    if (m.st === 'ide') { const a = askers(it).find(x => x.id === m.who) || askers(it)[0]; return `<li>${row(it, `${a.n} dolazi: ${low(a.slot)}`, 'open', '<span class="tag sm">Rezervisano</span>')}</li>`; }
+    return `<li>${row(it, 'Još se niko nije javio', 'open')}<button class="demo-btn" type="button" data-act="demoAsk" data-id="${it.id}">Demo: neka se javi troje</button></li>`; }).join('');
+  const wantRows = want.map(it => { const w = S.wants[it.id], p = PEOPLE[it.by];
+    if (w.st === 'tvoje') return `<li>${row(it, 'Stvar je tvoja. Potvrdi dolazak do 22 h.', 'pickup', '<span class="tag sm y">Potvrdi</span>')}</li>`;
+    if (w.st === 'dogovoreno') return `<li>${row(it, `Dogovoreno: ${low(w.slot)}, ${it.n}`, 'pickup')}</li>`;
+    return `<li>${row(it, `${p.n} bira do ${it.rok}`, 'open')}<button class="demo-btn" type="button" data-act="demoChosen" data-id="${it.id}">Demo: preskoči čekanje</button></li>`; }).join('');
+  $('#s-moje').innerHTML = `<div class="pagehead"><h1 tabindex="-1" data-focus>Moje</h1></div>
+  <div class="scroll"><div class="body">
+    <section><h2 class="h2">Poklanjaš</h2><ul class="rows">${mineRows}</ul></section>
+    <section><h2 class="h2">Želiš</h2>${want.length ? `<ul class="rows">${wantRows}</ul>` : '<p class="help">Još ništa. Kad na nekoj stvari dodirneš „Želim“, pojavi se ovdje.</p><button class="btn sec" type="button" data-act="tab" data-v="stvari">Pogledaj stvari</button>'}</section>
+  </div></div>`;
+}
+
+function rPreuz() {
+  const it = item(S.id), w = it && S.wants[it.id]; if (!w || w.st === 'ceka') return go('moje');
+  const p = PEOPLE[it.by], done = w.st === 'dogovoreno';
+  $('#s-preuzimanje').innerHTML = `
+  <div class="topbar"><button class="iconbtn" type="button" data-act="go" data-v="moje" aria-label="Nazad">${ic('back')}</button><h1>Preuzimanje</h1></div>
+  <div class="scroll"><div class="body">
+    <div class="summary"><img class="thumb" src="${img(it.img[0])}" alt="" width="800" height="800"><span><b>${esc(it.t)}</b><span>Poklanja ${esc(p.n)}</span></span></div>
+    <h2 class="big" tabindex="-1" data-focus>${done ? `Dogovoreno.<br>${esc(p.n)} te čeka.` : 'Stvar je tvoja.<br>Potvrdi da dolaziš.'}</h2>
+    <dl class="facts"><div><dt>Kada</dt><dd>${esc(w.slot)}</dd></div><div><dt>Gdje</dt><dd>Ulica Primjera 12, ${esc(it.n)}</dd></div></dl>
+    <p class="help">${done ? 'Ako ti nešto iskrsne, javi na vrijeme da stvar ode sljedećem.' : 'Potvrdi do 22 h. Ako ne potvrdiš, stvar ide sljedećem.'}</p>
+  </div></div>
+  <div class="bar">${done ? '' : `<button class="btn" type="button" data-act="coming" data-id="${it.id}">Dolazim</button>`}<button class="btn ${done ? 'sec' : 'text'}" type="button" data-act="cantAsk" data-id="${it.id}">Ne mogu doći</button></div>`;
+}
+
+const DRAW = { stvari: rStvari, detalj: rDetalj, kamera: rKamera, objava: rObjava, izbor: rIzbor, moje: rMoje, preuzimanje: rPreuz };
+function render() {
+  if (!DRAW[S.screen]) S.screen = 'stvari';
+  $$('.screen').forEach(s => s.classList.toggle('on', s.id === 's-' + S.screen));
+  const tabbed = S.screen === 'stvari' || S.screen === 'moje';
+  $('#tabs').hidden = !tabbed;
+  $$('.tab').forEach(t => { if (t.dataset.tab === S.screen) t.setAttribute('aria-current', 'page'); else t.removeAttribute('aria-current'); });
+  DRAW[S.screen]();
+}
+function focusHead(screen) { const h = $(`#s-${screen} [data-focus]`); if (h) h.focus({ preventScroll: true }); }
+function go(screen, extra) {
+  Object.assign(S, extra, { screen });
+  $('#toast').hidden = true;
+  closeSheet(true); render();
+  const sc = $(`#s-${S.screen} .scroll`); if (sc && S.screen !== 'stvari') sc.scrollTop = 0;
+  focusHead(S.screen);
+}
+
+/* ---- list odozdo i poruka ---- */
+function sheet(html) {
+  opener = document.activeElement; $('#toast').hidden = true;
+  $('#sheet').innerHTML = html; $('#veil').hidden = false;
+  $('#screens').inert = true; $('#tabs').inert = true;
+  const b = $('#sheet button'); if (b) b.focus();
+}
+function closeSheet(silent) {
+  if ($('#veil').hidden) return;
+  $('#veil').hidden = true; $('#sheet').innerHTML = '';
+  $('#screens').inert = false; $('#tabs').inert = false;
+  if (!silent) { if (opener && opener !== document.body && document.contains(opener)) opener.focus(); else focusHead(S.screen); }
+  opener = null;
+}
+function toast(msg) { const t = $('#toast'); t.textContent = msg; t.hidden = false; clearTimeout(toastT); toastT = setTimeout(() => { t.hidden = true; }, 3200); }
+
+/* ---- akcije ---- */
+const ACT = {
+  tab: (id, v) => go(v),
+  go: (id, v) => go(v),
+  give: () => go('kamera'),
+  open: (id, v) => go('detalj', { id, from: v === 'moje' ? 'moje' : 'stvari' }),
+  ok: () => closeSheet(),
+  cat: (id, v) => { S.cat = v; $$('#cats .chip').forEach(c => c.setAttribute('aria-pressed', String(c.dataset.v === v))); rGrid(); },
+  search: () => { S.search = !S.search; if (!S.search) S.q = ''; rStvari(); if (S.search) $('#q').focus(); else $('#search-btn').focus(); },
+  clear: () => { Object.assign(S, { cat: 'sve', naselje: '', q: '', search: false }); rStvari(); focusHead('stvari'); },
+  naselja: () => sheet(`<h2 id="sheet-h">Naselje</h2><div class="opts" role="radiogroup" aria-labelledby="sheet-h">${[''].concat(NASELJA).map(n => `<button class="opt" type="button" role="radio" aria-checked="${S.naselje === n}" data-act="setNaselje" data-v="${esc(n)}">${n ? esc(n) : 'Sva naselja'}${ic('check')}</button>`).join('')}</div>`),
+  setNaselje: (id, v) => { S.naselje = v; closeSheet(); rStvari(); },
+  guide: () => sheet(`<h2 id="sheet-h">Probaj Fridu</h2>${$('#guide-body').innerHTML}<button class="btn" type="button" data-act="ok">U redu</button>`),
+  reset: () => { S = fresh(); drafting = false; go('stvari'); $('#s-stvari .scroll').scrollTop = 0; toast('Demo je vraćen na početak.'); },
+  share: () => toast('U aplikaciji se ovdje dijeli link na stvar.'),
+  gal: (id, v) => { const g = $('#gal'); if (g && g.scrollBy) g.scrollBy({ left: Number(v) * g.clientWidth, behavior: reduced() ? 'auto' : 'smooth' }); },
+  slot: (id, v) => { S.slot[id] = v; $$('#s-detalj [data-act="slot"]').forEach(c => c.setAttribute('aria-pressed', String(c.dataset.v === v))); },
+  want: id => { const it = item(id); if (!it || it.by === 'ti' || it.rez) return;
+    const p = PEOPLE[it.by], slot = S.slot[id] || it.slots[0];
+    S.wants[id] = { slot, st: 'ceka' }; rDetalj();
+    sheet(`<span class="tag sm y">Poslano</span><h2 id="sheet-h">${esc(p.n)} sada bira.</h2><p>Tvoj termin: ${esc(low(slot))}. ${esc(p.n)} bira do ${esc(it.rok)}. Adresu dobiješ ako stvar ide tebi.</p><button class="btn" type="button" data-act="ok">U redu</button><button class="btn text" type="button" data-act="tab" data-v="moje">Pogledaj u „Moje“</button>`); },
+  unwant: id => { delete S.wants[id]; rDetalj(); focusHead('detalj'); toast('Zahtjev je povučen.'); },
+  pickup: id => go('preuzimanje', { id }),
+  coming: id => { const it = item(id), w = S.wants[id]; if (!it || !w) return; w.st = 'dogovoreno'; rPreuz(); focusHead('preuzimanje'); toast(`${PEOPLE[it.by].n} zna da dolaziš.`); },
+  cantAsk: id => sheet(`<h2 id="sheet-h">Otkazati dolazak?</h2><p>Stvar ide sljedećem u redu.</p><button class="btn" type="button" data-act="ok">Ipak dolazim</button><button class="btn sec" type="button" data-act="cant" data-id="${id}">Otkaži dolazak</button>`),
+  cant: id => { delete S.wants[id]; go('moje'); toast('Otkazano. Stvar ide sljedećem.'); },
+  demoChosen: id => { const it = item(id), w = S.wants[id]; if (!it || !w) return; w.st = 'tvoje'; rMoje(); focusHead('moje'); toast(`Stvar je tvoja: ${it.t}. Potvrdi dolazak.`); },
+  demoAsk: id => { S.mine[id] = { st: 'troje' }; rMoje(); focusHead('moje'); toast('Javilo se troje. Izaberi kome ide.'); },
+  izbor: id => go('izbor', { id, izFrom: S.screen === 'detalj' ? 'detalj' : 'moje', pick: 'jovana' }),
+  pick: (id, v) => { const it = item(S.id); if (!it) return; const a = askers(it).find(x => x.id === v); if (!a) return;
+    S.pick = v; $$('#s-izbor .who').forEach(b => b.setAttribute('aria-checked', String(b.dataset.v === v)));
+    $('#who-help').textContent = `Ostali ostaju u redu. Ako ${a.n} ne potvrdi do 22 h, stvar ide sljedećem.`;
+    $('#gift-btn').textContent = `Pokloni ${a.dat}`; },
+  gift: id => { const it = item(id); if (!it) return; const a = askers(it).find(x => x.id === S.pick) || askers(it)[0];
+    S.mine[id] = { st: 'ide', who: a.id }; go('moje');
+    sheet(`<span class="tag sm y">Poklonjeno</span><h2 id="sheet-h">${esc(it.t)} ide ${a.dat}.</h2><p>${a.n} dolazi: ${esc(low(a.slot))}. Tvoju adresu sada vidi samo ${a.n}.</p><button class="btn" type="button" data-act="ok">U redu</button>`); },
+  nextSample: () => { S.cam += 1; rKamera(); const b = $('#s-kamera [data-act="nextSample"]'); if (b) b.focus(); },
+  shutter: id => { const p = POOL.find(x => x.id === id); if (!p) return;
+    S.draft = { src: p.id, t: p.t, cat: p.cat, ton: 'cinj', d: p.cinj, stanje: p.stanje, naselje: 'Rosulje', slots: ['Danas od 17 h'], extra: [], adding: false };
+    drafting = !reduced(); go('objava');
+    if (drafting) setTimeout(() => { drafting = false; if (S.screen === 'objava' && S.draft) { rObjava(); focusHead('objava'); nb(app); } }, 700); },
+  retake: () => { S.draft = null; go('kamera'); },
+  closeDraft: () => sheet(`<h2 id="sheet-h">Odbaciti objavu?</h2><p>Fotografija i opis se neće sačuvati.</p><button class="btn" type="button" data-act="ok">Nastavi objavu</button><button class="btn sec" type="button" data-act="discard">Odbaci</button>`),
+  discard: () => { S.draft = null; go('stvari'); },
+  ton: (id, v) => { const d = S.draft, p = d && POOL.find(x => x.id === d.src); if (!p) return; d.ton = v; d.d = p[v];
+    $('#f-opis').value = d.d; autosize(); $$('#s-objava [data-act="ton"]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.v === v))); },
+  stanje: (id, v) => { if (!S.draft) return; S.draft.stanje = v; $$('#s-objava [data-act="stanje"]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.v === v))); },
+  term: (id, v, b) => { const d = S.draft; if (!d) return; const i = d.slots.indexOf(v); if (i < 0) d.slots.push(v); else d.slots.splice(i, 1);
+    b.setAttribute('aria-pressed', String(i < 0)); if (d.slots.length) $('#e-term').hidden = true; },
+  addOpen: () => { const d = S.draft; if (!d) return; d.adding = !d.adding; rObjava(); (d.adding ? $('#f-termin') : $('#s-objava [data-act="addOpen"]')).focus(); },
+  addTerm: () => { const d = S.draft, f = $('#f-termin'); if (!d || !f) return; const v = f.value.trim(); if (!v) { f.focus(); return; }
+    if (!TERMINI.concat(d.extra).includes(v)) d.extra.push(v); if (!d.slots.includes(v)) d.slots.push(v);
+    d.adding = false; rObjava(); $('#s-objava [data-act="addOpen"]').focus(); },
+  publish: () => { const d = S.draft; if (!d) return; d.t = d.t.trim();
+    const eN = $('#e-naslov'), eT = $('#e-term'); eN.hidden = !!d.t; eT.hidden = d.slots.length > 0;
+    if (!d.t) { $('#f-naslov').focus(); return; }
+    if (!d.slots.length) { if (eT.scrollIntoView) eT.scrollIntoView({ block: 'center' }); return; }
+    const it = { id: d.src, t: d.t, cat: d.cat, n: d.naselje, slots: TERMINI.concat(d.extra).filter(s => d.slots.includes(s)), by: 'ti', ago: 'upravo', stanje: d.stanje, javilo: 0, rok: '', img: [d.src], d: d.d.trim() };
+    S.posted.unshift(it); S.mine[it.id] = { st: 'nista' }; S.draft = null; S.cam = 0;
+    go('stvari', { cat: 'sve', naselje: '', q: '', search: false }); $('#s-stvari .scroll').scrollTop = 0;
+    sheet(`<span class="tag sm y">Objavljeno</span><h2 id="sheet-h">Stvar je na listi.</h2><p>Javićemo ti čim se neko javi. Onda ti biraš kome ide.</p><button class="btn" type="button" data-act="ok">U redu</button><button class="btn text" type="button" data-act="open" data-id="${it.id}">Pogledaj objavu</button>`); }
+};
+
+const app = $('#app');
+app.addEventListener('click', e => {
+  if (e.target === $('#veil')) { closeSheet(); return; }
+  const b = e.target.closest('[data-act]'); if (!b || b.disabled || !app.contains(b)) return;
+  const f = ACT[b.dataset.act]; if (f) { f(b.dataset.id, b.dataset.v, b); nb(app); }
+});
+app.addEventListener('input', e => {
+  const t = e.target, d = S.draft;
+  if (t.id === 'q') { S.q = t.value; rGrid(); nb($('#grid')); return; }
+  if (!d) return;
+  if (t.id === 'f-naslov') { d.t = t.value; if (t.value.trim()) $('#e-naslov').hidden = true; }
+  else if (t.id === 'f-opis') { d.d = t.value; autosize(); }
+  else if (t.id === 'f-kat') d.cat = t.value;
+  else if (t.id === 'f-naselje') d.naselje = t.value;
+});
+app.addEventListener('submit', e => e.preventDefault());
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && !$('#veil').hidden) { closeSheet(); return; }
+  if (e.key === 'Enter' && e.target.id === 'f-termin') { e.preventDefault(); ACT.addTerm(); return; }
+  if (e.target.id === 'gal' && (e.key === 'ArrowLeft' || e.key === 'ArrowRight')) { e.preventDefault(); ACT.gal(null, e.key === 'ArrowLeft' ? -1 : 1); }
+});
+$('#reset').addEventListener('click', () => { ACT.reset(); nb(app); });
+$('#guide-btn').addEventListener('click', ACT.guide);
+
+/* ---- pokretanje; stanje se čuva kad stigne nova verzija stranice ---- */
+function start(data) { S = Object.assign(fresh(), data && data.v === 1 ? data : {}); drafting = false; render(); nb(app); }
+window.claude?.hot?.snapshot?.(() => S);
+window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data ?? {});
+})();
+</script>
+</body>
+</html>

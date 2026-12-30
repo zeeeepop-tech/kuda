@@ -1,0 +1,73 @@
+/* Frida demo, smjer B „Žvaka“. Osnova stranice je smjer C; ovaj fajl ga prepisuje vrijednostima iz Figme (mod „B Žvaka“):
+   Rubik, malina #DB1F4A s bijelim tekstom, ružičaste plohe, bez obruba, radijusi 14, 24 i 26 i pilule, razmaci 4 do 32. */
+html[data-theme="b"]{
+  --ink:#1A1F36; --muted:#5B6076; --subtle:#FFECEF; --accent:#DB1F4A; --on-accent:#FFFFFF; --tag:#FFF1BF; --photo:#DDF3EC;
+  --hair:#ECE6EA; --board:#F1EEF0; --line:0 solid transparent;
+  --display:"Rubik",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; --text:"Rubik",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+
+/* tekst: logo 32, veliki naslov 30, naslov 24, podnaslov 17, naslov kartice 15 */
+[data-theme="b"] .wordmark{font:700 32px/36px var(--display);color:var(--accent)}
+[data-theme="b"] :is(.big,.pagehead h1,.guide h1){font:700 30px/36px var(--display)}
+[data-theme="b"] :is(.title,.sheet h2){font:700 24px/30px var(--display)}
+[data-theme="b"] :is(.h2,.topbar h1){font:600 17px/24px var(--text)}
+[data-theme="b"] .card .ct{margin-top:12px;font:500 15px/20px var(--text)}
+
+/* oblik: pilule i krugovi, fotografije 24, male sličice 14; Rubik ne traži optičko podizanje teksta */
+[data-theme="b"] :is(.btn,.chip,.tag,.mini,.demo-btn,.give,.opt,.seg button,.searchrow input,.addrow input){padding-bottom:0}
+[data-theme="b"] :is(.btn,.chip,.tag,.mini,.demo-btn,.give,.iconbtn,.avatar,.naselje,.seg,.seg button,.skeleton i,.searchrow input,.addrow input){border-radius:999px}
+[data-theme="b"] :is(.card,.card .ph,.shot,.viewfinder img){border-radius:24px}
+[data-theme="b"] :is(.thumb,.tab,.toast){border-radius:14px}
+[data-theme="b"] :is(.guide li,.sheet li)::before{border-radius:50%}
+
+/* plohe umjesto obruba */
+[data-theme="b"] :is(.btn.sec,.mini){background:var(--subtle)}
+[data-theme="b"] .chip:disabled{background:#F4F1F3;color:var(--muted)}
+[data-theme="b"] .chip:disabled[aria-pressed="true"]{background:var(--ink);color:#fff}
+[data-theme="b"] .tag{height:24px;padding:0 8px;background:var(--subtle)}
+[data-theme="b"] .tag.sm{height:20px}
+[data-theme="b"] .tag.plain{background:var(--tag)}
+[data-theme="b"] .tag.sticker{height:auto;padding:0;background:none;font:400 13px/18px var(--text);color:var(--muted)}
+[data-theme="b"] .lockup{align-items:baseline;gap:8px}
+[data-theme="b"] :is(.card .tag,.hero .count){background:#fff}
+[data-theme="b"] :is(.card .tag,.hero .count,.hero .iconbtn.box,.shot .chip){box-shadow:0 0 0 1px rgba(26,31,54,.08),0 1px 3px rgba(26,31,54,.16)}
+[data-theme="b"] .seg button[aria-pressed="true"]{border-color:transparent}
+[data-theme="b"] :is(.searchrow input,.addrow input){border:1px solid var(--muted);padding-left:16px;padding-right:16px}
+[data-theme="b"] .demobar{border-bottom:1px solid var(--hair)}
+[data-theme="b"] :is(.bar,.tabs){border-top:1px solid var(--hair)}
+[data-theme="b"] .veil{background:rgba(26,31,54,.5)}
+[data-theme="b"] .card:nth-child(3n+2) .ph{background:#FFF1BF}
+[data-theme="b"] .card:nth-child(3n) .ph{background:#DCEBFF}
+
+/* razmaci: rub ekrana 16, razmak među čipovima 8, među karticama 12 i 20 */
+[data-theme="b"] .head{padding:8px 4px 0 16px}
+[data-theme="b"] .naselje{padding:0 16px}
+[data-theme="b"] .searchrow{padding:4px 16px}
+[data-theme="b"] .chips{gap:8px;padding:0 16px 12px}
+[data-theme="b"] .grid{gap:20px 12px;padding:0 16px 32px}
+[data-theme="b"] .card .tag{left:12px;bottom:12px}
+[data-theme="b"] .chip{padding:0 16px}
+[data-theme="b"] .chip[aria-pressed="true"]{padding-left:12px}
+[data-theme="b"] :is(.mini,.demo-btn){padding:0 16px}
+[data-theme="b"] .give{padding:0 20px 0 16px}
+[data-theme="b"] .slots{gap:8px}
+[data-theme="b"] .body{gap:16px;padding:20px 16px 32px}
+[data-theme="b"] .bar{padding:12px 16px 16px}
+[data-theme="b"] .form{padding:0 16px 32px}
+[data-theme="b"] .field{padding:12px 0}
+[data-theme="b"] .group{gap:12px;padding:16px 0}
+[data-theme="b"] .form .sec{margin-top:24px}
+[data-theme="b"] .pagehead{padding:16px 16px 0}
+[data-theme="b"] .sheet{gap:16px;padding:24px 16px 20px;border-radius:26px 26px 0 0}
+[data-theme="b"] .toast{left:16px;right:16px}
+[data-theme="b"] :is(.hero .back,.hero .prev){left:16px}
+[data-theme="b"] :is(.hero .share,.hero .next,.hero .count){right:16px}
+[data-theme="b"] :is(.hero .back,.hero .share){top:16px}
+[data-theme="b"] .hero .count{bottom:16px}
+[data-theme="b"] .shot .chip{right:16px;bottom:16px}
+[data-theme="b"] .viewfinder{padding:0 16px}
+[data-theme="b"] .shutterrow{padding:20px 16px 32px}
+[data-theme="b"] .who{padding:16px 0}
+[data-theme="b"] .rowbtn{padding:12px 0}
+[data-theme="b"] .facts div{padding:12px 0}
+[data-theme="b"] .tabs{padding:8px 24px 12px}

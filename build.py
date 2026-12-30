@@ -12,6 +12,7 @@ Writes _site/ with:
   og.png, favicon-32.png, apple-touch-icon.png   share image and icons
   manifest.webmanifest, sw.js, icon-*.png        the site as a phone app: home-screen icon, opens offline
   mapa/                         the illustrated city map, copied from mapa/ (it reads data/events.json)
+  frida/                        a test page, copied from frida/ when it is there (not linked, not in the sitemap)
   sitemap.xml, robots.txt, 404.html
 
 Runs on GitHub every morning after collect.py. Pictures need Pillow (pip install pillow) and the
@@ -1801,6 +1802,11 @@ def main() -> int:
         map_places()
         page = OUT / "mapa" / "index.html"
         page.write_text(page.read_text(encoding="utf-8").replace("<!-- kuda: head -->", f"{LOOK_HEAD}\n{APP_HEAD}\n{GOATCOUNTER}"), encoding="utf-8")
+    if (ROOT / "frida").exists():  # a test page: copied as it is, not linked from anywhere and left out of the sitemap
+        try:
+            shutil.copytree(ROOT / "frida", OUT / "frida", dirs_exist_ok=True)
+        except OSError as ex:
+            print(f"  frida/ not copied: {ex}")
     local_today = _local_today()
     try:
         made_at = dt.datetime.fromisoformat(data["generated_at"])
