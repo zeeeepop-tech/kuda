@@ -7,14 +7,14 @@ html[data-theme="b"]{
 }
 
 /* tekst: logo 32, veliki naslov 30, naslov 24, podnaslov 17, naslov kartice 15 */
-[data-theme="b"] .wordmark{font:700 32px/36px var(--display);color:var(--accent)}
+[data-theme="b"] .wordmark{font:700 32px/36px var(--display);color:var(--brand,var(--accent))}
 [data-theme="b"] :is(.big,.pagehead h1,.guide h1){font:700 30px/36px var(--display)}
 [data-theme="b"] :is(.title,.sheet h2){font:700 24px/30px var(--display)}
 [data-theme="b"] :is(.h2,.topbar h1){font:600 17px/24px var(--text)}
 [data-theme="b"] .card .ct{margin-top:12px;font:500 15px/20px var(--text)}
 
 /* oblik: pilule i krugovi, fotografije 24, male sličice 14; Rubik ne traži optičko podizanje teksta */
-[data-theme="b"] :is(.btn,.chip,.tag,.mini,.demo-btn,.give,.opt,.seg button,.searchrow input,.addrow input){padding-bottom:0}
+[data-theme="b"] :is(.btn,.chip,.tag,.mini,.demo-btn,.give,.opt,.seg button,.searchrow input,.addrow input){padding-bottom:var(--opt,0px)}
 [data-theme="b"] :is(.btn,.chip,.tag,.mini,.demo-btn,.give,.iconbtn,.avatar,.naselje,.seg,.seg button,.skeleton i,.searchrow input,.addrow input){border-radius:999px}
 [data-theme="b"] :is(.card,.card .ph,.shot,.viewfinder img){border-radius:24px}
 [data-theme="b"] :is(.thumb,.tab,.toast){border-radius:14px}

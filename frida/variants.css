@@ -1,0 +1,33 @@
+/* Frida, Žvaka: varijante boje i fonta za izbor. Učitava se poslije theme-b.css i mijenja samo tokene i težine slova.
+   Boja „malina“ i font „rubik“ su polazna Žvaka i nemaju svoja pravila. */
+
+/* boje: akcent, tekst na akcentu, boja znaka (kad je akcent svijetao), ploha i tanka linija */
+html[data-theme="b"][data-color="jagoda"]{--accent:#FF7EB6;--on-accent:#1A1F36;--brand:#D6247A;--subtle:#FFEAF3}
+html[data-theme="b"][data-color="grozdje"]{--accent:#7A3FE0;--subtle:#F1EAFE;--hair:#E9E6F0}
+html[data-theme="b"][data-color="borovnica"]{--accent:#2F5BEA;--subtle:#E8EEFE;--hair:#E4E8F0}
+html[data-theme="b"][data-color="mandarina"]{--accent:#FF8A1F;--on-accent:#1A1F36;--brand:#C2410C;--subtle:#FFF0E0;--tag:#DCEBFF;--hair:#EFE8E0}
+html[data-theme="b"][data-color="menta"]{--accent:#19C9A3;--on-accent:#1A1F36;--brand:#0B7F63;--subtle:#DFF7F0;--hair:#E1ECE8}
+
+/* Žvaka u bojama Naljepnice: žuta i crna, siva ploha; znak je crn, a oznaka uz znak je opet žuta naljepnica */
+html[data-theme="b"][data-color="naljepnica"]{--ink:#0A0A0A;--muted:#555555;--accent:#FFE500;--on-accent:#0A0A0A;--brand:#0A0A0A;--tag:#FFE500;--subtle:#F2F2F2;--photo:#FFF6B3;--hair:#E6E6E6;--board:#EFEFEF}
+html[data-theme="b"][data-color="naljepnica"] .tag.sticker{height:20px;padding:0 8px var(--opt,0px);background:var(--tag);font:500 12px/16px var(--text);color:var(--ink)}
+html[data-theme="b"][data-color="naljepnica"] .lockup{align-items:center}
+html[data-theme="b"][data-color="naljepnica"] .veil{background:rgba(10,10,10,.5)}
+
+/* fontovi */
+html[data-theme="b"][data-font="nunito"]{--display:"Nunito",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--text:"Nunito",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+html[data-theme="b"][data-font="nunito"] .wordmark{font-weight:900}
+html[data-theme="b"][data-font="nunito"] :is(.big,.pagehead h1,.guide h1,.title,.sheet h2){font-weight:800}
+html[data-theme="b"][data-font="nunito"] :is(.btn,.give,.h2,.topbar h1){font-weight:700}
+
+html[data-theme="b"][data-font="fredoka"]{--display:"Fredoka",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--text:"Fredoka",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+html[data-theme="b"][data-font="fredoka"] :is(.big,.pagehead h1,.guide h1,.title,.sheet h2){font-weight:600}
+
+html[data-theme="b"][data-font="manrope"]{--display:"Manrope",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--text:"Manrope",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+html[data-theme="b"][data-font="manrope"] :is(.wordmark,.big,.pagehead h1,.guide h1,.title,.sheet h2){font-weight:800}
+
+/* naslovi u Unboundedu su manji jer je širok; Golos Text u kutijama traži optičko podizanje od 2 px */
+html[data-theme="b"][data-font="unbounded"]{--display:"Unbounded","Arial Black",system-ui,sans-serif;--text:"Golos Text",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--opt:2px}
+html[data-theme="b"][data-font="unbounded"] .wordmark{font:700 28px/32px var(--display)}
+html[data-theme="b"][data-font="unbounded"] :is(.big,.pagehead h1,.guide h1){font:700 22px/28px var(--display)}
+html[data-theme="b"][data-font="unbounded"] :is(.title,.sheet h2){font:700 19px/24px var(--display)}
