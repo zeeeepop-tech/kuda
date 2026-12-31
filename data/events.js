@@ -1,5 +1,5 @@
 window.KUDA_DATA = {
-  "generated_at": "2026-12-31T06:23:24+01:00",
+  "generated_at": "2026-12-31T06:53:29+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
@@ -11,7 +11,6 @@ window.KUDA_DATA = {
     "Dječije pozorište RS: repertoire, 0 shows playing, 0 performances coming up",
     "WARNING: Dječije pozorište RS gave 0 events. The site may have changed.",
     "SC Borik: table on /?page_id=6913, 79 rows with a date",
-    "Gigstix: event page https://gigstix.ba/event/docek-nove-godine-banja-luka-31-decembar-2026/ failed (HTTP 522)",
     "Gigstix: listing, 2 events in Banja Luka",
     "Cinestar Delta Planet: programme, 18 films, 82 film-days",
     "Sheet Palas: skipped, the programme ended on 30.12.2026 (paste the new one)",
@@ -19,10 +18,11 @@ window.KUDA_DATA = {
     "Sheet: 18 events added by hand (15 from the form), 17 picture swaps, 7 rows in Sakrij",
     "WARNING: Instagram radar: the token stopped working (API access blocked.). Meta blocked the access: look for an alert on the app's Dashboard at developers.facebook.com and for a security check on facebook.com, then make a new Page token in Graph API Explorer and save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions.",
     "Narodno pozorište RS: photos for 6 of 8 plays",
+    "TMDB: Umjetna inteligencija not looked up (HTTP 522)",
     "Sheet: could not find \"Sumrak bogova - uživo\" on TMDB; check the film in its Slika column",
     "Sheet: could not find \"Ostani\" on TMDB; check the film in its Slika column",
     "Sheet: could not find \"Cosi fan tutte - uživo\" on TMDB; check the film in its Slika column",
-    "TMDB: sharper pictures for 27 of 30 films (23 looked up now)",
+    "TMDB: sharper pictures for 26 of 30 films (23 looked up now)",
     "Premieres: Braća Maserati (Premijera, 18.02.), Bunker (Premijera, 28.01.), Cosi fan tutte - uživo (Premijera, 23.02.), Debi (Premijera, 31.12.), Djeca krvi i kosti (Premijera, 21.01.), Gatto (Premijera, 04.03.), Gospodari rata (Premijera, 21.01.), Karoshi (Premijera, 04.02.), Klatno tame (Premijera, 31.12.), Ledeno doba: Vulkan se budi (Premijera, 04.02.), Mačke mumije 2 (Premijera, 14.01.), Ostani (Premijera, 04.02.), Pčelar 2 (Premijera, 14.01.), Ratovi zvijezda - 50. godišnjica (Premijera, 18.02.), Rijeka (Premijera, 28.01.), Sumrak bogova - uživo (Premijera, 03.02.), Sve je samo iluzija (Premijera, 07.01.), Twice: This Is For... You (Premijera, 04.02.), Umjetna inteligencija (Premijera, 07.01.), Vukodlak (Premijera, 14.01.), Zvjerolucija (Pretpremijera, 31.12.), Žena i pas (Premijera, 11.02.)",
     "Sheet Sakrij: 0 events hidden · rows with nothing on the site now: 2, 3, 4, 5, 6, 7, 8"
   ],
@@ -338,33 +338,6 @@ window.KUDA_DATA = {
       "description": "Izložba slika i fotografija o ateljeima i radnim prostorima srpskih umjetnika, od kraja XIX do kraja XX vijeka. Uz originalna djela tu su arhivske fotografije i biografska građa, kao i virtuelni prikazi ateljea Đorđa Jovanovića i Milana Konjovića. Predstavljeno je deset autora: Paja Jovanović, Đorđe Jovanović, Stevan Aleksić, Petar Dobrović, Milan Konjović, Milenko Šerban, Ivan Tabaković, Ljubica Cuca Sokić, Ivanka Acin i Vera Zarić. Izložba je nastala u saradnji sa Galerijom Matice srpske iz Novog Sada, povodom 200 godina Matice srpske, i traje do 24. januara 2027.",
       "source": "kuda.",
       "score": 7
-    },
-    {
-      "id": "rucno-20261231-denizz-forest-people-i-michael-horse",
-      "title": "Denizz, Forest People i Michael Horse",
-      "category": "Muzika",
-      "start": "2026-12-31T00:00:00+01:00",
-      "all_day": true,
-      "venue": "Žiža",
-      "image": "https://drive.google.com/thumbnail?id=195-X0iIjydCj6UkQRBzQxY2NiSvOdJe5&sz=w2000",
-      "url": "https://www.instagram.com/p/DhkSStMBdmp/",
-      "description": "Novogodišnja noć u Žiži: puštaju Denizz, Forest People i Michael Horse. Iste večeri u Žiži+ sviraju Saša Đorđević i Dalibor D.",
-      "source": "kuda.",
-      "score": 6
-    },
-    {
-      "id": "rucno-20261231-sasa-djordjevic-i-dalibor-d",
-      "title": "Saša Đorđević i Dalibor D",
-      "category": "Muzika",
-      "start": "2026-12-31T00:00:00+01:00",
-      "all_day": true,
-      "venue": "Žiža",
-      "hall": "Žiža+",
-      "image": "https://drive.google.com/thumbnail?id=1Besn3yGU41DH6qSfrRJIV8rKIWuv439v&sz=w2000",
-      "url": "https://www.instagram.com/p/DhkSStMBdmp/",
-      "description": "Novogodišnja noć u Žiži+, uz Sašu Đorđevića i Dalibora D. U glavnom prostoru Denizz, Forest People i Michael Horse.",
-      "source": "kuda.",
-      "score": 6
     },
     {
       "id": "cp-uskoro-debi-20261231",
@@ -773,15 +746,29 @@ window.KUDA_DATA = {
       "premiere": "Premijera"
     },
     {
-      "id": "rucno-20270101-mikavolidisko-i-kosnik",
-      "title": "Mikavolidisko i Kosnik",
+      "id": "rucno-20261231-denizz-forest-people-i-michael-horse",
+      "title": "Denizz, Forest People i Michael Horse",
       "category": "Muzika",
-      "start": "2027-01-01T00:00:00+01:00",
-      "all_day": true,
+      "start": "2026-12-31T21:00:00+01:00",
+      "all_day": false,
       "venue": "Žiža",
-      "image": "https://drive.google.com/thumbnail?id=1ivf3lbVf_5u_O-HXtB7Fb_8hwBRnagJI&sz=w2000",
+      "image": "https://drive.google.com/thumbnail?id=195-X0iIjydCj6UkQRBzQxY2NiSvOdJe5&sz=w2000",
       "url": "https://www.instagram.com/p/DhkSStMBdmp/",
-      "description": "Novogodišnja repriza u Žiži, uz Mikavolidisko i Kosnika.",
+      "description": "Novogodišnja noć u Žiži: puštaju Denizz, Forest People i Michael Horse. Iste večeri u Žiži+ sviraju Saša Đorđević i Dalibor D.",
+      "source": "kuda.",
+      "score": 6
+    },
+    {
+      "id": "rucno-20261231-sasa-djordjevic-i-dalibor-d",
+      "title": "Saša Đorđević i Dalibor D",
+      "category": "Muzika",
+      "start": "2026-12-31T21:00:00+01:00",
+      "all_day": false,
+      "venue": "Žiža",
+      "hall": "Žiža+",
+      "image": "https://drive.google.com/thumbnail?id=1Besn3yGU41DH6qSfrRJIV8rKIWuv439v&sz=w2000",
+      "url": "https://www.instagram.com/p/DhkSStMBdmp/",
+      "description": "Novogodišnja noć u Žiži+, uz Sašu Đorđevića i Dalibora D. U glavnom prostoru Denizz, Forest People i Michael Horse.",
       "source": "kuda.",
       "score": 6
     },
@@ -1091,6 +1078,19 @@ window.KUDA_DATA = {
       ]
     },
     {
+      "id": "rucno-20270101-mikavolidisko-i-kosnik",
+      "title": "Mikavolidisko i Kosnik",
+      "category": "Muzika",
+      "start": "2027-01-01T21:00:00+01:00",
+      "all_day": false,
+      "venue": "Žiža",
+      "image": "https://drive.google.com/thumbnail?id=1ivf3lbVf_5u_O-HXtB7Fb_8hwBRnagJI&sz=w2000",
+      "url": "https://www.instagram.com/p/DhkSStMBdmp/",
+      "description": "Novogodišnja repriza u Žiži, uz Mikavolidisko i Kosnika.",
+      "source": "kuda.",
+      "score": 6
+    },
+    {
       "id": "rucno-20270101-back-in-time-vol-2",
       "title": "Back in Time Vol. 2",
       "category": "Muzika",
@@ -1101,19 +1101,6 @@ window.KUDA_DATA = {
       "image": "https://drive.google.com/thumbnail?id=1NWmm8jGSTws_tVG2CfK9MHMkC9ZOmv3q&sz=w2000",
       "url": "https://www.instagram.com/p/DhQdWY8ROx0/",
       "description": "Novogodišnja žurka koja vraća u vrijeme kad je elektronska scena u Banjaluci bila najaktivnija. Puštaju DaVinči, Mijović, Red Nine, Robert S, Stef i Wade Newhouse, koji su godinama organizovali žurke u gradu. Ulaznice na ulazu.",
-      "source": "kuda.",
-      "score": 6
-    },
-    {
-      "id": "rucno-20270102-exogeek-i-oldboy",
-      "title": "Exogeek i Oldboy",
-      "category": "Muzika",
-      "start": "2027-01-02T00:00:00+01:00",
-      "all_day": true,
-      "venue": "Žiža",
-      "image": "https://drive.google.com/thumbnail?id=1N2h7xgSnJP--Ci61ey8yGmFYtmg3LPEI&sz=w2000",
-      "url": "https://www.instagram.com/p/DhkSStMBdmp/",
-      "description": "Druga novogodišnja repriza u Žiži, uz Exogeeka i Oldboya.",
       "source": "kuda.",
       "score": 6
     },
@@ -1589,6 +1576,19 @@ window.KUDA_DATA = {
         "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
         "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
       ]
+    },
+    {
+      "id": "rucno-20270102-exogeek-i-oldboy",
+      "title": "Exogeek i Oldboy",
+      "category": "Muzika",
+      "start": "2027-01-02T21:00:00+01:00",
+      "all_day": false,
+      "venue": "Žiža",
+      "image": "https://drive.google.com/thumbnail?id=1N2h7xgSnJP--Ci61ey8yGmFYtmg3LPEI&sz=w2000",
+      "url": "https://www.instagram.com/p/DhkSStMBdmp/",
+      "description": "Druga novogodišnja repriza u Žiži, uz Exogeeka i Oldboya.",
+      "source": "kuda.",
+      "score": 6
     },
     {
       "id": "rucno-20270102-technasia-i-nebs-jack",
@@ -3427,18 +3427,10 @@ window.KUDA_DATA = {
       "start": "2027-01-07T00:00:00+01:00",
       "all_day": true,
       "venue": "Cineplexx Palas",
-      "image": "https://image.tmdb.org/t/p/w780/qx35dTa0DIBg9deUKB8jL4DtUNG.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
-      "image_credit": "TMDB",
+      "image": "https://cinestarcinemas.ba/remote/185.155.226.145/movies/Artificial/B1_ARTIFICIAL_TEASER2_HR.jpg?preset=film",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Redatelj Luca Guadagnino okuplja Andrewa Garfielda, oskarovca Marka Rylancea i Yuru Borisova u priči o nastanku OpenAI-ja i utrci za prevlast nad tehnologijom koja bi mogla zauvijek promijeniti čovječanstvo. Kada računalni znanstvenik Ilja Suckever i pionir umjetne…",
       "source": "Cineplexx Palas",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/Aq3Tlm44enzAL8imUMskqRLQbrw.jpg",
-        "https://image.tmdb.org/t/p/w1280/eDDLyGyMkYwcpINifQWbqOI5goN.jpg",
-        "https://image.tmdb.org/t/p/w1280/qT1m1WfdUpx56jiEtXqb2QKsOG1.jpg",
-        "https://image.tmdb.org/t/p/w1280/phWDsVnIRcO4SI8ZHqxcU6qfbbx.jpg"
-      ],
       "premiere": "Premijera"
     },
     {
@@ -3467,18 +3459,10 @@ window.KUDA_DATA = {
         }
       ],
       "note": "Ulaznice u pretprodaji",
-      "image": "https://image.tmdb.org/t/p/w780/qx35dTa0DIBg9deUKB8jL4DtUNG.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
-      "image_credit": "TMDB",
+      "image": "https://cinestarcinemas.ba/remote/185.155.226.145/movies/Artificial/B1_ARTIFICIAL_TEASER2_HR.jpg?preset=film",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/umjetna-inteligencija/6663",
       "description": "Redatelj Luca Guadagnino okuplja Andrewa Garfielda, oskarovca Marka Rylancea i Yuru Borisova u priči o nastanku OpenAI-ja i utrci za prevlast nad tehnologijom koja bi mogla zauvijek promijeniti čovječanstvo. Kada računalni znanstvenik Ilja Suckever i pionir umjetne…",
       "source": "Cinestar Delta Planet",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/Aq3Tlm44enzAL8imUMskqRLQbrw.jpg",
-        "https://image.tmdb.org/t/p/w1280/eDDLyGyMkYwcpINifQWbqOI5goN.jpg",
-        "https://image.tmdb.org/t/p/w1280/qT1m1WfdUpx56jiEtXqb2QKsOG1.jpg",
-        "https://image.tmdb.org/t/p/w1280/phWDsVnIRcO4SI8ZHqxcU6qfbbx.jpg"
-      ],
       "premiere": "Premijera"
     },
     {
@@ -3507,18 +3491,10 @@ window.KUDA_DATA = {
         }
       ],
       "note": "Ulaznice u pretprodaji",
-      "image": "https://image.tmdb.org/t/p/w780/qx35dTa0DIBg9deUKB8jL4DtUNG.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
-      "image_credit": "TMDB",
+      "image": "https://cinestarcinemas.ba/remote/185.155.226.145/movies/Artificial/B1_ARTIFICIAL_TEASER2_HR.jpg?preset=film",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/umjetna-inteligencija/6663",
       "description": "Redatelj Luca Guadagnino okuplja Andrewa Garfielda, oskarovca Marka Rylancea i Yuru Borisova u priči o nastanku OpenAI-ja i utrci za prevlast nad tehnologijom koja bi mogla zauvijek promijeniti čovječanstvo. Kada računalni znanstvenik Ilja Suckever i pionir umjetne…",
-      "source": "Cinestar Delta Planet",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/Aq3Tlm44enzAL8imUMskqRLQbrw.jpg",
-        "https://image.tmdb.org/t/p/w1280/eDDLyGyMkYwcpINifQWbqOI5goN.jpg",
-        "https://image.tmdb.org/t/p/w1280/qT1m1WfdUpx56jiEtXqb2QKsOG1.jpg",
-        "https://image.tmdb.org/t/p/w1280/phWDsVnIRcO4SI8ZHqxcU6qfbbx.jpg"
-      ]
+      "source": "Cinestar Delta Planet"
     },
     {
       "id": "cs-6663-20270109",
@@ -3546,18 +3522,10 @@ window.KUDA_DATA = {
         }
       ],
       "note": "Ulaznice u pretprodaji",
-      "image": "https://image.tmdb.org/t/p/w780/qx35dTa0DIBg9deUKB8jL4DtUNG.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
-      "image_credit": "TMDB",
+      "image": "https://cinestarcinemas.ba/remote/185.155.226.145/movies/Artificial/B1_ARTIFICIAL_TEASER2_HR.jpg?preset=film",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/umjetna-inteligencija/6663",
       "description": "Redatelj Luca Guadagnino okuplja Andrewa Garfielda, oskarovca Marka Rylancea i Yuru Borisova u priči o nastanku OpenAI-ja i utrci za prevlast nad tehnologijom koja bi mogla zauvijek promijeniti čovječanstvo. Kada računalni znanstvenik Ilja Suckever i pionir umjetne…",
-      "source": "Cinestar Delta Planet",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/Aq3Tlm44enzAL8imUMskqRLQbrw.jpg",
-        "https://image.tmdb.org/t/p/w1280/eDDLyGyMkYwcpINifQWbqOI5goN.jpg",
-        "https://image.tmdb.org/t/p/w1280/qT1m1WfdUpx56jiEtXqb2QKsOG1.jpg",
-        "https://image.tmdb.org/t/p/w1280/phWDsVnIRcO4SI8ZHqxcU6qfbbx.jpg"
-      ]
+      "source": "Cinestar Delta Planet"
     },
     {
       "id": "cs-6663-20270110",
@@ -3585,18 +3553,10 @@ window.KUDA_DATA = {
         }
       ],
       "note": "Ulaznice u pretprodaji",
-      "image": "https://image.tmdb.org/t/p/w780/qx35dTa0DIBg9deUKB8jL4DtUNG.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
-      "image_credit": "TMDB",
+      "image": "https://cinestarcinemas.ba/remote/185.155.226.145/movies/Artificial/B1_ARTIFICIAL_TEASER2_HR.jpg?preset=film",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/umjetna-inteligencija/6663",
       "description": "Redatelj Luca Guadagnino okuplja Andrewa Garfielda, oskarovca Marka Rylancea i Yuru Borisova u priči o nastanku OpenAI-ja i utrci za prevlast nad tehnologijom koja bi mogla zauvijek promijeniti čovječanstvo. Kada računalni znanstvenik Ilja Suckever i pionir umjetne…",
-      "source": "Cinestar Delta Planet",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/Aq3Tlm44enzAL8imUMskqRLQbrw.jpg",
-        "https://image.tmdb.org/t/p/w1280/eDDLyGyMkYwcpINifQWbqOI5goN.jpg",
-        "https://image.tmdb.org/t/p/w1280/qT1m1WfdUpx56jiEtXqb2QKsOG1.jpg",
-        "https://image.tmdb.org/t/p/w1280/phWDsVnIRcO4SI8ZHqxcU6qfbbx.jpg"
-      ]
+      "source": "Cinestar Delta Planet"
     },
     {
       "id": "cs-6663-20270111",
@@ -3624,18 +3584,10 @@ window.KUDA_DATA = {
         }
       ],
       "note": "Ulaznice u pretprodaji",
-      "image": "https://image.tmdb.org/t/p/w780/qx35dTa0DIBg9deUKB8jL4DtUNG.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
-      "image_credit": "TMDB",
+      "image": "https://cinestarcinemas.ba/remote/185.155.226.145/movies/Artificial/B1_ARTIFICIAL_TEASER2_HR.jpg?preset=film",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/umjetna-inteligencija/6663",
       "description": "Redatelj Luca Guadagnino okuplja Andrewa Garfielda, oskarovca Marka Rylancea i Yuru Borisova u priči o nastanku OpenAI-ja i utrci za prevlast nad tehnologijom koja bi mogla zauvijek promijeniti čovječanstvo. Kada računalni znanstvenik Ilja Suckever i pionir umjetne…",
-      "source": "Cinestar Delta Planet",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/Aq3Tlm44enzAL8imUMskqRLQbrw.jpg",
-        "https://image.tmdb.org/t/p/w1280/eDDLyGyMkYwcpINifQWbqOI5goN.jpg",
-        "https://image.tmdb.org/t/p/w1280/qT1m1WfdUpx56jiEtXqb2QKsOG1.jpg",
-        "https://image.tmdb.org/t/p/w1280/phWDsVnIRcO4SI8ZHqxcU6qfbbx.jpg"
-      ]
+      "source": "Cinestar Delta Planet"
     },
     {
       "id": "cs-6663-20270112",
@@ -3663,18 +3615,10 @@ window.KUDA_DATA = {
         }
       ],
       "note": "Ulaznice u pretprodaji",
-      "image": "https://image.tmdb.org/t/p/w780/qx35dTa0DIBg9deUKB8jL4DtUNG.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
-      "image_credit": "TMDB",
+      "image": "https://cinestarcinemas.ba/remote/185.155.226.145/movies/Artificial/B1_ARTIFICIAL_TEASER2_HR.jpg?preset=film",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/umjetna-inteligencija/6663",
       "description": "Redatelj Luca Guadagnino okuplja Andrewa Garfielda, oskarovca Marka Rylancea i Yuru Borisova u priči o nastanku OpenAI-ja i utrci za prevlast nad tehnologijom koja bi mogla zauvijek promijeniti čovječanstvo. Kada računalni znanstvenik Ilja Suckever i pionir umjetne…",
-      "source": "Cinestar Delta Planet",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/Aq3Tlm44enzAL8imUMskqRLQbrw.jpg",
-        "https://image.tmdb.org/t/p/w1280/eDDLyGyMkYwcpINifQWbqOI5goN.jpg",
-        "https://image.tmdb.org/t/p/w1280/qT1m1WfdUpx56jiEtXqb2QKsOG1.jpg",
-        "https://image.tmdb.org/t/p/w1280/phWDsVnIRcO4SI8ZHqxcU6qfbbx.jpg"
-      ]
+      "source": "Cinestar Delta Planet"
     },
     {
       "id": "cs-6663-20270113",
@@ -3702,18 +3646,10 @@ window.KUDA_DATA = {
         }
       ],
       "note": "Ulaznice u pretprodaji",
-      "image": "https://image.tmdb.org/t/p/w780/qx35dTa0DIBg9deUKB8jL4DtUNG.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
-      "image_credit": "TMDB",
+      "image": "https://cinestarcinemas.ba/remote/185.155.226.145/movies/Artificial/B1_ARTIFICIAL_TEASER2_HR.jpg?preset=film",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/umjetna-inteligencija/6663",
       "description": "Redatelj Luca Guadagnino okuplja Andrewa Garfielda, oskarovca Marka Rylancea i Yuru Borisova u priči o nastanku OpenAI-ja i utrci za prevlast nad tehnologijom koja bi mogla zauvijek promijeniti čovječanstvo. Kada računalni znanstvenik Ilja Suckever i pionir umjetne…",
-      "source": "Cinestar Delta Planet",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/Aq3Tlm44enzAL8imUMskqRLQbrw.jpg",
-        "https://image.tmdb.org/t/p/w1280/eDDLyGyMkYwcpINifQWbqOI5goN.jpg",
-        "https://image.tmdb.org/t/p/w1280/qT1m1WfdUpx56jiEtXqb2QKsOG1.jpg",
-        "https://image.tmdb.org/t/p/w1280/phWDsVnIRcO4SI8ZHqxcU6qfbbx.jpg"
-      ]
+      "source": "Cinestar Delta Planet"
     },
     {
       "id": "cp-uskoro-vukodlak-20270114",
