@@ -1,13 +1,18 @@
 {
-  "generated_at": "2026-12-31T06:53:29+01:00",
+  "generated_at": "2026-12-31T06:59:48+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
   "log": [
     "Narodno pozorište RS: REST API, 9 events",
-    "Banski dvor: REST API, 0 events",
+    "Banski dvor: REST API not available (HTTP 403), trying iCal",
+    "Banski dvor: iCal /events/?ical=1 failed (ValueError: no events in the feed)",
+    "Banski dvor: iCal /events/list/?ical=1 failed (ValueError: no events in the feed)",
+    "Banski dvor: page /events/ failed (ValueError: no event data on the page)",
     "WARNING: Banski dvor gave 0 events. The site may have changed.",
-    "Gradsko pozorište Jazavac: repertoire page, 6 shows (6 with a start time)",
+    "Gradsko pozorište Jazavac: no shows on the page (12009 characters, title: One moment, please...)",
+    "Gradsko pozorište Jazavac: repertoire page, 0 shows (0 with a start time)",
+    "WARNING: Gradsko pozorište Jazavac gave 0 events. The site may have changed.",
     "Dječije pozorište RS: repertoire, 0 shows playing, 0 performances coming up",
     "WARNING: Dječije pozorište RS gave 0 events. The site may have changed.",
     "SC Borik: table on /?page_id=6913, 79 rows with a date",
@@ -18,16 +23,16 @@
     "Sheet: 18 events added by hand (15 from the form), 17 picture swaps, 7 rows in Sakrij",
     "WARNING: Instagram radar: the token stopped working (API access blocked.). Meta blocked the access: look for an alert on the app's Dashboard at developers.facebook.com and for a security check on facebook.com, then make a new Page token in Graph API Explorer and save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions.",
     "Narodno pozorište RS: photos for 6 of 8 plays",
-    "TMDB: Umjetna inteligencija not looked up (HTTP 522)",
     "Sheet: could not find \"Sumrak bogova - uživo\" on TMDB; check the film in its Slika column",
     "Sheet: could not find \"Ostani\" on TMDB; check the film in its Slika column",
     "Sheet: could not find \"Cosi fan tutte - uživo\" on TMDB; check the film in its Slika column",
-    "TMDB: sharper pictures for 26 of 30 films (23 looked up now)",
+    "TMDB: sharper pictures for 27 of 30 films (23 looked up now)",
     "Premieres: Braća Maserati (Premijera, 18.02.), Bunker (Premijera, 28.01.), Cosi fan tutte - uživo (Premijera, 23.02.), Debi (Premijera, 31.12.), Djeca krvi i kosti (Premijera, 21.01.), Gatto (Premijera, 04.03.), Gospodari rata (Premijera, 21.01.), Karoshi (Premijera, 04.02.), Klatno tame (Premijera, 31.12.), Ledeno doba: Vulkan se budi (Premijera, 04.02.), Mačke mumije 2 (Premijera, 14.01.), Ostani (Premijera, 04.02.), Pčelar 2 (Premijera, 14.01.), Ratovi zvijezda - 50. godišnjica (Premijera, 18.02.), Rijeka (Premijera, 28.01.), Sumrak bogova - uživo (Premijera, 03.02.), Sve je samo iluzija (Premijera, 07.01.), Twice: This Is For... You (Premijera, 04.02.), Umjetna inteligencija (Premijera, 07.01.), Vukodlak (Premijera, 14.01.), Zvjerolucija (Pretpremijera, 31.12.), Žena i pas (Premijera, 11.02.)",
     "Sheet Sakrij: 0 events hidden · rows with nothing on the site now: 2, 3, 4, 5, 6, 7, 8"
   ],
   "problems": [
     "WARNING: Banski dvor gave 0 events. The site may have changed.",
+    "WARNING: Gradsko pozorište Jazavac gave 0 events. The site may have changed.",
     "WARNING: Dječije pozorište RS gave 0 events. The site may have changed.",
     "Sheet Palas: skipped, the programme ended on 30.12.2026 (paste the new one)",
     "WARNING: Instagram radar: the token stopped working (API access blocked.). Meta blocked the access: look for an alert on the app's Dashboard at developers.facebook.com and for a security check on facebook.com, then make a new Page token in Graph API Explorer and save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions.",
@@ -3427,10 +3432,18 @@
       "start": "2027-01-07T00:00:00+01:00",
       "all_day": true,
       "venue": "Cineplexx Palas",
-      "image": "https://cinestarcinemas.ba/remote/185.155.226.145/movies/Artificial/B1_ARTIFICIAL_TEASER2_HR.jpg?preset=film",
+      "image": "https://image.tmdb.org/t/p/w780/qx35dTa0DIBg9deUKB8jL4DtUNG.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
+      "image_credit": "TMDB",
       "url": "https://www.cineplexxpalas.ba/",
       "description": "Redatelj Luca Guadagnino okuplja Andrewa Garfielda, oskarovca Marka Rylancea i Yuru Borisova u priči o nastanku OpenAI-ja i utrci za prevlast nad tehnologijom koja bi mogla zauvijek promijeniti čovječanstvo. Kada računalni znanstvenik Ilja Suckever i pionir umjetne…",
       "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/Aq3Tlm44enzAL8imUMskqRLQbrw.jpg",
+        "https://image.tmdb.org/t/p/w1280/eDDLyGyMkYwcpINifQWbqOI5goN.jpg",
+        "https://image.tmdb.org/t/p/w1280/qT1m1WfdUpx56jiEtXqb2QKsOG1.jpg",
+        "https://image.tmdb.org/t/p/w1280/phWDsVnIRcO4SI8ZHqxcU6qfbbx.jpg"
+      ],
       "premiere": "Premijera"
     },
     {
@@ -3459,10 +3472,18 @@
         }
       ],
       "note": "Ulaznice u pretprodaji",
-      "image": "https://cinestarcinemas.ba/remote/185.155.226.145/movies/Artificial/B1_ARTIFICIAL_TEASER2_HR.jpg?preset=film",
+      "image": "https://image.tmdb.org/t/p/w780/qx35dTa0DIBg9deUKB8jL4DtUNG.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
+      "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/umjetna-inteligencija/6663",
       "description": "Redatelj Luca Guadagnino okuplja Andrewa Garfielda, oskarovca Marka Rylancea i Yuru Borisova u priči o nastanku OpenAI-ja i utrci za prevlast nad tehnologijom koja bi mogla zauvijek promijeniti čovječanstvo. Kada računalni znanstvenik Ilja Suckever i pionir umjetne…",
       "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/Aq3Tlm44enzAL8imUMskqRLQbrw.jpg",
+        "https://image.tmdb.org/t/p/w1280/eDDLyGyMkYwcpINifQWbqOI5goN.jpg",
+        "https://image.tmdb.org/t/p/w1280/qT1m1WfdUpx56jiEtXqb2QKsOG1.jpg",
+        "https://image.tmdb.org/t/p/w1280/phWDsVnIRcO4SI8ZHqxcU6qfbbx.jpg"
+      ],
       "premiere": "Premijera"
     },
     {
@@ -3491,10 +3512,18 @@
         }
       ],
       "note": "Ulaznice u pretprodaji",
-      "image": "https://cinestarcinemas.ba/remote/185.155.226.145/movies/Artificial/B1_ARTIFICIAL_TEASER2_HR.jpg?preset=film",
+      "image": "https://image.tmdb.org/t/p/w780/qx35dTa0DIBg9deUKB8jL4DtUNG.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
+      "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/umjetna-inteligencija/6663",
       "description": "Redatelj Luca Guadagnino okuplja Andrewa Garfielda, oskarovca Marka Rylancea i Yuru Borisova u priči o nastanku OpenAI-ja i utrci za prevlast nad tehnologijom koja bi mogla zauvijek promijeniti čovječanstvo. Kada računalni znanstvenik Ilja Suckever i pionir umjetne…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/Aq3Tlm44enzAL8imUMskqRLQbrw.jpg",
+        "https://image.tmdb.org/t/p/w1280/eDDLyGyMkYwcpINifQWbqOI5goN.jpg",
+        "https://image.tmdb.org/t/p/w1280/qT1m1WfdUpx56jiEtXqb2QKsOG1.jpg",
+        "https://image.tmdb.org/t/p/w1280/phWDsVnIRcO4SI8ZHqxcU6qfbbx.jpg"
+      ]
     },
     {
       "id": "cs-6663-20270109",
@@ -3522,10 +3551,18 @@
         }
       ],
       "note": "Ulaznice u pretprodaji",
-      "image": "https://cinestarcinemas.ba/remote/185.155.226.145/movies/Artificial/B1_ARTIFICIAL_TEASER2_HR.jpg?preset=film",
+      "image": "https://image.tmdb.org/t/p/w780/qx35dTa0DIBg9deUKB8jL4DtUNG.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
+      "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/umjetna-inteligencija/6663",
       "description": "Redatelj Luca Guadagnino okuplja Andrewa Garfielda, oskarovca Marka Rylancea i Yuru Borisova u priči o nastanku OpenAI-ja i utrci za prevlast nad tehnologijom koja bi mogla zauvijek promijeniti čovječanstvo. Kada računalni znanstvenik Ilja Suckever i pionir umjetne…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/Aq3Tlm44enzAL8imUMskqRLQbrw.jpg",
+        "https://image.tmdb.org/t/p/w1280/eDDLyGyMkYwcpINifQWbqOI5goN.jpg",
+        "https://image.tmdb.org/t/p/w1280/qT1m1WfdUpx56jiEtXqb2QKsOG1.jpg",
+        "https://image.tmdb.org/t/p/w1280/phWDsVnIRcO4SI8ZHqxcU6qfbbx.jpg"
+      ]
     },
     {
       "id": "cs-6663-20270110",
@@ -3553,10 +3590,18 @@
         }
       ],
       "note": "Ulaznice u pretprodaji",
-      "image": "https://cinestarcinemas.ba/remote/185.155.226.145/movies/Artificial/B1_ARTIFICIAL_TEASER2_HR.jpg?preset=film",
+      "image": "https://image.tmdb.org/t/p/w780/qx35dTa0DIBg9deUKB8jL4DtUNG.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
+      "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/umjetna-inteligencija/6663",
       "description": "Redatelj Luca Guadagnino okuplja Andrewa Garfielda, oskarovca Marka Rylancea i Yuru Borisova u priči o nastanku OpenAI-ja i utrci za prevlast nad tehnologijom koja bi mogla zauvijek promijeniti čovječanstvo. Kada računalni znanstvenik Ilja Suckever i pionir umjetne…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/Aq3Tlm44enzAL8imUMskqRLQbrw.jpg",
+        "https://image.tmdb.org/t/p/w1280/eDDLyGyMkYwcpINifQWbqOI5goN.jpg",
+        "https://image.tmdb.org/t/p/w1280/qT1m1WfdUpx56jiEtXqb2QKsOG1.jpg",
+        "https://image.tmdb.org/t/p/w1280/phWDsVnIRcO4SI8ZHqxcU6qfbbx.jpg"
+      ]
     },
     {
       "id": "cs-6663-20270111",
@@ -3584,10 +3629,18 @@
         }
       ],
       "note": "Ulaznice u pretprodaji",
-      "image": "https://cinestarcinemas.ba/remote/185.155.226.145/movies/Artificial/B1_ARTIFICIAL_TEASER2_HR.jpg?preset=film",
+      "image": "https://image.tmdb.org/t/p/w780/qx35dTa0DIBg9deUKB8jL4DtUNG.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
+      "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/umjetna-inteligencija/6663",
       "description": "Redatelj Luca Guadagnino okuplja Andrewa Garfielda, oskarovca Marka Rylancea i Yuru Borisova u priči o nastanku OpenAI-ja i utrci za prevlast nad tehnologijom koja bi mogla zauvijek promijeniti čovječanstvo. Kada računalni znanstvenik Ilja Suckever i pionir umjetne…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/Aq3Tlm44enzAL8imUMskqRLQbrw.jpg",
+        "https://image.tmdb.org/t/p/w1280/eDDLyGyMkYwcpINifQWbqOI5goN.jpg",
+        "https://image.tmdb.org/t/p/w1280/qT1m1WfdUpx56jiEtXqb2QKsOG1.jpg",
+        "https://image.tmdb.org/t/p/w1280/phWDsVnIRcO4SI8ZHqxcU6qfbbx.jpg"
+      ]
     },
     {
       "id": "cs-6663-20270112",
@@ -3615,10 +3668,18 @@
         }
       ],
       "note": "Ulaznice u pretprodaji",
-      "image": "https://cinestarcinemas.ba/remote/185.155.226.145/movies/Artificial/B1_ARTIFICIAL_TEASER2_HR.jpg?preset=film",
+      "image": "https://image.tmdb.org/t/p/w780/qx35dTa0DIBg9deUKB8jL4DtUNG.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
+      "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/umjetna-inteligencija/6663",
       "description": "Redatelj Luca Guadagnino okuplja Andrewa Garfielda, oskarovca Marka Rylancea i Yuru Borisova u priči o nastanku OpenAI-ja i utrci za prevlast nad tehnologijom koja bi mogla zauvijek promijeniti čovječanstvo. Kada računalni znanstvenik Ilja Suckever i pionir umjetne…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/Aq3Tlm44enzAL8imUMskqRLQbrw.jpg",
+        "https://image.tmdb.org/t/p/w1280/eDDLyGyMkYwcpINifQWbqOI5goN.jpg",
+        "https://image.tmdb.org/t/p/w1280/qT1m1WfdUpx56jiEtXqb2QKsOG1.jpg",
+        "https://image.tmdb.org/t/p/w1280/phWDsVnIRcO4SI8ZHqxcU6qfbbx.jpg"
+      ]
     },
     {
       "id": "cs-6663-20270113",
@@ -3646,10 +3707,18 @@
         }
       ],
       "note": "Ulaznice u pretprodaji",
-      "image": "https://cinestarcinemas.ba/remote/185.155.226.145/movies/Artificial/B1_ARTIFICIAL_TEASER2_HR.jpg?preset=film",
+      "image": "https://image.tmdb.org/t/p/w780/qx35dTa0DIBg9deUKB8jL4DtUNG.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
+      "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/umjetna-inteligencija/6663",
       "description": "Redatelj Luca Guadagnino okuplja Andrewa Garfielda, oskarovca Marka Rylancea i Yuru Borisova u priči o nastanku OpenAI-ja i utrci za prevlast nad tehnologijom koja bi mogla zauvijek promijeniti čovječanstvo. Kada računalni znanstvenik Ilja Suckever i pionir umjetne…",
-      "source": "Cinestar Delta Planet"
+      "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/Aq3Tlm44enzAL8imUMskqRLQbrw.jpg",
+        "https://image.tmdb.org/t/p/w1280/eDDLyGyMkYwcpINifQWbqOI5goN.jpg",
+        "https://image.tmdb.org/t/p/w1280/qT1m1WfdUpx56jiEtXqb2QKsOG1.jpg",
+        "https://image.tmdb.org/t/p/w1280/phWDsVnIRcO4SI8ZHqxcU6qfbbx.jpg"
+      ]
     },
     {
       "id": "cp-uskoro-vukodlak-20270114",
@@ -3805,9 +3874,6 @@
       "url": "https://gpj.ba/repertoar/carevo-novo-ofijelo-2/",
       "description": "Duhovita priča po bajci H. K. Andersena o pohlepi, skromnosti i iskrenosti, prije svega prema sebi. Režija Belinda Stijak.",
       "source": "kuda.",
-      "also_listed_at": [
-        "Gradsko pozorište Jazavac"
-      ],
       "score": 25
     },
     {
@@ -3888,9 +3954,6 @@
       "url": "https://gpj.ba/repertoar/ljepotica-i-zvijer-2-2-2/",
       "description": "Predstava po bajci Šarla Peroa o unutrašnjoj ljepoti, ljubavi, hrabrosti i promjeni.",
       "source": "kuda.",
-      "also_listed_at": [
-        "Gradsko pozorište Jazavac"
-      ],
       "score": 25
     },
     {
@@ -3956,9 +4019,6 @@
       "url": "https://gpj.ba/repertoar/celo-telo-tu-me-boli-komedija-nikole-kolje-pejakovica-2-2/",
       "description": "Komedija koju je napisao i režirao Nikola Kolja Pejaković, sa Nikolinom Friganović, Ljubišom Savanovićem i Velimirom Blanićem. Polazi od Joneskove „Lekcije“ i ismijava svakodnevni apsurd javnog života.",
       "source": "kuda.",
-      "also_listed_at": [
-        "Gradsko pozorište Jazavac"
-      ],
       "score": 25
     },
     {
@@ -3972,9 +4032,6 @@
       "url": "https://gpj.ba/repertoar/i-zivjele-su-sretno-premijera-gradsko-pozoriste-jazavac-3/",
       "description": "Gorka i duhovita komedija po tekstu Nine Horvat o četiri generacije žena, od pedesetogodišnje Pepeljuge do dvadesetogodišnje mlade bez imena, i o braku i odnosima polova. Režija Slađana Kilibarda.",
       "source": "kuda.",
-      "also_listed_at": [
-        "Gradsko pozorište Jazavac"
-      ],
       "score": 23
     },
     {
@@ -4084,9 +4141,6 @@
       "url": "https://gpj.ba/repertoar/istina-2-2-2-2/",
       "description": "Komedija Florijana Zelera o tome koliko je teško reći istinu u bliskim odnosima i kako se laži gomilaju. Režija Željko Stjepanović, igraju Dragana Marić, Ljubiša Savanović, Aleksandra Spasojević i Željko Stjepanović.",
       "source": "kuda.",
-      "also_listed_at": [
-        "Gradsko pozorište Jazavac"
-      ],
       "score": 25
     },
     {
@@ -4182,9 +4236,6 @@
       "url": "https://gpj.ba/repertoar/i-zivjele-su-sretno-premijera-gradsko-pozoriste-jazavac-2/",
       "description": "Gorka i duhovita komedija po tekstu Nine Horvat o četiri generacije žena, od pedesetogodišnje Pepeljuge do dvadesetogodišnje mlade bez imena, i o braku i odnosima polova. Režija Slađana Kilibarda.",
       "source": "kuda.",
-      "also_listed_at": [
-        "Gradsko pozorište Jazavac"
-      ],
       "score": 23
     },
     {
