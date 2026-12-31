@@ -1,18 +1,13 @@
 {
-  "generated_at": "2026-12-31T06:59:48+01:00",
+  "generated_at": "2026-12-31T07:23:51+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
   "log": [
     "Narodno pozorište RS: REST API, 9 events",
-    "Banski dvor: REST API not available (HTTP 403), trying iCal",
-    "Banski dvor: iCal /events/?ical=1 failed (ValueError: no events in the feed)",
-    "Banski dvor: iCal /events/list/?ical=1 failed (ValueError: no events in the feed)",
-    "Banski dvor: page /events/ failed (ValueError: no event data on the page)",
+    "Banski dvor: REST API, 0 events",
     "WARNING: Banski dvor gave 0 events. The site may have changed.",
-    "Gradsko pozorište Jazavac: no shows on the page (12009 characters, title: One moment, please...)",
-    "Gradsko pozorište Jazavac: repertoire page, 0 shows (0 with a start time)",
-    "WARNING: Gradsko pozorište Jazavac gave 0 events. The site may have changed.",
+    "Gradsko pozorište Jazavac: repertoire page, 6 shows (6 with a start time)",
     "Dječije pozorište RS: repertoire, 0 shows playing, 0 performances coming up",
     "WARNING: Dječije pozorište RS gave 0 events. The site may have changed.",
     "SC Borik: table on /?page_id=6913, 79 rows with a date",
@@ -32,7 +27,6 @@
   ],
   "problems": [
     "WARNING: Banski dvor gave 0 events. The site may have changed.",
-    "WARNING: Gradsko pozorište Jazavac gave 0 events. The site may have changed.",
     "WARNING: Dječije pozorište RS gave 0 events. The site may have changed.",
     "Sheet Palas: skipped, the programme ended on 30.12.2026 (paste the new one)",
     "WARNING: Instagram radar: the token stopped working (API access blocked.). Meta blocked the access: look for an alert on the app's Dashboard at developers.facebook.com and for a security check on facebook.com, then make a new Page token in Graph API Explorer and save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions.",
@@ -3874,6 +3868,9 @@
       "url": "https://gpj.ba/repertoar/carevo-novo-ofijelo-2/",
       "description": "Duhovita priča po bajci H. K. Andersena o pohlepi, skromnosti i iskrenosti, prije svega prema sebi. Režija Belinda Stijak.",
       "source": "kuda.",
+      "also_listed_at": [
+        "Gradsko pozorište Jazavac"
+      ],
       "score": 25
     },
     {
@@ -3954,6 +3951,9 @@
       "url": "https://gpj.ba/repertoar/ljepotica-i-zvijer-2-2-2/",
       "description": "Predstava po bajci Šarla Peroa o unutrašnjoj ljepoti, ljubavi, hrabrosti i promjeni.",
       "source": "kuda.",
+      "also_listed_at": [
+        "Gradsko pozorište Jazavac"
+      ],
       "score": 25
     },
     {
@@ -4019,6 +4019,9 @@
       "url": "https://gpj.ba/repertoar/celo-telo-tu-me-boli-komedija-nikole-kolje-pejakovica-2-2/",
       "description": "Komedija koju je napisao i režirao Nikola Kolja Pejaković, sa Nikolinom Friganović, Ljubišom Savanovićem i Velimirom Blanićem. Polazi od Joneskove „Lekcije“ i ismijava svakodnevni apsurd javnog života.",
       "source": "kuda.",
+      "also_listed_at": [
+        "Gradsko pozorište Jazavac"
+      ],
       "score": 25
     },
     {
@@ -4032,6 +4035,9 @@
       "url": "https://gpj.ba/repertoar/i-zivjele-su-sretno-premijera-gradsko-pozoriste-jazavac-3/",
       "description": "Gorka i duhovita komedija po tekstu Nine Horvat o četiri generacije žena, od pedesetogodišnje Pepeljuge do dvadesetogodišnje mlade bez imena, i o braku i odnosima polova. Režija Slađana Kilibarda.",
       "source": "kuda.",
+      "also_listed_at": [
+        "Gradsko pozorište Jazavac"
+      ],
       "score": 23
     },
     {
@@ -4141,6 +4147,9 @@
       "url": "https://gpj.ba/repertoar/istina-2-2-2-2/",
       "description": "Komedija Florijana Zelera o tome koliko je teško reći istinu u bliskim odnosima i kako se laži gomilaju. Režija Željko Stjepanović, igraju Dragana Marić, Ljubiša Savanović, Aleksandra Spasojević i Željko Stjepanović.",
       "source": "kuda.",
+      "also_listed_at": [
+        "Gradsko pozorište Jazavac"
+      ],
       "score": 25
     },
     {
@@ -4236,6 +4245,9 @@
       "url": "https://gpj.ba/repertoar/i-zivjele-su-sretno-premijera-gradsko-pozoriste-jazavac-2/",
       "description": "Gorka i duhovita komedija po tekstu Nine Horvat o četiri generacije žena, od pedesetogodišnje Pepeljuge do dvadesetogodišnje mlade bez imena, i o braku i odnosima polova. Režija Slađana Kilibarda.",
       "source": "kuda.",
+      "also_listed_at": [
+        "Gradsko pozorište Jazavac"
+      ],
       "score": 23
     },
     {
