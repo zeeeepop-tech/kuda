@@ -6,12 +6,12 @@ html[data-theme="b"]{
   --display:"Rubik",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; --text:"Rubik",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
 }
 
-/* tekst: logo 32, veliki naslov 30, naslov 24, podnaslov 17, naslov kartice 15 */
-[data-theme="b"] .wordmark{font:700 32px/36px var(--display);color:var(--brand,var(--accent))}
+/* tekst: logo 38, veliki naslov 30, naslov 24, podnaslov 17, naslov kartice 18 (logo i naslov kartice su 31. 12. povećani za petinu) */
+[data-theme="b"] .wordmark{font:700 38px/44px var(--display);color:var(--brand,var(--accent))}
 [data-theme="b"] :is(.big,.pagehead h1,.guide h1){font:700 30px/36px var(--display)}
 [data-theme="b"] :is(.title,.sheet h2){font:700 24px/30px var(--display)}
 [data-theme="b"] :is(.h2,.topbar h1){font:600 17px/24px var(--text)}
-[data-theme="b"] .card .ct{margin-top:12px;font:500 15px/20px var(--text)}
+[data-theme="b"] .card .ct{margin-top:12px;font:500 18px/24px var(--text)}
 
 /* oblik: pilule i krugovi, fotografije 24, male sličice 14; Rubik ne traži optičko podizanje teksta */
 [data-theme="b"] :is(.btn,.chip,.tag,.mini,.demo-btn,.give,.opt,.seg button,.searchrow input,.addrow input){padding-bottom:var(--opt,0px)}
@@ -43,6 +43,16 @@ html[data-theme="b"]{
 [data-theme="b"] .head{padding:8px 4px 0 16px}
 [data-theme="b"] .naselje{padding:0 16px}
 [data-theme="b"] .searchrow{padding:4px 16px}
+/* zaglavlje u jednom redu (.head.one): logo i naljepnica lijevo, naselje i pretraga desno; dugme za naselje u zaglavlje premješta
+   build_site.py. Kad naljepnica ne stane (ekran uži od 375 px ili dugo ime naselja), prelomi se ispod loga i tu ostaje odsječena,
+   pa red uvijek ima 44 px i ime naselja se ne skraćuje. */
+[data-theme="b"] .head.one{gap:8px;padding-bottom:8px}
+[data-theme="b"] .head.one .lockup{flex:0 1 auto;flex-wrap:wrap;align-content:flex-start;align-items:center;column-gap:8px;height:44px;min-width:min-content;overflow:hidden}
+[data-theme="b"] .headtools{flex:none;display:flex;align-items:center}
+[data-theme="b"] .head.one .naselje{align-self:auto;gap:4px;padding:0 6px 0 8px}
+[data-theme="b"] .head.one .naselje .i:not(.caret){display:none}
+[data-theme="b"] .head.one .naselje span{max-width:10em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+[data-theme="b"] .head.one + .searchrow{padding:0 16px 12px} /* polje za pretragu sada stoji tik iznad čipova */
 [data-theme="b"] .chips{gap:8px;padding:0 16px 12px}
 [data-theme="b"] .grid{gap:20px 12px;padding:0 16px 32px}
 [data-theme="b"] .card .tag{left:12px;bottom:12px}

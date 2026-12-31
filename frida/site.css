@@ -1,2 +1,60 @@
 /* test stranica na sajtu: bez trake dema na vrhu */
 .stage .demobar{display:none}
+
+/* Uvod pri dolasku na stranicu, oko 4,5 s; dodir, Enter ili Escape ga preskaču. Klase dodaje intro.js.
+   Tok: crna scena s porukom u dvije rečenice, žuta tačka se raširi preko ekrana i donese stvari i „Pokloni.“, stvari se
+   skupe u znak, a znak sleti na svoje mjesto u zaglavlju, gdje ispod njega već stoji aplikacija.
+   Uz „smanji kretanje“ nema animacije: dvije sekunde stoji jedna mirna slika s porukom, pa aplikacija. */
+:root{--in-a:100ms;--in-b:1050ms;--in-c:1950ms;--in-d:3050ms;--in-e:4050ms} /* počeci: prva rečenica, druga, žuta scena, skupljanje, slijetanje */
+html.intro-on .phone{background:var(--ink,#0A0A0A)}
+html.intro-on .phone > :not(.intro){visibility:hidden}
+html.intro-play .phone > :not(.intro){animation:in-show 1ms linear var(--in-e) both}
+html.intro-play .head .wordmark{animation:in-show 1ms linear calc(var(--in-e) + 420ms) both}
+
+.intro{--spr:cubic-bezier(.2,.9,.3,1.2);position:absolute;inset:0;z-index:20;overflow:hidden;background:var(--accent,#FFE500);color:var(--ink,#0A0A0A);
+  font-family:var(--text,system-ui,sans-serif);text-align:center;cursor:pointer;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+@supports (animation-timing-function:linear(0,1)){.intro{--spr:linear(0,.36 10%,.72 20%,.97 30%,1.09 40%,1.11 48%,1.07 58%,1.02 68%,.995 80%,1)}}
+.intro p{margin:0}
+.intro.wait{background:var(--ink,#0A0A0A)}
+.intro.wait > :not(.in-skip){display:none}
+.in-a,.in-b,.in-c{position:absolute;inset:0}
+.in-a,.in-b{display:none}
+.in-c{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:0 24px}
+.in-logo{font:700 72px/1.158 var(--display,system-ui,sans-serif)}
+.in-tag{display:inline-flex;align-items:center;height:32px;padding:0 14px;border-radius:999px;background:var(--ink,#0A0A0A);color:var(--accent,#FFE500);font:500 15px/20px var(--text,system-ui,sans-serif)}
+.in-msg{margin-top:20px;font:500 20px/28px var(--text,system-ui,sans-serif)}
+.in-st{position:absolute;left:var(--x);top:var(--y);width:var(--s);height:var(--s);border:4px solid #fff;border-radius:50%;object-fit:cover;background:#fff;transform:translate(-50%,-50%) rotate(var(--r))}
+.in-go{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);font:700 64px/68px var(--display,system-ui,sans-serif)}
+.in-skip{position:absolute;left:50%;bottom:calc(12px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);min-width:44px;height:44px;padding:0 16px;border:0;border-radius:999px;
+  background:none;color:inherit;font:500 15px/20px var(--text,system-ui,sans-serif);cursor:pointer}
+.intro.wait .in-skip{color:#fff}
+.in-skip:focus-visible{outline:3px solid currentColor;outline-offset:-3px}
+@media (max-height:520px){.in-st{display:none}} /* nizak ekran (telefon položen): stvari bi prekrile riječ */
+
+.intro.play{animation:in-clear .25s linear var(--in-e) forwards}
+.intro.play .in-msg{display:none}
+.intro.play .in-a{display:block;background:var(--ink,#0A0A0A);color:#fff;animation:in-out 1ms linear calc(var(--in-c) + 420ms) forwards}
+.intro.play .in-a p{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);font:700 60px/62px var(--display,system-ui,sans-serif)}
+.intro.play .in-a span{display:block;opacity:0;animation:in-word .42s var(--spr) both}
+.intro.play .in-l1{animation:in-out .1s linear calc(var(--in-b) - 100ms) forwards}
+.intro.play .in-l1 span:nth-child(1){animation-delay:var(--in-a)}
+.intro.play .in-l1 span:nth-child(2){animation-delay:calc(var(--in-a) + 280ms)}
+.intro.play .in-l2 span:nth-child(1){animation-delay:var(--in-b)}
+.intro.play .in-l2 span:nth-child(2){animation-delay:calc(var(--in-b) + 280ms)}
+.intro.play .in-b{display:block;background:var(--accent,#FFE500);clip-path:circle(0 at 50% 50%);animation:in-grow .4s cubic-bezier(.5,0,.2,1) var(--in-c) forwards,in-out .2s linear var(--in-e) forwards}
+.intro.play .in-st{animation:in-pop .45s var(--spr) calc(var(--in-c) + 80ms + var(--d)) both,in-gather .3s cubic-bezier(.5,0,.9,.4) var(--in-d) forwards}
+.intro.play .in-go{animation:in-go .42s var(--spr) calc(var(--in-c) + 180ms) both,in-out .12s linear calc(var(--in-d) + 60ms) forwards}
+.intro.play .in-logo{opacity:0;animation:in-word .45s var(--spr) calc(var(--in-d) + 200ms) both,in-fly .42s cubic-bezier(.2,0,0,1) var(--in-e) forwards}
+.intro.play.nofly .in-logo{animation:in-word .45s var(--spr) calc(var(--in-d) + 200ms) both,in-out .2s linear var(--in-e) forwards}
+.intro.play .in-tag{opacity:0;animation:in-word .45s var(--spr) calc(var(--in-d) + 350ms) both,in-out .15s linear var(--in-e) forwards}
+.intro.play .in-skip{color:#fff;animation:in-ink 1ms linear calc(var(--in-c) + 220ms) forwards,in-out .15s linear var(--in-e) forwards}
+@keyframes in-show{from{visibility:hidden}to{visibility:visible}}
+@keyframes in-word{from{opacity:0;transform:translateY(.35em) scale(.86)}to{opacity:1;transform:none}}
+@keyframes in-go{from{opacity:0;transform:translateY(-50%) scale(.8)}to{opacity:1;transform:translateY(-50%)}}
+@keyframes in-out{to{opacity:0}}
+@keyframes in-ink{to{color:var(--ink,#0A0A0A)}}
+@keyframes in-grow{to{clip-path:circle(72% at 50% 50%)}}
+@keyframes in-pop{from{transform:translate(-50%,-50%) rotate(var(--r)) scale(0)}}
+@keyframes in-gather{to{left:50%;top:50%;opacity:0;transform:translate(-50%,-50%) rotate(0deg) scale(.2)}}
+@keyframes in-clear{to{background-color:transparent}}
+@keyframes in-fly{to{transform:translate(var(--fx,0px),var(--fy,0px)) scale(var(--fk,1))}}

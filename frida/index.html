@@ -9,6 +9,8 @@
 <link rel="stylesheet" href="theme-b.css">
 <link rel="stylesheet" href="variants.css">
 <link rel="stylesheet" href="site.css">
+<link rel="preload" href="fonts/fredoka-frida-700.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.classList.add("intro-on");window.__introFail=setTimeout(function(){document.documentElement.classList.remove("intro-on")},4000)</script>
 <style>
 :root{ /* plan: telefon širine 390 u sredini, traka dema iznad; jedan ekran u isto vrijeme; žuta samo za naljepnicu i glavnu akciju */
   --bg:#FFFFFF; --ink:#0A0A0A; --muted:#555555; --subtle:#F2F2F2; --accent:#FFE500; --photo:#FFF6B3; --board:#EFEFEF; --danger:#B3261E; --on-accent:#0A0A0A; --tag:#FFE500; --hair:#0A0A0A;
@@ -149,12 +151,11 @@ a.btn{text-decoration:none}
 .empty{grid-column:1/-1;display:flex;flex-direction:column;gap:8px;padding:24px 0}
 </style>
 <section class="screen on" id="s-stvari" aria-label="Stvari">
-  <div class="head">
+  <div class="head one">
     <div class="lockup"><h1 class="wordmark" tabindex="-1" data-focus>frida</h1><span class="tag sm y sticker">sve je besplatno</span></div>
-    <button class="iconbtn" id="search-btn" type="button" data-act="search" aria-label="Pretraži" aria-expanded="false"><svg class="i" aria-hidden="true"><use href="#i-search"/></svg></button>
+    <div class="headtools"><button class="naselje" type="button" data-act="naselja" aria-haspopup="dialog"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg><span id="naselje-label">Sva naselja</span><svg class="i caret" aria-hidden="true"><use href="#i-caret"/></svg></button><button class="iconbtn" id="search-btn" type="button" data-act="search" aria-label="Pretraži" aria-expanded="false"><svg class="i" aria-hidden="true"><use href="#i-search"/></svg></button></div>
   </div>
   <div class="searchrow" id="searchrow" hidden><label class="vh" for="q">Pretraži stvari</label><input id="q" type="search" placeholder="Na primjer: stolica" autocomplete="off"></div>
-  <button class="naselje" type="button" data-act="naselja" aria-haspopup="dialog"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg><span id="naselje-label">Sva naselja</span><svg class="i caret" aria-hidden="true"><use href="#i-caret"/></svg></button>
   <div class="chips" id="cats" role="group" aria-label="Kategorije">
     <button class="chip" type="button" data-act="cat" data-v="sve" aria-pressed="true"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Sve</button>
     <button class="chip" type="button" data-act="cat" data-v="namjestaj" aria-pressed="false">Namještaj</button>
@@ -617,5 +618,6 @@ window.claude?.hot?.snapshot?.(() => S);
 window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data ?? {});
 })();
 </script>
+<script src="intro.js" onerror="document.documentElement.classList.remove('intro-on')"></script>
 </body>
 </html>
