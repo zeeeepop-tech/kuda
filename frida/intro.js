@@ -1,4 +1,4 @@
-/* Uvod pri dolasku na stranicu: poruka u tri kratke scene, oko 4,5 s. Dodir, Enter ili Escape ga preskaču.
+/* Uvod pri dolasku na stranicu: poruka u tri kratke scene, oko 4,6 s. Dodir, Enter ili Escape ga preskaču.
    Uz „smanji kretanje“ nema animacije: dvije sekunde stoji jedna mirna slika s porukom, pa aplikacija.
    Izgled i tok su u site.css; ovdje se uvod samo sastavi, pokrene i skloni. */
 (() => {
@@ -11,18 +11,22 @@
   const reduced = !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
   // stvari u žutoj sceni: fotografija, mjesto sredine (x, y u procentima ekrana), nagib u stepenima, prečnik u pikselima
   const things = [['stolica', 22, 20, -8, 104], ['reket', 76, 15, 10, 92], ['lampa', 84, 36, -6, 84], ['lopta-1', 15, 65, 12, 96], ['solja', 28, 81, -10, 108], ['jelen', 76, 74, 8, 100]];
+  // poruka: dvije crne scene po dva reda, pa riječ u žutoj sceni; ispod znaka stoji naljepnica iz zaglavlja
+  const first = ['Što ti', 'ne treba,'], second = ['brzo dobije', 'novi dom.'], call = 'Pokloni.';
+  const tag = 'sve je <span lang="en">free</span>', whole = first.concat(second).join(' ');
+  const rows = a => a.map(t => `<span>${t}</span>`).join('');
   const el = document.createElement('div');
   el.id = 'intro';
   el.className = reduced ? 'intro' : 'intro wait';
   el.setAttribute('role', 'region');
   el.setAttribute('aria-label', 'Uvod');
   el.innerHTML =
-    '<p class="vh">Tebi višak. Nekome taman. Pokloni. Frida: sve je besplatno.</p>' +
-    '<div class="in-a" aria-hidden="true"><p class="in-l1"><span>Tebi</span><span>višak.</span></p><p class="in-l2"><span>Nekome</span><span>taman.</span></p></div>' +
+    `<p class="vh">${whole} ${call} Frida: ${tag}.</p>` +
+    `<div class="in-a" aria-hidden="true"><p class="in-l1">${rows(first)}</p><p class="in-l2">${rows(second)}</p></div>` +
     '<div class="in-b" aria-hidden="true">' +
       things.map(([id, x, y, r, s], i) => `<img class="in-st" src="img/${id}.jpg" alt="" decoding="async" style="--x:${x}%;--y:${y}%;--r:${r}deg;--s:${s}px;--d:${i * 40}ms">`).join('') +
-      '<p class="in-go">Pokloni.</p></div>' +
-    '<div class="in-c" aria-hidden="true"><p class="in-logo">frida</p><p class="in-tag">sve je besplatno</p><p class="in-msg">Tebi višak. Nekome taman.</p></div>' +
+      `<p class="in-go">${call}</p></div>` +
+    `<div class="in-c" aria-hidden="true"><p class="in-logo">frida</p><p class="in-tag"><span>${tag}</span></p><p class="in-msg">${whole}</p></div>` +
     '<button type="button" class="in-skip" aria-label="Preskoči uvod">Preskoči</button>';
   app.appendChild(el);
 
@@ -73,6 +77,6 @@
   el.addEventListener('click', end);
   document.addEventListener('keydown', e => { if (!over && (e.key === 'Escape' || e.key === 'Enter')) end(); });
   // riječi kreću tek kad je font tu, da se slova ne zamijene usred uvoda; čeka se najduže 0,9 s
-  const font = document.fonts && document.fonts.load ? document.fonts.load('700 60px Fredoka', 'Tebi višak') : Promise.resolve();
+  const font = document.fonts && document.fonts.load ? document.fonts.load('700 60px Fredoka', whole) : Promise.resolve();
   Promise.race([font, new Promise(r => setTimeout(r, 900))]).then(start, start);
 })();
