@@ -1,33 +1,35 @@
 window.KUDA_DATA = {
-  "generated_at": "2026-12-30T16:48:20+01:00",
+  "generated_at": "2026-12-31T06:23:24+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
   "log": [
-    "Narodno pozorište RS: REST API, 10 events",
+    "Narodno pozorište RS: REST API, 9 events",
     "Banski dvor: REST API, 0 events",
     "WARNING: Banski dvor gave 0 events. The site may have changed.",
     "Gradsko pozorište Jazavac: repertoire page, 6 shows (6 with a start time)",
     "Dječije pozorište RS: repertoire, 0 shows playing, 0 performances coming up",
     "WARNING: Dječije pozorište RS gave 0 events. The site may have changed.",
     "SC Borik: table on /?page_id=6913, 79 rows with a date",
+    "Gigstix: event page https://gigstix.ba/event/docek-nove-godine-banja-luka-31-decembar-2026/ failed (HTTP 522)",
     "Gigstix: listing, 2 events in Banja Luka",
-    "Cinestar Delta Planet: programme, 21 films, 89 film-days",
-    "Sheet Palas: 7 films, 7 film-days, 24.12.–30.12.",
+    "Cinestar Delta Planet: programme, 18 films, 82 film-days",
+    "Sheet Palas: skipped, the programme ended on 30.12.2026 (paste the new one)",
     "Sheet Uskoro: 27 announced film-days",
-    "Sheet: 23 events added by hand (17 from the form), 17 picture swaps, 7 rows in Sakrij",
+    "Sheet: 18 events added by hand (15 from the form), 17 picture swaps, 7 rows in Sakrij",
     "WARNING: Instagram radar: the token stopped working (API access blocked.). Meta blocked the access: look for an alert on the app's Dashboard at developers.facebook.com and for a security check on facebook.com, then make a new Page token in Graph API Explorer and save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions.",
-    "Narodno pozorište RS: photos for 6 of 9 plays",
+    "Narodno pozorište RS: photos for 6 of 8 plays",
     "Sheet: could not find \"Sumrak bogova - uživo\" on TMDB; check the film in its Slika column",
     "Sheet: could not find \"Ostani\" on TMDB; check the film in its Slika column",
     "Sheet: could not find \"Cosi fan tutte - uživo\" on TMDB; check the film in its Slika column",
-    "TMDB: sharper pictures for 33 of 36 films (25 looked up now)",
+    "TMDB: sharper pictures for 27 of 30 films (23 looked up now)",
     "Premieres: Braća Maserati (Premijera, 18.02.), Bunker (Premijera, 28.01.), Cosi fan tutte - uživo (Premijera, 23.02.), Debi (Premijera, 31.12.), Djeca krvi i kosti (Premijera, 21.01.), Gatto (Premijera, 04.03.), Gospodari rata (Premijera, 21.01.), Karoshi (Premijera, 04.02.), Klatno tame (Premijera, 31.12.), Ledeno doba: Vulkan se budi (Premijera, 04.02.), Mačke mumije 2 (Premijera, 14.01.), Ostani (Premijera, 04.02.), Pčelar 2 (Premijera, 14.01.), Ratovi zvijezda - 50. godišnjica (Premijera, 18.02.), Rijeka (Premijera, 28.01.), Sumrak bogova - uživo (Premijera, 03.02.), Sve je samo iluzija (Premijera, 07.01.), Twice: This Is For... You (Premijera, 04.02.), Umjetna inteligencija (Premijera, 07.01.), Vukodlak (Premijera, 14.01.), Zvjerolucija (Pretpremijera, 31.12.), Žena i pas (Premijera, 11.02.)",
     "Sheet Sakrij: 0 events hidden · rows with nothing on the site now: 2, 3, 4, 5, 6, 7, 8"
   ],
   "problems": [
     "WARNING: Banski dvor gave 0 events. The site may have changed.",
     "WARNING: Dječije pozorište RS gave 0 events. The site may have changed.",
+    "Sheet Palas: skipped, the programme ended on 30.12.2026 (paste the new one)",
     "WARNING: Instagram radar: the token stopped working (API access blocked.). Meta blocked the access: look for an alert on the app's Dashboard at developers.facebook.com and for a security check on facebook.com, then make a new Page token in Graph API Explorer and save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions.",
     "Sheet: could not find \"Sumrak bogova - uživo\" on TMDB; check the film in its Slika column",
     "Sheet: could not find \"Ostani\" on TMDB; check the film in its Slika column",
@@ -127,12 +129,12 @@ window.KUDA_DATA = {
     "dina: treci dio": {
       "first": "2026-12-15",
       "added": "2026-12-13",
-      "seen": "2026-12-30"
+      "seen": "2026-12-31"
     },
     "osvetnici: uspon doktora dooma": {
       "first": "2026-12-16",
       "added": "2026-12-13",
-      "seen": "2026-12-30"
+      "seen": "2026-12-31"
     },
     "godina nulta: kristovo rodjenje": {
       "first": "2026-12-13",
@@ -142,12 +144,12 @@ window.KUDA_DATA = {
     "asterix: kraljevstvo nubije": {
       "first": "2026-12-13",
       "added": null,
-      "seen": "2026-12-30"
+      "seen": "2026-12-31"
     },
     "jumanji: otvoreni svijet": {
       "first": "2026-12-23",
       "added": "2026-12-13",
-      "seen": "2026-12-30"
+      "seen": "2026-12-31"
     },
     "boiuna demon amazone": {
       "first": "2026-12-13",
@@ -187,7 +189,7 @@ window.KUDA_DATA = {
     "hexe: kraljevstvo carolije": {
       "first": "2026-12-13",
       "added": null,
-      "seen": "2026-12-30"
+      "seen": "2026-12-31"
     },
     "dozvola za nove fockere": {
       "first": "2026-12-13",
@@ -202,7 +204,7 @@ window.KUDA_DATA = {
     "macak u sesiru": {
       "first": "2026-12-13",
       "added": null,
-      "seen": "2026-12-30"
+      "seen": "2026-12-31"
     },
     "zivotinjska farma": {
       "first": "2026-12-13",
@@ -262,7 +264,7 @@ window.KUDA_DATA = {
     "angry birds film 3": {
       "first": "2026-12-24",
       "added": "2026-12-20",
-      "seen": "2026-12-30"
+      "seen": "2026-12-31"
     },
     "fantom opere": {
       "first": "2026-12-24",
@@ -272,7 +274,7 @@ window.KUDA_DATA = {
     "zvjerolucija": {
       "first": "2026-12-31",
       "added": "2026-12-24",
-      "seen": "2026-12-30"
+      "seen": "2026-12-31"
     },
     "angry birds 3 film": {
       "first": "2026-12-24",
@@ -292,20 +294,20 @@ window.KUDA_DATA = {
     "umjetna inteligencija": {
       "first": "2027-01-07",
       "added": "2026-12-30",
-      "seen": "2026-12-30"
+      "seen": "2026-12-31"
     },
     "debi": {
       "first": "2026-12-31",
       "added": "2026-12-30",
-      "seen": "2026-12-30"
+      "seen": "2026-12-31"
     },
     "klatno tame": {
       "first": "2026-12-31",
       "added": "2026-12-30",
-      "seen": "2026-12-30"
+      "seen": "2026-12-31"
     }
   },
-  "count": 153,
+  "count": 133,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -336,608 +338,6 @@ window.KUDA_DATA = {
       "description": "Izložba slika i fotografija o ateljeima i radnim prostorima srpskih umjetnika, od kraja XIX do kraja XX vijeka. Uz originalna djela tu su arhivske fotografije i biografska građa, kao i virtuelni prikazi ateljea Đorđa Jovanovića i Milana Konjovića. Predstavljeno je deset autora: Paja Jovanović, Đorđe Jovanović, Stevan Aleksić, Petar Dobrović, Milan Konjović, Milenko Šerban, Ivan Tabaković, Ljubica Cuca Sokić, Ivanka Acin i Vera Zarić. Izložba je nastala u saradnji sa Galerijom Matice srpske iz Novog Sada, povodom 200 godina Matice srpske, i traje do 24. januara 2027.",
       "source": "kuda.",
       "score": 7
-    },
-    {
-      "id": "rucno-20261223-izlozba-izmedju-kontrakcije-i-ekspanzije",
-      "title": "Izložba „Između kontrakcije i ekspanzije“ Milana Krajno",
-      "category": "Izložbe",
-      "start": "2026-12-23T19:00:00+01:00",
-      "end": "2026-12-30T23:59:00+01:00",
-      "all_day": false,
-      "venue": "Banski dvor Kulturni centar",
-      "hall": "Veliki izložbeni salon",
-      "price": "Besplatno",
-      "image": "https://drive.google.com/thumbnail?id=1z4X9TbsGLKqptMl74OjVlQdvsAFbOAOu&sz=w2000",
-      "url": "https://banskidvor.org/event/otvaranje-izlozbe-izmedju-kontrakcije-i-ekspanzije-autora-milana-krajnovica/",
-      "description": "Izložba radova \"Između kontrakcije i ekspanzije\" akademskog umjetnika Milana Krajnovića publici donosi jedinstveno vizuelno istraživanje odnosa forme i praznine, crnog i bijelog, sažimanja i širenja.",
-      "source": "kuda.",
-      "score": 13
-    },
-    {
-      "id": "cp-angry-birds-film-3-20261230",
-      "kind": "kino",
-      "title": "Angry Birds Film 3",
-      "film": "Angry Birds Film 3",
-      "category": "Kino",
-      "start": "2026-12-30T15:30:00+01:00",
-      "all_day": false,
-      "venue": "Cineplexx Palas",
-      "showtimes": [
-        {
-          "time": "15:30",
-          "format": "2D"
-        },
-        {
-          "time": "16:30",
-          "format": "3D"
-        }
-      ],
-      "note": "Sinhronizovano · Novo na repertoaru",
-      "image": "https://image.tmdb.org/t/p/w780/idFS5iEF1CitUWAaezrQW7y69CL.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
-      "image_credit": "TMDB",
-      "url": "https://www.cineplexxpalas.ba/",
-      "description": "Ove zime, jedna ljutita ptica imaće najveći izazov do sada, da preživi roditeljstvo a usput i spasi svijet!",
-      "source": "Cineplexx Palas",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/bFR8ldO9h3ROEzocDsPQEbRArMV.jpg",
-        "https://image.tmdb.org/t/p/w1280/dPTnuavr8eQ4kJXHBOEJczBYemP.jpg",
-        "https://image.tmdb.org/t/p/w1280/3Wm2WzM4nmK8JHldvET7BxR9N1P.jpg",
-        "https://image.tmdb.org/t/p/w1280/1UxNHqhSoFvNDPyilMZxScEpdhU.jpg"
-      ]
-    },
-    {
-      "id": "cp-divlja-noc-2-20261230",
-      "kind": "kino",
-      "title": "Divlja noć 2",
-      "film": "Divlja noć 2",
-      "category": "Kino",
-      "start": "2026-12-30T15:40:00+01:00",
-      "all_day": false,
-      "venue": "Cineplexx Palas",
-      "genre": "Komedija, akcija",
-      "duration": "1h 50min",
-      "showtimes": [
-        {
-          "time": "15:40"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/xg3NC48ajkI6in4M6NbvYKg7Z4o.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
-      "image_credit": "TMDB",
-      "url": "https://www.cineplexxpalas.ba/",
-      "description": "Režija: Tommy Wirkola. Uloge: Kristen Bell, David Harbour, Jared Harris, Daniela Melchior, Andrew Bachelor, Joe Pantoliano.",
-      "source": "Cineplexx Palas",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/78dChJs7doULSEhIiOvGUcXQRGU.jpg",
-        "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
-        "https://image.tmdb.org/t/p/w1280/uvYnQE4I40J5vtj2acWYWSlv672.jpg",
-        "https://image.tmdb.org/t/p/w1280/lfPNThHydiFJ9CBkO0T0EUPAhn3.jpg"
-      ]
-    },
-    {
-      "id": "cp-osvetnici-uspon-doktora-dooma-20261230",
-      "kind": "kino",
-      "title": "Osvetnici: Uspon Doktora Dooma",
-      "film": "Osvetnici: Uspon Doktora Dooma",
-      "category": "Kino",
-      "start": "2026-12-30T15:50:00+01:00",
-      "all_day": false,
-      "venue": "Cineplexx Palas",
-      "genre": "Akcija, SF",
-      "duration": "2h 30min",
-      "showtimes": [
-        {
-          "time": "15:50",
-          "format": "2D"
-        },
-        {
-          "time": "17:30",
-          "format": "3D"
-        },
-        {
-          "time": "19:00",
-          "format": "2D"
-        },
-        {
-          "time": "20:30",
-          "format": "3D"
-        },
-        {
-          "time": "21:50",
-          "format": "2D"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-      "image_credit": "TMDB",
-      "url": "https://www.cineplexxpalas.ba/",
-      "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…\n\nRežija: Anthony Russo, Joe Russo. Uloge: Robert Downey Jr., Pedro Pascal, Chris Hemsworth, Vanessa Kirby, Anthony Mackie, Sebastian Stan, Florence Pugh, Ebon Moss-Bachrach, Simu Liu, Rebecca Romijn, Chris Evans.",
-      "source": "Cineplexx Palas",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
-        "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
-        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
-        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg"
-      ]
-    },
-    {
-      "id": "cp-jumanji-otvoreni-svijet-20261230",
-      "kind": "kino",
-      "title": "Jumanji: Otvoreni svijet",
-      "film": "Jumanji: Otvoreni svijet",
-      "category": "Kino",
-      "start": "2026-12-30T16:40:00+01:00",
-      "all_day": false,
-      "venue": "Cineplexx Palas",
-      "showtimes": [
-        {
-          "time": "16:40",
-          "format": "3D"
-        },
-        {
-          "time": "17:40",
-          "format": "3D"
-        },
-        {
-          "time": "18:40",
-          "format": "3D"
-        },
-        {
-          "time": "20:00",
-          "format": "2D"
-        },
-        {
-          "time": "22:20",
-          "format": "2D"
-        }
-      ],
-      "note": "Novo na repertoaru",
-      "image": "https://image.tmdb.org/t/p/w780/3N1f9Ht3WFvjYgFur6lkryDXt68.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
-      "image_credit": "TMDB",
-      "url": "https://www.cineplexxpalas.ba/",
-      "description": "Ovog Božića, Dwayne Johnson, Kevin Hart, Jack Black i Karen Gillan ponovno se okupljaju u filmu Jumanji: Otvoreni svijet, urnebesnom finalnom nastavku globalno omiljene akcijsko-avanturističke trilogije. Naši su heroji i prije uspijevali pobjeći iz opasnih džungli Jumanjija, no…",
-      "source": "Cineplexx Palas",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/y959Geigvoqahys9jBEs05aPLC0.jpg",
-        "https://image.tmdb.org/t/p/w1280/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
-        "https://image.tmdb.org/t/p/w1280/3u8KLfkVDBwim7XAqMan5zXtber.jpg",
-        "https://image.tmdb.org/t/p/w1280/pYN5Zjc3l1hj2hMeBbzRYDYTC1E.jpg"
-      ]
-    },
-    {
-      "id": "rucno-20261230-snjeskovo-projekcije-ruskih-animiranih-f",
-      "title": "Snješkovo: Projekcije ruskih animiranih filmova",
-      "category": "Za djecu",
-      "start": "2026-12-30T17:00:00+01:00",
-      "all_day": false,
-      "venue": "Dječije pozorište Republike Srpske",
-      "image": "https://image.tmdb.org/t/p/w780/4I4OzVEygHZcP7bt7J9q3FQBx3C.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/ggDZHgNwsyud9zhh7D6Xa825IHh.jpg",
-      "image_credit": "TMDB",
-      "url": "https://www.instagram.com/p/DgzZGjhorum/",
-      "description": "Projekcije ruskih crtanih filmova od 17 do 20 časova: „Lepinja“, „Odvažna mama“, „Leteći dječak“ i „Leteći tata“. Svi filmovi su sinhronizovani na srpski jezik. Dio Snješkova, prazničnog programa Dječijeg pozorišta Republike Srpske.",
-      "source": "kuda.",
-      "score": 6,
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/ltXQw8vvGPuL32MWZQe5PtoRGSe.jpg",
-        "https://image.tmdb.org/t/p/w1280/mRse7pHplvJY7eEb9tSmGCLRY26.jpg",
-        "https://image.tmdb.org/t/p/w1280/24PFkbPtN5WmxnCank1T04XFT7Y.jpg",
-        "https://image.tmdb.org/t/p/w1280/uTg0FW1MawfJFgoynYFglfUpO9O.jpg"
-      ]
-    },
-    {
-      "id": "cs-6612-20261230",
-      "kind": "kino",
-      "title": "Osvetnici: Uspon Doktora Dooma - Infinity Vision",
-      "film": "Osvetnici: Uspon Doktora Dooma",
-      "category": "Kino",
-      "start": "2026-12-30T17:00:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "SF",
-      "duration": "2h 31min",
-      "showtimes": [
-        {
-          "time": "17:00",
-          "hall": "Sala 1",
-          "format": "3D - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/42F01000023IXUNOEM"
-        },
-        {
-          "time": "18:45",
-          "hall": "Sala 6",
-          "format": "4DX - 3D - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/F7F01000023IXUNOEM"
-        },
-        {
-          "time": "20:00",
-          "hall": "Sala 1",
-          "format": "3D - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/A2F01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/6612",
-      "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
-      "source": "Cinestar Delta Planet",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
-        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
-        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
-        "https://image.tmdb.org/t/p/w1280/vEfc6KRianTgAw66NXxNtHX0zap.jpg"
-      ]
-    },
-    {
-      "id": "cs-6359-20261230",
-      "kind": "kino",
-      "title": "Dina: Treći dio",
-      "film": "Dina: Treći dio",
-      "category": "Kino",
-      "start": "2026-12-30T17:30:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "SF",
-      "duration": "2h 30min",
-      "showtimes": [
-        {
-          "time": "17:30",
-          "hall": "Sala 3",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dina-treci-dio/15F01000023IXUNOEM"
-        },
-        {
-          "time": "20:30",
-          "hall": "Sala 3",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dina-treci-dio/75F01000023IXUNOEM"
-        },
-        {
-          "time": "21:45",
-          "hall": "Sala 6",
-          "format": "4DX - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dina-treci-dio/58F01000023IXUNOEM"
-        },
-        {
-          "time": "22:40",
-          "hall": "Sala 2",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dina-treci-dio/79F01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dina-treci-dio/6359",
-      "description": "Finale trilogije donosi snažniji, brži i vizualno impresivniji spektakl. Radnja se odvija 17 godina nakon prethodnog poglavlja i baca nas ravno u sudbonosni uspon Paula Atreidesa – čovjeka koji više nije samo nasljednik, već arhitekt vlastite, gotovo božanske sudbine. Drevni…",
-      "source": "Cinestar Delta Planet",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
-        "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
-        "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
-        "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
-      ]
-    },
-    {
-      "id": "cp-saligia-20261230",
-      "kind": "kino",
-      "title": "Saligia",
-      "film": "Saligia",
-      "category": "Kino",
-      "start": "2026-12-30T17:50:00+01:00",
-      "all_day": false,
-      "venue": "Cineplexx Palas",
-      "showtimes": [
-        {
-          "time": "17:50"
-        }
-      ],
-      "note": "Novo na repertoaru",
-      "image": "https://image.tmdb.org/t/p/w780/qqYr2WVoEqHyLXjv9qk1sAZ5lG0.jpg",
-      "image_credit": "TMDB",
-      "url": "https://www.cineplexxpalas.ba/",
-      "source": "Cineplexx Palas"
-    },
-    {
-      "id": "cs-6631-20261230",
-      "kind": "kino",
-      "title": "Jumanji: Otvoreni svijet",
-      "film": "Jumanji: Otvoreni svijet",
-      "category": "Kino",
-      "start": "2026-12-30T17:55:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Avantura",
-      "duration": "2h 1min",
-      "showtimes": [
-        {
-          "time": "17:55",
-          "hall": "Sala 2",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/jumanji-otvoreni-svijet/D3F01000023IXUNOEM"
-        },
-        {
-          "time": "20:15",
-          "hall": "Sala 2",
-          "format": "3D - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/jumanji-otvoreni-svijet/34F01000023IXUNOEM"
-        },
-        {
-          "time": "22:00",
-          "hall": "Sala 5",
-          "format": "SCREENX - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/jumanji-otvoreni-svijet/07F01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/3N1f9Ht3WFvjYgFur6lkryDXt68.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/jumanji-otvoreni-svijet/6631",
-      "description": "Ovog Božića, Dwayne Johnson, Kevin Hart, Jack Black i Karen Gillan ponovno se okupljaju u filmu Jumanji: Otvoreni svijet, urnebesnom finalnom nastavku globalno omiljene akcijsko-avanturističke trilogije. Naši su heroji i prije uspijevali pobjeći iz opasnih džungli Jumanjija, no…",
-      "source": "Cinestar Delta Planet",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/y959Geigvoqahys9jBEs05aPLC0.jpg",
-        "https://image.tmdb.org/t/p/w1280/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
-        "https://image.tmdb.org/t/p/w1280/3u8KLfkVDBwim7XAqMan5zXtber.jpg",
-        "https://image.tmdb.org/t/p/w1280/pYN5Zjc3l1hj2hMeBbzRYDYTC1E.jpg"
-      ]
-    },
-    {
-      "id": "cs-6607-20261230",
-      "kind": "kino",
-      "title": "Asterix: Kraljevstvo Nubije",
-      "film": "Asterix: Kraljevstvo Nubije",
-      "category": "Kino",
-      "start": "2026-12-30T18:15:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Animirani",
-      "duration": "1h 26min",
-      "showtimes": [
-        {
-          "time": "18:15",
-          "hall": "Sala 4",
-          "format": "SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/asterix-kraljevstvo-nubije/7AF01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/qiJcTzvbjbqDNa4paTkOpRrzH6x.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/sXkqpLj3Ew146Qxuq7SSodKW0xv.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/asterix-kraljevstvo-nubije/6607",
-      "description": "Najhrabriji galski junaci ponovno kreću u nezaboravnu pustolovinu – samo što su ovog puta neustrašivi ratnici pretvoreni u nestašnu djecu! Kada rijedak eliksir mladosti slučajno završi u čarobnom napitku, nepokorivi Gali pretvore se u bezopasne mališane. Kako bi pronašli…",
-      "source": "Cinestar Delta Planet",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/31GB26r31KkcU0IdhYRj8F8KmGc.jpg",
-        "https://image.tmdb.org/t/p/w1280/r8FljaXNSvCLvIRa7GNVcNQ0UQg.jpg",
-        "https://image.tmdb.org/t/p/w1280/kSO0Cex3UlD6lqsugSNmkGLSp1K.jpg",
-        "https://image.tmdb.org/t/p/w1280/8vkIVXQDQTIAigGgYiylrKDvOP1.jpg"
-      ]
-    },
-    {
-      "id": "cp-dina-treci-dio-20261230",
-      "kind": "kino",
-      "title": "Dina: Treći dio",
-      "film": "Dina: Treći dio",
-      "category": "Kino",
-      "start": "2026-12-30T18:45:00+01:00",
-      "all_day": false,
-      "venue": "Cineplexx Palas",
-      "genre": "Akcija, SF, avantura",
-      "duration": "2h 30min",
-      "showtimes": [
-        {
-          "time": "18:45"
-        },
-        {
-          "time": "20:50"
-        },
-        {
-          "time": "21:35"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-      "image_credit": "TMDB",
-      "url": "https://www.cineplexxpalas.ba/",
-      "description": "Finale trilogije donosi snažniji, brži i vizualno impresivniji spektakl. Radnja se odvija 17 godina nakon prethodnog poglavlja i baca nas ravno u sudbonosni uspon Paula Atreidesa – čovjeka koji više nije samo nasljednik, već arhitekt vlastite, gotovo božanske sudbine. Drevni…\n\nRežija: Denis Villeneuve. Uloge: Jason Momoa, Florence Pugh, Timothée Chalamet, Zendaya.",
-      "source": "Cineplexx Palas",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
-        "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
-        "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
-        "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
-      ]
-    },
-    {
-      "id": "rucno-20261230-koncert-ansambla-banjalucki-vez",
-      "title": "Koncert ansambla „Banjalučki vez“",
-      "category": "Muzika",
-      "start": "2026-12-30T19:00:00+01:00",
-      "all_day": false,
-      "venue": "Banski dvor Kulturni centar",
-      "hall": "Vijećnica",
-      "price": "Besplatno",
-      "image": "https://drive.google.com/thumbnail?id=1ZV5mUygGO_O0SZMcITv1dBRE3_bC09LX&sz=w2000",
-      "url": "https://www.facebook.com/photo.php?fbid=1196629853016981&set=pb.100080099322640.-2207520000&type=3",
-      "description": "Novogodišnji koncert, završni nastup ansambla „Banjalučki vez“ u 2026. godini i njihov 35. ove godine, rekordan po broju nastupa. Gosti su književnica Sava Guslov Marčeta i učenica Tea Stevandić na violini, uz korepeticiju profesorice Sanje Šeranić.",
-      "source": "kuda.",
-      "score": 8
-    },
-    {
-      "id": "cs-6517-20261230",
-      "kind": "kino",
-      "title": "Osvetnici: Uspon Doktora Dooma",
-      "film": "Osvetnici: Uspon Doktora Dooma",
-      "category": "Kino",
-      "start": "2026-12-30T19:00:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "SF",
-      "duration": "2h 30min",
-      "showtimes": [
-        {
-          "time": "19:00",
-          "hall": "Sala 5",
-          "format": "SCREENX - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma/A6F01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma/6517",
-      "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
-      "source": "Cinestar Delta Planet",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
-        "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
-        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
-        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg"
-      ]
-    },
-    {
-      "id": "rucno-20261230-vagon-movie-night",
-      "title": "Vagon Movie Night",
-      "category": "Film",
-      "start": "2026-12-30T20:00:00+01:00",
-      "all_day": false,
-      "venue": "Vagon Gallery",
-      "price": "Besplatno",
-      "image": "https://drive.google.com/thumbnail?id=1-PQrHd_nVFzM9DtD2Nh-nktts219xwCi&sz=w2000",
-      "url": "https://www.instagram.com/vagongallery/",
-      "description": "Za kraj godine Vagon poziva na još jedno okupljanje, druženje i film.",
-      "source": "kuda.",
-      "score": 6
-    },
-    {
-      "id": "np-25823",
-      "title": "Karmen – jedna tragedija (Opera u jednom činu)",
-      "title_original": "Кармен – једна трагедија (Опера у једном чину)",
-      "category": "Muzika",
-      "start": "2026-12-30T20:00:00+01:00",
-      "end": "2026-12-30T21:15:00+01:00",
-      "all_day": false,
-      "venue": "Narodno pozorište Republike Srpske",
-      "hall": "Velika scena",
-      "image": "https://www.np.rs.ba/wp-content/uploads/2023/12/opera-karmen-17.jpg",
-      "url": "https://www.np.rs.ba/predstava/karmen-%d1%98edna-tragedi%d1%98a-opera-u-%d1%98ednom-cinu/",
-      "description": "Autor: Žorž Bize. Režija: Milan Nešković. Igraju: Sofija Petrović, Marko Živković, Milica Damjanac, Vuk Zekić i drugi. Karmen, prva operska romska heroina, ne priča samo priču o velikoj ljubavi i tragediji, već, pre svega, govori o slobodi, o slobodi bivstvovanja, delovanja i naposletku, o slobodi prava na izbor i slobodnu ljubav.",
-      "source": "Narodno pozorište RS",
-      "score": 45
-    },
-    {
-      "id": "cs-6625-20261230",
-      "kind": "kino",
-      "title": "Fantom opere",
-      "film": "Fantom opere",
-      "category": "Kino",
-      "start": "2026-12-30T20:00:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Fantazija",
-      "duration": "2h 14min",
-      "showtimes": [
-        {
-          "time": "20:00",
-          "hall": "Sala 4",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/fantom-opere/DAF01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/aTsp2VTaCBiGs8w05OTXfD97FRZ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/gCzcARFFx50QCeFSh0zKsn734wi.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/fantom-opere/6625",
-      "description": "Deva Cassel u glavnoj ulozi donosi novu dozu zavodljivosti i jeze u svijet Fantoma iz opere — književnog klasika Gastona Lerouxa koji je nadahnuo svjetski poznati mjuzikl. Mladoj plesačici Anastasiji ostvaruje se san kada se pridruži slavnoj pariškoj opernoj kući Palais Garnier…",
-      "source": "Cinestar Delta Planet",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/p3P0eTh8AnqauhRZg0wgoBFvcjF.jpg",
-        "https://image.tmdb.org/t/p/w1280/t5PCMkCWIPc8Yqt9Ofj8gLv66RG.jpg",
-        "https://image.tmdb.org/t/p/w1280/mhjCZJZSwuYD7ZGmkVI5lXLqjXJ.jpg",
-        "https://image.tmdb.org/t/p/w1280/8AwOrRYCE0sDRb4j093VMjoMV1l.jpg"
-      ]
-    },
-    {
-      "id": "cp-dozvola-za-nove-fockere-20261230",
-      "kind": "kino",
-      "title": "Dozvola za nove Fockere",
-      "film": "Dozvola za nove Fockere",
-      "category": "Kino",
-      "start": "2026-12-30T20:15:00+01:00",
-      "all_day": false,
-      "venue": "Cineplexx Palas",
-      "genre": "Komedija",
-      "duration": "1h 45min",
-      "showtimes": [
-        {
-          "time": "20:15"
-        },
-        {
-          "time": "22:15"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
-      "image_credit": "TMDB",
-      "url": "https://www.cineplexxpalas.ba/",
-      "description": "Režija: John Hamburg. Uloge: Owen Wilson, Ben Stiller, Robert De Niro, Beanie Feldstein, Ariana Grande, Eduardo Franco, Blythe Danner, Teri Polo, Skyler Gisondo.",
-      "source": "Cineplexx Palas",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
-        "https://image.tmdb.org/t/p/w1280/1zcCFBcqEQtAtXDh6EoBPy16RLR.jpg",
-        "https://image.tmdb.org/t/p/w1280/gxzFbGgGugDNXdLNPjB5RaTbAXN.jpg",
-        "https://image.tmdb.org/t/p/w1280/AttXyiHvoOlqYXmAgO8EmgSt5ZC.jpg"
-      ]
-    },
-    {
-      "id": "rucno-20261230-the-first-countdown-kristijan-molnar-b2b",
-      "title": "The First Countdown: Kristijan Molnar b2b After Affair",
-      "category": "Muzika",
-      "start": "2026-12-30T22:00:00+01:00",
-      "all_day": false,
-      "venue": "KSET",
-      "price": "10 KM",
-      "image": "https://drive.google.com/thumbnail?id=1Nvsxe-rPWyfWz66B2z7G6rgAdDrTTCaa&sz=w2000",
-      "url": "https://www.instagram.com/p/DhLQISUNCDa/",
-      "description": "Kristijan Molnar i After Affair puštaju zajedno, b2b, cijelu noć. Početak u 22 sata.",
-      "source": "kuda.",
-      "score": 6
-    },
-    {
-      "id": "cs-6623-20261230",
-      "kind": "kino",
-      "title": "Boiúna demon Amazone",
-      "film": "Boiúna demon Amazone",
-      "category": "Kino",
-      "start": "2026-12-30T22:35:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Horor",
-      "duration": "1h 44min",
-      "showtimes": [
-        {
-          "time": "22:35",
-          "hall": "Sala 4",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/boiuna-demon-amazone/3BF01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/tENVMxKvOkslv8kagVNdIEQ13RT.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/grYvFUiuzBdKQjtcuV7UWRRvAyr.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/boiuna-demon-amazone/6623",
-      "description": "Ogromna zmija. Još veći teror. Ovo se gleda na velikom platnu. Duboko u Amazoni, medicinska misija pretvara se u borbu za opstanak kada se probudi Boiúna, golema drevna grabežljivica, kako bi ponovno zavladala svojim teritorijem. U džungli u kojoj priroda ima apsolutnu moć, ona…",
-      "source": "Cinestar Delta Planet",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/khwKaOfPN3dYuDYjtzuUUJCLsTk.jpg",
-        "https://image.tmdb.org/t/p/w1280/t1E3oZcpzMBJ6Gkgu1UMN6Ml15p.jpg",
-        "https://image.tmdb.org/t/p/w1280/4UUUB9c4GT7pWlBE3DyK0T7FqLC.jpg",
-        "https://image.tmdb.org/t/p/w1280/nyDJvkbNGMa31huBvyAgryg0PeM.jpg"
-      ]
     },
     {
       "id": "rucno-20261231-denizz-forest-people-i-michael-horse",
@@ -1095,7 +495,6 @@ window.KUDA_DATA = {
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/angry-birds-film-3/42011000023IXUNOEM"
         }
       ],
-      "note": "Pretpremijera",
       "image": "https://image.tmdb.org/t/p/w780/idFS5iEF1CitUWAaezrQW7y69CL.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
       "image_credit": "TMDB",
@@ -1411,7 +810,6 @@ window.KUDA_DATA = {
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/angry-birds-film-3/33011000023IXUNOEM"
         }
       ],
-      "note": "Pretpremijera",
       "image": "https://image.tmdb.org/t/p/w780/idFS5iEF1CitUWAaezrQW7y69CL.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
       "image_credit": "TMDB",
@@ -1768,7 +1166,6 @@ window.KUDA_DATA = {
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/angry-birds-film-3/83011000023IXUNOEM"
         }
       ],
-      "note": "Pretpremijera",
       "image": "https://image.tmdb.org/t/p/w780/idFS5iEF1CitUWAaezrQW7y69CL.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
       "image_credit": "TMDB",
@@ -2256,7 +1653,6 @@ window.KUDA_DATA = {
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/angry-birds-film-3/93011000023IXUNOEM"
         }
       ],
-      "note": "Pretpremijera",
       "image": "https://image.tmdb.org/t/p/w780/idFS5iEF1CitUWAaezrQW7y69CL.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
       "image_credit": "TMDB",
@@ -2781,7 +2177,6 @@ window.KUDA_DATA = {
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/angry-birds-film-3/A3011000023IXUNOEM"
         }
       ],
-      "note": "Pretpremijera",
       "image": "https://image.tmdb.org/t/p/w780/idFS5iEF1CitUWAaezrQW7y69CL.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
       "image_credit": "TMDB",
@@ -3255,7 +2650,6 @@ window.KUDA_DATA = {
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/angry-birds-film-3/B3011000023IXUNOEM"
         }
       ],
-      "note": "Pretpremijera",
       "image": "https://image.tmdb.org/t/p/w780/idFS5iEF1CitUWAaezrQW7y69CL.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
       "image_credit": "TMDB",
@@ -3705,7 +3099,6 @@ window.KUDA_DATA = {
           "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/angry-birds-film-3/BDF01000023IXUNOEM"
         }
       ],
-      "note": "Pretpremijera",
       "image": "https://image.tmdb.org/t/p/w780/idFS5iEF1CitUWAaezrQW7y69CL.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
       "image_credit": "TMDB",
@@ -4041,10 +3434,10 @@ window.KUDA_DATA = {
       "description": "Redatelj Luca Guadagnino okuplja Andrewa Garfielda, oskarovca Marka Rylancea i Yuru Borisova u priči o nastanku OpenAI-ja i utrci za prevlast nad tehnologijom koja bi mogla zauvijek promijeniti čovječanstvo. Kada računalni znanstvenik Ilja Suckever i pionir umjetne…",
       "source": "Cineplexx Palas",
       "gallery": [
+        "https://image.tmdb.org/t/p/w1280/Aq3Tlm44enzAL8imUMskqRLQbrw.jpg",
         "https://image.tmdb.org/t/p/w1280/eDDLyGyMkYwcpINifQWbqOI5goN.jpg",
         "https://image.tmdb.org/t/p/w1280/qT1m1WfdUpx56jiEtXqb2QKsOG1.jpg",
-        "https://image.tmdb.org/t/p/w1280/phWDsVnIRcO4SI8ZHqxcU6qfbbx.jpg",
-        "https://image.tmdb.org/t/p/w1280/qt79gpmITExaeb3Y74gxgkVSvaZ.jpg"
+        "https://image.tmdb.org/t/p/w1280/phWDsVnIRcO4SI8ZHqxcU6qfbbx.jpg"
       ],
       "premiere": "Premijera"
     },
@@ -4081,10 +3474,10 @@ window.KUDA_DATA = {
       "description": "Redatelj Luca Guadagnino okuplja Andrewa Garfielda, oskarovca Marka Rylancea i Yuru Borisova u priči o nastanku OpenAI-ja i utrci za prevlast nad tehnologijom koja bi mogla zauvijek promijeniti čovječanstvo. Kada računalni znanstvenik Ilja Suckever i pionir umjetne…",
       "source": "Cinestar Delta Planet",
       "gallery": [
+        "https://image.tmdb.org/t/p/w1280/Aq3Tlm44enzAL8imUMskqRLQbrw.jpg",
         "https://image.tmdb.org/t/p/w1280/eDDLyGyMkYwcpINifQWbqOI5goN.jpg",
         "https://image.tmdb.org/t/p/w1280/qT1m1WfdUpx56jiEtXqb2QKsOG1.jpg",
-        "https://image.tmdb.org/t/p/w1280/phWDsVnIRcO4SI8ZHqxcU6qfbbx.jpg",
-        "https://image.tmdb.org/t/p/w1280/qt79gpmITExaeb3Y74gxgkVSvaZ.jpg"
+        "https://image.tmdb.org/t/p/w1280/phWDsVnIRcO4SI8ZHqxcU6qfbbx.jpg"
       ],
       "premiere": "Premijera"
     },
@@ -4121,10 +3514,10 @@ window.KUDA_DATA = {
       "description": "Redatelj Luca Guadagnino okuplja Andrewa Garfielda, oskarovca Marka Rylancea i Yuru Borisova u priči o nastanku OpenAI-ja i utrci za prevlast nad tehnologijom koja bi mogla zauvijek promijeniti čovječanstvo. Kada računalni znanstvenik Ilja Suckever i pionir umjetne…",
       "source": "Cinestar Delta Planet",
       "gallery": [
+        "https://image.tmdb.org/t/p/w1280/Aq3Tlm44enzAL8imUMskqRLQbrw.jpg",
         "https://image.tmdb.org/t/p/w1280/eDDLyGyMkYwcpINifQWbqOI5goN.jpg",
         "https://image.tmdb.org/t/p/w1280/qT1m1WfdUpx56jiEtXqb2QKsOG1.jpg",
-        "https://image.tmdb.org/t/p/w1280/phWDsVnIRcO4SI8ZHqxcU6qfbbx.jpg",
-        "https://image.tmdb.org/t/p/w1280/qt79gpmITExaeb3Y74gxgkVSvaZ.jpg"
+        "https://image.tmdb.org/t/p/w1280/phWDsVnIRcO4SI8ZHqxcU6qfbbx.jpg"
       ]
     },
     {
@@ -4160,10 +3553,10 @@ window.KUDA_DATA = {
       "description": "Redatelj Luca Guadagnino okuplja Andrewa Garfielda, oskarovca Marka Rylancea i Yuru Borisova u priči o nastanku OpenAI-ja i utrci za prevlast nad tehnologijom koja bi mogla zauvijek promijeniti čovječanstvo. Kada računalni znanstvenik Ilja Suckever i pionir umjetne…",
       "source": "Cinestar Delta Planet",
       "gallery": [
+        "https://image.tmdb.org/t/p/w1280/Aq3Tlm44enzAL8imUMskqRLQbrw.jpg",
         "https://image.tmdb.org/t/p/w1280/eDDLyGyMkYwcpINifQWbqOI5goN.jpg",
         "https://image.tmdb.org/t/p/w1280/qT1m1WfdUpx56jiEtXqb2QKsOG1.jpg",
-        "https://image.tmdb.org/t/p/w1280/phWDsVnIRcO4SI8ZHqxcU6qfbbx.jpg",
-        "https://image.tmdb.org/t/p/w1280/qt79gpmITExaeb3Y74gxgkVSvaZ.jpg"
+        "https://image.tmdb.org/t/p/w1280/phWDsVnIRcO4SI8ZHqxcU6qfbbx.jpg"
       ]
     },
     {
@@ -4199,10 +3592,10 @@ window.KUDA_DATA = {
       "description": "Redatelj Luca Guadagnino okuplja Andrewa Garfielda, oskarovca Marka Rylancea i Yuru Borisova u priči o nastanku OpenAI-ja i utrci za prevlast nad tehnologijom koja bi mogla zauvijek promijeniti čovječanstvo. Kada računalni znanstvenik Ilja Suckever i pionir umjetne…",
       "source": "Cinestar Delta Planet",
       "gallery": [
+        "https://image.tmdb.org/t/p/w1280/Aq3Tlm44enzAL8imUMskqRLQbrw.jpg",
         "https://image.tmdb.org/t/p/w1280/eDDLyGyMkYwcpINifQWbqOI5goN.jpg",
         "https://image.tmdb.org/t/p/w1280/qT1m1WfdUpx56jiEtXqb2QKsOG1.jpg",
-        "https://image.tmdb.org/t/p/w1280/phWDsVnIRcO4SI8ZHqxcU6qfbbx.jpg",
-        "https://image.tmdb.org/t/p/w1280/qt79gpmITExaeb3Y74gxgkVSvaZ.jpg"
+        "https://image.tmdb.org/t/p/w1280/phWDsVnIRcO4SI8ZHqxcU6qfbbx.jpg"
       ]
     },
     {
@@ -4238,10 +3631,10 @@ window.KUDA_DATA = {
       "description": "Redatelj Luca Guadagnino okuplja Andrewa Garfielda, oskarovca Marka Rylancea i Yuru Borisova u priči o nastanku OpenAI-ja i utrci za prevlast nad tehnologijom koja bi mogla zauvijek promijeniti čovječanstvo. Kada računalni znanstvenik Ilja Suckever i pionir umjetne…",
       "source": "Cinestar Delta Planet",
       "gallery": [
+        "https://image.tmdb.org/t/p/w1280/Aq3Tlm44enzAL8imUMskqRLQbrw.jpg",
         "https://image.tmdb.org/t/p/w1280/eDDLyGyMkYwcpINifQWbqOI5goN.jpg",
         "https://image.tmdb.org/t/p/w1280/qT1m1WfdUpx56jiEtXqb2QKsOG1.jpg",
-        "https://image.tmdb.org/t/p/w1280/phWDsVnIRcO4SI8ZHqxcU6qfbbx.jpg",
-        "https://image.tmdb.org/t/p/w1280/qt79gpmITExaeb3Y74gxgkVSvaZ.jpg"
+        "https://image.tmdb.org/t/p/w1280/phWDsVnIRcO4SI8ZHqxcU6qfbbx.jpg"
       ]
     },
     {
@@ -4277,10 +3670,10 @@ window.KUDA_DATA = {
       "description": "Redatelj Luca Guadagnino okuplja Andrewa Garfielda, oskarovca Marka Rylancea i Yuru Borisova u priči o nastanku OpenAI-ja i utrci za prevlast nad tehnologijom koja bi mogla zauvijek promijeniti čovječanstvo. Kada računalni znanstvenik Ilja Suckever i pionir umjetne…",
       "source": "Cinestar Delta Planet",
       "gallery": [
+        "https://image.tmdb.org/t/p/w1280/Aq3Tlm44enzAL8imUMskqRLQbrw.jpg",
         "https://image.tmdb.org/t/p/w1280/eDDLyGyMkYwcpINifQWbqOI5goN.jpg",
         "https://image.tmdb.org/t/p/w1280/qT1m1WfdUpx56jiEtXqb2QKsOG1.jpg",
-        "https://image.tmdb.org/t/p/w1280/phWDsVnIRcO4SI8ZHqxcU6qfbbx.jpg",
-        "https://image.tmdb.org/t/p/w1280/qt79gpmITExaeb3Y74gxgkVSvaZ.jpg"
+        "https://image.tmdb.org/t/p/w1280/phWDsVnIRcO4SI8ZHqxcU6qfbbx.jpg"
       ]
     },
     {
@@ -4316,10 +3709,10 @@ window.KUDA_DATA = {
       "description": "Redatelj Luca Guadagnino okuplja Andrewa Garfielda, oskarovca Marka Rylancea i Yuru Borisova u priči o nastanku OpenAI-ja i utrci za prevlast nad tehnologijom koja bi mogla zauvijek promijeniti čovječanstvo. Kada računalni znanstvenik Ilja Suckever i pionir umjetne…",
       "source": "Cinestar Delta Planet",
       "gallery": [
+        "https://image.tmdb.org/t/p/w1280/Aq3Tlm44enzAL8imUMskqRLQbrw.jpg",
         "https://image.tmdb.org/t/p/w1280/eDDLyGyMkYwcpINifQWbqOI5goN.jpg",
         "https://image.tmdb.org/t/p/w1280/qT1m1WfdUpx56jiEtXqb2QKsOG1.jpg",
-        "https://image.tmdb.org/t/p/w1280/phWDsVnIRcO4SI8ZHqxcU6qfbbx.jpg",
-        "https://image.tmdb.org/t/p/w1280/qt79gpmITExaeb3Y74gxgkVSvaZ.jpg"
+        "https://image.tmdb.org/t/p/w1280/phWDsVnIRcO4SI8ZHqxcU6qfbbx.jpg"
       ]
     },
     {
@@ -4739,8 +4132,8 @@ window.KUDA_DATA = {
       "gallery": [
         "https://image.tmdb.org/t/p/w1280/6wg1yoSjhPZCTuTCJDYg97aB5Ar.jpg",
         "https://image.tmdb.org/t/p/w1280/d73IzKzDY2AFl5GnYWH6FMw71aR.jpg",
-        "https://image.tmdb.org/t/p/w1280/oQyaR5wnm2SpCniS5owtA9YLayq.jpg",
-        "https://image.tmdb.org/t/p/w1280/88fMvKzOCYpHHxeszLNrCGADZWE.jpg"
+        "https://image.tmdb.org/t/p/w1280/jc99hPAJ5hykOwMwg9J5yDbFHxN.jpg",
+        "https://image.tmdb.org/t/p/w1280/oQyaR5wnm2SpCniS5owtA9YLayq.jpg"
       ],
       "premiere": "Premijera"
     },
