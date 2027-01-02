@@ -1,45 +1,36 @@
 window.KUDA_DATA = {
-  "generated_at": "2027-01-01T10:47:38+01:00",
+  "generated_at": "2027-01-02T10:09:42+01:00",
   "timezone": "Europe/Sarajevo",
   "days_ahead": 90,
   "offline_rerun": false,
   "log": [
     "Narodno pozorište RS: REST API, 9 events",
-    "Banski dvor: REST API not available (HTTP 403), trying iCal",
-    "Banski dvor: iCal /events/?ical=1 failed (ValueError: no events in the feed)",
-    "Banski dvor: iCal /events/list/?ical=1 failed (ValueError: no events in the feed)",
-    "Banski dvor: page /events/ failed (ValueError: no event data on the page)",
+    "Banski dvor: REST API, 0 events",
     "WARNING: Banski dvor gave 0 events. The site may have changed.",
-    "Gradsko pozorište Jazavac: no shows on the page (12129 characters, title: One moment, please...)",
-    "Gradsko pozorište Jazavac: repertoire page, 0 shows (0 with a start time)",
-    "WARNING: Gradsko pozorište Jazavac gave 0 events. The site may have changed.",
+    "Gradsko pozorište Jazavac: repertoire page, 6 shows (6 with a start time)",
     "Dječije pozorište RS: repertoire, 0 shows playing, 0 performances coming up",
     "WARNING: Dječije pozorište RS gave 0 events. The site may have changed.",
     "SC Borik: table on /?page_id=6913, 79 rows with a date",
     "Gigstix: listing failed (PermissionError: robots.txt asks bots not to fetch this page)",
     "WARNING: Gigstix gave 0 events. The site may have changed.",
-    "Cinestar Delta Planet: programme, 19 films, 138 film-days",
-    "Sheet Palas: skipped, the programme ended on 30.12.2026 (paste the new one)",
+    "Cinestar Delta Planet: programme, 19 films, 130 film-days",
+    "Sheet Palas: 11 films, 50 film-days, 01.01.–06.01.",
     "Sheet Uskoro: 25 announced film-days",
-    "Sheet: 14 events added by hand (11 from the form), 17 picture swaps, 7 rows in Sakrij",
+    "Sheet: 12 events added by hand (9 from the form), 17 picture swaps, 7 rows in Sakrij",
     "WARNING: Instagram radar: the token stopped working (API access blocked.). Meta blocked the access: look for an alert on the app's Dashboard at developers.facebook.com and for a security check on facebook.com, then make a new Page token in Graph API Explorer and save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions.",
     "Narodno pozorište RS: photos for 6 of 8 plays",
     "Sheet: could not find \"Sumrak bogova - uživo\" on TMDB; check the film in its Slika column",
-    "Sheet: could not find \"Ostani\" on TMDB; check the film in its Slika column",
     "Sheet: could not find \"Cosi fan tutte - uživo\" on TMDB; check the film in its Slika column",
-    "TMDB: sharper pictures for 28 of 31 films (24 looked up now)",
-    "Premieres: Braća Maserati (Premijera, 18.02.), Bunker (Premijera, 28.01.), Cosi fan tutte - uživo (Premijera, 23.02.), Djeca krvi i kosti (Premijera, 21.01.), Gatto (Premijera, 04.03.), Gospodari rata (Premijera, 21.01.), Karoshi (Premijera, 04.02.), Ledeno doba: Vulkan se budi (Premijera, 04.02.), Mačke mumije 2 (Premijera, 14.01.), Ostani (Premijera, 04.02.), Pčelar 2 (Premijera, 14.01.), Ratovi zvijezda - 50. godišnjica (Premijera, 18.02.), Rijeka (Premijera, 28.01.), Sumrak bogova - uživo (Premijera, 03.02.), Sve je samo iluzija (Premijera, 07.01.), Twice: This Is For... You (Premijera, 04.02.), Umjetna inteligencija (Premijera, 07.01.), Vukodlak (Premijera, 14.01.), Žena i pas (Premijera, 11.02.)",
+    "TMDB: sharper pictures for 32 of 34 films (27 looked up now)",
+    "Premieres: Braća Maserati (Premijera, 18.02.), Bunker (Premijera, 28.01.), Cosi fan tutte - uživo (Premijera, 23.02.), Crna kugla (Premijera, 02.01.), Djeca krvi i kosti (Premijera, 21.01.), Gatto (Premijera, 04.03.), Gospodari rata (Premijera, 21.01.), Karoshi (Premijera, 04.02.), Ledeno doba: Vulkan se budi (Premijera, 04.02.), Mačke mumije 2 (Premijera, 14.01.), Ostani (Premijera, 04.02.), Pčelar 2 (Premijera, 14.01.), Ratovi zvijezda - 50. godišnjica (Premijera, 18.02.), Rijeka (Premijera, 28.01.), Sumrak bogova - uživo (Premijera, 03.02.), Sve je samo iluzija (Premijera, 07.01.), Twice: This Is For... You (Premijera, 04.02.), Umjetna inteligencija (Premijera, 07.01.), Vukodlak (Premijera, 14.01.), Žena i pas (Premijera, 11.02.)",
     "Sheet Sakrij: 0 events hidden · rows with nothing on the site now: 2, 3, 4, 5, 6, 7, 8"
   ],
   "problems": [
     "WARNING: Banski dvor gave 0 events. The site may have changed.",
-    "WARNING: Gradsko pozorište Jazavac gave 0 events. The site may have changed.",
     "WARNING: Dječije pozorište RS gave 0 events. The site may have changed.",
     "WARNING: Gigstix gave 0 events. The site may have changed.",
-    "Sheet Palas: skipped, the programme ended on 30.12.2026 (paste the new one)",
     "WARNING: Instagram radar: the token stopped working (API access blocked.). Meta blocked the access: look for an alert on the app's Dashboard at developers.facebook.com and for a security check on facebook.com, then make a new Page token in Graph API Explorer and save it as IG_TOKEN in GitHub: Settings → Secrets and variables → Actions.",
     "Sheet: could not find \"Sumrak bogova - uživo\" on TMDB; check the film in its Slika column",
-    "Sheet: could not find \"Ostani\" on TMDB; check the film in its Slika column",
     "Sheet: could not find \"Cosi fan tutte - uživo\" on TMDB; check the film in its Slika column"
   ],
   "form": "https://docs.google.com/forms/d/e/1FAIpQLSflNv7M4L31t8sBUV0ctrHxFMpU8Gq9oHSv1_KasTwuyW5OhA/viewform",
@@ -94,6 +85,7 @@ window.KUDA_DATA = {
     "novogodisnji vintage bl|2026-12-27",
     "patrolne sape saobracajni junaci|2026-12-13",
     "poetski teatar saputnici milan rakic izmedju rijeci i tisine|2026-12-22",
+    "poetsko muzicko vece|2027-01-04",
     "promocija knjige pamcenje u stihu marije sarafijanovic|2026-12-22",
     "promocija monografije medjunarodnopravni subjektivitet i digitalno doba|2026-12-16",
     "razbijeni krcag|2026-12-25",
@@ -136,27 +128,27 @@ window.KUDA_DATA = {
     "dina: treci dio": {
       "first": "2026-12-15",
       "added": "2026-12-13",
-      "seen": "2027-01-01"
+      "seen": "2027-01-02"
     },
     "osvetnici: uspon doktora dooma": {
       "first": "2026-12-16",
       "added": "2026-12-13",
-      "seen": "2027-01-01"
+      "seen": "2027-01-02"
     },
     "godina nulta: kristovo rodjenje": {
       "first": "2026-12-13",
       "added": null,
-      "seen": "2027-01-01"
+      "seen": "2027-01-02"
     },
     "asterix: kraljevstvo nubije": {
       "first": "2026-12-13",
       "added": null,
-      "seen": "2027-01-01"
+      "seen": "2027-01-02"
     },
     "jumanji: otvoreni svijet": {
       "first": "2026-12-23",
       "added": "2026-12-13",
-      "seen": "2027-01-01"
+      "seen": "2027-01-02"
     },
     "boiuna demon amazone": {
       "first": "2026-12-13",
@@ -196,12 +188,12 @@ window.KUDA_DATA = {
     "hexe: kraljevstvo carolije": {
       "first": "2026-12-13",
       "added": null,
-      "seen": "2027-01-01"
+      "seen": "2027-01-02"
     },
     "dozvola za nove fockere": {
       "first": "2026-12-13",
       "added": null,
-      "seen": "2026-12-30"
+      "seen": "2027-01-02"
     },
     "igre gladi: svitanje nad zetvom": {
       "first": "2026-12-13",
@@ -211,7 +203,7 @@ window.KUDA_DATA = {
     "macak u sesiru": {
       "first": "2026-12-13",
       "added": null,
-      "seen": "2027-01-01"
+      "seen": "2027-01-02"
     },
     "zivotinjska farma": {
       "first": "2026-12-13",
@@ -266,12 +258,12 @@ window.KUDA_DATA = {
     "pepeljuga": {
       "first": "2026-12-17",
       "added": "2026-12-17",
-      "seen": "2026-12-27"
+      "seen": "2027-01-02"
     },
     "angry birds film 3": {
       "first": "2026-12-24",
       "added": "2026-12-20",
-      "seen": "2027-01-01"
+      "seen": "2027-01-02"
     },
     "fantom opere": {
       "first": "2026-12-24",
@@ -281,7 +273,7 @@ window.KUDA_DATA = {
     "zvjerolucija": {
       "first": "2026-12-31",
       "added": "2026-12-24",
-      "seen": "2027-01-01"
+      "seen": "2027-01-02"
     },
     "angry birds 3 film": {
       "first": "2026-12-24",
@@ -301,20 +293,25 @@ window.KUDA_DATA = {
     "umjetna inteligencija": {
       "first": "2027-01-07",
       "added": "2026-12-30",
-      "seen": "2027-01-01"
+      "seen": "2027-01-02"
     },
     "debi": {
       "first": "2026-12-31",
       "added": "2026-12-30",
-      "seen": "2027-01-01"
+      "seen": "2027-01-02"
     },
     "klatno tame": {
       "first": "2026-12-31",
       "added": "2026-12-30",
-      "seen": "2027-01-01"
+      "seen": "2027-01-02"
+    },
+    "crna kugla": {
+      "first": "2027-01-02",
+      "added": "2027-01-02",
+      "seen": "2027-01-02"
     }
   },
-  "count": 184,
+  "count": 223,
   "events": [
     {
       "id": "rucno-20260924-izlozba-viktor-majdandzic-umjetnost-kroz",
@@ -345,338 +342,6 @@ window.KUDA_DATA = {
       "description": "Izložba slika i fotografija o ateljeima i radnim prostorima srpskih umjetnika, od kraja XIX do kraja XX vijeka. Uz originalna djela tu su arhivske fotografije i biografska građa, kao i virtuelni prikazi ateljea Đorđa Jovanovića i Milana Konjovića. Predstavljeno je deset autora: Paja Jovanović, Đorđe Jovanović, Stevan Aleksić, Petar Dobrović, Milan Konjović, Milenko Šerban, Ivan Tabaković, Ljubica Cuca Sokić, Ivanka Acin i Vera Zarić. Izložba je nastala u saradnji sa Galerijom Matice srpske iz Novog Sada, povodom 200 godina Matice srpske, i traje do 24. januara 2027.",
       "source": "kuda.",
       "score": 7
-    },
-    {
-      "id": "cs-6578-20270101",
-      "kind": "kino",
-      "title": "Angry Birds Film 3",
-      "film": "Angry Birds Film 3",
-      "category": "Kino",
-      "start": "2027-01-01T16:15:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Animirani",
-      "duration": "1h 38min",
-      "showtimes": [
-        {
-          "time": "16:15",
-          "hall": "Sala 2",
-          "format": "3D - SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/angry-birds-film-3/2EF01000023IXUNOEM"
-        },
-        {
-          "time": "18:15",
-          "hall": "Sala 2",
-          "format": "SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/angry-birds-film-3/33011000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/idFS5iEF1CitUWAaezrQW7y69CL.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/angry-birds-film-3/6578",
-      "description": "Ove zime, jedna ljutita ptica imaće najveći izazov do sada, da preživi roditeljstvo a usput i spasi svijet!",
-      "source": "Cinestar Delta Planet",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/bFR8ldO9h3ROEzocDsPQEbRArMV.jpg",
-        "https://image.tmdb.org/t/p/w1280/dPTnuavr8eQ4kJXHBOEJczBYemP.jpg",
-        "https://image.tmdb.org/t/p/w1280/3Wm2WzM4nmK8JHldvET7BxR9N1P.jpg",
-        "https://image.tmdb.org/t/p/w1280/1UxNHqhSoFvNDPyilMZxScEpdhU.jpg"
-      ]
-    },
-    {
-      "id": "cs-6631-20270101",
-      "kind": "kino",
-      "title": "Jumanji: Otvoreni svijet",
-      "film": "Jumanji: Otvoreni svijet",
-      "category": "Kino",
-      "start": "2027-01-01T16:30:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Avantura",
-      "duration": "2h 1min",
-      "showtimes": [
-        {
-          "time": "16:30",
-          "hall": "Sala 6",
-          "format": "4DX - 3D - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/jumanji-otvoreni-svijet/21011000023IXUNOEM"
-        },
-        {
-          "time": "18:15",
-          "hall": "Sala 5",
-          "format": "SCREENX - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/jumanji-otvoreni-svijet/20011000023IXUNOEM"
-        },
-        {
-          "time": "21:35",
-          "hall": "Sala 3",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/jumanji-otvoreni-svijet/44011000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/3N1f9Ht3WFvjYgFur6lkryDXt68.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/jumanji-otvoreni-svijet/6631",
-      "description": "Ovog Božića, Dwayne Johnson, Kevin Hart, Jack Black i Karen Gillan ponovno se okupljaju u filmu Jumanji: Otvoreni svijet, urnebesnom finalnom nastavku globalno omiljene akcijsko-avanturističke trilogije. Naši su heroji i prije uspijevali pobjeći iz opasnih džungli Jumanjija, no…",
-      "source": "Cinestar Delta Planet",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/y959Geigvoqahys9jBEs05aPLC0.jpg",
-        "https://image.tmdb.org/t/p/w1280/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
-        "https://image.tmdb.org/t/p/w1280/3u8KLfkVDBwim7XAqMan5zXtber.jpg",
-        "https://image.tmdb.org/t/p/w1280/pYN5Zjc3l1hj2hMeBbzRYDYTC1E.jpg"
-      ]
-    },
-    {
-      "id": "cs-6612-20270101",
-      "kind": "kino",
-      "title": "Osvetnici: Uspon Doktora Dooma - Infinity Vision",
-      "film": "Osvetnici: Uspon Doktora Dooma",
-      "category": "Kino",
-      "start": "2027-01-01T17:00:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "SF",
-      "duration": "2h 31min",
-      "showtimes": [
-        {
-          "time": "17:00",
-          "hall": "Sala 1",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/52011000023IXUNOEM"
-        },
-        {
-          "time": "19:00",
-          "hall": "Sala 6",
-          "format": "4DX - 3D - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/71011000023IXUNOEM"
-        },
-        {
-          "time": "20:00",
-          "hall": "Sala 1",
-          "format": "3D - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/62011000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma-infinity-vision/6612",
-      "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
-      "source": "Cinestar Delta Planet",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
-        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
-        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
-        "https://image.tmdb.org/t/p/w1280/vEfc6KRianTgAw66NXxNtHX0zap.jpg"
-      ]
-    },
-    {
-      "id": "cs-6660-20270101",
-      "kind": "kino",
-      "title": "Klatno tame",
-      "film": "Klatno tame",
-      "category": "Kino",
-      "start": "2027-01-01T17:25:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Horor",
-      "duration": "1h 49min",
-      "showtimes": [
-        {
-          "time": "17:25",
-          "hall": "Sala 4",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/klatno-tame/95011000023IXUNOEM"
-        },
-        {
-          "time": "19:25",
-          "hall": "Sala 3",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/klatno-tame/34011000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/mLqj4A0fwzvpjR48SFuG4bG0KBh.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/zD8AaOuVE0YCXixuTztxsWnIGfM.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/klatno-tame/6660",
-      "description": "Joseph Gordon-Levitt i Phoebe Dynevor glume par koji nakon traume odlazi u duhovno utočište u Novom Meksiku, gdje obećanje iscjeljenja prerasta u noćnu moru. Nakon traumatičnog događaja Patrick i Abigail odlaze u centar za duhovnu obnovu u Novom Meksiku, nadajući se da će ondje…",
-      "source": "Cinestar Delta Planet",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/o4LNshlrbwNFmyiYs77PFULxjYG.jpg",
-        "https://image.tmdb.org/t/p/w1280/eeeYmXA5MpGdWtpFx6LCYsAj71t.jpg",
-        "https://image.tmdb.org/t/p/w1280/7Ky0JJhd23Idrjv9LxGBv3yd4mC.jpg",
-        "https://image.tmdb.org/t/p/w1280/k8PxcZpJIxUySTxr7gENqGYHUX4.jpg"
-      ]
-    },
-    {
-      "id": "cs-6661-20270101",
-      "kind": "kino",
-      "title": "Zvjerolucija",
-      "film": "Zvjerolucija",
-      "category": "Kino",
-      "start": "2027-01-01T17:30:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Animirani",
-      "duration": "1h 35min",
-      "showtimes": [
-        {
-          "time": "17:30",
-          "hall": "Sala 3",
-          "format": "SINK",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/zvjerolucija/BBF01000023IXUNOEM"
-        }
-      ],
-      "note": "Pretpremijera",
-      "image": "https://image.tmdb.org/t/p/w780/jWac6Bicm2Wt47CIuqcE6yvFzDD.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/w5zG29cJAPOWF0p8vIIKuxBb7Jp.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/zvjerolucija/6661",
-      "description": "Što kad ti narastu kandže, a tvoji ljubimci napokon dobiju priliku reći ti što misle? Dvanaestogodišnja Zoe slučajno pojede tajanstvene bobice donesene s arktičke ekspedicije i preko noći stekne životinjske supermoći. A kad se istih bobica dočepaju i njezini ljubimci, pretvore…",
-      "source": "Cinestar Delta Planet",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/4U3zfh7ANqyGspvAsjglgueZLnX.jpg",
-        "https://image.tmdb.org/t/p/w1280/R7ZZOrniR3olyOqyGJ7pdomkJI.jpg",
-        "https://image.tmdb.org/t/p/w1280/qyphMLMICrblqFPcmgAr6k4D0Y0.jpg",
-        "https://image.tmdb.org/t/p/w1280/6xhPgyW5gVDngReqbrh49mnoLeP.jpg"
-      ]
-    },
-    {
-      "id": "cs-6608-20270101",
-      "kind": "kino",
-      "title": "Debi",
-      "film": "Debi",
-      "category": "Kino",
-      "start": "2027-01-01T19:40:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "Drama",
-      "duration": "1h 45min",
-      "showtimes": [
-        {
-          "time": "19:40",
-          "hall": "Sala 4",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/debi/A5011000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/9hGIRFpf3r2CSEqhNDUtmF8zmSR.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/7Isf0F9S7wilM37jOB51g5DHEjz.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/debi/6608",
-      "description": "Dobitnica Oscara® Julianne Moore i Paul Giamatti predvode britku i duhovitu priču Jesseja Eisenberga o povučenoj kućanici koja u amaterskom kazalištu otkriva umjetnicu u sebi – i pritom potpuno razara svoj dotadašnji život. Želeći pobjeći od tihog i neprimjetnog života kućanice…",
-      "source": "Cinestar Delta Planet",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/2bSnx3rqVH4Lb5slqtBG58OkKGV.jpg",
-        "https://image.tmdb.org/t/p/w1280/s6YrfI6oLocLswcybC14aZAWmjJ.jpg",
-        "https://image.tmdb.org/t/p/w1280/nR3HoUX6zvO6PigYAFOBWjQoYUD.jpg",
-        "https://image.tmdb.org/t/p/w1280/tVrKJIFW1Ok56p5NrfGjrAFYM9s.jpg"
-      ]
-    },
-    {
-      "id": "cs-6359-20270101",
-      "kind": "kino",
-      "title": "Dina: Treći dio",
-      "film": "Dina: Treći dio",
-      "category": "Kino",
-      "start": "2027-01-01T20:15:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "SF",
-      "duration": "2h 30min",
-      "showtimes": [
-        {
-          "time": "20:15",
-          "hall": "Sala 2",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dina-treci-dio/43011000023IXUNOEM"
-        },
-        {
-          "time": "21:45",
-          "hall": "Sala 4",
-          "format": "TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dina-treci-dio/B5011000023IXUNOEM"
-        },
-        {
-          "time": "22:00",
-          "hall": "Sala 6",
-          "format": "4DX - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/dina-treci-dio/C1011000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/dina-treci-dio/6359",
-      "description": "Finale trilogije donosi snažniji, brži i vizualno impresivniji spektakl. Radnja se odvija 17 godina nakon prethodnog poglavlja i baca nas ravno u sudbonosni uspon Paula Atreidesa – čovjeka koji više nije samo nasljednik, već arhitekt vlastite, gotovo božanske sudbine. Drevni…",
-      "source": "Cinestar Delta Planet",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
-        "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
-        "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
-        "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
-      ]
-    },
-    {
-      "id": "cs-6517-20270101",
-      "kind": "kino",
-      "title": "Osvetnici: Uspon Doktora Dooma",
-      "film": "Osvetnici: Uspon Doktora Dooma",
-      "category": "Kino",
-      "start": "2027-01-01T20:45:00+01:00",
-      "all_day": false,
-      "venue": "Cinestar Delta Planet",
-      "genre": "SF",
-      "duration": "2h 30min",
-      "showtimes": [
-        {
-          "time": "20:45",
-          "hall": "Sala 5",
-          "format": "SCREENX - TITL",
-          "ticket": "https://cinestarcinemas.ba/Shop/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma/DFF01000023IXUNOEM"
-        }
-      ],
-      "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-      "image_credit": "TMDB",
-      "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma/6517",
-      "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
-      "source": "Cinestar Delta Planet",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
-        "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
-        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
-        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg"
-      ]
-    },
-    {
-      "id": "rucno-20270101-mikavolidisko-i-kosnik",
-      "title": "Mikavolidisko i Kosnik",
-      "category": "Muzika",
-      "start": "2027-01-01T21:00:00+01:00",
-      "all_day": false,
-      "venue": "Žiža",
-      "image": "https://drive.google.com/thumbnail?id=1ivf3lbVf_5u_O-HXtB7Fb_8hwBRnagJI&sz=w2000",
-      "url": "https://www.instagram.com/p/DhkSStMBdmp/",
-      "description": "Novogodišnja repriza u Žiži, uz Mikavolidisko i Kosnika.",
-      "source": "kuda.",
-      "score": 6
-    },
-    {
-      "id": "rucno-20270101-back-in-time-vol-2",
-      "title": "Back in Time Vol. 2",
-      "category": "Muzika",
-      "start": "2027-01-01T22:00:00+01:00",
-      "all_day": false,
-      "venue": "KSET",
-      "price": "10 KM",
-      "image": "https://drive.google.com/thumbnail?id=1NWmm8jGSTws_tVG2CfK9MHMkC9ZOmv3q&sz=w2000",
-      "url": "https://www.instagram.com/p/DhQdWY8ROx0/",
-      "description": "Novogodišnja žurka koja vraća u vrijeme kad je elektronska scena u Banjaluci bila najaktivnija. Puštaju DaVinči, Mijović, Red Nine, Robert S, Stef i Wade Newhouse, koji su godinama organizovali žurke u gradu. Ulaznice na ulazu.",
-      "source": "kuda.",
-      "score": 6
     },
     {
       "id": "cs-6578-20270102",
@@ -791,6 +456,64 @@ window.KUDA_DATA = {
       ]
     },
     {
+      "id": "cp-zvjerolucija-20270102",
+      "kind": "kino",
+      "title": "Zvjerolucija",
+      "film": "Zvjerolucija",
+      "category": "Kino",
+      "start": "2027-01-02T11:00:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "11:00"
+        },
+        {
+          "time": "13:00"
+        }
+      ],
+      "note": "Pretpremijera",
+      "image": "https://image.tmdb.org/t/p/w780/jWac6Bicm2Wt47CIuqcE6yvFzDD.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/w5zG29cJAPOWF0p8vIIKuxBb7Jp.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Što kad ti narastu kandže, a tvoji ljubimci napokon dobiju priliku reći ti što misle? Dvanaestogodišnja Zoe slučajno pojede tajanstvene bobice donesene s arktičke ekspedicije i preko noći stekne životinjske supermoći. A kad se istih bobica dočepaju i njezini ljubimci, pretvore…",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/4U3zfh7ANqyGspvAsjglgueZLnX.jpg",
+        "https://image.tmdb.org/t/p/w1280/R7ZZOrniR3olyOqyGJ7pdomkJI.jpg",
+        "https://image.tmdb.org/t/p/w1280/qyphMLMICrblqFPcmgAr6k4D0Y0.jpg",
+        "https://image.tmdb.org/t/p/w1280/6xhPgyW5gVDngReqbrh49mnoLeP.jpg"
+      ]
+    },
+    {
+      "id": "cp-pepeljuga-20270102",
+      "kind": "kino",
+      "title": "Pepeljuga",
+      "film": "Pepeljuga",
+      "category": "Kino",
+      "start": "2027-01-02T11:00:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "11:00"
+        }
+      ],
+      "note": "Sinhronizovano",
+      "image": "https://image.tmdb.org/t/p/w780/j91LJmcWo16CArFOoapsz84bwxb.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/q7vmCCmyiHnuKGMzHZlr0fD44b9.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/uKp9bl7yfwOROeGD7BZPPmiKTSm.jpg",
+        "https://image.tmdb.org/t/p/w1280/lnmuXRv0JkdWb8xlUF8GmWHTmEI.jpg",
+        "https://image.tmdb.org/t/p/w1280/pIqppMifhXMnJ5fEgIN4Wch8nTe.jpg",
+        "https://image.tmdb.org/t/p/w1280/xDPiyvQvLuTw3RP711A2IMCG46I.jpg"
+      ]
+    },
+    {
       "id": "cs-6512-20270102",
       "kind": "kino",
       "title": "Mačak u šeširu",
@@ -874,6 +597,84 @@ window.KUDA_DATA = {
       ]
     },
     {
+      "id": "cp-angry-birds-film-3-20270102",
+      "kind": "kino",
+      "title": "Angry Birds Film 3",
+      "film": "Angry Birds Film 3",
+      "category": "Kino",
+      "start": "2027-01-02T11:30:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "11:30",
+          "format": "2D"
+        },
+        {
+          "time": "12:15",
+          "format": "3D"
+        },
+        {
+          "time": "13:30",
+          "format": "2D"
+        },
+        {
+          "time": "15:40",
+          "format": "2D"
+        },
+        {
+          "time": "16:30",
+          "format": "3D"
+        }
+      ],
+      "note": "Sinhronizovano",
+      "image": "https://image.tmdb.org/t/p/w780/idFS5iEF1CitUWAaezrQW7y69CL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Ove zime, jedna ljutita ptica imaće najveći izazov do sada, da preživi roditeljstvo a usput i spasi svijet!",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/bFR8ldO9h3ROEzocDsPQEbRArMV.jpg",
+        "https://image.tmdb.org/t/p/w1280/dPTnuavr8eQ4kJXHBOEJczBYemP.jpg",
+        "https://image.tmdb.org/t/p/w1280/3Wm2WzM4nmK8JHldvET7BxR9N1P.jpg",
+        "https://image.tmdb.org/t/p/w1280/1UxNHqhSoFvNDPyilMZxScEpdhU.jpg"
+      ]
+    },
+    {
+      "id": "cp-asterix-kraljevstvo-nubije-20270102",
+      "kind": "kino",
+      "title": "Asterix: Kraljevstvo Nubije",
+      "film": "Asterix: Kraljevstvo Nubije",
+      "category": "Kino",
+      "start": "2027-01-02T11:45:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Animirana avantura",
+      "duration": "1h 26min",
+      "showtimes": [
+        {
+          "time": "11:45"
+        },
+        {
+          "time": "14:15"
+        }
+      ],
+      "note": "Sinhronizovano",
+      "image": "https://image.tmdb.org/t/p/w780/qiJcTzvbjbqDNa4paTkOpRrzH6x.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/sXkqpLj3Ew146Qxuq7SSodKW0xv.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Najhrabriji galski junaci ponovno kreću u nezaboravnu pustolovinu – samo što su ovog puta neustrašivi ratnici pretvoreni u nestašnu djecu! Kada rijedak eliksir mladosti slučajno završi u čarobnom napitku, nepokorivi Gali pretvore se u bezopasne mališane. Kako bi pronašli…\n\nRežija: Alexandre Heboyan.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/31GB26r31KkcU0IdhYRj8F8KmGc.jpg",
+        "https://image.tmdb.org/t/p/w1280/r8FljaXNSvCLvIRa7GNVcNQ0UQg.jpg",
+        "https://image.tmdb.org/t/p/w1280/kSO0Cex3UlD6lqsugSNmkGLSp1K.jpg",
+        "https://image.tmdb.org/t/p/w1280/8vkIVXQDQTIAigGgYiylrKDvOP1.jpg"
+      ]
+    },
+    {
       "id": "cs-6607-20270102",
       "kind": "kino",
       "title": "Asterix: Kraljevstvo Nubije",
@@ -909,6 +710,58 @@ window.KUDA_DATA = {
         "https://image.tmdb.org/t/p/w1280/r8FljaXNSvCLvIRa7GNVcNQ0UQg.jpg",
         "https://image.tmdb.org/t/p/w1280/kSO0Cex3UlD6lqsugSNmkGLSp1K.jpg",
         "https://image.tmdb.org/t/p/w1280/8vkIVXQDQTIAigGgYiylrKDvOP1.jpg"
+      ]
+    },
+    {
+      "id": "cp-jumanji-otvoreni-svijet-20270102",
+      "kind": "kino",
+      "title": "Jumanji: Otvoreni svijet",
+      "film": "Jumanji: Otvoreni svijet",
+      "category": "Kino",
+      "start": "2027-01-02T12:00:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "12:00",
+          "format": "2D"
+        },
+        {
+          "time": "13:45",
+          "format": "3D"
+        },
+        {
+          "time": "16:40",
+          "format": "3D"
+        },
+        {
+          "time": "17:40",
+          "format": "3D"
+        },
+        {
+          "time": "18:30",
+          "format": "3D"
+        },
+        {
+          "time": "20:00",
+          "format": "2D"
+        },
+        {
+          "time": "22:20",
+          "format": "2D"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/3N1f9Ht3WFvjYgFur6lkryDXt68.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Ovog Božića, Dwayne Johnson, Kevin Hart, Jack Black i Karen Gillan ponovno se okupljaju u filmu Jumanji: Otvoreni svijet, urnebesnom finalnom nastavku globalno omiljene akcijsko-avanturističke trilogije. Naši su heroji i prije uspijevali pobjeći iz opasnih džungli Jumanjija, no…",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/y959Geigvoqahys9jBEs05aPLC0.jpg",
+        "https://image.tmdb.org/t/p/w1280/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
+        "https://image.tmdb.org/t/p/w1280/3u8KLfkVDBwim7XAqMan5zXtber.jpg",
+        "https://image.tmdb.org/t/p/w1280/pYN5Zjc3l1hj2hMeBbzRYDYTC1E.jpg"
       ]
     },
     {
@@ -948,6 +801,60 @@ window.KUDA_DATA = {
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma/6517",
       "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
       "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg"
+      ]
+    },
+    {
+      "id": "cp-osvetnici-uspon-doktora-dooma-20270102",
+      "kind": "kino",
+      "title": "Osvetnici: Uspon Doktora Dooma",
+      "film": "Osvetnici: Uspon Doktora Dooma",
+      "category": "Kino",
+      "start": "2027-01-02T12:50:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Akcija, SF",
+      "duration": "2h 30min",
+      "showtimes": [
+        {
+          "time": "12:50",
+          "format": "2D"
+        },
+        {
+          "time": "14:30",
+          "format": "3D"
+        },
+        {
+          "time": "16:00",
+          "format": "2D"
+        },
+        {
+          "time": "17:30",
+          "format": "3D"
+        },
+        {
+          "time": "19:00",
+          "format": "2D"
+        },
+        {
+          "time": "20:30",
+          "format": "3D"
+        },
+        {
+          "time": "21:50",
+          "format": "2D"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…\n\nRežija: Anthony Russo, Joe Russo. Uloge: Robert Downey Jr., Pedro Pascal, Chris Hemsworth, Vanessa Kirby, Anthony Mackie, Sebastian Stan, Florence Pugh, Ebon Moss-Bachrach, Simu Liu, Rebecca Romijn, Chris Evans.",
+      "source": "Cineplexx Palas",
       "gallery": [
         "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
         "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
@@ -1038,6 +945,67 @@ window.KUDA_DATA = {
       ]
     },
     {
+      "id": "cp-hexe-kraljevstvo-carolije-20270102",
+      "kind": "kino",
+      "title": "Hexe: Kraljevstvo čarolije",
+      "film": "Hexe: Kraljevstvo čarolije",
+      "category": "Kino",
+      "start": "2027-01-02T15:00:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Animirana avantura",
+      "duration": "1h 45min",
+      "showtimes": [
+        {
+          "time": "15:00"
+        }
+      ],
+      "note": "Sinhronizovano",
+      "image": "https://image.tmdb.org/t/p/w780/8mBVhEwQOhnT2ee6pQIuDUlMk3.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Walt Disney Animation Studios predstavlja potpuno novu čarobnu pustolovinu o odrastanju, obitelji i otkrivanju vlastite moći. Živahna i nekonvencionalna tinejdžerica Billie iznenada otkriva da posjeduje tajanstvene čarobne moći. Nakon što ih nenamjerno oslobodi, njezin se život…\n\nRežija: Jason Hand, Josie Trinidad.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/eMcrgrIyeAgMHS5R9LltDnuxB5R.jpg",
+        "https://image.tmdb.org/t/p/w1280/wZ9Me7OndzgBOEAa8nSBNPu3Sl4.jpg",
+        "https://image.tmdb.org/t/p/w1280/puDfHwpfqqfl8GRvEzUeSLwGTYm.jpg",
+        "https://image.tmdb.org/t/p/w1280/nRUAjtySZPGurYv5se3R9pqDwWr.jpg"
+      ]
+    },
+    {
+      "id": "cp-debi-20270102",
+      "kind": "kino",
+      "title": "Debi",
+      "film": "Debi",
+      "category": "Kino",
+      "start": "2027-01-02T17:15:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "17:15"
+        },
+        {
+          "time": "19:15"
+        }
+      ],
+      "note": "Novo na repertoaru",
+      "image": "https://image.tmdb.org/t/p/w780/9hGIRFpf3r2CSEqhNDUtmF8zmSR.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/7Isf0F9S7wilM37jOB51g5DHEjz.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Dobitnica Oscara® Julianne Moore i Paul Giamatti predvode britku i duhovitu priču Jesseja Eisenberga o povučenoj kućanici koja u amaterskom kazalištu otkriva umjetnicu u sebi – i pritom potpuno razara svoj dotadašnji život. Želeći pobjeći od tihog i neprimjetnog života kućanice…",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/2bSnx3rqVH4Lb5slqtBG58OkKGV.jpg",
+        "https://image.tmdb.org/t/p/w1280/s6YrfI6oLocLswcybC14aZAWmjJ.jpg",
+        "https://image.tmdb.org/t/p/w1280/nR3HoUX6zvO6PigYAFOBWjQoYUD.jpg",
+        "https://image.tmdb.org/t/p/w1280/tVrKJIFW1Ok56p5NrfGjrAFYM9s.jpg"
+      ]
+    },
+    {
       "id": "cs-6608-20270102",
       "kind": "kino",
       "title": "Debi",
@@ -1073,6 +1041,38 @@ window.KUDA_DATA = {
         "https://image.tmdb.org/t/p/w1280/s6YrfI6oLocLswcybC14aZAWmjJ.jpg",
         "https://image.tmdb.org/t/p/w1280/nR3HoUX6zvO6PigYAFOBWjQoYUD.jpg",
         "https://image.tmdb.org/t/p/w1280/tVrKJIFW1Ok56p5NrfGjrAFYM9s.jpg"
+      ]
+    },
+    {
+      "id": "cp-dina-treci-dio-20270102",
+      "kind": "kino",
+      "title": "Dina: Treći dio",
+      "film": "Dina: Treći dio",
+      "category": "Kino",
+      "start": "2027-01-02T18:50:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Akcija, SF, avantura",
+      "duration": "2h 30min",
+      "showtimes": [
+        {
+          "time": "18:50"
+        },
+        {
+          "time": "20:50"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Finale trilogije donosi snažniji, brži i vizualno impresivniji spektakl. Radnja se odvija 17 godina nakon prethodnog poglavlja i baca nas ravno u sudbonosni uspon Paula Atreidesa – čovjeka koji više nije samo nasljednik, već arhitekt vlastite, gotovo božanske sudbine. Drevni…\n\nRežija: Denis Villeneuve. Uloge: Jason Momoa, Florence Pugh, Timothée Chalamet, Zendaya.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+        "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+        "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
+        "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
       ]
     },
     {
@@ -1163,6 +1163,65 @@ window.KUDA_DATA = {
       "description": "Druga novogodišnja repriza u Žiži, uz Exogeeka i Oldboya.",
       "source": "kuda.",
       "score": 6
+    },
+    {
+      "id": "cp-crna-kugla-20270102",
+      "kind": "kino",
+      "title": "Crna kugla",
+      "film": "Crna kugla",
+      "category": "Kino",
+      "start": "2027-01-02T21:15:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "duration": "2h 35min",
+      "showtimes": [
+        {
+          "time": "21:15"
+        }
+      ],
+      "note": "Novo na repertoaru",
+      "image": "https://image.tmdb.org/t/p/w780/jT5SR5qc9KvVg7HUEmjMWEUYMce.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/wM4LLukeBIfhjn7LcVP6VIced4p.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Režija: Javier Calvo, Javier Ambrossi.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/bDsmYvrzto7xrEwqDpLC3SPhn9A.jpg",
+        "https://image.tmdb.org/t/p/w1280/u95Y5P5Z9i4nKzIjehTloHx91K.jpg",
+        "https://image.tmdb.org/t/p/w1280/hGnQjJIGrExi7okdsOZeqCL7uHg.jpg",
+        "https://image.tmdb.org/t/p/w1280/cTizj6hRjR5oIG2IDxaNhoBUatC.jpg"
+      ],
+      "premiere": "Premijera"
+    },
+    {
+      "id": "cp-dozvola-za-nove-fockere-20270102",
+      "kind": "kino",
+      "title": "Dozvola za nove Fockere",
+      "film": "Dozvola za nove Fockere",
+      "category": "Kino",
+      "start": "2027-01-02T21:40:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Komedija",
+      "duration": "1h 45min",
+      "showtimes": [
+        {
+          "time": "21:40"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Režija: John Hamburg. Uloge: Owen Wilson, Ben Stiller, Robert De Niro, Beanie Feldstein, Ariana Grande, Eduardo Franco, Blythe Danner, Teri Polo, Skyler Gisondo.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/1zcCFBcqEQtAtXDh6EoBPy16RLR.jpg",
+        "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+        "https://image.tmdb.org/t/p/w1280/2GcuUwnuH89cAca6dqOKVeg5jUa.jpg",
+        "https://image.tmdb.org/t/p/w1280/1OdANTOrBTZMydlxfubbB1WEprl.jpg"
+      ]
     },
     {
       "id": "rucno-20270102-technasia-i-nebs-jack",
@@ -1291,6 +1350,64 @@ window.KUDA_DATA = {
       ]
     },
     {
+      "id": "cp-zvjerolucija-20270103",
+      "kind": "kino",
+      "title": "Zvjerolucija",
+      "film": "Zvjerolucija",
+      "category": "Kino",
+      "start": "2027-01-03T11:00:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "11:00"
+        },
+        {
+          "time": "13:00"
+        }
+      ],
+      "note": "Pretpremijera",
+      "image": "https://image.tmdb.org/t/p/w780/jWac6Bicm2Wt47CIuqcE6yvFzDD.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/w5zG29cJAPOWF0p8vIIKuxBb7Jp.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Što kad ti narastu kandže, a tvoji ljubimci napokon dobiju priliku reći ti što misle? Dvanaestogodišnja Zoe slučajno pojede tajanstvene bobice donesene s arktičke ekspedicije i preko noći stekne životinjske supermoći. A kad se istih bobica dočepaju i njezini ljubimci, pretvore…",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/4U3zfh7ANqyGspvAsjglgueZLnX.jpg",
+        "https://image.tmdb.org/t/p/w1280/R7ZZOrniR3olyOqyGJ7pdomkJI.jpg",
+        "https://image.tmdb.org/t/p/w1280/qyphMLMICrblqFPcmgAr6k4D0Y0.jpg",
+        "https://image.tmdb.org/t/p/w1280/6xhPgyW5gVDngReqbrh49mnoLeP.jpg"
+      ]
+    },
+    {
+      "id": "cp-pepeljuga-20270103",
+      "kind": "kino",
+      "title": "Pepeljuga",
+      "film": "Pepeljuga",
+      "category": "Kino",
+      "start": "2027-01-03T11:00:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "11:00"
+        }
+      ],
+      "note": "Sinhronizovano",
+      "image": "https://image.tmdb.org/t/p/w780/j91LJmcWo16CArFOoapsz84bwxb.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/q7vmCCmyiHnuKGMzHZlr0fD44b9.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/uKp9bl7yfwOROeGD7BZPPmiKTSm.jpg",
+        "https://image.tmdb.org/t/p/w1280/lnmuXRv0JkdWb8xlUF8GmWHTmEI.jpg",
+        "https://image.tmdb.org/t/p/w1280/pIqppMifhXMnJ5fEgIN4Wch8nTe.jpg",
+        "https://image.tmdb.org/t/p/w1280/xDPiyvQvLuTw3RP711A2IMCG46I.jpg"
+      ]
+    },
+    {
       "id": "cs-6512-20270103",
       "kind": "kino",
       "title": "Mačak u šeširu",
@@ -1374,6 +1491,84 @@ window.KUDA_DATA = {
       ]
     },
     {
+      "id": "cp-angry-birds-film-3-20270103",
+      "kind": "kino",
+      "title": "Angry Birds Film 3",
+      "film": "Angry Birds Film 3",
+      "category": "Kino",
+      "start": "2027-01-03T11:30:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "11:30",
+          "format": "2D"
+        },
+        {
+          "time": "12:15",
+          "format": "3D"
+        },
+        {
+          "time": "13:30",
+          "format": "2D"
+        },
+        {
+          "time": "15:40",
+          "format": "2D"
+        },
+        {
+          "time": "16:30",
+          "format": "3D"
+        }
+      ],
+      "note": "Sinhronizovano",
+      "image": "https://image.tmdb.org/t/p/w780/idFS5iEF1CitUWAaezrQW7y69CL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Ove zime, jedna ljutita ptica imaće najveći izazov do sada, da preživi roditeljstvo a usput i spasi svijet!",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/bFR8ldO9h3ROEzocDsPQEbRArMV.jpg",
+        "https://image.tmdb.org/t/p/w1280/dPTnuavr8eQ4kJXHBOEJczBYemP.jpg",
+        "https://image.tmdb.org/t/p/w1280/3Wm2WzM4nmK8JHldvET7BxR9N1P.jpg",
+        "https://image.tmdb.org/t/p/w1280/1UxNHqhSoFvNDPyilMZxScEpdhU.jpg"
+      ]
+    },
+    {
+      "id": "cp-asterix-kraljevstvo-nubije-20270103",
+      "kind": "kino",
+      "title": "Asterix: Kraljevstvo Nubije",
+      "film": "Asterix: Kraljevstvo Nubije",
+      "category": "Kino",
+      "start": "2027-01-03T11:45:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Animirana avantura",
+      "duration": "1h 26min",
+      "showtimes": [
+        {
+          "time": "11:45"
+        },
+        {
+          "time": "14:15"
+        }
+      ],
+      "note": "Sinhronizovano",
+      "image": "https://image.tmdb.org/t/p/w780/qiJcTzvbjbqDNa4paTkOpRrzH6x.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/sXkqpLj3Ew146Qxuq7SSodKW0xv.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Najhrabriji galski junaci ponovno kreću u nezaboravnu pustolovinu – samo što su ovog puta neustrašivi ratnici pretvoreni u nestašnu djecu! Kada rijedak eliksir mladosti slučajno završi u čarobnom napitku, nepokorivi Gali pretvore se u bezopasne mališane. Kako bi pronašli…\n\nRežija: Alexandre Heboyan.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/31GB26r31KkcU0IdhYRj8F8KmGc.jpg",
+        "https://image.tmdb.org/t/p/w1280/r8FljaXNSvCLvIRa7GNVcNQ0UQg.jpg",
+        "https://image.tmdb.org/t/p/w1280/kSO0Cex3UlD6lqsugSNmkGLSp1K.jpg",
+        "https://image.tmdb.org/t/p/w1280/8vkIVXQDQTIAigGgYiylrKDvOP1.jpg"
+      ]
+    },
+    {
       "id": "cs-6607-20270103",
       "kind": "kino",
       "title": "Asterix: Kraljevstvo Nubije",
@@ -1409,6 +1604,58 @@ window.KUDA_DATA = {
         "https://image.tmdb.org/t/p/w1280/r8FljaXNSvCLvIRa7GNVcNQ0UQg.jpg",
         "https://image.tmdb.org/t/p/w1280/kSO0Cex3UlD6lqsugSNmkGLSp1K.jpg",
         "https://image.tmdb.org/t/p/w1280/8vkIVXQDQTIAigGgYiylrKDvOP1.jpg"
+      ]
+    },
+    {
+      "id": "cp-jumanji-otvoreni-svijet-20270103",
+      "kind": "kino",
+      "title": "Jumanji: Otvoreni svijet",
+      "film": "Jumanji: Otvoreni svijet",
+      "category": "Kino",
+      "start": "2027-01-03T12:00:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "12:00",
+          "format": "2D"
+        },
+        {
+          "time": "13:45",
+          "format": "3D"
+        },
+        {
+          "time": "16:40",
+          "format": "3D"
+        },
+        {
+          "time": "17:40",
+          "format": "3D"
+        },
+        {
+          "time": "18:30",
+          "format": "3D"
+        },
+        {
+          "time": "20:00",
+          "format": "2D"
+        },
+        {
+          "time": "22:20",
+          "format": "2D"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/3N1f9Ht3WFvjYgFur6lkryDXt68.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Ovog Božića, Dwayne Johnson, Kevin Hart, Jack Black i Karen Gillan ponovno se okupljaju u filmu Jumanji: Otvoreni svijet, urnebesnom finalnom nastavku globalno omiljene akcijsko-avanturističke trilogije. Naši su heroji i prije uspijevali pobjeći iz opasnih džungli Jumanjija, no…",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/y959Geigvoqahys9jBEs05aPLC0.jpg",
+        "https://image.tmdb.org/t/p/w1280/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
+        "https://image.tmdb.org/t/p/w1280/3u8KLfkVDBwim7XAqMan5zXtber.jpg",
+        "https://image.tmdb.org/t/p/w1280/pYN5Zjc3l1hj2hMeBbzRYDYTC1E.jpg"
       ]
     },
     {
@@ -1448,6 +1695,60 @@ window.KUDA_DATA = {
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma/6517",
       "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
       "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg"
+      ]
+    },
+    {
+      "id": "cp-osvetnici-uspon-doktora-dooma-20270103",
+      "kind": "kino",
+      "title": "Osvetnici: Uspon Doktora Dooma",
+      "film": "Osvetnici: Uspon Doktora Dooma",
+      "category": "Kino",
+      "start": "2027-01-03T12:50:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Akcija, SF",
+      "duration": "2h 30min",
+      "showtimes": [
+        {
+          "time": "12:50",
+          "format": "2D"
+        },
+        {
+          "time": "14:30",
+          "format": "3D"
+        },
+        {
+          "time": "16:00",
+          "format": "2D"
+        },
+        {
+          "time": "17:30",
+          "format": "3D"
+        },
+        {
+          "time": "19:00",
+          "format": "2D"
+        },
+        {
+          "time": "20:30",
+          "format": "3D"
+        },
+        {
+          "time": "21:50",
+          "format": "2D"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…\n\nRežija: Anthony Russo, Joe Russo. Uloge: Robert Downey Jr., Pedro Pascal, Chris Hemsworth, Vanessa Kirby, Anthony Mackie, Sebastian Stan, Florence Pugh, Ebon Moss-Bachrach, Simu Liu, Rebecca Romijn, Chris Evans.",
+      "source": "Cineplexx Palas",
       "gallery": [
         "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
         "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
@@ -1538,6 +1839,67 @@ window.KUDA_DATA = {
       ]
     },
     {
+      "id": "cp-hexe-kraljevstvo-carolije-20270103",
+      "kind": "kino",
+      "title": "Hexe: Kraljevstvo čarolije",
+      "film": "Hexe: Kraljevstvo čarolije",
+      "category": "Kino",
+      "start": "2027-01-03T15:00:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Animirana avantura",
+      "duration": "1h 45min",
+      "showtimes": [
+        {
+          "time": "15:00"
+        }
+      ],
+      "note": "Sinhronizovano",
+      "image": "https://image.tmdb.org/t/p/w780/8mBVhEwQOhnT2ee6pQIuDUlMk3.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Walt Disney Animation Studios predstavlja potpuno novu čarobnu pustolovinu o odrastanju, obitelji i otkrivanju vlastite moći. Živahna i nekonvencionalna tinejdžerica Billie iznenada otkriva da posjeduje tajanstvene čarobne moći. Nakon što ih nenamjerno oslobodi, njezin se život…\n\nRežija: Jason Hand, Josie Trinidad.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/eMcrgrIyeAgMHS5R9LltDnuxB5R.jpg",
+        "https://image.tmdb.org/t/p/w1280/wZ9Me7OndzgBOEAa8nSBNPu3Sl4.jpg",
+        "https://image.tmdb.org/t/p/w1280/puDfHwpfqqfl8GRvEzUeSLwGTYm.jpg",
+        "https://image.tmdb.org/t/p/w1280/nRUAjtySZPGurYv5se3R9pqDwWr.jpg"
+      ]
+    },
+    {
+      "id": "cp-debi-20270103",
+      "kind": "kino",
+      "title": "Debi",
+      "film": "Debi",
+      "category": "Kino",
+      "start": "2027-01-03T17:15:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "17:15"
+        },
+        {
+          "time": "19:15"
+        }
+      ],
+      "note": "Novo na repertoaru",
+      "image": "https://image.tmdb.org/t/p/w780/9hGIRFpf3r2CSEqhNDUtmF8zmSR.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/7Isf0F9S7wilM37jOB51g5DHEjz.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Dobitnica Oscara® Julianne Moore i Paul Giamatti predvode britku i duhovitu priču Jesseja Eisenberga o povučenoj kućanici koja u amaterskom kazalištu otkriva umjetnicu u sebi – i pritom potpuno razara svoj dotadašnji život. Želeći pobjeći od tihog i neprimjetnog života kućanice…",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/2bSnx3rqVH4Lb5slqtBG58OkKGV.jpg",
+        "https://image.tmdb.org/t/p/w1280/s6YrfI6oLocLswcybC14aZAWmjJ.jpg",
+        "https://image.tmdb.org/t/p/w1280/nR3HoUX6zvO6PigYAFOBWjQoYUD.jpg",
+        "https://image.tmdb.org/t/p/w1280/tVrKJIFW1Ok56p5NrfGjrAFYM9s.jpg"
+      ]
+    },
+    {
       "id": "cs-6660-20270103",
       "kind": "kino",
       "title": "Klatno tame",
@@ -1573,6 +1935,38 @@ window.KUDA_DATA = {
         "https://image.tmdb.org/t/p/w1280/eeeYmXA5MpGdWtpFx6LCYsAj71t.jpg",
         "https://image.tmdb.org/t/p/w1280/7Ky0JJhd23Idrjv9LxGBv3yd4mC.jpg",
         "https://image.tmdb.org/t/p/w1280/k8PxcZpJIxUySTxr7gENqGYHUX4.jpg"
+      ]
+    },
+    {
+      "id": "cp-dina-treci-dio-20270103",
+      "kind": "kino",
+      "title": "Dina: Treći dio",
+      "film": "Dina: Treći dio",
+      "category": "Kino",
+      "start": "2027-01-03T18:50:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Akcija, SF, avantura",
+      "duration": "2h 30min",
+      "showtimes": [
+        {
+          "time": "18:50"
+        },
+        {
+          "time": "20:50"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Finale trilogije donosi snažniji, brži i vizualno impresivniji spektakl. Radnja se odvija 17 godina nakon prethodnog poglavlja i baca nas ravno u sudbonosni uspon Paula Atreidesa – čovjeka koji više nije samo nasljednik, već arhitekt vlastite, gotovo božanske sudbine. Drevni…\n\nRežija: Denis Villeneuve. Uloge: Jason Momoa, Florence Pugh, Timothée Chalamet, Zendaya.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+        "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+        "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
+        "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
       ]
     },
     {
@@ -1649,6 +2043,64 @@ window.KUDA_DATA = {
         "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
         "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
         "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
+      ]
+    },
+    {
+      "id": "cp-crna-kugla-20270103",
+      "kind": "kino",
+      "title": "Crna kugla",
+      "film": "Crna kugla",
+      "category": "Kino",
+      "start": "2027-01-03T21:15:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "duration": "2h 35min",
+      "showtimes": [
+        {
+          "time": "21:15"
+        }
+      ],
+      "note": "Novo na repertoaru",
+      "image": "https://image.tmdb.org/t/p/w780/jT5SR5qc9KvVg7HUEmjMWEUYMce.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/wM4LLukeBIfhjn7LcVP6VIced4p.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Režija: Javier Calvo, Javier Ambrossi.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/bDsmYvrzto7xrEwqDpLC3SPhn9A.jpg",
+        "https://image.tmdb.org/t/p/w1280/u95Y5P5Z9i4nKzIjehTloHx91K.jpg",
+        "https://image.tmdb.org/t/p/w1280/hGnQjJIGrExi7okdsOZeqCL7uHg.jpg",
+        "https://image.tmdb.org/t/p/w1280/cTizj6hRjR5oIG2IDxaNhoBUatC.jpg"
+      ]
+    },
+    {
+      "id": "cp-dozvola-za-nove-fockere-20270103",
+      "kind": "kino",
+      "title": "Dozvola za nove Fockere",
+      "film": "Dozvola za nove Fockere",
+      "category": "Kino",
+      "start": "2027-01-03T21:40:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Komedija",
+      "duration": "1h 45min",
+      "showtimes": [
+        {
+          "time": "21:40"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Režija: John Hamburg. Uloge: Owen Wilson, Ben Stiller, Robert De Niro, Beanie Feldstein, Ariana Grande, Eduardo Franco, Blythe Danner, Teri Polo, Skyler Gisondo.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/1zcCFBcqEQtAtXDh6EoBPy16RLR.jpg",
+        "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+        "https://image.tmdb.org/t/p/w1280/2GcuUwnuH89cAca6dqOKVeg5jUa.jpg",
+        "https://image.tmdb.org/t/p/w1280/1OdANTOrBTZMydlxfubbB1WEprl.jpg"
       ]
     },
     {
@@ -1815,6 +2267,64 @@ window.KUDA_DATA = {
       ]
     },
     {
+      "id": "cp-zvjerolucija-20270104",
+      "kind": "kino",
+      "title": "Zvjerolucija",
+      "film": "Zvjerolucija",
+      "category": "Kino",
+      "start": "2027-01-04T11:00:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "11:00"
+        },
+        {
+          "time": "13:00"
+        }
+      ],
+      "note": "Pretpremijera",
+      "image": "https://image.tmdb.org/t/p/w780/jWac6Bicm2Wt47CIuqcE6yvFzDD.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/w5zG29cJAPOWF0p8vIIKuxBb7Jp.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Što kad ti narastu kandže, a tvoji ljubimci napokon dobiju priliku reći ti što misle? Dvanaestogodišnja Zoe slučajno pojede tajanstvene bobice donesene s arktičke ekspedicije i preko noći stekne životinjske supermoći. A kad se istih bobica dočepaju i njezini ljubimci, pretvore…",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/4U3zfh7ANqyGspvAsjglgueZLnX.jpg",
+        "https://image.tmdb.org/t/p/w1280/R7ZZOrniR3olyOqyGJ7pdomkJI.jpg",
+        "https://image.tmdb.org/t/p/w1280/qyphMLMICrblqFPcmgAr6k4D0Y0.jpg",
+        "https://image.tmdb.org/t/p/w1280/6xhPgyW5gVDngReqbrh49mnoLeP.jpg"
+      ]
+    },
+    {
+      "id": "cp-pepeljuga-20270104",
+      "kind": "kino",
+      "title": "Pepeljuga",
+      "film": "Pepeljuga",
+      "category": "Kino",
+      "start": "2027-01-04T11:00:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "11:00"
+        }
+      ],
+      "note": "Sinhronizovano",
+      "image": "https://image.tmdb.org/t/p/w780/j91LJmcWo16CArFOoapsz84bwxb.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/q7vmCCmyiHnuKGMzHZlr0fD44b9.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/uKp9bl7yfwOROeGD7BZPPmiKTSm.jpg",
+        "https://image.tmdb.org/t/p/w1280/lnmuXRv0JkdWb8xlUF8GmWHTmEI.jpg",
+        "https://image.tmdb.org/t/p/w1280/pIqppMifhXMnJ5fEgIN4Wch8nTe.jpg",
+        "https://image.tmdb.org/t/p/w1280/xDPiyvQvLuTw3RP711A2IMCG46I.jpg"
+      ]
+    },
+    {
       "id": "cs-6512-20270104",
       "kind": "kino",
       "title": "Mačak u šeširu",
@@ -1844,6 +2354,84 @@ window.KUDA_DATA = {
         "https://image.tmdb.org/t/p/w1280/56Bepb58k71UUTVwKN1SxHmfzPK.jpg",
         "https://image.tmdb.org/t/p/w1280/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
         "https://image.tmdb.org/t/p/w1280/xuesjsDedl4jrdKcFeDmtjP6ZXo.jpg"
+      ]
+    },
+    {
+      "id": "cp-angry-birds-film-3-20270104",
+      "kind": "kino",
+      "title": "Angry Birds Film 3",
+      "film": "Angry Birds Film 3",
+      "category": "Kino",
+      "start": "2027-01-04T11:30:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "11:30",
+          "format": "2D"
+        },
+        {
+          "time": "12:15",
+          "format": "3D"
+        },
+        {
+          "time": "13:30",
+          "format": "2D"
+        },
+        {
+          "time": "15:40",
+          "format": "2D"
+        },
+        {
+          "time": "16:30",
+          "format": "3D"
+        }
+      ],
+      "note": "Sinhronizovano",
+      "image": "https://image.tmdb.org/t/p/w780/idFS5iEF1CitUWAaezrQW7y69CL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Ove zime, jedna ljutita ptica imaće najveći izazov do sada, da preživi roditeljstvo a usput i spasi svijet!",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/bFR8ldO9h3ROEzocDsPQEbRArMV.jpg",
+        "https://image.tmdb.org/t/p/w1280/dPTnuavr8eQ4kJXHBOEJczBYemP.jpg",
+        "https://image.tmdb.org/t/p/w1280/3Wm2WzM4nmK8JHldvET7BxR9N1P.jpg",
+        "https://image.tmdb.org/t/p/w1280/1UxNHqhSoFvNDPyilMZxScEpdhU.jpg"
+      ]
+    },
+    {
+      "id": "cp-asterix-kraljevstvo-nubije-20270104",
+      "kind": "kino",
+      "title": "Asterix: Kraljevstvo Nubije",
+      "film": "Asterix: Kraljevstvo Nubije",
+      "category": "Kino",
+      "start": "2027-01-04T11:45:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Animirana avantura",
+      "duration": "1h 26min",
+      "showtimes": [
+        {
+          "time": "11:45"
+        },
+        {
+          "time": "14:15"
+        }
+      ],
+      "note": "Sinhronizovano",
+      "image": "https://image.tmdb.org/t/p/w780/qiJcTzvbjbqDNa4paTkOpRrzH6x.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/sXkqpLj3Ew146Qxuq7SSodKW0xv.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Najhrabriji galski junaci ponovno kreću u nezaboravnu pustolovinu – samo što su ovog puta neustrašivi ratnici pretvoreni u nestašnu djecu! Kada rijedak eliksir mladosti slučajno završi u čarobnom napitku, nepokorivi Gali pretvore se u bezopasne mališane. Kako bi pronašli…\n\nRežija: Alexandre Heboyan.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/31GB26r31KkcU0IdhYRj8F8KmGc.jpg",
+        "https://image.tmdb.org/t/p/w1280/r8FljaXNSvCLvIRa7GNVcNQ0UQg.jpg",
+        "https://image.tmdb.org/t/p/w1280/kSO0Cex3UlD6lqsugSNmkGLSp1K.jpg",
+        "https://image.tmdb.org/t/p/w1280/8vkIVXQDQTIAigGgYiylrKDvOP1.jpg"
       ]
     },
     {
@@ -1885,6 +2473,58 @@ window.KUDA_DATA = {
       ]
     },
     {
+      "id": "cp-jumanji-otvoreni-svijet-20270104",
+      "kind": "kino",
+      "title": "Jumanji: Otvoreni svijet",
+      "film": "Jumanji: Otvoreni svijet",
+      "category": "Kino",
+      "start": "2027-01-04T12:00:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "12:00",
+          "format": "2D"
+        },
+        {
+          "time": "13:45",
+          "format": "3D"
+        },
+        {
+          "time": "16:40",
+          "format": "3D"
+        },
+        {
+          "time": "17:40",
+          "format": "3D"
+        },
+        {
+          "time": "18:30",
+          "format": "3D"
+        },
+        {
+          "time": "20:00",
+          "format": "2D"
+        },
+        {
+          "time": "22:20",
+          "format": "2D"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/3N1f9Ht3WFvjYgFur6lkryDXt68.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Ovog Božića, Dwayne Johnson, Kevin Hart, Jack Black i Karen Gillan ponovno se okupljaju u filmu Jumanji: Otvoreni svijet, urnebesnom finalnom nastavku globalno omiljene akcijsko-avanturističke trilogije. Naši su heroji i prije uspijevali pobjeći iz opasnih džungli Jumanjija, no…",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/y959Geigvoqahys9jBEs05aPLC0.jpg",
+        "https://image.tmdb.org/t/p/w1280/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
+        "https://image.tmdb.org/t/p/w1280/3u8KLfkVDBwim7XAqMan5zXtber.jpg",
+        "https://image.tmdb.org/t/p/w1280/pYN5Zjc3l1hj2hMeBbzRYDYTC1E.jpg"
+      ]
+    },
+    {
       "id": "cs-6517-20270104",
       "kind": "kino",
       "title": "Osvetnici: Uspon Doktora Dooma",
@@ -1921,6 +2561,60 @@ window.KUDA_DATA = {
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma/6517",
       "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
       "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg"
+      ]
+    },
+    {
+      "id": "cp-osvetnici-uspon-doktora-dooma-20270104",
+      "kind": "kino",
+      "title": "Osvetnici: Uspon Doktora Dooma",
+      "film": "Osvetnici: Uspon Doktora Dooma",
+      "category": "Kino",
+      "start": "2027-01-04T12:50:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Akcija, SF",
+      "duration": "2h 30min",
+      "showtimes": [
+        {
+          "time": "12:50",
+          "format": "2D"
+        },
+        {
+          "time": "14:30",
+          "format": "3D"
+        },
+        {
+          "time": "16:00",
+          "format": "2D"
+        },
+        {
+          "time": "17:30",
+          "format": "3D"
+        },
+        {
+          "time": "19:00",
+          "format": "2D"
+        },
+        {
+          "time": "20:30",
+          "format": "3D"
+        },
+        {
+          "time": "21:50",
+          "format": "2D"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…\n\nRežija: Anthony Russo, Joe Russo. Uloge: Robert Downey Jr., Pedro Pascal, Chris Hemsworth, Vanessa Kirby, Anthony Mackie, Sebastian Stan, Florence Pugh, Ebon Moss-Bachrach, Simu Liu, Rebecca Romijn, Chris Evans.",
+      "source": "Cineplexx Palas",
       "gallery": [
         "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
         "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
@@ -2011,6 +2705,67 @@ window.KUDA_DATA = {
       ]
     },
     {
+      "id": "cp-hexe-kraljevstvo-carolije-20270104",
+      "kind": "kino",
+      "title": "Hexe: Kraljevstvo čarolije",
+      "film": "Hexe: Kraljevstvo čarolije",
+      "category": "Kino",
+      "start": "2027-01-04T15:00:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Animirana avantura",
+      "duration": "1h 45min",
+      "showtimes": [
+        {
+          "time": "15:00"
+        }
+      ],
+      "note": "Sinhronizovano",
+      "image": "https://image.tmdb.org/t/p/w780/8mBVhEwQOhnT2ee6pQIuDUlMk3.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Walt Disney Animation Studios predstavlja potpuno novu čarobnu pustolovinu o odrastanju, obitelji i otkrivanju vlastite moći. Živahna i nekonvencionalna tinejdžerica Billie iznenada otkriva da posjeduje tajanstvene čarobne moći. Nakon što ih nenamjerno oslobodi, njezin se život…\n\nRežija: Jason Hand, Josie Trinidad.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/eMcrgrIyeAgMHS5R9LltDnuxB5R.jpg",
+        "https://image.tmdb.org/t/p/w1280/wZ9Me7OndzgBOEAa8nSBNPu3Sl4.jpg",
+        "https://image.tmdb.org/t/p/w1280/puDfHwpfqqfl8GRvEzUeSLwGTYm.jpg",
+        "https://image.tmdb.org/t/p/w1280/nRUAjtySZPGurYv5se3R9pqDwWr.jpg"
+      ]
+    },
+    {
+      "id": "cp-debi-20270104",
+      "kind": "kino",
+      "title": "Debi",
+      "film": "Debi",
+      "category": "Kino",
+      "start": "2027-01-04T17:15:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "17:15"
+        },
+        {
+          "time": "19:15"
+        }
+      ],
+      "note": "Novo na repertoaru",
+      "image": "https://image.tmdb.org/t/p/w780/9hGIRFpf3r2CSEqhNDUtmF8zmSR.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/7Isf0F9S7wilM37jOB51g5DHEjz.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Dobitnica Oscara® Julianne Moore i Paul Giamatti predvode britku i duhovitu priču Jesseja Eisenberga o povučenoj kućanici koja u amaterskom kazalištu otkriva umjetnicu u sebi – i pritom potpuno razara svoj dotadašnji život. Želeći pobjeći od tihog i neprimjetnog života kućanice…",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/2bSnx3rqVH4Lb5slqtBG58OkKGV.jpg",
+        "https://image.tmdb.org/t/p/w1280/s6YrfI6oLocLswcybC14aZAWmjJ.jpg",
+        "https://image.tmdb.org/t/p/w1280/nR3HoUX6zvO6PigYAFOBWjQoYUD.jpg",
+        "https://image.tmdb.org/t/p/w1280/tVrKJIFW1Ok56p5NrfGjrAFYM9s.jpg"
+      ]
+    },
+    {
       "id": "cs-6608-20270104",
       "kind": "kino",
       "title": "Debi",
@@ -2046,6 +2801,38 @@ window.KUDA_DATA = {
         "https://image.tmdb.org/t/p/w1280/s6YrfI6oLocLswcybC14aZAWmjJ.jpg",
         "https://image.tmdb.org/t/p/w1280/nR3HoUX6zvO6PigYAFOBWjQoYUD.jpg",
         "https://image.tmdb.org/t/p/w1280/tVrKJIFW1Ok56p5NrfGjrAFYM9s.jpg"
+      ]
+    },
+    {
+      "id": "cp-dina-treci-dio-20270104",
+      "kind": "kino",
+      "title": "Dina: Treći dio",
+      "film": "Dina: Treći dio",
+      "category": "Kino",
+      "start": "2027-01-04T18:50:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Akcija, SF, avantura",
+      "duration": "2h 30min",
+      "showtimes": [
+        {
+          "time": "18:50"
+        },
+        {
+          "time": "20:50"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Finale trilogije donosi snažniji, brži i vizualno impresivniji spektakl. Radnja se odvija 17 godina nakon prethodnog poglavlja i baca nas ravno u sudbonosni uspon Paula Atreidesa – čovjeka koji više nije samo nasljednik, već arhitekt vlastite, gotovo božanske sudbine. Drevni…\n\nRežija: Denis Villeneuve. Uloge: Jason Momoa, Florence Pugh, Timothée Chalamet, Zendaya.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+        "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+        "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
+        "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
       ]
     },
     {
@@ -2122,6 +2909,64 @@ window.KUDA_DATA = {
         "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
         "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
         "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
+      ]
+    },
+    {
+      "id": "cp-crna-kugla-20270104",
+      "kind": "kino",
+      "title": "Crna kugla",
+      "film": "Crna kugla",
+      "category": "Kino",
+      "start": "2027-01-04T21:15:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "duration": "2h 35min",
+      "showtimes": [
+        {
+          "time": "21:15"
+        }
+      ],
+      "note": "Novo na repertoaru",
+      "image": "https://image.tmdb.org/t/p/w780/jT5SR5qc9KvVg7HUEmjMWEUYMce.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/wM4LLukeBIfhjn7LcVP6VIced4p.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Režija: Javier Calvo, Javier Ambrossi.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/bDsmYvrzto7xrEwqDpLC3SPhn9A.jpg",
+        "https://image.tmdb.org/t/p/w1280/u95Y5P5Z9i4nKzIjehTloHx91K.jpg",
+        "https://image.tmdb.org/t/p/w1280/hGnQjJIGrExi7okdsOZeqCL7uHg.jpg",
+        "https://image.tmdb.org/t/p/w1280/cTizj6hRjR5oIG2IDxaNhoBUatC.jpg"
+      ]
+    },
+    {
+      "id": "cp-dozvola-za-nove-fockere-20270104",
+      "kind": "kino",
+      "title": "Dozvola za nove Fockere",
+      "film": "Dozvola za nove Fockere",
+      "category": "Kino",
+      "start": "2027-01-04T21:40:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Komedija",
+      "duration": "1h 45min",
+      "showtimes": [
+        {
+          "time": "21:40"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Režija: John Hamburg. Uloge: Owen Wilson, Ben Stiller, Robert De Niro, Beanie Feldstein, Ariana Grande, Eduardo Franco, Blythe Danner, Teri Polo, Skyler Gisondo.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/1zcCFBcqEQtAtXDh6EoBPy16RLR.jpg",
+        "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+        "https://image.tmdb.org/t/p/w1280/2GcuUwnuH89cAca6dqOKVeg5jUa.jpg",
+        "https://image.tmdb.org/t/p/w1280/1OdANTOrBTZMydlxfubbB1WEprl.jpg"
       ]
     },
     {
@@ -2288,6 +3133,64 @@ window.KUDA_DATA = {
       ]
     },
     {
+      "id": "cp-zvjerolucija-20270105",
+      "kind": "kino",
+      "title": "Zvjerolucija",
+      "film": "Zvjerolucija",
+      "category": "Kino",
+      "start": "2027-01-05T11:00:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "11:00"
+        },
+        {
+          "time": "13:00"
+        }
+      ],
+      "note": "Pretpremijera",
+      "image": "https://image.tmdb.org/t/p/w780/jWac6Bicm2Wt47CIuqcE6yvFzDD.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/w5zG29cJAPOWF0p8vIIKuxBb7Jp.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Što kad ti narastu kandže, a tvoji ljubimci napokon dobiju priliku reći ti što misle? Dvanaestogodišnja Zoe slučajno pojede tajanstvene bobice donesene s arktičke ekspedicije i preko noći stekne životinjske supermoći. A kad se istih bobica dočepaju i njezini ljubimci, pretvore…",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/4U3zfh7ANqyGspvAsjglgueZLnX.jpg",
+        "https://image.tmdb.org/t/p/w1280/R7ZZOrniR3olyOqyGJ7pdomkJI.jpg",
+        "https://image.tmdb.org/t/p/w1280/qyphMLMICrblqFPcmgAr6k4D0Y0.jpg",
+        "https://image.tmdb.org/t/p/w1280/6xhPgyW5gVDngReqbrh49mnoLeP.jpg"
+      ]
+    },
+    {
+      "id": "cp-pepeljuga-20270105",
+      "kind": "kino",
+      "title": "Pepeljuga",
+      "film": "Pepeljuga",
+      "category": "Kino",
+      "start": "2027-01-05T11:00:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "11:00"
+        }
+      ],
+      "note": "Sinhronizovano",
+      "image": "https://image.tmdb.org/t/p/w780/j91LJmcWo16CArFOoapsz84bwxb.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/q7vmCCmyiHnuKGMzHZlr0fD44b9.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/uKp9bl7yfwOROeGD7BZPPmiKTSm.jpg",
+        "https://image.tmdb.org/t/p/w1280/lnmuXRv0JkdWb8xlUF8GmWHTmEI.jpg",
+        "https://image.tmdb.org/t/p/w1280/pIqppMifhXMnJ5fEgIN4Wch8nTe.jpg",
+        "https://image.tmdb.org/t/p/w1280/xDPiyvQvLuTw3RP711A2IMCG46I.jpg"
+      ]
+    },
+    {
       "id": "cs-6512-20270105",
       "kind": "kino",
       "title": "Mačak u šeširu",
@@ -2317,6 +3220,84 @@ window.KUDA_DATA = {
         "https://image.tmdb.org/t/p/w1280/56Bepb58k71UUTVwKN1SxHmfzPK.jpg",
         "https://image.tmdb.org/t/p/w1280/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
         "https://image.tmdb.org/t/p/w1280/xuesjsDedl4jrdKcFeDmtjP6ZXo.jpg"
+      ]
+    },
+    {
+      "id": "cp-angry-birds-film-3-20270105",
+      "kind": "kino",
+      "title": "Angry Birds Film 3",
+      "film": "Angry Birds Film 3",
+      "category": "Kino",
+      "start": "2027-01-05T11:30:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "11:30",
+          "format": "2D"
+        },
+        {
+          "time": "12:15",
+          "format": "3D"
+        },
+        {
+          "time": "13:30",
+          "format": "2D"
+        },
+        {
+          "time": "15:40",
+          "format": "2D"
+        },
+        {
+          "time": "16:30",
+          "format": "3D"
+        }
+      ],
+      "note": "Sinhronizovano",
+      "image": "https://image.tmdb.org/t/p/w780/idFS5iEF1CitUWAaezrQW7y69CL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Ove zime, jedna ljutita ptica imaće najveći izazov do sada, da preživi roditeljstvo a usput i spasi svijet!",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/bFR8ldO9h3ROEzocDsPQEbRArMV.jpg",
+        "https://image.tmdb.org/t/p/w1280/dPTnuavr8eQ4kJXHBOEJczBYemP.jpg",
+        "https://image.tmdb.org/t/p/w1280/3Wm2WzM4nmK8JHldvET7BxR9N1P.jpg",
+        "https://image.tmdb.org/t/p/w1280/1UxNHqhSoFvNDPyilMZxScEpdhU.jpg"
+      ]
+    },
+    {
+      "id": "cp-asterix-kraljevstvo-nubije-20270105",
+      "kind": "kino",
+      "title": "Asterix: Kraljevstvo Nubije",
+      "film": "Asterix: Kraljevstvo Nubije",
+      "category": "Kino",
+      "start": "2027-01-05T11:45:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Animirana avantura",
+      "duration": "1h 26min",
+      "showtimes": [
+        {
+          "time": "11:45"
+        },
+        {
+          "time": "14:15"
+        }
+      ],
+      "note": "Sinhronizovano",
+      "image": "https://image.tmdb.org/t/p/w780/qiJcTzvbjbqDNa4paTkOpRrzH6x.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/sXkqpLj3Ew146Qxuq7SSodKW0xv.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Najhrabriji galski junaci ponovno kreću u nezaboravnu pustolovinu – samo što su ovog puta neustrašivi ratnici pretvoreni u nestašnu djecu! Kada rijedak eliksir mladosti slučajno završi u čarobnom napitku, nepokorivi Gali pretvore se u bezopasne mališane. Kako bi pronašli…\n\nRežija: Alexandre Heboyan.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/31GB26r31KkcU0IdhYRj8F8KmGc.jpg",
+        "https://image.tmdb.org/t/p/w1280/r8FljaXNSvCLvIRa7GNVcNQ0UQg.jpg",
+        "https://image.tmdb.org/t/p/w1280/kSO0Cex3UlD6lqsugSNmkGLSp1K.jpg",
+        "https://image.tmdb.org/t/p/w1280/8vkIVXQDQTIAigGgYiylrKDvOP1.jpg"
       ]
     },
     {
@@ -2358,6 +3339,58 @@ window.KUDA_DATA = {
       ]
     },
     {
+      "id": "cp-jumanji-otvoreni-svijet-20270105",
+      "kind": "kino",
+      "title": "Jumanji: Otvoreni svijet",
+      "film": "Jumanji: Otvoreni svijet",
+      "category": "Kino",
+      "start": "2027-01-05T12:00:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "12:00",
+          "format": "2D"
+        },
+        {
+          "time": "13:45",
+          "format": "3D"
+        },
+        {
+          "time": "16:40",
+          "format": "3D"
+        },
+        {
+          "time": "17:40",
+          "format": "3D"
+        },
+        {
+          "time": "18:30",
+          "format": "3D"
+        },
+        {
+          "time": "20:00",
+          "format": "2D"
+        },
+        {
+          "time": "22:20",
+          "format": "2D"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/3N1f9Ht3WFvjYgFur6lkryDXt68.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Ovog Božića, Dwayne Johnson, Kevin Hart, Jack Black i Karen Gillan ponovno se okupljaju u filmu Jumanji: Otvoreni svijet, urnebesnom finalnom nastavku globalno omiljene akcijsko-avanturističke trilogije. Naši su heroji i prije uspijevali pobjeći iz opasnih džungli Jumanjija, no…",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/y959Geigvoqahys9jBEs05aPLC0.jpg",
+        "https://image.tmdb.org/t/p/w1280/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
+        "https://image.tmdb.org/t/p/w1280/3u8KLfkVDBwim7XAqMan5zXtber.jpg",
+        "https://image.tmdb.org/t/p/w1280/pYN5Zjc3l1hj2hMeBbzRYDYTC1E.jpg"
+      ]
+    },
+    {
       "id": "cs-6517-20270105",
       "kind": "kino",
       "title": "Osvetnici: Uspon Doktora Dooma",
@@ -2394,6 +3427,60 @@ window.KUDA_DATA = {
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet/osvetnici-uspon-doktora-dooma/6517",
       "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…",
       "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg"
+      ]
+    },
+    {
+      "id": "cp-osvetnici-uspon-doktora-dooma-20270105",
+      "kind": "kino",
+      "title": "Osvetnici: Uspon Doktora Dooma",
+      "film": "Osvetnici: Uspon Doktora Dooma",
+      "category": "Kino",
+      "start": "2027-01-05T12:50:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Akcija, SF",
+      "duration": "2h 30min",
+      "showtimes": [
+        {
+          "time": "12:50",
+          "format": "2D"
+        },
+        {
+          "time": "14:30",
+          "format": "3D"
+        },
+        {
+          "time": "16:00",
+          "format": "2D"
+        },
+        {
+          "time": "17:30",
+          "format": "3D"
+        },
+        {
+          "time": "19:00",
+          "format": "2D"
+        },
+        {
+          "time": "20:30",
+          "format": "3D"
+        },
+        {
+          "time": "21:50",
+          "format": "2D"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…\n\nRežija: Anthony Russo, Joe Russo. Uloge: Robert Downey Jr., Pedro Pascal, Chris Hemsworth, Vanessa Kirby, Anthony Mackie, Sebastian Stan, Florence Pugh, Ebon Moss-Bachrach, Simu Liu, Rebecca Romijn, Chris Evans.",
+      "source": "Cineplexx Palas",
       "gallery": [
         "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
         "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
@@ -2484,6 +3571,67 @@ window.KUDA_DATA = {
       ]
     },
     {
+      "id": "cp-hexe-kraljevstvo-carolije-20270105",
+      "kind": "kino",
+      "title": "Hexe: Kraljevstvo čarolije",
+      "film": "Hexe: Kraljevstvo čarolije",
+      "category": "Kino",
+      "start": "2027-01-05T15:00:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Animirana avantura",
+      "duration": "1h 45min",
+      "showtimes": [
+        {
+          "time": "15:00"
+        }
+      ],
+      "note": "Sinhronizovano",
+      "image": "https://image.tmdb.org/t/p/w780/8mBVhEwQOhnT2ee6pQIuDUlMk3.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Walt Disney Animation Studios predstavlja potpuno novu čarobnu pustolovinu o odrastanju, obitelji i otkrivanju vlastite moći. Živahna i nekonvencionalna tinejdžerica Billie iznenada otkriva da posjeduje tajanstvene čarobne moći. Nakon što ih nenamjerno oslobodi, njezin se život…\n\nRežija: Jason Hand, Josie Trinidad.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/eMcrgrIyeAgMHS5R9LltDnuxB5R.jpg",
+        "https://image.tmdb.org/t/p/w1280/wZ9Me7OndzgBOEAa8nSBNPu3Sl4.jpg",
+        "https://image.tmdb.org/t/p/w1280/puDfHwpfqqfl8GRvEzUeSLwGTYm.jpg",
+        "https://image.tmdb.org/t/p/w1280/nRUAjtySZPGurYv5se3R9pqDwWr.jpg"
+      ]
+    },
+    {
+      "id": "cp-debi-20270105",
+      "kind": "kino",
+      "title": "Debi",
+      "film": "Debi",
+      "category": "Kino",
+      "start": "2027-01-05T17:15:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "17:15"
+        },
+        {
+          "time": "19:15"
+        }
+      ],
+      "note": "Novo na repertoaru",
+      "image": "https://image.tmdb.org/t/p/w780/9hGIRFpf3r2CSEqhNDUtmF8zmSR.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/7Isf0F9S7wilM37jOB51g5DHEjz.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Dobitnica Oscara® Julianne Moore i Paul Giamatti predvode britku i duhovitu priču Jesseja Eisenberga o povučenoj kućanici koja u amaterskom kazalištu otkriva umjetnicu u sebi – i pritom potpuno razara svoj dotadašnji život. Želeći pobjeći od tihog i neprimjetnog života kućanice…",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/2bSnx3rqVH4Lb5slqtBG58OkKGV.jpg",
+        "https://image.tmdb.org/t/p/w1280/s6YrfI6oLocLswcybC14aZAWmjJ.jpg",
+        "https://image.tmdb.org/t/p/w1280/nR3HoUX6zvO6PigYAFOBWjQoYUD.jpg",
+        "https://image.tmdb.org/t/p/w1280/tVrKJIFW1Ok56p5NrfGjrAFYM9s.jpg"
+      ]
+    },
+    {
       "id": "cs-6660-20270105",
       "kind": "kino",
       "title": "Klatno tame",
@@ -2519,6 +3667,38 @@ window.KUDA_DATA = {
         "https://image.tmdb.org/t/p/w1280/eeeYmXA5MpGdWtpFx6LCYsAj71t.jpg",
         "https://image.tmdb.org/t/p/w1280/7Ky0JJhd23Idrjv9LxGBv3yd4mC.jpg",
         "https://image.tmdb.org/t/p/w1280/k8PxcZpJIxUySTxr7gENqGYHUX4.jpg"
+      ]
+    },
+    {
+      "id": "cp-dina-treci-dio-20270105",
+      "kind": "kino",
+      "title": "Dina: Treći dio",
+      "film": "Dina: Treći dio",
+      "category": "Kino",
+      "start": "2027-01-05T18:50:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Akcija, SF, avantura",
+      "duration": "2h 30min",
+      "showtimes": [
+        {
+          "time": "18:50"
+        },
+        {
+          "time": "20:50"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/olPkCB4huWwnI1sf6pWVq00f44o.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Finale trilogije donosi snažniji, brži i vizualno impresivniji spektakl. Radnja se odvija 17 godina nakon prethodnog poglavlja i baca nas ravno u sudbonosni uspon Paula Atreidesa – čovjeka koji više nije samo nasljednik, već arhitekt vlastite, gotovo božanske sudbine. Drevni…\n\nRežija: Denis Villeneuve. Uloge: Jason Momoa, Florence Pugh, Timothée Chalamet, Zendaya.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+        "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+        "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
+        "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
       ]
     },
     {
@@ -2595,6 +3775,64 @@ window.KUDA_DATA = {
         "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
         "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
         "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
+      ]
+    },
+    {
+      "id": "cp-crna-kugla-20270105",
+      "kind": "kino",
+      "title": "Crna kugla",
+      "film": "Crna kugla",
+      "category": "Kino",
+      "start": "2027-01-05T21:15:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "duration": "2h 35min",
+      "showtimes": [
+        {
+          "time": "21:15"
+        }
+      ],
+      "note": "Novo na repertoaru",
+      "image": "https://image.tmdb.org/t/p/w780/jT5SR5qc9KvVg7HUEmjMWEUYMce.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/wM4LLukeBIfhjn7LcVP6VIced4p.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Režija: Javier Calvo, Javier Ambrossi.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/bDsmYvrzto7xrEwqDpLC3SPhn9A.jpg",
+        "https://image.tmdb.org/t/p/w1280/u95Y5P5Z9i4nKzIjehTloHx91K.jpg",
+        "https://image.tmdb.org/t/p/w1280/hGnQjJIGrExi7okdsOZeqCL7uHg.jpg",
+        "https://image.tmdb.org/t/p/w1280/cTizj6hRjR5oIG2IDxaNhoBUatC.jpg"
+      ]
+    },
+    {
+      "id": "cp-dozvola-za-nove-fockere-20270105",
+      "kind": "kino",
+      "title": "Dozvola za nove Fockere",
+      "film": "Dozvola za nove Fockere",
+      "category": "Kino",
+      "start": "2027-01-05T21:40:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Komedija",
+      "duration": "1h 45min",
+      "showtimes": [
+        {
+          "time": "21:40"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/sWoP8TUgmdfJ9BllzL7OkBVPCwf.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Režija: John Hamburg. Uloge: Owen Wilson, Ben Stiller, Robert De Niro, Beanie Feldstein, Ariana Grande, Eduardo Franco, Blythe Danner, Teri Polo, Skyler Gisondo.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/1zcCFBcqEQtAtXDh6EoBPy16RLR.jpg",
+        "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+        "https://image.tmdb.org/t/p/w1280/2GcuUwnuH89cAca6dqOKVeg5jUa.jpg",
+        "https://image.tmdb.org/t/p/w1280/1OdANTOrBTZMydlxfubbB1WEprl.jpg"
       ]
     },
     {
@@ -2751,6 +3989,64 @@ window.KUDA_DATA = {
       ]
     },
     {
+      "id": "cp-zvjerolucija-20270106",
+      "kind": "kino",
+      "title": "Zvjerolucija",
+      "film": "Zvjerolucija",
+      "category": "Kino",
+      "start": "2027-01-06T11:00:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "11:00"
+        },
+        {
+          "time": "13:00"
+        }
+      ],
+      "note": "Pretpremijera",
+      "image": "https://image.tmdb.org/t/p/w780/jWac6Bicm2Wt47CIuqcE6yvFzDD.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/w5zG29cJAPOWF0p8vIIKuxBb7Jp.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Što kad ti narastu kandže, a tvoji ljubimci napokon dobiju priliku reći ti što misle? Dvanaestogodišnja Zoe slučajno pojede tajanstvene bobice donesene s arktičke ekspedicije i preko noći stekne životinjske supermoći. A kad se istih bobica dočepaju i njezini ljubimci, pretvore…",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/4U3zfh7ANqyGspvAsjglgueZLnX.jpg",
+        "https://image.tmdb.org/t/p/w1280/R7ZZOrniR3olyOqyGJ7pdomkJI.jpg",
+        "https://image.tmdb.org/t/p/w1280/qyphMLMICrblqFPcmgAr6k4D0Y0.jpg",
+        "https://image.tmdb.org/t/p/w1280/6xhPgyW5gVDngReqbrh49mnoLeP.jpg"
+      ]
+    },
+    {
+      "id": "cp-pepeljuga-20270106",
+      "kind": "kino",
+      "title": "Pepeljuga",
+      "film": "Pepeljuga",
+      "category": "Kino",
+      "start": "2027-01-06T11:00:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "11:00"
+        }
+      ],
+      "note": "Sinhronizovano",
+      "image": "https://image.tmdb.org/t/p/w780/j91LJmcWo16CArFOoapsz84bwxb.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/q7vmCCmyiHnuKGMzHZlr0fD44b9.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/uKp9bl7yfwOROeGD7BZPPmiKTSm.jpg",
+        "https://image.tmdb.org/t/p/w1280/lnmuXRv0JkdWb8xlUF8GmWHTmEI.jpg",
+        "https://image.tmdb.org/t/p/w1280/pIqppMifhXMnJ5fEgIN4Wch8nTe.jpg",
+        "https://image.tmdb.org/t/p/w1280/xDPiyvQvLuTw3RP711A2IMCG46I.jpg"
+      ]
+    },
+    {
       "id": "cs-6512-20270106",
       "kind": "kino",
       "title": "Mačak u šeširu",
@@ -2821,6 +4117,108 @@ window.KUDA_DATA = {
       ]
     },
     {
+      "id": "cp-angry-birds-film-3-20270106",
+      "kind": "kino",
+      "title": "Angry Birds Film 3",
+      "film": "Angry Birds Film 3",
+      "category": "Kino",
+      "start": "2027-01-06T11:30:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "11:30",
+          "format": "2D"
+        },
+        {
+          "time": "12:15",
+          "format": "3D"
+        },
+        {
+          "time": "13:30",
+          "format": "2D"
+        }
+      ],
+      "note": "Sinhronizovano",
+      "image": "https://image.tmdb.org/t/p/w780/idFS5iEF1CitUWAaezrQW7y69CL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Ove zime, jedna ljutita ptica imaće najveći izazov do sada, da preživi roditeljstvo a usput i spasi svijet!",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/bFR8ldO9h3ROEzocDsPQEbRArMV.jpg",
+        "https://image.tmdb.org/t/p/w1280/dPTnuavr8eQ4kJXHBOEJczBYemP.jpg",
+        "https://image.tmdb.org/t/p/w1280/3Wm2WzM4nmK8JHldvET7BxR9N1P.jpg",
+        "https://image.tmdb.org/t/p/w1280/1UxNHqhSoFvNDPyilMZxScEpdhU.jpg"
+      ]
+    },
+    {
+      "id": "cp-asterix-kraljevstvo-nubije-20270106",
+      "kind": "kino",
+      "title": "Asterix: Kraljevstvo Nubije",
+      "film": "Asterix: Kraljevstvo Nubije",
+      "category": "Kino",
+      "start": "2027-01-06T11:45:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Animirana avantura",
+      "duration": "1h 26min",
+      "showtimes": [
+        {
+          "time": "11:45"
+        },
+        {
+          "time": "14:15"
+        }
+      ],
+      "note": "Sinhronizovano",
+      "image": "https://image.tmdb.org/t/p/w780/qiJcTzvbjbqDNa4paTkOpRrzH6x.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/sXkqpLj3Ew146Qxuq7SSodKW0xv.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Najhrabriji galski junaci ponovno kreću u nezaboravnu pustolovinu – samo što su ovog puta neustrašivi ratnici pretvoreni u nestašnu djecu! Kada rijedak eliksir mladosti slučajno završi u čarobnom napitku, nepokorivi Gali pretvore se u bezopasne mališane. Kako bi pronašli…\n\nRežija: Alexandre Heboyan.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/31GB26r31KkcU0IdhYRj8F8KmGc.jpg",
+        "https://image.tmdb.org/t/p/w1280/r8FljaXNSvCLvIRa7GNVcNQ0UQg.jpg",
+        "https://image.tmdb.org/t/p/w1280/kSO0Cex3UlD6lqsugSNmkGLSp1K.jpg",
+        "https://image.tmdb.org/t/p/w1280/8vkIVXQDQTIAigGgYiylrKDvOP1.jpg"
+      ]
+    },
+    {
+      "id": "cp-jumanji-otvoreni-svijet-20270106",
+      "kind": "kino",
+      "title": "Jumanji: Otvoreni svijet",
+      "film": "Jumanji: Otvoreni svijet",
+      "category": "Kino",
+      "start": "2027-01-06T12:00:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "showtimes": [
+        {
+          "time": "12:00",
+          "format": "2D"
+        },
+        {
+          "time": "13:45",
+          "format": "3D"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/3N1f9Ht3WFvjYgFur6lkryDXt68.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Ovog Božića, Dwayne Johnson, Kevin Hart, Jack Black i Karen Gillan ponovno se okupljaju u filmu Jumanji: Otvoreni svijet, urnebesnom finalnom nastavku globalno omiljene akcijsko-avanturističke trilogije. Naši su heroji i prije uspijevali pobjeći iz opasnih džungli Jumanjija, no…",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/y959Geigvoqahys9jBEs05aPLC0.jpg",
+        "https://image.tmdb.org/t/p/w1280/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
+        "https://image.tmdb.org/t/p/w1280/3u8KLfkVDBwim7XAqMan5zXtber.jpg",
+        "https://image.tmdb.org/t/p/w1280/pYN5Zjc3l1hj2hMeBbzRYDYTC1E.jpg"
+      ]
+    },
+    {
       "id": "cs-6608-20270106",
       "kind": "kino",
       "title": "Debi",
@@ -2850,6 +4248,36 @@ window.KUDA_DATA = {
         "https://image.tmdb.org/t/p/w1280/s6YrfI6oLocLswcybC14aZAWmjJ.jpg",
         "https://image.tmdb.org/t/p/w1280/nR3HoUX6zvO6PigYAFOBWjQoYUD.jpg",
         "https://image.tmdb.org/t/p/w1280/tVrKJIFW1Ok56p5NrfGjrAFYM9s.jpg"
+      ]
+    },
+    {
+      "id": "cp-osvetnici-uspon-doktora-dooma-20270106",
+      "kind": "kino",
+      "title": "Osvetnici: Uspon Doktora Dooma",
+      "film": "Osvetnici: Uspon Doktora Dooma",
+      "category": "Kino",
+      "start": "2027-01-06T12:50:00+01:00",
+      "all_day": false,
+      "venue": "Cineplexx Palas",
+      "genre": "Akcija, SF",
+      "duration": "2h 30min",
+      "showtimes": [
+        {
+          "time": "12:50",
+          "format": "2D"
+        }
+      ],
+      "image": "https://image.tmdb.org/t/p/w780/5yCrlf1AoDgdxmq0xnRGPtEJcDl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "image_credit": "TMDB",
+      "url": "https://www.cineplexxpalas.ba/",
+      "description": "Svemiri se sudaraju, a saga o Multiverzumu ulazi u svoje završno poglavlje u filmu Avengers: Uspon Doktora Dooma. Voljeni junaci iz tri različita svemira bit će nepovratno dovedeni u smrtonosni sukob te će se naposljetku suočiti s egzistencijalnom prijetnjom kakvu dosad nikada…\n\nRežija: Anthony Russo, Joe Russo. Uloge: Robert Downey Jr., Pedro Pascal, Chris Hemsworth, Vanessa Kirby, Anthony Mackie, Sebastian Stan, Florence Pugh, Ebon Moss-Bachrach, Simu Liu, Rebecca Romijn, Chris Evans.",
+      "source": "Cineplexx Palas",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+        "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+        "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg"
       ]
     },
     {
@@ -2969,28 +4397,6 @@ window.KUDA_DATA = {
         "https://image.tmdb.org/t/p/w1280/l1fhfzNclQcp4oBz550KMY0CTre.jpg"
       ],
       "premiere": "Premijera"
-    },
-    {
-      "id": "cp-uskoro-zvjerolucija-20270107",
-      "kind": "kino",
-      "title": "Zvjerolucija",
-      "film": "Zvjerolucija",
-      "category": "Kino",
-      "start": "2027-01-07T00:00:00+01:00",
-      "all_day": true,
-      "venue": "Cineplexx Palas",
-      "image": "https://image.tmdb.org/t/p/w780/jWac6Bicm2Wt47CIuqcE6yvFzDD.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/w5zG29cJAPOWF0p8vIIKuxBb7Jp.jpg",
-      "image_credit": "TMDB",
-      "url": "https://www.cineplexxpalas.ba/",
-      "description": "Što kad ti narastu kandže, a tvoji ljubimci napokon dobiju priliku reći ti što misle? Dvanaestogodišnja Zoe slučajno pojede tajanstvene bobice donesene s arktičke ekspedicije i preko noći stekne životinjske supermoći. A kad se istih bobica dočepaju i njezini ljubimci, pretvore…",
-      "source": "Cineplexx Palas",
-      "gallery": [
-        "https://image.tmdb.org/t/p/w1280/4U3zfh7ANqyGspvAsjglgueZLnX.jpg",
-        "https://image.tmdb.org/t/p/w1280/R7ZZOrniR3olyOqyGJ7pdomkJI.jpg",
-        "https://image.tmdb.org/t/p/w1280/qyphMLMICrblqFPcmgAr6k4D0Y0.jpg",
-        "https://image.tmdb.org/t/p/w1280/6xhPgyW5gVDngReqbrh49mnoLeP.jpg"
-      ]
     },
     {
       "id": "cp-uskoro-umjetna-inteligencija-20270107",
@@ -6078,6 +7484,9 @@ window.KUDA_DATA = {
       "url": "https://gpj.ba/repertoar/carevo-novo-ofijelo-2/",
       "description": "Duhovita priča po bajci H. K. Andersena o pohlepi, skromnosti i iskrenosti, prije svega prema sebi. Režija Belinda Stijak.",
       "source": "kuda.",
+      "also_listed_at": [
+        "Gradsko pozorište Jazavac"
+      ],
       "score": 25
     },
     {
@@ -6158,6 +7567,9 @@ window.KUDA_DATA = {
       "url": "https://gpj.ba/repertoar/ljepotica-i-zvijer-2-2-2/",
       "description": "Predstava po bajci Šarla Peroa o unutrašnjoj ljepoti, ljubavi, hrabrosti i promjeni.",
       "source": "kuda.",
+      "also_listed_at": [
+        "Gradsko pozorište Jazavac"
+      ],
       "score": 25
     },
     {
@@ -6223,6 +7635,9 @@ window.KUDA_DATA = {
       "url": "https://gpj.ba/repertoar/celo-telo-tu-me-boli-komedija-nikole-kolje-pejakovica-2-2/",
       "description": "Komedija koju je napisao i režirao Nikola Kolja Pejaković, sa Nikolinom Friganović, Ljubišom Savanovićem i Velimirom Blanićem. Polazi od Joneskove „Lekcije“ i ismijava svakodnevni apsurd javnog života.",
       "source": "kuda.",
+      "also_listed_at": [
+        "Gradsko pozorište Jazavac"
+      ],
       "score": 25
     },
     {
@@ -6236,6 +7651,9 @@ window.KUDA_DATA = {
       "url": "https://gpj.ba/repertoar/i-zivjele-su-sretno-premijera-gradsko-pozoriste-jazavac-3/",
       "description": "Gorka i duhovita komedija po tekstu Nine Horvat o četiri generacije žena, od pedesetogodišnje Pepeljuge do dvadesetogodišnje mlade bez imena, i o braku i odnosima polova. Režija Slađana Kilibarda.",
       "source": "kuda.",
+      "also_listed_at": [
+        "Gradsko pozorište Jazavac"
+      ],
       "score": 23
     },
     {
@@ -6345,6 +7763,9 @@ window.KUDA_DATA = {
       "url": "https://gpj.ba/repertoar/istina-2-2-2-2/",
       "description": "Komedija Florijana Zelera o tome koliko je teško reći istinu u bliskim odnosima i kako se laži gomilaju. Režija Željko Stjepanović, igraju Dragana Marić, Ljubiša Savanović, Aleksandra Spasojević i Željko Stjepanović.",
       "source": "kuda.",
+      "also_listed_at": [
+        "Gradsko pozorište Jazavac"
+      ],
       "score": 25
     },
     {
@@ -6440,6 +7861,9 @@ window.KUDA_DATA = {
       "url": "https://gpj.ba/repertoar/i-zivjele-su-sretno-premijera-gradsko-pozoriste-jazavac-2/",
       "description": "Gorka i duhovita komedija po tekstu Nine Horvat o četiri generacije žena, od pedesetogodišnje Pepeljuge do dvadesetogodišnje mlade bez imena, i o braku i odnosima polova. Režija Slađana Kilibarda.",
       "source": "kuda.",
+      "also_listed_at": [
+        "Gradsko pozorište Jazavac"
+      ],
       "score": 23
     },
     {
@@ -6542,8 +7966,17 @@ window.KUDA_DATA = {
       "start": "2027-02-04T00:00:00+01:00",
       "all_day": true,
       "venue": "Cinestar Delta Planet",
+      "image": "https://image.tmdb.org/t/p/w780/3KmqNLwi4U7Nz4eVDGxndMD8a7I.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/glgG9e7D8Dt2lgacRivTNXXXpQl.jpg",
+      "image_credit": "TMDB",
       "url": "https://cinestarcinemas.ba/banja-luka-delta-planet",
       "source": "Cinestar Delta Planet",
+      "gallery": [
+        "https://image.tmdb.org/t/p/w1280/v7kL3an4ornAOWOxZucZilfTDbR.jpg",
+        "https://image.tmdb.org/t/p/w1280/tWUizVQOYarekT6JRqPtQogIY3s.jpg",
+        "https://image.tmdb.org/t/p/w1280/9IqxKUaDfG6VO0bM5j14b9sgmCg.jpg",
+        "https://image.tmdb.org/t/p/w1280/uyGC7qT8sklNrALGZkCNIYdG5xI.jpg"
+      ],
       "premiere": "Premijera"
     },
     {
